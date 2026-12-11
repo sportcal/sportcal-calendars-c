@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gaziantep · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:GAZIANTEP | तुर्की कप | तीसरा दौर |
+  ✈️ | Etimesgutspor 🇹🇷
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T103000Z
+DTEND:20261027T121500Z
+SUMMARY:Etimesgutspor 0-4 Gaziantep
+DESCRIPTION:तुर्की कप
+LOCATION:Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-gaziantep-aliaga-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:GAZIANTEP | तुर्की कप | चौथा दौर | 
+ 🏟️ | Aliağa 🇹🇷
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Gaziantep\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-gaziantep-aliaga@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T123000Z
+DTEND:20261201T141500Z
+SUMMARY:Gaziantep 6-0 Aliağa
+DESCRIPTION:तुर्की कप
+LOCATION:Gaziantep\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-gaziantep-bal-kesirspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:GAZIANTEP | तुर्की कप | पाँचवाँ द
+ ौर | 🏟️ | Balıkesirspor 🇹🇷
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Gaziantep\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-gaziantep-bal-kesirspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261224T100000Z
+DTEND:20261224T114500Z
+SUMMARY:Gaziantep - Balıkesirspor
+DESCRIPTION:तुर्की कप
+LOCATION:Gaziantep\, Gaziantep
+END:VEVENT
+END:VCALENDAR

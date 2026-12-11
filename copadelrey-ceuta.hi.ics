@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ceuta · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261029-poblense-ceuta-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:CEUTA | कोपा डेल रे | पहला दौर - Gr
+ up 3 | ✈️ | Poblense 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Nou Camp\, Sa Pobla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-poblense-ceuta@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T180000Z
+DTEND:20261029T194500Z
+SUMMARY:Poblense 1-2 Ceuta
+DESCRIPTION:कोपा डेल रे
+LOCATION:Nou Camp\, Sa Pobla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-ceuta-cadiz-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CEUTA | कोपा डेल रे | दूसरा दौर -
+  Grup 2 | 🏟️ | Cádiz 🇪🇸
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Alfonso Murube\, Ceuta
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-ceuta-cadiz@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261202T173000Z
+DTEND:20261202T191500Z
+SUMMARY:Ceuta 1-2 Cádiz
+DESCRIPTION:कोपा डेल रे
+LOCATION:Alfonso Murube\, Ceuta
+END:VEVENT
+END:VCALENDAR

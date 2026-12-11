@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ceilândia · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-ceilandia-jacuipense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:CEILÂNDIA | কোপা দো ব্রাজিল | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Jacuipense 🇧🇷
+DESCRIPTION:কিকঅফ: 23:45 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Abadião\, Ceilând
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-ceilandia-jacuipense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T224500Z
+DTEND:20260226T003000Z
+SUMMARY:Ceilândia 1-1 Jacuipense
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Abadião\, Ceilândia
+END:VEVENT
+END:VCALENDAR

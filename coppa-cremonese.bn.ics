@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cremonese · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260817-cremonese-sampdoria-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:CREMONESE | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Sampdoria 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Druso\, B
+ olzano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260817-cremonese-sampdoria@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260817T184500Z
+DTEND:20260817T203000Z
+SUMMARY:Cremonese 2-0 Sampdoria
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Druso\, Bolzano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260901-parma-cremonese-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:CREMONESE | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Parma 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Ennio Tar
+ dini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260901-parma-cremonese@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260901T160000Z
+DTEND:20260901T174500Z
+SUMMARY:Parma - Cremonese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20261202-como-cremonese-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CREMONESE | কোপ্পা ইতালিয়া | রাউ
+ ন্ড অব 16 | ✈️ | Como 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Giuseppe 
+ Sinigaglia\, Como
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20261202-como-cremonese@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261202T200000Z
+DTEND:20261202T214500Z
+SUMMARY:Como 0-2 Cremonese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
+END:VEVENT
+END:VCALENDAR

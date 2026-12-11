@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Johnstone Burgh · স্কটিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261003-newton-stewart-johnstone-burgh-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:JOHNSTONE | স্কটিশ কাপ | প্রথম রা
+ উন্ড | ✈️ | Newton Stewart 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Blairmount Park\, Newton Stewar
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-newton-stewart-johnstone-burgh@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Newton Stewart 1-3 Johnstone Burgh
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Blairmount Park\, Newton Stewart
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261031-johnstone-burgh-formartine-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:JOHNSTONE | স্কটিশ কাপ | দ্বিতীয়
+  রাউন্ড | 🏟️ | Formartine United 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: James Y. Keanie Park\, Johnston
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261031-johnstone-burgh-formartine-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Johnstone Burgh 1-0 Formartine United
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:James Y. Keanie Park\, Johnstone
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:JOHNSTONE | স্কটিশ কাপ | তৃতীয় র
+ াউন্ড | ✈️ | Dumbarton 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Dumbarton 3-4 Johnstone Burgh
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-johnstone-burgh-hamilton-academical-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:JOHNSTONE | স্কটিশ কাপ | চতুর্থ র
+ াউন্ড | 🏟️ | Hamilton Academical 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: James Y. Keanie Park\, Johnston
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-johnstone-burgh-hamilton-academical@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Johnstone Burgh - Hamilton Academical
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:James Y. Keanie Park\, Johnstone
+END:VEVENT
+END:VCALENDAR

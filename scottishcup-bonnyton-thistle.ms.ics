@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bonnyton Thistle · Piala Scotland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-bonnyton-thistle-tweedmouth-rangers-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:BONNYTON | Piala Scotland | Pusingan awal kedua | 🏟️ | Tweedmo
+ uth Rangers 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: T
+ he Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-bonnyton-thistle-tweedmouth-rangers@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Bonnyton Thistle 4-2 Tweedmouth Rangers
+DESCRIPTION:Piala Scotland
+LOCATION:The Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-bonnyton-thistle-camelon-juniors-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:BONNYTON | Piala Scotland | Pusingan awal ketiga | 🏟️ | Camelo
+ n Juniors 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: S
+ ynergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260912-bonnyton-thistle-camelon-juniors@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Bonnyton Thistle 3-2 Camelon Juniors
+DESCRIPTION:Piala Scotland
+LOCATION:Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-bonnyton-thistle-east-stirlingshire-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:BONNYTON | Piala Scotland | Pusingan pertama | 🏟️ | East Stirl
+ ingshire 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: T
+ he Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-bonnyton-thistle-east-stirlingshire@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Bonnyton Thistle 2-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:The Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-bonnyton-thistle-clachnacuddin-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:BONNYTON | Piala Scotland | Pusingan kedua | 🏟️ | Clachnacuddi
+ n 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: T
+ he Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-bonnyton-thistle-clachnacuddin@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Bonnyton Thistle 0-3 Clachnacuddin
+DESCRIPTION:Piala Scotland
+LOCATION:The Synergy Arena\, Kilmarnock
+END:VEVENT
+END:VCALENDAR

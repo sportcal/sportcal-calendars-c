@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFI · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:OFI | গ্রিক কাপ | লিগ পর্ব | ✈️ |
+  PAOK 🇬🇷
+DESCRIPTION:কিকঅফ: 21:15 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260902-paok-ofi@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T191500Z
+DTEND:20260902T210000Z
+SUMMARY:PAOK 0-0 OFI
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260908-ofi-nestos-chrysoupoli-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:OFI | গ্রিক কাপ | লিগ পর্ব | 🏟️ 
+ | Nestos Chrysoupoli 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260908-ofi-nestos-chrysoupoli@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T140000Z
+DTEND:20260908T154500Z
+SUMMARY:OFI 3-0 Nestos Chrysoupoli
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-ael-ofi-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:OFI | গ্রিক কাপ | লিগ পর্ব | ✈️ |
+  AEL 🇬🇷
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-ael-ofi@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T173000Z
+DTEND:20261028T191500Z
+SUMMARY:AEL 1-0 OFI
+DESCRIPTION:গ্রিক কাপ
+LOCATION:AEL FC Arena\, Larissa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:OFI | গ্রিক কাপ | লিগ পর্ব | 🏟️ 
+ | Volos 🇬🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Pankritio Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-ofi-volos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:OFI 2-1 Volos
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Pankritio Stadium\, Heraklion
+END:VEVENT
+END:VCALENDAR

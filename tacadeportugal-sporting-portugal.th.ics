@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting Portugal · ตาซาเดโปรตุเก
+ ส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:SPORTING | ตาซาเดโปรตุเกส | รอบ
+ ที่สี่ | 🏟️ | União da Serra 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Sporting Portugal 4-0 União da Serra
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:SPORTING | ตาซาเดโปรตุเกส | รอบ
+ ที่ห้า | 🏟️ | Atlético CP 🇵🇹
+DESCRIPTION:รอยืนยันเวลา · ตาซาเดโ
+ ปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Sporting Portugal - Atlético CP · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ตา
+ ซาเดโปรตุเกส
+END:VEVENT
+END:VCALENDAR

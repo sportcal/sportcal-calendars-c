@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cambuur · 荷兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20270114-cambuur-4-purmersteijn-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:CAMBUUR | 荷兰杯 | 16强赛 | 🏟️ | (4) Purmersteijn 🇳
+ 🇱
+DESCRIPTION:开赛时间待确认 · 荷兰杯
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-cambuur-4-purmersteijn@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cambuur - (4) Purmersteijn · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 荷兰杯
+END:VEVENT
+END:VCALENDAR

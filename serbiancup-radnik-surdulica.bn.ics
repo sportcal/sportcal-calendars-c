@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radnik Surdulica · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20261028-borac-1926-radnik-surdulica-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:RADNIK SURDULICA | সার্বিয়ান কাপ | র
+ াউন্ড অব 32 | ✈️ | Borac 1926 🇷🇸
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Gradski Stadion\, Ča
+ čak
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261028-borac-1926-radnik-surdulica@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261028T153000Z
+DTEND:20261028T171500Z
+SUMMARY:Borac 1926 1-2 Radnik Surdulica
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Gradski Stadion\, Čačak
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-radnik-surdulica-rfk-graficar-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:RADNIK SURDULICA | সার্বিয়ান কাপ | র
+ াউন্ড অব 16 | 🏟️ | RFK Grafičar 🇷🇸
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Surdulica City Stadiu
+ m\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-radnik-surdulica-rfk-graficar@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261202T143000Z
+DTEND:20261202T161500Z
+SUMMARY:Radnik Surdulica 2-1 RFK Grafičar
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Surdulica City Stadium\, Surdulica
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Auckland City · 世界冠軍球會盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250615-bayern-munich-auckland-city-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:AUCKLAND CITY | 世界冠軍球會盃 | C組 | ✈️ | Bayern Muni
+ ch 🇩🇪
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · FIFA世界冠軍球會盃\n球
+ 場: TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250615-bayern-munich-auckland-city@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T160000Z
+DTEND:20250615T174500Z
+SUMMARY:Bayern Munich 10-0 Auckland City
+DESCRIPTION:FIFA世界冠軍球會盃
+LOCATION:TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-benfica-auckland-city-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:AUCKLAND CITY | 世界冠軍球會盃 | C組 | ✈️ | Benfica 
+ 🇵🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · FIFA世界冠軍球會盃\n球
+ 場: Inter&Co Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-benfica-auckland-city@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250620T160000Z
+DTEND:20250620T174500Z
+SUMMARY:Benfica 6-0 Auckland City
+DESCRIPTION:FIFA世界冠軍球會盃
+LOCATION:Inter&Co Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-auckland-city-boca-juniors-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250624
+DTEND;VALUE=DATE:20250625
+SUMMARY:AUCKLAND CITY | 世界冠軍球會盃 | C組 | 🏟️ | Boca Junio
+ rs
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · FIFA世界冠軍球會盃\n球
+ 場: Geodis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250624-auckland-city-boca-juniors@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250624T190000Z
+DTEND:20250624T204500Z
+SUMMARY:Auckland City 1-1 Boca Juniors
+DESCRIPTION:FIFA世界冠軍球會盃
+LOCATION:Geodis Park\, Nashville
+END:VEVENT
+END:VCALENDAR

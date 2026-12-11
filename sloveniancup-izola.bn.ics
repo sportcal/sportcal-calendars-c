@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Izola · স্লোভেনিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-izola-bistrc-irbis-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:IZOLA | স্লোভেনিয়ান কাপ | প্র
+ থম রাউন্ড | 🏟️ | Bistrc Irbis 🇸🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Mestni stadion 
+ Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-izola-bistrc-irbis@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Izola 6-0 Bistrc Irbis
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Mestni stadion Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:IZOLA | স্লোভেনিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Tabor Sežana 🇸🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Mestni stadion 
+ Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T153000Z
+DTEND:20260908T171500Z
+SUMMARY:Izola 0-3 Tabor Sežana
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Mestni stadion Izola\, Izola
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Remo · कोपा दो ब्रासील
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260423-bahia-remo-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:REMO | कोपा दो ब्रासील | पाँचव
+ ाँ दौर | ✈️ | Bahia 🇧🇷
+DESCRIPTION:किकऑफ़: 00:00 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Arena Fonte Nova\, Sa
+ lvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260423-bahia-remo@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260422T220000Z
+DTEND:20260422T234500Z
+SUMMARY:Bahia 1-3 Remo
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-remo-bahia-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:REMO | कोपा दो ब्रासील | पाँचव
+ ाँ दौर | 🏟️ | Bahia 🇧🇷
+DESCRIPTION:किकऑफ़: 02:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Mangueirão\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-remo-bahia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T003000Z
+DTEND:20260514T021500Z
+SUMMARY:Remo 2-1 Bahia
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Mangueirão\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-santos-remo-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:REMO | कोपा दो ब्रासील | राउंड 
+ ऑफ़ 16 | ✈️ | Santos 🇧🇷
+DESCRIPTION:किकऑफ़: 02:00 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-santos-remo@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260802T000000Z
+DTEND:20260802T014500Z
+SUMMARY:Santos 0-0 Remo
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260805-remo-santos-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:REMO | कोपा दो ब्रासील | राउंड 
+ ऑफ़ 16 | 🏟️ | Santos 🇧🇷
+DESCRIPTION:किकऑफ़: 02:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Mangueirão\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260805-remo-santos@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260805T003000Z
+DTEND:20260805T021500Z
+SUMMARY:Remo 0-1 Santos
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Mangueirão\, Belém
+END:VEVENT
+END:VCALENDAR

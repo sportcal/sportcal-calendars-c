@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coventry City · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20270109-coventry-city-barrow-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:COVENTRY | FA컵 | 세 번째 라운드 | 🏟️ | Barrow 🇬🇧
+DESCRIPTION:시작 시간 미확정 · FA컵
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-coventry-city-barrow@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Coventry City - Barrow · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · FA컵
+END:VEVENT
+END:VCALENDAR

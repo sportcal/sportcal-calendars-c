@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bradford City · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BRADFORD | 足总杯 | 第一轮 | 🏟️ | Marine 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: Valley Para
+ de\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Bradford City 7-0 Marine
+DESCRIPTION:足总杯
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:BRADFORD | 足总杯 | 第二轮 | ✈️ | Wimborne Town 🇬🇧
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 足总杯\n球场: The Wyatt H
+ omes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T193000Z
+DTEND:20261204T211500Z
+SUMMARY:Wimborne Town 0-2 Bradford City
+DESCRIPTION:足总杯
+LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRADFORD | 足总杯 | 第三轮 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:开赛时间待确认 · 足总杯
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bradford City - Arsenal · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(1) NEC · เคเอ็นวีบี เบเกอร
+ ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261217-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:N.E.C. | เคเอ็นวีบี เบเกอร์ | ร
+ อบที่สอง | ✈️ | Excelsior '31 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark De Ko
+ erbelt\, Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261217-excelsior-31-1-nec@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261217T174500Z
+DTEND:20261217T193000Z
+SUMMARY:Excelsior '31 - (1) NEC
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark De Koerbelt\, Rijssen
+END:VEVENT
+END:VCALENDAR

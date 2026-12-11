@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roltek Dob · สโลวีเนียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:DOB | สโลวีเนียนคัพ | รอบแรก 
+ | ✈️ | Šentjernej 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče O.Š. Šentjernej\
+ , Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-sentjernej-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Šentjernej 2-5 Roltek Dob
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Igrišče O.Š. Šentjernej\, Šentjernej
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:DOB | สโลวีเนียนคัพ | รอบที่
+ สอง | 🏟️ | Slovan 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-roltek-dob-slovan@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Roltek Dob 5-0 Slovan
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Športni park Dob\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DOB | สโลวีเนียนคัพ | รอบ 32 ที
+ ม | ✈️ | Turnišče 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-turnisce-roltek-dob@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Turnišče 1-4 Roltek Dob
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:DOB | สโลวีเนียนคัพ | รอบ 16 ที
+ ม | 🏟️ | Bistrica 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261119-roltek-dob-bistrica@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Roltek Dob 1-1 Bistrica
+DESCRIPTION:สโลวีเนียนคัพ\nRoltek Dob won 4–3 o
+ n penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:DOB | สโลวีเนียนคัพ | รอบก่อ
+ นรองชนะเลิศ | 🏟️ | Šenčur 🇸🇮
+DESCRIPTION:รอยืนยันเวลา · สโลวีเน
+ ียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-roltek-dob-sencur@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Roltek Dob - Šenčur · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · สโ
+ ลวีเนียนคัพ
+END:VEVENT
+END:VCALENDAR

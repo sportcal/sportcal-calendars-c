@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benfica · तासा दा लीगा
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20261029-benfica-gil-vicente-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:BENFICA | तासा दा लीगा | क्वार्ट
+ र फाइनल | 🏟️ | Gil Vicente 🇵🇹
+DESCRIPTION:किकऑफ़: 21:45 (Europe/Madrid) · तासा द
+ ा लीगा\nस्टेडियम: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20261029-benfica-gil-vicente@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T204500Z
+DTEND:20261029T223000Z
+SUMMARY:Benfica 4-1 Gil Vicente
+DESCRIPTION:तासा दा लीगा
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20270105-porto-benfica-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:BENFICA | तासा दा लीगा | सेमीफाइ
+ नल | ✈️ | Porto 🇵🇹
+DESCRIPTION:किकऑफ़: 21:15 (Europe/Madrid) · तासा द
+ ा लीगा\nस्टेडियम: Estádio Dr. Magalhães Pessoa
+ \, Leiria
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20270105-porto-benfica@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20270105T201500Z
+DTEND:20270105T220000Z
+SUMMARY:Porto - Benfica
+DESCRIPTION:तासा दा लीगा
+LOCATION:Estádio Dr. Magalhães Pessoa\, Leiria
+END:VEVENT
+END:VCALENDAR

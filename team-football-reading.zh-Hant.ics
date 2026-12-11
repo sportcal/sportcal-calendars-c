@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:READING | 聯賽盃 | 第一輪 - 南區 | ✈️ | Bromley 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 聯賽盃\n球場: Hayes Lane\
+ , Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bromley 1-1 Reading
+DESCRIPTION:聯賽盃
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:READING | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Wycombe 
+ Wanderers 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Madejski St
+ adium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Reading 1-1 Wycombe Wanderers
+DESCRIPTION:英錦賽
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:READING | 聯賽盃 | 第二輪 - 南區 | ✈️ | Stevenage 🇬
+ 🇧
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 聯賽盃\n球場: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:聯賽盃
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:READING | 聯賽盃 | 第三輪 | 🏟️ | Brentford 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 聯賽盃\n球場: Madejski St
+ adium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:聯賽盃
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:READING | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Chelsea 
+ U21 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Madejski St
+ adium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Reading 0-2 Chelsea U21
+DESCRIPTION:英錦賽
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | 足總盃 | 第一輪 | ✈️ | Peterborough United 🇬
+ 🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 足總盃\n球場: London Road
+  Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:足總盃
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:READING | 英錦賽 | 小組賽階段 - 南區 | ✈️ | Bristol R
+ overs 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Memorial St
+ adium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Bristol Rovers 2-2 Reading
+DESCRIPTION:英錦賽
+LOCATION:Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | 足總盃 | 第二輪 | 🏟️ | Stockport County 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Madejski St
+ adium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:足總盃
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | 足總盃 | 第三輪 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:開賽時間待確認 · 足總盃
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+END:VEVENT
+END:VCALENDAR

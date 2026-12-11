@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Lourdais XI · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-lourdais-xi-pau-fc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:LOURDAIS | 쿠프 드 프랑스 | 7라운드 | 🏟️ | Pau FC 
+ 🇫🇷
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Maurice Trélut\, Tarbes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-lourdais-xi-pau-fc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T180000Z
+DTEND:20261114T194500Z
+SUMMARY:FC Lourdais XI 0-4 Pau FC
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Maurice Trélut\, Tarbes
+END:VEVENT
+END:VCALENDAR

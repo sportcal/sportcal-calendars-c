@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayburtspor · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20260916-bayburtspor-borckaspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BAYBURTSPOR | তুর্কি কাপ | প্রথম রা
+ উন্ড | 🏟️ | Borçkaspor 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260916-bayburtspor-borckaspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260916T110000Z
+DTEND:20260916T124500Z
+SUMMARY:Bayburtspor 3-0 Borçkaspor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-k-rklarelispor-bayburtspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:BAYBURTSPOR | তুর্কি কাপ | দ্বিতীয
+ ় রাউন্ড | ✈️ | Kırklarelispor 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Kırklareli Atatürk\, Kirklare
+ li
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261006-k-rklarelispor-bayburtspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261006T110000Z
+DTEND:20261006T124500Z
+SUMMARY:Kırklarelispor 1-0 Bayburtspor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Kırklareli Atatürk\, Kirklareli
+END:VEVENT
+END:VCALENDAR

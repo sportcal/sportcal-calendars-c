@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Erzurumspor · เตอร์กิชคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ERZURUMSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | ✈️ | Kahramanmaraş İstiklalspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Kahramanmaraş Merkez\, Kahramanma
+ ras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T100000Z
+DTEND:20261202T114500Z
+SUMMARY:Kahramanmaraş İstiklalspor 1-3 Erzurumspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:ERZURUMSPOR | เตอร์กิชคัพ | รอบที
+ ่ห้า | 🏟️ | Antalyaspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-erzurumspor-antalyaspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261223T130000Z
+DTEND:20261223T144500Z
+SUMMARY:Erzurumspor - Antalyaspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+END:VCALENDAR

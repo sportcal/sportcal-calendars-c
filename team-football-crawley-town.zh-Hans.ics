@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crawley Town · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260803-york-city-crawley-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260803
+DTEND;VALUE=DATE:20260804
+SUMMARY:CRAWLEY | 联赛杯 | 预赛轮 | ✈️ | York City 🇬🇧
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 联赛杯\n球场: York Commun
+ ity Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260803-york-city-crawley-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260803T183000Z
+DTEND:20260803T201500Z
+SUMMARY:York City 0-2 Crawley Town
+DESCRIPTION:联赛杯
+LOCATION:York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-watford-crawley-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:CRAWLEY | 联赛杯 | 第一轮 - 南区 | ✈️ | Watford 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 联赛杯\n球场: Vicarage Ro
+ ad\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-watford-crawley-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Watford 1-0 Crawley Town
+DESCRIPTION:联赛杯
+LOCATION:Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:CRAWLEY | 英锦赛 | 小组赛阶段 - 南区 | ✈️ | Milton Ke
+ ynes Dons 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: Stadium MK\
+ , Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Milton Keynes Dons 4-1 Crawley Town
+DESCRIPTION:英锦赛
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-crawley-town-bromley-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:CRAWLEY | 英锦赛 | 小组赛阶段 - 南区 | 🏟️ | Bromley 
+ 🇬🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 英锦赛\n球场: Broadfield 
+ Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-crawley-town-bromley@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T184500Z
+DTEND:20261006T203000Z
+SUMMARY:Crawley Town 4-0 Bromley
+DESCRIPTION:英锦赛
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-wimborne-town-crawley-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:CRAWLEY | 足总杯 | 第一轮 | ✈️ | Wimborne Town 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: The Wyatt H
+ omes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-wimborne-town-crawley-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261108T150000Z
+DTEND:20261108T164500Z
+SUMMARY:Wimborne Town 2-0 Crawley Town
+DESCRIPTION:足总杯
+LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-crawley-town-brentford-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:CRAWLEY | 英锦赛 | 小组赛阶段 - 南区 | 🏟️ | Brentfor
+ d U21 🇬🇧
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 英锦赛\n球场: Broadfield 
+ Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-crawley-town-brentford-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T193000Z
+DTEND:20261110T211500Z
+SUMMARY:Crawley Town 1-2 Brentford U21
+DESCRIPTION:英锦赛
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+END:VCALENDAR

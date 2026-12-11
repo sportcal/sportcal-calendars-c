@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cheltenham Town · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-cheltenham-town-fc-halifax-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:CHELTENHAM | 足總盃 | 第一輪 | 🏟️ | FC Halifax Town 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Whaddon Roa
+ d\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-cheltenham-town-fc-halifax-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Cheltenham Town 2-0 FC Halifax Town
+DESCRIPTION:足總盃
+LOCATION:Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-chesterfield-cheltenham-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHELTENHAM | 足總盃 | 第二輪 | ✈️ | Chesterfield 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-chesterfield-cheltenham-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Chesterfield 3-1 Cheltenham Town
+DESCRIPTION:足總盃
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+END:VCALENDAR

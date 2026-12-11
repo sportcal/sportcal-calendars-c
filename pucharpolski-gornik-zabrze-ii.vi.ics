@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Górnik Zabrze II · Cúp Ba Lan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260902-gornik-zabrze-ii-olimpia-grudziadz-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:GÓRNIK ZABRZE II | Cúp Ba Lan | Vòng thứ nhất | 🏟️ | Ol
+ impia Grudziądz 🇵🇱
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Ba Lan\nSân 
+ vận động: Arena Zabrze\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260902-gornik-zabrze-ii-olimpia-grudziadz@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260902T140000Z
+DTEND:20260902T154500Z
+SUMMARY:Górnik Zabrze II 3-4 Olimpia Grudziądz
+DESCRIPTION:Cúp Ba Lan
+LOCATION:Arena Zabrze\, Zabrze
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ayr United · 스코티시컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261127-largs-thistle-ayr-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:AYR | 스코티시컵 | 세 번째 라운드 | ✈️ | Largs Thist
+ le 🇬🇧
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 스코티시컵\n경기장:
+  Barrfields Park\, Largs
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261127-largs-thistle-ayr-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261127T193000Z
+DTEND:20261127T211500Z
+SUMMARY:Largs Thistle 0-3 Ayr United
+DESCRIPTION:스코티시컵
+LOCATION:Barrfields Park\, Largs
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:AYR | 스코티시컵 | 네 번째 라운드 | ✈️ | Arbroath 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 스코티시컵\n경기장:
+  Gayfield Park\, Arbroath
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-arbroath-ayr-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Arbroath - Ayr United
+DESCRIPTION:스코티시컵
+LOCATION:Gayfield Park\, Arbroath
+END:VEVENT
+END:VCALENDAR

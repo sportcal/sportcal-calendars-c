@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético de Madrid · স্ন্যাপড্রাগন
+  কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:snapdragoncup-20260801-manchester-united-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ATLETI | স্ন্যাপড্রাগন কাপ | ফা
+ ইনাল | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · স্ন্যাপ
+ ড্রাগন কাপ\nস্টেডিয়াম: Nationalaren
+ an\, Stockholm\, Sweden
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20260801-manchester-united-atletico-madrid@sportcal
+DTSTAMP:20261211T114612Z
+DTSTART:20260801T130000Z
+DTEND:20260801T144500Z
+SUMMARY:Manchester United 2-1 Atlético de Madrid
+DESCRIPTION:স্ন্যাপড্রাগন কাপ
+LOCATION:Nationalarenan\, Stockholm\, Sweden
+END:VEVENT
+END:VCALENDAR

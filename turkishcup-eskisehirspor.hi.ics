@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eskişehirspor · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261007-eskisehirspor-1922-aksehirspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ESKIŞEHIRSPOR | तुर्की कप | दूसरा दौ
+ र | 🏟️ | 1922 Akşehirspor 🇹🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Prof. Dr. Fethi Heper\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-eskisehirspor-1922-aksehirspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261007T170000Z
+DTEND:20261007T184500Z
+SUMMARY:Eskişehirspor 4-1 1922 Akşehirspor
+DESCRIPTION:तुर्की कप
+LOCATION:Prof. Dr. Fethi Heper\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-eskisehirspor-igd-r-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ESKIŞEHIRSPOR | तुर्की कप | तीसरा दौ
+ र | 🏟️ | Iğdır 🇹🇷
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Prof. Dr. Fethi Heper\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-eskisehirspor-igd-r@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T173000Z
+DTEND:20261029T191500Z
+SUMMARY:Eskişehirspor 1-0 Iğdır
+DESCRIPTION:तुर्की कप
+LOCATION:Prof. Dr. Fethi Heper\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-bodrumspor-eskisehirspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ESKIŞEHIRSPOR | तुर्की कप | चौथा दौर
+  | ✈️ | Bodrumspor 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Bodrum İlçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-bodrumspor-eskisehirspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T120000Z
+DTEND:20261202T134500Z
+SUMMARY:Bodrumspor 1-2 Eskişehirspor
+DESCRIPTION:तुर्की कप
+LOCATION:Bodrum İlçe\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-besiktas-eskisehirspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:ESKIŞEHIRSPOR | तुर्की कप | पाँचवाँ 
+ दौर | ✈️ | Beşiktaş 🇹🇷
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Beşiktaş Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-besiktas-eskisehirspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261224T173000Z
+DTEND:20261224T191500Z
+SUMMARY:Beşiktaş - Eskişehirspor
+DESCRIPTION:तुर्की कप
+LOCATION:Beşiktaş Park\, İstanbul
+END:VEVENT
+END:VCALENDAR

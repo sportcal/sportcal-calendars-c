@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Lustenau 07 · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260725-fc-lustenau-07-fc-kitzbuhel-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:LUSTENAU 07 | অস্ট্রিয়ান কাপ | প্
+ রথম রাউন্ড | 🏟️ | FC Kitzbühel 🇦🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Stadion an der Hol
+ zstraße\, Lustenau
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260725-fc-lustenau-07-fc-kitzbuhel@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260725T150000Z
+DTEND:20260725T164500Z
+SUMMARY:FC Lustenau 07 1-4 FC Kitzbühel
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Stadion an der Holzstraße\, Lustenau
+END:VEVENT
+END:VCALENDAR

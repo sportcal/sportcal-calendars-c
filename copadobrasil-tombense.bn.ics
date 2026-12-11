@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tombense · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-tombense-oratorio-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:TOMBENSE | কোপা দো ব্রাজিল | দ্বি
+ তীয় রাউন্ড | 🏟️ | Oratório 🇧🇷
+DESCRIPTION:কিকঅফ: 23:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Almeidão\, Tombos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-tombense-oratorio@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T220000Z
+DTEND:20260225T234500Z
+SUMMARY:Tombense 1-1 Oratório
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Almeidão\, Tombos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-confianca-tombense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:TOMBENSE | কোপা দো ব্রাজিল | তৃতী
+ য় রাউন্ড | ✈️ | Confiança 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Batistão\, Aracaju
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-confianca-tombense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260311T230000Z
+DTEND:20260312T004500Z
+SUMMARY:Confiança 2-0 Tombense
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Batistão\, Aracaju
+END:VEVENT
+END:VCALENDAR

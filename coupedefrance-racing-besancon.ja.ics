@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Racing Besançon · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:RACING BESANÇON | クープ・ドゥ・フランス | ラウンド
+ 7 | 🏟️ | APM Metz FC 🇫🇷
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Léo Lagrange\, Besançon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:Racing Besançon 4-1 APM Metz FC
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Léo Lagrange\, Besançon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-asc-biesheim-racing-besancon-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:RACING BESANÇON | クープ・ドゥ・フランス | ラウンド
+ 8 | ✈️ | ASC Biesheim 🇫🇷
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Municipal de Biesheim\, Biesheim
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-asc-biesheim-racing-besancon@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T140000Z
+DTEND:20261129T154500Z
+SUMMARY:ASC Biesheim 0-0 Racing Besançon
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Municipal de Biesheim\, Biesheim
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Novorizontino · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-novorizontino-nacional-am-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:NOVORIZONTINO | โกปา ดู บราซิล | รอบ
+ ที่สอง | 🏟️ | Nacional-AM 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Jorge de Biasi\, Novo Horizon
+ te
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-novorizontino-nacional-am@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T210000Z
+DTEND:20260225T224500Z
+SUMMARY:Novorizontino 4-0 Nacional-AM
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Jorge de Biasi\, Novo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-mixto-novorizontino-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:NOVORIZONTINO | โกปา ดู บราซิล | รอบ
+ ที่สาม | ✈️ | Mixto 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Dutrinha\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-mixto-novorizontino@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T233000Z
+DTEND:20260313T011500Z
+SUMMARY:Mixto 0-3 Novorizontino
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Dutrinha\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-jacuipense-novorizontino-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:NOVORIZONTINO | โกปา ดู บราซิล | รอบ
+ ที่สี่ | ✈️ | Jacuipense 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Pituaçu\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-jacuipense-novorizontino@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260319T003000Z
+DTEND:20260319T021500Z
+SUMMARY:Jacuipense 0-0 Novorizontino
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Pituaçu\, Salvador
+END:VEVENT
+END:VCALENDAR

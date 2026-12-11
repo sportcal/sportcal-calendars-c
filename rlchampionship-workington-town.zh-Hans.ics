@@ -1,0 +1,436 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Workington Town · 英冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlchampionship-20260118-barrow-raiders-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+SUMMARY:WORKINGTON TOWN | 英冠 | 第1轮 | ✈️ | Barrow Raiders 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260118-barrow-raiders-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260118T150000Z
+DTEND:20260118T164500Z
+SUMMARY:Barrow Raiders - Workington Town
+DESCRIPTION:英冠
+LOCATION:Craven Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260201-rochdale-hornets-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:WORKINGTON TOWN | 英冠 | 第2轮 | ✈️ | Rochdale Hornets 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Spotland Stadi
+ um
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260201-rochdale-hornets-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260201T150000Z
+DTEND:20260201T164500Z
+SUMMARY:Rochdale Hornets - Workington Town
+DESCRIPTION:英冠
+LOCATION:Spotland Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260215-workington-town-widnes-vikings-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+SUMMARY:WORKINGTON TOWN | 英冠 | 第3轮 | 🏟️ | Widnes Vikings 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260215-workington-town-widnes-vikings@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260215T150000Z
+DTEND:20260215T164500Z
+SUMMARY:Workington Town - Widnes Vikings
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260301-keighley-cougars-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:WORKINGTON TOWN | 英冠 | 第4轮 | ✈️ | Keighley Cougars 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Cougar Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260301-keighley-cougars-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260301T150000Z
+DTEND:20260301T164500Z
+SUMMARY:Keighley Cougars - Workington Town
+DESCRIPTION:英冠
+LOCATION:Cougar Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260308-workington-town-salford-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:WORKINGTON TOWN | 英冠 | 第5轮 | 🏟️ | Salford 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260308-workington-town-salford@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260308T150000Z
+DTEND:20260308T164500Z
+SUMMARY:Workington Town - Salford
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260322-workington-town-dewsbury-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:WORKINGTON TOWN | 英冠 | 第6轮 | 🏟️ | Dewsbury Rams 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260322-workington-town-dewsbury-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260322T150000Z
+DTEND:20260322T164500Z
+SUMMARY:Workington Town - Dewsbury Rams
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260329-newcastle-thunder-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:WORKINGTON TOWN | 英冠 | 第7轮 | ✈️ | Newcastle Thunder 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260329-newcastle-thunder-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260329T140000Z
+DTEND:20260329T154500Z
+SUMMARY:Newcastle Thunder - Workington Town
+DESCRIPTION:英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260403-whitehaven-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:WORKINGTON TOWN | 英冠 | 第8轮 | ✈️ | Whitehaven 🇬🇧
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 英冠\n球场: Recreation Gro
+ und
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260403-whitehaven-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260403T120000Z
+DTEND:20260403T134500Z
+SUMMARY:Whitehaven - Workington Town
+DESCRIPTION:英冠
+LOCATION:Recreation Ground
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260412-workington-town-midlands-hurricanes-dia@sportca
+ l
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:WORKINGTON TOWN | 英冠 | 第9轮 | 🏟️ | Midlands Hurricanes 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260412-workington-town-midlands-hurricanes@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260412T140000Z
+DTEND:20260412T154500Z
+SUMMARY:Workington Town - Midlands Hurricanes
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260426-oldham-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+SUMMARY:WORKINGTON TOWN | 英冠 | 第9轮 | ✈️ | Oldham 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Bower Fold
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260426-oldham-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260426T140000Z
+DTEND:20260426T154500Z
+SUMMARY:Oldham - Workington Town
+DESCRIPTION:英冠
+LOCATION:Bower Fold
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260503-hunslet-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+SUMMARY:WORKINGTON TOWN | 英冠 | 第11轮 | ✈️ | Hunslet 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: South Leeds St
+ adium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260503-hunslet-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260503T140000Z
+DTEND:20260503T154500Z
+SUMMARY:Hunslet - Workington Town
+DESCRIPTION:英冠
+LOCATION:South Leeds Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260510-workington-town-sheffield-eagles-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:WORKINGTON TOWN | 英冠 | 第12轮 | 🏟️ | Sheffield Eagles 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260510-workington-town-sheffield-eagles@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260510T140000Z
+DTEND:20260510T154500Z
+SUMMARY:Workington Town - Sheffield Eagles
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260524-dewsbury-rams-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+SUMMARY:WORKINGTON TOWN | 英冠 | 第13轮 | ✈️ | Dewsbury Rams 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Crown Flatt
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260524-dewsbury-rams-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260524T140000Z
+DTEND:20260524T154500Z
+SUMMARY:Dewsbury Rams - Workington Town
+DESCRIPTION:英冠
+LOCATION:Crown Flatt
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260607-workington-town-barrow-raiders-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+SUMMARY:WORKINGTON TOWN | 英冠 | 第14轮 | 🏟️ | Barrow Raiders 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260607-workington-town-barrow-raiders@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260607T140000Z
+DTEND:20260607T154500Z
+SUMMARY:Workington Town - Barrow Raiders
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260614-workington-town-oldham-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:WORKINGTON TOWN | 英冠 | 第14轮 | 🏟️ | Oldham 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260614-workington-town-oldham@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260614T140000Z
+DTEND:20260614T154500Z
+SUMMARY:Workington Town - Oldham
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260621-salford-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:WORKINGTON TOWN | 英冠 | 第16轮 | ✈️ | Salford 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Salford Commun
+ ity Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260621-salford-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260621T140000Z
+DTEND:20260621T154500Z
+SUMMARY:Salford - Workington Town
+DESCRIPTION:英冠
+LOCATION:Salford Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260628-workington-town-hunslet-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:WORKINGTON TOWN | 英冠 | 第17轮 | 🏟️ | Hunslet 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260628-workington-town-hunslet@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260628T140000Z
+DTEND:20260628T154500Z
+SUMMARY:Workington Town - Hunslet
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260719-sheffield-eagles-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:WORKINGTON TOWN | 英冠 | 第18轮 | ✈️ | Sheffield Eagles 
+ 🇬🇧
+DESCRIPTION:开赛: 14:30 (Europe/Madrid) · 英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260719-sheffield-eagles-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260719T123000Z
+DTEND:20260719T141500Z
+SUMMARY:Sheffield Eagles - Workington Town
+DESCRIPTION:英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260726-workington-town-keighley-cougars-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:WORKINGTON TOWN | 英冠 | 第19轮 | 🏟️ | Keighley Cougars 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260726-workington-town-keighley-cougars@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260726T140000Z
+DTEND:20260726T154500Z
+SUMMARY:Workington Town - Keighley Cougars
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260802-workington-town-newcastle-thunder-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:WORKINGTON TOWN | 英冠 | 第20轮 | 🏟️ | Newcastle Thunder 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260802-workington-town-newcastle-thunder@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260802T140000Z
+DTEND:20260802T154500Z
+SUMMARY:Workington Town - Newcastle Thunder
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260809-midlands-hurricanes-workington-town-dia@sportca
+ l
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:WORKINGTON TOWN | 英冠 | 第21轮 | ✈️ | Midlands Hurricanes 
+ 🇬🇧
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260809-midlands-hurricanes-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260809T130000Z
+DTEND:20260809T144500Z
+SUMMARY:Midlands Hurricanes - Workington Town
+DESCRIPTION:英冠
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260816-workington-town-rochdale-hornets-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:WORKINGTON TOWN | 英冠 | 第22轮 | 🏟️ | Rochdale Hornets 
+ 🇬🇧
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260816-workington-town-rochdale-hornets@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260816T150000Z
+DTEND:20260816T164500Z
+SUMMARY:Workington Town - Rochdale Hornets
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260823-widnes-vikings-workington-town-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:WORKINGTON TOWN | 英冠 | 第23轮 | ✈️ | Widnes Vikings 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Halton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260823-widnes-vikings-workington-town@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260823T140000Z
+DTEND:20260823T154500Z
+SUMMARY:Widnes Vikings - Workington Town
+DESCRIPTION:英冠
+LOCATION:Halton Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260830-workington-town-whitehaven-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:WORKINGTON TOWN | 英冠 | 第24轮 | 🏟️ | Whitehaven 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英冠\n球场: Derwent Park
+END:VEVENT
+BEGIN:VEVENT
+UID:rlchampionship-20260830-workington-town-whitehaven@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260830T140000Z
+DTEND:20260830T154500Z
+SUMMARY:Workington Town - Whitehaven
+DESCRIPTION:英冠
+LOCATION:Derwent Park
+END:VEVENT
+END:VCALENDAR

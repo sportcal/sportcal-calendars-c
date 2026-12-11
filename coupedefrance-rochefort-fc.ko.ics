@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rochefort FC · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-rochefort-fc-juventus-de-papus-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:ROCHEFORT | 쿠프 드 프랑스 | 7라운드 | 🏟️ | Juventus 
+ de Papus 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Municipal de Périgny\, Périgny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-rochefort-fc-juventus-de-papus@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:Rochefort FC 2-2 Juventus de Papus
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Municipal de Périgny\, Périgny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-rochefort-fc-stade-bordelais-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:ROCHEFORT | 쿠프 드 프랑스 | 8라운드 | 🏟️ | Stade Bor
+ delais 🇫🇷
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Municipal\, Périgny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-rochefort-fc-stade-bordelais@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T123000Z
+DTEND:20261129T141500Z
+SUMMARY:Rochefort FC 1-4 Stade Bordelais
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Municipal\, Périgny
+END:VEVENT
+END:VCALENDAR

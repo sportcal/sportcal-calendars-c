@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cameroon · แอฟริกา คัพ ออฟ เน
+ ชันส์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251224
+DTEND;VALUE=DATE:20251225
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | 🏟️ | Gabon
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Adra
+ r Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251224-cameroon-gabon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251224T200000Z
+DTEND:20251224T214500Z
+SUMMARY:Cameroon 1-0 Gabon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251228
+DTEND;VALUE=DATE:20251229
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | ✈️ | Ivory Coast
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Marr
+ akesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251228-ivory-coast-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251228T200000Z
+DTEND:20251228T214500Z
+SUMMARY:Ivory Coast 1-1 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Marrakesh Stadium\, Marrakesh
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251231
+DTEND;VALUE=DATE:20260101
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | ✈️ | Mozambique
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Adra
+ r Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251231-mozambique-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251231T190000Z
+DTEND:20251231T204500Z
+SUMMARY:Mozambique 1-2 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Adrar Stadium\, Agadir
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบ 16 ทีม | ✈️ | South Africa
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Al M
+ edina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260104-south-africa-cameroon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260104T190000Z
+DTEND:20260104T204500Z
+SUMMARY:South Africa 1-2 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Al Medina Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260109
+DTEND;VALUE=DATE:20260110
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบก่อนรองชนะเลิศ | 🏟️ 
+ | Morocco
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Prin
+ ce Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20260109-cameroon-morocco@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260109T190000Z
+DTEND:20260109T204500Z
+SUMMARY:Cameroon 0-2 Morocco
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Prince Moulay Abdellah Stadium\, Rabat
+END:VEVENT
+END:VCALENDAR

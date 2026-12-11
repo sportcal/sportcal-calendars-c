@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester City · ক্লাব বিশ্বকাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250618-manchester-city-wydad-ac-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250618
+DTEND;VALUE=DATE:20250619
+SUMMARY:CITY | ক্লাব বিশ্বকাপ | গ্রুপ G
+  | 🏟️ | Wydad AC
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Lincol
+ n Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250618-manchester-city-wydad-ac@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250618T160000Z
+DTEND:20250618T174500Z
+SUMMARY:Manchester City 2-0 Wydad AC
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Lincoln Financial Field\, Philadelphia
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-manchester-city-al-ain-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:CITY | ক্লাব বিশ্বকাপ | গ্রুপ G
+  | 🏟️ | Al Ain
+DESCRIPTION:কিকঅফ: 03:00 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Merced
+ es-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-manchester-city-al-ain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250623T010000Z
+DTEND:20250623T024500Z
+SUMMARY:Manchester City 6-0 Al Ain
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-juventus-manchester-city-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250626
+DTEND;VALUE=DATE:20250627
+SUMMARY:CITY | ক্লাব বিশ্বকাপ | গ্রুপ G
+  | ✈️ | Juventus 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Campin
+ g World Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250626-juventus-manchester-city@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250626T190000Z
+DTEND:20250626T204500Z
+SUMMARY:Juventus 2-5 Manchester City
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Camping World Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250701-manchester-city-al-hilal-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250701
+DTEND;VALUE=DATE:20250702
+SUMMARY:CITY | ক্লাব বিশ্বকাপ | রাউন্
+ ড অব 16 | 🏟️ | Al Hilal
+DESCRIPTION:কিকঅফ: 03:00 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Campin
+ g World Stadium\, Orlando
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250701-manchester-city-al-hilal@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250701T010000Z
+DTEND:20250701T024500Z
+SUMMARY:Manchester City 3-4 Al Hilal
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Camping World Stadium\, Orlando
+END:VEVENT
+END:VCALENDAR

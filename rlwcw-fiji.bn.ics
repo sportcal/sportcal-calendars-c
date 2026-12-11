@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fiji · মহিলা রাগবি লিগ বিশ্
+ বকাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261018-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:FIJI | মহিলা রাগবি লিগ বিশ্বক
+ াপ | ম্যা1 | ✈️ | New Zealand
+DESCRIPTION:কিকঅফ: 04:50 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261018-new-zealand-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261018T025000Z
+DTEND:20261018T043500Z
+SUMMARY:New Zealand - Fiji
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-papua-new-guinea-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:FIJI | মহিলা রাগবি লিগ বিশ্বক
+ াপ | ম্যা2 | ✈️ | Papua New Guinea
+DESCRIPTION:কিকঅফ: 04:15 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261024-papua-new-guinea-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261024T021500Z
+DTEND:20261024T040000Z
+SUMMARY:Papua New Guinea - Fiji
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-fiji-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:FIJI | মহিলা রাগবি লিগ বিশ্বক
+ াপ | ম্যা3 | 🏟️ | France
+DESCRIPTION:কিকঅফ: 03:35 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-fiji-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261031T023500Z
+DTEND:20261031T042000Z
+SUMMARY:Fiji - France
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:FIJI | মহিলা রাগবি লিগ বিশ্বক
+ াপ | ম্যা4 | ✈️ | Australia
+DESCRIPTION:কিকঅফ: 07:55 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261108-australia-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261108T065500Z
+DTEND:20261108T084000Z
+SUMMARY:Australia - Fiji
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+END:VCALENDAR

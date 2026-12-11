@@ -1,0 +1,710 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kasımpaşa · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Süper Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:superligtr,turkishcup
+BEGIN:VEVENT
+UID:superligtr-20260815-kas-mpasa-trabzonspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:KASIMPAŞA | सुपर लीग | मै1 | 🏟️ | Trabzonsp
+ or 🇹🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260815-kas-mpasa-trabzonspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260815T160000Z
+DTEND:20260815T174500Z
+SUMMARY:Kasımpaşa 1-1 Trabzonspor
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260822-corum-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KASIMPAŞA | सुपर लीग | मै2 | ✈️ | Çorum 
+ 🇹🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260822-corum-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260822T160000Z
+DTEND:20260822T174500Z
+SUMMARY:Çorum 0-1 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260830-basaksehir-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:KASIMPAŞA | सुपर लीग | मै3 | ✈️ | Başakşeh
+ ir 🇹🇷
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260830-basaksehir-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260830T183000Z
+DTEND:20260830T201500Z
+SUMMARY:Başakşehir 1-1 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260906-kas-mpasa-amedspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:KASIMPAŞA | सुपर लीग | मै4 | 🏟️ | Amedspor 
+ 🇹🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260906-kas-mpasa-amedspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260906T140000Z
+DTEND:20260906T154500Z
+SUMMARY:Kasımpaşa 2-2 Amedspor
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260913-genclerbirligi-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:KASIMPAŞA | सुपर लीग | मै5 | ✈️ | Gençlerbi
+ rliği 🇹🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260913-genclerbirligi-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260913T140000Z
+DTEND:20260913T154500Z
+SUMMARY:Gençlerbirliği 1-2 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260918-kas-mpasa-konyaspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:KASIMPAŞA | सुपर लीग | मै6 | 🏟️ | Konyaspor
+  🇹🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · सुपर ल
+ ीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20260918-kas-mpasa-konyaspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART:20260918T170000Z
+DTEND:20260918T184500Z
+SUMMARY:Kasımpaşa 0-0 Konyaspor
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261011-galatasaray-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:KASIMPAŞA | सुपर लीग | मै7 | ✈️ | Galatasara
+ y 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261011-galatasaray-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Galatasaray 3-1 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261018-kas-mpasa-samsunspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:KASIMPAŞA | सुपर लीग | मै8 | 🏟️ | Samsunspo
+ r 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261018-kas-mpasa-samsunspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Kasımpaşa 4-1 Samsunspor
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261025-eyupspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:KASIMPAŞA | सुपर लीग | मै9 | ✈️ | Eyüpspor 
+ 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261025-eyupspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Eyüpspor 0-1 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-kas-mpasa-corluspor-1947-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:KASIMPAŞA | तुर्की कप | तीसरा दौर 
+ | 🏟️ | Çorluspor 1947 🇹🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-kas-mpasa-corluspor-1947@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T150000Z
+DTEND:20261029T164500Z
+SUMMARY:Kasımpaşa 3-1 Çorluspor 1947
+DESCRIPTION:तुर्की कप
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261101-kas-mpasa-besiktas-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:KASIMPAŞA | सुपर लीग | मै10 | 🏟️ | Beşikta
+ ş 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261101-kas-mpasa-besiktas@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Kasımpaşa 2-2 Beşiktaş
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261108-gaziantep-fk-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:KASIMPAŞA | सुपर लीग | मै11 | ✈️ | Gaziantep
+  FK 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261108-gaziantep-fk-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Gaziantep FK 0-2 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261122-kas-mpasa-alanyaspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:KASIMPAŞA | सुपर लीग | मै12 | 🏟️ | Alanyasp
+ or 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261122-kas-mpasa-alanyaspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Kasımpaşa 2-1 Alanyaspor
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261129-rizespor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:KASIMPAŞA | सुपर लीग | मै13 | ✈️ | Rizespor 
+ 🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261129-rizespor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Rizespor 3-2 Kasımpaşa
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-bitlis-1916-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:KASIMPAŞA | तुर्की कप | चौथा दौर | 
+ ✈️ | Bitlis 1916 🇹🇷
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Eren\, Bitlis
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-bitlis-1916-kas-mpasa@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261203T100000Z
+DTEND:20261203T114500Z
+SUMMARY:Bitlis 1916 0-3 Kasımpaşa
+DESCRIPTION:तुर्की कप
+LOCATION:Eren\, Bitlis
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261206-kas-mpasa-goztepe-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:KASIMPAŞA | सुपर लीग | मै14 | 🏟️ | Göztepe
+  🇹🇷
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261206-kas-mpasa-goztepe@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Kasımpaşa 1-1 Göztepe
+DESCRIPTION:सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-erzurumspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:KASIMPAŞA | सुपर लीग | मै15 | ✈️ | Erzurumsp
+ or 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261213-erzurumspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Erzurumspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261220-kas-mpasa-fenerbahce-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:KASIMPAŞA | सुपर लीग | मै16 | 🏟️ | Fenerbah
+ çe 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20261220-kas-mpasa-fenerbahce@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kasımpaşa - Fenerbahçe · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:KASIMPAŞA | तुर्की कप | पाँचवाँ द
+ ौर | 🏟️ | Malatya Yeşilyurtspor 🇹🇷
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261222-kas-mpasa-malatya-yesilyurtspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261222T133000Z
+DTEND:20261222T151500Z
+SUMMARY:Kasımpaşa - Malatya Yeşilyurtspor
+DESCRIPTION:तुर्की कप
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270117-kocaelispor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:KASIMPAŞA | सुपर लीग | मै17 | ✈️ | Kocaelisp
+ or 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270117-kocaelispor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Kocaelispor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270124-trabzonspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:KASIMPAŞA | सुपर लीग | मै18 | ✈️ | Trabzonsp
+ or 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270124-trabzonspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Trabzonspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270131-kas-mpasa-corum-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:KASIMPAŞA | सुपर लीग | मै19 | 🏟️ | Çorum 
+ 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270131-kas-mpasa-corum@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Kasımpaşa - Çorum · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270207-kas-mpasa-basaksehir-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:KASIMPAŞA | सुपर लीग | मै20 | 🏟️ | Başakş
+ ehir 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270207-kas-mpasa-basaksehir@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Kasımpaşa - Başakşehir · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270214-amedspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:KASIMPAŞA | सुपर लीग | मै21 | ✈️ | Amedspor 
+ 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270214-amedspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Amedspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270221-kas-mpasa-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:KASIMPAŞA | सुपर लीग | मै22 | 🏟️ | Gençler
+ birliği 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270221-kas-mpasa-genclerbirligi@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Kasımpaşa - Gençlerbirliği · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270228-konyaspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:KASIMPAŞA | सुपर लीग | मै23 | ✈️ | Konyaspor
+  🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270228-konyaspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Konyaspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270307-kas-mpasa-galatasaray-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:KASIMPAŞA | सुपर लीग | मै24 | 🏟️ | Galatasa
+ ray 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270307-kas-mpasa-galatasaray@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Kasımpaşa - Galatasaray · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270314-samsunspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:KASIMPAŞA | सुपर लीग | मै25 | ✈️ | Samsunspo
+ r 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270314-samsunspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Samsunspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270321-kas-mpasa-eyupspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:KASIMPAŞA | सुपर लीग | मै26 | 🏟️ | Eyüpspo
+ r 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270321-kas-mpasa-eyupspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Kasımpaşa - Eyüpspor · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270404-besiktas-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:KASIMPAŞA | सुपर लीग | मै27 | ✈️ | Beşikta
+ ş 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270404-besiktas-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Beşiktaş - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270411-kas-mpasa-gaziantep-fk-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:KASIMPAŞA | सुपर लीग | मै28 | 🏟️ | Gaziante
+ p FK 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270411-kas-mpasa-gaziantep-fk@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Kasımpaşa - Gaziantep FK · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270418-alanyaspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:KASIMPAŞA | सुपर लीग | मै29 | ✈️ | Alanyaspo
+ r 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270418-alanyaspor-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Alanyaspor - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270425-kas-mpasa-rizespor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:KASIMPAŞA | सुपर लीग | मै30 | 🏟️ | Rizespor
+  🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270425-kas-mpasa-rizespor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Kasımpaşa - Rizespor · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270502-goztepe-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:KASIMPAŞA | सुपर लीग | मै31 | ✈️ | Göztepe 
+ 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270502-goztepe-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Göztepe - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270509-kas-mpasa-erzurumspor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:KASIMPAŞA | सुपर लीग | मै32 | 🏟️ | Erzurums
+ por 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270509-kas-mpasa-erzurumspor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Kasımpaşa - Erzurumspor · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270516-fenerbahce-kas-mpasa-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:KASIMPAŞA | सुपर लीग | मै33 | ✈️ | Fenerbah
+ çe 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270516-fenerbahce-kas-mpasa@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Fenerbahçe - Kasımpaşa · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270523-kas-mpasa-kocaelispor-dia@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:KASIMPAŞA | सुपर लीग | मै34 | 🏟️ | Kocaelis
+ por 🇹🇷
+DESCRIPTION:समय पुष्टि लंबित · सुपर 
+ लीग
+END:VEVENT
+BEGIN:VEVENT
+UID:superligtr-20270523-kas-mpasa-kocaelispor@sportcal
+DTSTAMP:20261211T190044Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Kasımpaşa - Kocaelispor · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · सुपर लीग
+END:VEVENT
+END:VCALENDAR

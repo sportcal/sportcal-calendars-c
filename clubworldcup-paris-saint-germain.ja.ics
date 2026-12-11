@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paris Saint-Germain · クラブワールドカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:PSG | クラブワールドカップ | グループB | 🏟️ | At
+ lético de Madrid 🇪🇸
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T190000Z
+DTEND:20250615T204500Z
+SUMMARY:Paris Saint-Germain 4-0 Atlético de Madrid
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:PSG | クラブワールドカップ | グループB | 🏟️ | Bo
+ tafogo
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250620T010000Z
+DTEND:20250620T024500Z
+SUMMARY:Paris Saint-Germain 0-1 Botafogo
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain-dia@sport
+ cal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:PSG | クラブワールドカップ | グループB | ✈️ | Sea
+ ttle Sounders FC
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250623T190000Z
+DTEND:20250623T204500Z
+SUMMARY:Seattle Sounders FC 0-2 Paris Saint-Germain
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250629
+DTEND;VALUE=DATE:20250630
+SUMMARY:PSG | クラブワールドカップ | ラウンド16 | 🏟️ | I
+ nter Miami CF
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250629T160000Z
+DTEND:20250629T174500Z
+SUMMARY:Paris Saint-Germain 4-0 Inter Miami CF
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:PSG | クラブワールドカップ | 準々決勝 | 🏟️ | Bay
+ ern Munich 🇩🇪
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250705T160000Z
+DTEND:20250705T174500Z
+SUMMARY:Paris Saint-Germain 2-0 Bayern Munich
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:PSG | クラブワールドカップ | 準決勝 | 🏟️ | Real M
+ adrid 🇪🇸
+DESCRIPTION:キックオフ: 21:10 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250709T191000Z
+DTEND:20250709T205500Z
+SUMMARY:Paris Saint-Germain 4-0 Real Madrid
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:PSG | クラブワールドカップ | 決勝 | ✈️ | Chelsea
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · FIFAクラブワー
+ ルドカップ\nスタジアム: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250713T190000Z
+DTEND:20250713T204500Z
+SUMMARY:Chelsea 3-0 Paris Saint-Germain
+DESCRIPTION:FIFAクラブワールドカップ
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+END:VCALENDAR

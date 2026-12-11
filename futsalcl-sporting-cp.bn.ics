@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting CP · ফুটসাল চ্যাম্পিয
+ ়ন্স লিগ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:futsalcl-20270208-sporting-cp-sl-benfica-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:SPORTING | ফুটসাল চ্যাম্পিয়ন্
+ স লিগ | কোয়ার্টার-ফাইনাল – প
+ ্রথম লেগ | 🏟️ | SL Benfica 🇵🇹
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · UEF
+ A Futsal Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:futsalcl-20270208-sporting-cp-sl-benfica@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Sporting CP - SL Benfica · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · UEFA Futsal Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:futsalcl-20270219-sl-benfica-sporting-cp-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:SPORTING | ফুটসাল চ্যাম্পিয়ন্
+ স লিগ | কোয়ার্টার-ফাইনাল – দ
+ ্বিতীয় লেগ | ✈️ | SL Benfica 🇵🇹
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · UEF
+ A Futsal Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:futsalcl-20270219-sl-benfica-sporting-cp@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:SL Benfica - Sporting CP · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · UEFA Futsal Champions League
+END:VEVENT
+END:VCALENDAR

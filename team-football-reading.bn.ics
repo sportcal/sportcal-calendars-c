@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:READING | লিগ কাপ | প্রথম রাউন্ড 
+ - দক্ষিণ বিভাগ | ✈️ | Bromley 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bromley-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bromley 1-1 Reading
+DESCRIPTION:লিগ কাপ
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:READING | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | 🏟️ | Wycombe Wanderers 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-reading-wycombe-wanderers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Reading 1-1 Wycombe Wanderers
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:READING | লিগ কাপ | দ্বিতীয় রাউ
+ ন্ড - দক্ষিণ বিভাগ | ✈️ | Stevenage 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:লিগ কাপ
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:READING | লিগ কাপ | তৃতীয় রাউন্
+ ড | 🏟️ | Brentford 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:লিগ কাপ
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:READING | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | 🏟️ | Chelsea U21 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Reading 0-2 Chelsea U21
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | এফএ কাপ | প্রথম রাউন্ড 
+ | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:এফএ কাপ
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:READING | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | ✈️ | Bristol Rovers 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bristol-rovers-reading@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Bristol Rovers 2-2 Reading
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | এফএ কাপ | দ্বিতীয় রাউ
+ ন্ড | 🏟️ | Stockport County 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:এফএ কাপ
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | এফএ কাপ | তৃতীয় রাউন্
+ ড | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
+ ফএ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · এফএ কাপ
+END:VEVENT
+END:VCALENDAR

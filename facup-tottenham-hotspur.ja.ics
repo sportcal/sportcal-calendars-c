@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tottenham Hotspur · FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:SPURS | FAカップ | 第3ラウンド | ✈️ | Mansfield Town 
+ 🇬🇧
+DESCRIPTION:開始時刻未確定 · FAカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
+DESCRIPTION:未確定：開始時刻はまだ公式発表されていませ
+ ん。 · FAカップ
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dundee · स्कॉटिश कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20270115-brechin-city-dundee-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DUNDEE | स्कॉटिश कप | चौथा दौर | 
+ ✈️ | Brechin City 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · स्कॉटि
+ श कप\nस्टेडियम: Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270115-brechin-city-dundee@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270115T194500Z
+DTEND:20270115T213000Z
+SUMMARY:Brechin City - Dundee
+DESCRIPTION:स्कॉटिश कप
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+END:VCALENDAR

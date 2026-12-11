@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guiseley · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-guiseley-sutton-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:GUISELEY | 足总杯 | 第一轮 | 🏟️ | Sutton United 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: Nethermoor 
+ Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-guiseley-sutton-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Guiseley 1-0 Sutton United
+DESCRIPTION:足总杯
+LOCATION:Nethermoor Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:GUISELEY | 足总杯 | 第二轮 | 🏟️ | Notts County 🇬🇧
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 足总杯\n球场: Nethermoor 
+ Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261207T193000Z
+DTEND:20261207T211500Z
+SUMMARY:Guiseley 2-4 Notts County
+DESCRIPTION:足总杯
+LOCATION:Nethermoor Park\, Guiseley
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalkeith Thistle · স্কটিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-dalkeith-thistle-haddington-athletic-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:DALKEITH | স্কটিশ কাপ | দ্বিতীয় 
+ প্রাথমিক পর্ব | 🏟️ | Haddington Athletic 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: King's Park\, Dalkeith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-dalkeith-thistle-haddington-athletic@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Dalkeith Thistle 1-2 Haddington Athletic
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:King's Park\, Dalkeith
+END:VEVENT
+END:VCALENDAR

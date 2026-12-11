@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levadiakos · 希腊杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260818-levadiakos-asteras-tripolis-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:LEVADIAKOS | 希腊杯 | 第二资格赛轮 | 🏟️ | Asteras Tri
+ polis 🇬🇷
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 希腊杯\n球场: Levadia Mun
+ icipal Stadium\, Livadeia
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260818-levadiakos-asteras-tripolis@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Levadiakos 0-3 Asteras Tripolis
+DESCRIPTION:希腊杯
+LOCATION:Levadia Municipal Stadium\, Livadeia
+END:VEVENT
+END:VCALENDAR

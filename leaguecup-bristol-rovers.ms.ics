@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bristol Rovers · Piala Liga
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-bristol-rovers-peterborough-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BRISTOL ROVERS | Piala Liga | Pusingan pertama - Zon selatan | 🏟
+ ️ | Peterborough United 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Liga\nStadium: Memor
+ ial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-bristol-rovers-peterborough-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Bristol Rovers 0-1 Peterborough United
+DESCRIPTION:Piala Liga
+LOCATION:Memorial Stadium\, Bristol
+END:VEVENT
+END:VCALENDAR

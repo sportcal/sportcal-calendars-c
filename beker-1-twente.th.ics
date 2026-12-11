@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(1) Twente · เคเอ็นวีบี เบเกอ
+ ร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261202-fortuna-sittard-1-twente-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:TWENTE | เคเอ็นวีบี เบเกอร์ | ร
+ อบที่สอง | ✈️ | Fortuna Sittard 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Fortuna Sittard
+  Stadion\, Sittard
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-fortuna-sittard-1-twente@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T200000Z
+DTEND:20261202T214500Z
+SUMMARY:Fortuna Sittard 1-0 (1) Twente
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Fortuna Sittard Stadion\, Sittard
+END:VEVENT
+END:VCALENDAR

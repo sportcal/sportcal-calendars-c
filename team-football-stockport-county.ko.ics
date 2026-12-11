@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stockport County · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-stockport-county-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:STOCKPORT | 리그컵 | 첫 번째 라운드 - 북부 지역 | 🏟
+ ️ | Doncaster Rovers 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 리그컵\n경기장: Edgel
+ ey Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-stockport-county-doncaster-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Stockport County 1-1 Doncaster Rovers
+DESCRIPTION:리그컵
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-stockport-county-everton-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:STOCKPORT | EFL 트로피 | 조별 리그 - 북부 지역 | 🏟️
+  | Everton U21 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: E
+ dgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-stockport-county-everton-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Stockport County 6-3 Everton U21
+DESCRIPTION:EFL 트로피
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-shrewsbury-town-stockport-county-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:STOCKPORT | EFL 트로피 | 조별 리그 - 북부 지역 | ✈️ 
+ | Shrewsbury Town 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: S
+ hrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-shrewsbury-town-stockport-county@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Shrewsbury Town 0-2 Stockport County
+DESCRIPTION:EFL 트로피
+LOCATION:Shrewsbury's New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-cray-wanderers-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:STOCKPORT | FA컵 | 첫 번째 라운드 | ✈️ | Cray Wanderers 
+ 🇬🇧
+DESCRIPTION:킥오프: 15:15 (Europe/Madrid) · FA컵\n경기장: Flamingo 
+ Park\, Chislehurst
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-cray-wanderers-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261108T141500Z
+DTEND:20261108T160000Z
+SUMMARY:Cray Wanderers 2-3 Stockport County
+DESCRIPTION:FA컵
+LOCATION:Flamingo Park\, Chislehurst
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stockport-county-tranmere-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:STOCKPORT | EFL 트로피 | 조별 리그 - 북부 지역 | 🏟️
+  | Tranmere Rovers 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: E
+ dgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stockport-county-tranmere-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Stockport County 0-0 Tranmere Rovers
+DESCRIPTION:EFL 트로피
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:STOCKPORT | FA컵 | 두 번째 라운드 | ✈️ | Reading 🇬
+ 🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · FA컵\n경기장: Madejski 
+ Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:FA컵
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stockport-county-port-vale-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:STOCKPORT | EFL 트로피 | 32강전 - 북부 지역 | 🏟️ | Po
+ rt Vale 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: E
+ dgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stockport-county-port-vale@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Stockport County 4-1 Port Vale
+DESCRIPTION:EFL 트로피
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Domnești · 羅馬尼亞盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260718-domnesti-viitorul-budesti-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:DOMNEȘTI | 羅馬尼亞盃 | 決賽 | 🏟️ | Viitorul Budești 
+ 🇷🇴
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 羅馬尼亞盃\n球場: Comun
+ al\, Domnești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260718-domnesti-viitorul-budesti@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260718T143000Z
+DTEND:20260718T161500Z
+SUMMARY:Domnești 2-0 Viitorul Budești
+DESCRIPTION:羅馬尼亞盃
+LOCATION:Comunal\, Domnești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-domnesti-unirea-bascov-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:DOMNEȘTI | 羅馬尼亞盃 | 第一輪 | 🏟️ | Unirea Bascov 
+ 🇷🇴
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 羅馬尼亞盃\n球場: Comun
+ al\, Domnești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-domnesti-unirea-bascov@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260729T143000Z
+DTEND:20260729T161500Z
+SUMMARY:Domnești 3-2 Unirea Bascov
+DESCRIPTION:羅馬尼亞盃
+LOCATION:Comunal\, Domnești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-domnesti-olimpic-zarnesti-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:DOMNEȘTI | 羅馬尼亞盃 | 第二輪 | 🏟️ | Olimpic Zărne
+ ști 🇷🇴
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 羅馬尼亞盃\n球場: Comun
+ al\, Domnești
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-domnesti-olimpic-zarnesti@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260805T143000Z
+DTEND:20260805T161500Z
+SUMMARY:Domnești 2-7 Olimpic Zărnești
+DESCRIPTION:羅馬尼亞盃
+LOCATION:Comunal\, Domnești
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Tinténiac Saint-Domineuc · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-tinteniac-saint-domineuc-us-concarneau-dia@sp
+ ortcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:TINTÉNIAC | 쿠프 드 프랑스 | 7라운드 | 🏟️ | US Conca
+ rneau 🇫🇷
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Roger Salengro\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-tinteniac-saint-domineuc-us-concarneau@sportc
+ al
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T160000Z
+DTEND:20261114T174500Z
+SUMMARY:FC Tinténiac Saint-Domineuc 1-4 US Concarneau
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Roger Salengro\, Rennes
+END:VEVENT
+END:VCALENDAR

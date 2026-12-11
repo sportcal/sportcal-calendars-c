@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brinje-Grosuplje · स्लोवेनियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-brinje-grosuplje-nk-dragomer-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BRINJE | स्लोवेनियाई कप | पहला 
+ दौर | 🏟️ | NK Dragomer 🇸🇮
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · स्लोवे
+ नियाई कप\nस्टेडियम: Nogometni park Brinje Gr
+ osuplje\, Grosuplje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-brinje-grosuplje-nk-dragomer@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T170000Z
+DTEND:20260826T184500Z
+SUMMARY:Brinje-Grosuplje 5-0 NK Dragomer
+DESCRIPTION:स्लोवेनियाई कप
+LOCATION:Nogometni park Brinje Grosuplje\, Grosuplje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-krka-brinje-grosuplje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:BRINJE | स्लोवेनियाई कप | दूसरा
+  दौर | ✈️ | Krka 🇸🇮
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · स्लोवे
+ नियाई कप\nस्टेडियम: Stadion Portoval Novo Me
+ sto\, Novo Mesto
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-krka-brinje-grosuplje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Krka 1-1 Brinje-Grosuplje
+DESCRIPTION:स्लोवेनियाई कप\nBrinje-Grosuplje won 
+ 6–5 on penalties.
+LOCATION:Stadion Portoval Novo Mesto\, Novo Mesto
+END:VEVENT
+END:VCALENDAR

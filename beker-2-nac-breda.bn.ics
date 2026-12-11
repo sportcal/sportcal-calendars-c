@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(2) NAC Breda · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:NAC BREDA | কেএনভিবি বেকার | প্রথ
+ ম রাউন্ড | ✈️ | JOS Watergraafsmeer 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Sportpark Goed Genoeg
+ \, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:NAC BREDA | কেএনভিবি বেকার | রাউন
+ ্ড অব 16 | ✈️ | Go Ahead Eagles 🇳🇱
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ক
+ েএনভিবি বেকার
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · কেএনভিবি বেকার
+END:VEVENT
+END:VCALENDAR

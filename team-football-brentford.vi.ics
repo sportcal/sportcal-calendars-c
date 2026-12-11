@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brentford · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BRENTFORD | Cúp Liên đoàn | Vòng thứ hai - Khu vực miền 
+ Nam | ✈️ | Birmingham City 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · Cúp Liên đoàn\
+ nSân vận động: St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T190000Z
+DTEND:20260825T204500Z
+SUMMARY:Birmingham City 1-6 Brentford
+DESCRIPTION:Cúp Liên đoàn
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:BRENTFORD | Cúp Liên đoàn | Vòng thứ ba | ✈️ | Reading 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · Cúp Liên đoàn\
+ nSân vận động: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:Cúp Liên đoàn
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-sunderland-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BRENTFORD | Cúp Liên đoàn | Vòng thứ tư | ✈️ | Sunderla
+ nd 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Liên đoàn\
+ nSân vận động: Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-sunderland-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Sunderland 3-2 Brentford
+DESCRIPTION:Cúp Liên đoàn
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-brentford-hull-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRENTFORD | Cúp FA | Vòng thứ ba | 🏟️ | Hull City 🇬🇧
+DESCRIPTION:Chờ xác nhận giờ · Cúp FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-brentford-hull-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Brentford - Hull City · TBD
+DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · C
+ úp FA
+END:VEVENT
+END:VCALENDAR

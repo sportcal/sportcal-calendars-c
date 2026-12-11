@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liaocheng Legend (A) · เอฟเอคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260315-liaocheng-legend-a-nantong-home-textile-city-a-dia@
+ sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:LIAOCHENG LEGEND (A) | เอฟเอคัพ | รอบแร
+ ก | 🏟️ | Nantong Home Textile City (A) 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 08:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Liaocheng Aosen Sports Cent
+ er Stadium\, Liaocheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260315-liaocheng-legend-a-nantong-home-textile-city-a@spor
+ tcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260315T070000Z
+DTEND:20260315T084500Z
+SUMMARY:Liaocheng Legend (A) 1-0 Nantong Home Textile City (A)
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Liaocheng Aosen Sports Center Stadium\, Liaocheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-liaocheng-legend-a-beijing-it-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:LIAOCHENG LEGEND (A) | เอฟเอคัพ | รอบที
+ ่สอง | 🏟️ | Beijing IT 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Liaocheng Aosen Sports Cent
+ er Stadium\, Liaocheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-liaocheng-legend-a-beijing-it@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260419T070000Z
+DTEND:20260419T084500Z
+SUMMARY:Liaocheng Legend (A) 1-1 Beijing IT
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Liaocheng Aosen Sports Center Stadium\, Liaocheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260516-liaocheng-legend-a-ningbo-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:LIAOCHENG LEGEND (A) | เอฟเอคัพ | รอบที
+ ่สาม | 🏟️ | Ningbo 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Liaocheng Aosen Sports Cent
+ er Stadium\, Liaocheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260516-liaocheng-legend-a-ningbo@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260516T070000Z
+DTEND:20260516T084500Z
+SUMMARY:Liaocheng Legend (A) 1-4 Ningbo
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Liaocheng Aosen Sports Center Stadium\, Liaocheng
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kahramanmaraş İstiklalspor · 튀르키예컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261027-inegol-kafkasspor-kahramanmaras-istiklalspor-dia@sp
+ ortcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:İSTIKLALSPOR | 튀르키예컵 | 세 번째 라운드 | ✈️ | 
+ İnegöl Kafkasspor 🇹🇷
+DESCRIPTION:킥오프: 11:30 (Europe/Madrid) · 튀르키예컵\n경기장:
+  İnegöl İlçe\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-inegol-kafkasspor-kahramanmaras-istiklalspor@sportc
+ al
+DTSTAMP:20261211T190046Z
+DTSTART:20261027T103000Z
+DTEND:20261027T121500Z
+SUMMARY:İnegöl Kafkasspor 1-4 Kahramanmaraş İstiklalspor
+DESCRIPTION:튀르키예컵
+LOCATION:İnegöl İlçe\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:İSTIKLALSPOR | 튀르키예컵 | 네 번째 라운드 | 🏟️ | 
+ Erzurumspor 🇹🇷
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-kahramanmaras-istiklalspor-erzurumspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261202T100000Z
+DTEND:20261202T114500Z
+SUMMARY:Kahramanmaraş İstiklalspor 1-3 Erzurumspor
+DESCRIPTION:튀르키예컵
+LOCATION:Kahramanmaraş Merkez\, Kahramanmaras
+END:VEVENT
+END:VCALENDAR

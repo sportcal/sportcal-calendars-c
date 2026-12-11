@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rhône Crussol Foot 07 · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-rhone-crussol-foot-07-efc-frejus-saint-raphael-d
+ ia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:RHÔNE CRUSSOL | कूप दे फ्रांस | दौर 7 
+ | 🏟️ | ÉFC Fréjus Saint-Raphaël 🇫🇷
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Mistral\, Guilherand-G
+ ranges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-rhone-crussol-foot-07-efc-frejus-saint-raphael@s
+ portcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T140000Z
+DTEND:20261114T154500Z
+SUMMARY:Rhône Crussol Foot 07 0-3 ÉFC Fréjus Saint-Raphaël
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Mistral\, Guilherand-Granges
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crișul Sântandrei · クパ・ロムニエイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-crisul-santandrei-unirea-tasnad-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20260730
+SUMMARY:CRIȘUL | クパ・ロムニエイ | 第1ラウンド | 🏟️ | U
+ nirea Tășnad 🇷🇴
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · クパ・ロムニエ
+ イ\nスタジアム: Crișul\, Sântandrei
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260729-crisul-santandrei-unirea-tasnad@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260729T143000Z
+DTEND:20260729T161500Z
+SUMMARY:Crișul Sântandrei 2-1 Unirea Tășnad
+DESCRIPTION:クパ・ロムニエイ
+LOCATION:Crișul\, Sântandrei
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-lotus-baile-felix-crisul-santandrei-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:CRIȘUL | クパ・ロムニエイ | 第2ラウンド | ✈️ | Lo
+ tus Băile Felix 🇷🇴
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · クパ・ロムニエ
+ イ\nスタジアム: Comunal\, Sânmartin
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-lotus-baile-felix-crisul-santandrei@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260805T143000Z
+DTEND:20260805T161500Z
+SUMMARY:Lotus Băile Felix 0-0 Crișul Sântandrei
+DESCRIPTION:クパ・ロムニエイ\nCrișul Sântandrei won 5–3 on pena
+ lties.
+LOCATION:Comunal\, Sânmartin
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-crisul-santandrei-bihor-oradea-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:CRIȘUL | クパ・ロムニエイ | 第3ラウンド | 🏟️ | B
+ ihor Oradea 🇷🇴
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · クパ・ロムニエ
+ イ\nスタジアム: Crișul\, Sântandrei
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-crisul-santandrei-bihor-oradea@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Crișul Sântandrei 0-3 Bihor Oradea
+DESCRIPTION:クパ・ロムニエイ
+LOCATION:Crișul\, Sântandrei
+END:VEVENT
+END:VCALENDAR

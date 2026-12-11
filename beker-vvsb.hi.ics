@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VVSB · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260902-vvsb-6-ajax-amateurs-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:VVSB | केएनवीबी बेकर | पहला प्
+ रारंभिक दौर | 🏟️ | (6) Ajax Amateurs 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Noordwijkerhout
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-vvsb-6-ajax-amateurs@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:VVSB 2-0 (6) Ajax Amateurs
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Noordwijkerhout
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-vvsb-4-evv-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:VVSB | केएनवीबी बेकर | पहला दौ
+ र | 🏟️ | (4) EVV 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark de Boekhorst\, No
+ ordwijkerhout
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-vvsb-4-evv@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:VVSB 4-0 (4) EVV
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark de Boekhorst\, Noordwijkerhout
+END:VEVENT
+END:VCALENDAR

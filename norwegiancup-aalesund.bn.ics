@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aalesund · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:AALESUND | নরওয়েজিয়ান কাপ | প্
+ রথম রাউন্ড | ✈️ | Langevåg 🇳🇴
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Langevåg Stadi
+ on\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-langevag-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Langevåg 0-13 Aalesund
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Langevåg Stadion\, Langevåg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:AALESUND | নরওয়েজিয়ান কাপ | দ্
+ বিতীয় রাউন্ড | ✈️ | Førde 🇳🇴
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Førde Stadion\
+ , Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-f-rde-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Førde 3-4 Aalesund
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Førde Stadion\, Førde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:AALESUND | নরওয়েজিয়ান কাপ | তৃ
+ তীয় রাউন্ড | ✈️ | Kristiansund 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Kristiansund St
+ adion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-kristiansund-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Kristiansund 0-2 Aalesund
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Kristiansund Stadion\, Kristiansund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:AALESUND | নরওয়েজিয়ান কাপ | চত
+ ুর্থ রাউন্ড | ✈️ | HamKam 🇳🇴
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ন
+ রওয়েজিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · নরওয়েজিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

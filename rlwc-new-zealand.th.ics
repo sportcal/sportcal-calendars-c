@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Zealand · RLWC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwc-20261015-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:NEW ZEALAND | RLWC | นัด1 | ✈️ | Australia
+DESCRIPTION:เริ่มแข่ง: 11:05 (Europe/Madrid) · รัก
+ บี้ลีกชิงแชมป์โลก\nสนาม: Sydney 
+ Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261015-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261015T090500Z
+DTEND:20261015T105000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:รักบี้ลีกชิงแชมป์โลก
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261025-new-zealand-cook-islands-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:NEW ZEALAND | RLWC | นัด2 | 🏟️ | Cook Islands
+DESCRIPTION:เริ่มแข่ง: 06:05 (Europe/Madrid) · รัก
+ บี้ลีกชิงแชมป์โลก\nสนาม: Te Kaha
+  Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261025-new-zealand-cook-islands@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261025T050500Z
+DTEND:20261025T065000Z
+SUMMARY:New Zealand - Cook Islands
+DESCRIPTION:รักบี้ลีกชิงแชมป์โลก
+LOCATION:Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261031-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:NEW ZEALAND | RLWC | นัด3 | 🏟️ | Fiji
+DESCRIPTION:เริ่มแข่ง: 05:45 (Europe/Madrid) · รัก
+ บี้ลีกชิงแชมป์โลก\nสนาม: Robina 
+ Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261031-new-zealand-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261031T044500Z
+DTEND:20261031T063000Z
+SUMMARY:New Zealand - Fiji
+DESCRIPTION:รักบี้ลีกชิงแชมป์โลก
+LOCATION:Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261107-new-zealand-tonga-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NEW ZEALAND | RLWC | นัด4 | 🏟️ | Tonga
+DESCRIPTION:เริ่มแข่ง: 10:05 (Europe/Madrid) · รัก
+ บี้ลีกชิงแชมป์โลก\nสนาม: Newcast
+ le International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261107-new-zealand-tonga@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261107T090500Z
+DTEND:20261107T105000Z
+SUMMARY:New Zealand - Tonga
+DESCRIPTION:รักบี้ลีกชิงแชมป์โลก
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261115-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:NEW ZEALAND | RLWC | นัด5 | ✈️ | Australia
+DESCRIPTION:เริ่มแข่ง: 09:35 (Europe/Madrid) · รัก
+ บี้ลีกชิงแชมป์โลก\nสนาม: Lang Pa
+ rk\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261115-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261115T083500Z
+DTEND:20261115T102000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:รักบี้ลีกชิงแชมป์โลก
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+END:VCALENDAR

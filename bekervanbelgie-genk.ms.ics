@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genk · Piala Belgium
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:GENK | Piala Belgium | Pusingan ketujuh | ✈️ | Virton 🇧🇪
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Piala Belgium\nStadium: St
+ ade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-virton-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T184500Z
+DTEND:20261017T203000Z
+SUMMARY:Virton 0-2 Genk
+DESCRIPTION:Piala Belgium
+LOCATION:Stade Yvan Georges\, Virton
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GENK | Piala Belgium | Pusingan kelapan | ✈️ | Beerschot 🇧
+ 🇪
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Piala Belgium\nStadium: Ol
+ ympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:Piala Belgium
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:GENK | Piala Belgium | Suku akhir | ✈️ | Charleroi 🇧🇪
+DESCRIPTION:Masa belum disahkan · Piala Belgium
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala Belgium
+END:VEVENT
+END:VCALENDAR

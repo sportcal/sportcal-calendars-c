@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KFUM Oslo · नॉर्वेजियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ready-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KFUM OSLO | नॉर्वेजियन कप | पहला 
+ दौर | ✈️ | Ready 🇳🇴
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-ready-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Ready 0-4 KFUM Oslo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Gressbanen\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-h-nefoss-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:KFUM OSLO | नॉर्वेजियन कप | दूसरा
+  दौर | ✈️ | Hønefoss 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-h-nefoss-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260930T160000Z
+DTEND:20260930T174500Z
+SUMMARY:Hønefoss 0-2 KFUM Oslo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Aka Arena\, Hønefoss
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:KFUM OSLO | नॉर्वेजियन कप | तीसरा
+  दौर | ✈️ | Viking 🇳🇴
+DESCRIPTION:समय पुष्टि लंबित · नॉर्व
+ ेजियन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Viking - KFUM Oslo · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · नॉर्वेजियन कप
+END:VEVENT
+END:VCALENDAR

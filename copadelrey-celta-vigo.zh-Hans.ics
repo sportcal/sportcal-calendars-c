@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celta Vigo · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261113-salamanca-celta-vigo-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:CELTA | 国王杯 | 第一轮 - Grup 1 | ✈️ | Salamanca 🇪
+ 🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: Estadio Hel
+ mántico\, Villares de la Reina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261113-salamanca-celta-vigo@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261113T200000Z
+DTEND:20261113T214500Z
+SUMMARY:Salamanca 0-5 Celta Vigo
+DESCRIPTION:国王杯
+LOCATION:Estadio Helmántico\, Villares de la Reina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-arosa-celta-vigo-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CELTA | 国王杯 | 第二轮 - Grup 1 | ✈️ | Arosa 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: A Lomba\, V
+ ilagarcía de Arousa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-arosa-celta-vigo@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261202T200000Z
+DTEND:20261202T214500Z
+SUMMARY:Arosa 1-0 Celta Vigo
+DESCRIPTION:国王杯
+LOCATION:A Lomba\, Vilagarcía de Arousa
+END:VEVENT
+END:VCALENDAR

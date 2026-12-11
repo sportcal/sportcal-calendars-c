@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levante · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261112-tarancon-levante-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:LEVANTE | कोपा डेल रे | पहला दौर - 
+ Grup 3 | ✈️ | Tarancón 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Estadio Municipal Tarancón\, Tar
+ ancón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261112-tarancon-levante@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261112T180000Z
+DTEND:20261112T194500Z
+SUMMARY:Tarancón 1-2 Levante
+DESCRIPTION:कोपा डेल रे
+LOCATION:Estadio Municipal Tarancón\, Tarancón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261201-antequera-levante-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:LEVANTE | कोपा डेल रे | दूसरा दौर
+  - Grup 2 | ✈️ | Antequera 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261201-antequera-levante@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Antequera 2-0 Levante
+DESCRIPTION:कोपा डेल रे
+LOCATION:El Maulí\, Antequera
+END:VEVENT
+END:VCALENDAR

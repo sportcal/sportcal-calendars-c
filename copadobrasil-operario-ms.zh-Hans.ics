@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Operário-MS · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260226-asa-operario-ms-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:OPERÁRIO-MS | 巴西杯 | 第二轮 | ✈️ | ASA 🇧🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 巴西杯\n球场: Coaracy Fon
+ seca\, Arapiraca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260226-asa-operario-ms@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T230000Z
+DTEND:20260226T004500Z
+SUMMARY:ASA 1-2 Operário-MS
+DESCRIPTION:巴西杯
+LOCATION:Coaracy Fonseca\, Arapiraca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-vila-nova-operario-ms-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:OPERÁRIO-MS | 巴西杯 | 第三轮 | ✈️ | Vila Nova 🇧🇷
+DESCRIPTION:开赛: 23:00 (Europe/Madrid) · 巴西杯\n球场: Onésio Bra
+ sileiro Alvarenga\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-vila-nova-operario-ms@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T220000Z
+DTEND:20260312T234500Z
+SUMMARY:Vila Nova 1-1 Operário-MS
+DESCRIPTION:巴西杯
+LOCATION:Onésio Brasileiro Alvarenga\, Goiânia
+END:VEVENT
+END:VCALENDAR

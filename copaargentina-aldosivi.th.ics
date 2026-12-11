@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aldosivi · โกปา อาร์เจนตินา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:ALDOSIVI | โกปา อาร์เจนตินา | รอ
+ บ 64 ทีม | 🏟️ | San Miguel 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Norberto "Tito" Tomag
+ hello\, Florencio Varela\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260217T200000Z
+DTEND:20260217T214500Z
+SUMMARY:Aldosivi 3-0 San Miguel
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Norberto "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260718-river-plate-aldosivi-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:ALDOSIVI | โกปา อาร์เจนตินา | รอ
+ บ 32 ทีม | ✈️ | River Plate 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 02:45 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Padre Ernesto Martear
+ ena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260718-river-plate-aldosivi@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260718T004500Z
+DTEND:20260718T023000Z
+SUMMARY:River Plate 1-3 Aldosivi
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260827-aldosivi-independiente-rivadavia-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:ALDOSIVI | โกปา อาร์เจนตินา | รอ
+ บ 16 ทีม | 🏟️ | Independiente Rivadavia 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Florencio Sola\, Banf
+ ield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260827-aldosivi-independiente-rivadavia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260826T221500Z
+DTEND:20260827T000000Z
+SUMMARY:Aldosivi 0-2 Independiente Rivadavia
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

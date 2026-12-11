@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(2) NAC Breda · KNVB 베이커
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:NAC BREDA | KNVB 베이커 | 첫 번째 라운드 | ✈️ | JOS Wa
+ tergraafsmeer 🇳🇱
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · KNVB 베이커\n경기장: 
+ Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-jos-watergraafsmeer-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:JOS Watergraafsmeer 1-3 (2) NAC Breda
+DESCRIPTION:KNVB 베이커
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:NAC BREDA | KNVB 베이커 | 16강전 | ✈️ | Go Ahead Eagles 
+ 🇳🇱
+DESCRIPTION:시작 시간 미확정 · KNVB 베이커
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · KNVB 베이커
+END:VEVENT
+END:VCALENDAR

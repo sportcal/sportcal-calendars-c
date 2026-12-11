@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Castanhal · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-castanhal-guarani-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:CASTANHAL | কোপা দো ব্রাজিল | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Guarani 🇧🇷
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Modelão\, Castanha
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-castanhal-guarani@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T183000Z
+DTEND:20260225T201500Z
+SUMMARY:Castanhal 1-1 Guarani
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Modelão\, Castanhal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-castanhal-nova-iguacu-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:CASTANHAL | কোপা দো ব্রাজিল | তৃত
+ ীয় রাউন্ড | 🏟️ | Nova Iguaçu 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Modelão\, Castanha
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-castanhal-nova-iguacu@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260311T230000Z
+DTEND:20260312T004500Z
+SUMMARY:Castanhal 0-4 Nova Iguaçu
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Modelão\, Castanhal
+END:VEVENT
+END:VCALENDAR

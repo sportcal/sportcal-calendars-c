@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fortaleza · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-fortaleza-maguary-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:FORTALEZA | 코파 두 브라질 | 두 번째 라운드 | 🏟️ |
+  Maguary 🇧🇷
+DESCRIPTION:킥오프: 01:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-fortaleza-maguary@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T003000Z
+DTEND:20260225T021500Z
+SUMMARY:Fortaleza 4-3 Maguary
+DESCRIPTION:코파 두 브라질
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260311-manauara-fortaleza-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260311
+DTEND;VALUE=DATE:20260312
+SUMMARY:FORTALEZA | 코파 두 브라질 | 세 번째 라운드 | ✈️ | 
+ Manauara 🇧🇷
+DESCRIPTION:킥오프: 23:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260311-manauara-fortaleza@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260311T223000Z
+DTEND:20260312T001500Z
+SUMMARY:Manauara 0-1 Fortaleza
+DESCRIPTION:코파 두 브라질
+LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-nova-iguacu-fortaleza-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:FORTALEZA | 코파 두 브라질 | 네 번째 라운드 | ✈️ | 
+ Nova Iguaçu 🇧🇷
+DESCRIPTION:킥오프: 23:00 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Luso Brasileiro\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-nova-iguacu-fortaleza@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260317T220000Z
+DTEND:20260317T234500Z
+SUMMARY:Nova Iguaçu 0-1 Fortaleza
+DESCRIPTION:코파 두 브라질
+LOCATION:Luso Brasileiro\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260423-fortaleza-crb-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:FORTALEZA | 코파 두 브라질 | 다섯 번째 라운드 | 🏟
+ ️ | CRB 🇧🇷
+DESCRIPTION:킥오프: 01:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260423-fortaleza-crb@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260422T233000Z
+DTEND:20260423T011500Z
+SUMMARY:Fortaleza 2-1 CRB
+DESCRIPTION:코파 두 브라질
+LOCATION:Arena Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-crb-fortaleza-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:FORTALEZA | 코파 두 브라질 | 다섯 번째 라운드 | ✈️
+  | CRB 🇧🇷
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Estádio Rei Pelé\, Maceió
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-crb-fortaleza@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T230000Z
+DTEND:20260515T004500Z
+SUMMARY:CRB 0-0 Fortaleza
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Rei Pelé\, Maceió
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-palmeiras-fortaleza-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:FORTALEZA | 코파 두 브라질 | 16강전 | ✈️ | Palmeiras 
+ 🇧🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-palmeiras-fortaleza@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260802T190000Z
+DTEND:20260802T204500Z
+SUMMARY:Palmeiras 3-0 Fortaleza
+DESCRIPTION:코파 두 브라질
+LOCATION:Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-fortaleza-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:FORTALEZA | 코파 두 브라질 | 16강전 | 🏟️ | Palmeiras 
+ 🇧🇷
+DESCRIPTION:킥오프: 02:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260806-fortaleza-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260806T003000Z
+DTEND:20260806T021500Z
+SUMMARY:Fortaleza 3-2 Palmeiras
+DESCRIPTION:코파 두 브라질
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ross County · লিগ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-dunfermline-athletic-ross-county-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ROSS COUNTY | লিগ কাপ | দ্বিতীয় রা
+ উন্ড | ✈️ | Dunfermline Athletic 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ লিগ কাপ\nস্টেডিয়াম: East End Park\, Dunfe
+ rmline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260815-dunfermline-athletic-ross-county@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260815T140000Z
+DTEND:20260815T154500Z
+SUMMARY:Dunfermline Athletic 1-2 Ross County
+DESCRIPTION:স্কটিশ লিগ কাপ
+LOCATION:East End Park\, Dunfermline
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-ross-county-hibernian-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:ROSS COUNTY | লিগ কাপ | কোয়ার্টার-
+ ফাইনাল | 🏟️ | Hibernian 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ লিগ কাপ\nস্টেডিয়াম: Victoria Park\, Dingw
+ all
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20260912-ross-county-hibernian@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Ross County 0-3 Hibernian
+DESCRIPTION:স্কটিশ লিগ কাপ
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+END:VCALENDAR

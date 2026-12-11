@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chassieu Décines FC · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-cournon-d-auvergne-chassieu-decines-fc-dia@sp
+ ortcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CHASSIEU | कूप दे फ्रांस | दौर 7 | ✈
+ ️ | FC Cournon-d'Auvergne 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Joseph et Michel Garde
+ t\, Cournon-d'Auvergne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-cournon-d-auvergne-chassieu-decines-fc@sportc
+ al
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:FC Cournon-d'Auvergne 2-2 Chassieu Décines FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Joseph et Michel Gardet\, Cournon-d'Auvergne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-fc-saint-paul-en-jarez-chassieu-decines-fc-dia@s
+ portcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:CHASSIEU | कूप दे फ्रांस | दौर 8 | ✈
+ ️ | FC Saint-Paul-en-Jarez 🇫🇷
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade des Fraries\, Saint-Pa
+ ul-en-Jarez
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-fc-saint-paul-en-jarez-chassieu-decines-fc@sport
+ cal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T123000Z
+DTEND:20261129T141500Z
+SUMMARY:FC Saint-Paul-en-Jarez 1-0 Chassieu Décines FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade des Fraries\, Saint-Paul-en-Jarez
+END:VEVENT
+END:VCALENDAR

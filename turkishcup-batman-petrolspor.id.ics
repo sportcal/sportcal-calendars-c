@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Batman Petrolspor · Piala Turki
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-batman-petrolspor-malatya-yesilyurtspor-dia@sportca
+ l
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:BATMAN | Piala Turki | Babak keempat | 🏟️ | Malatya Yeşilyurt
+ spor 🇹🇷
+DESCRIPTION:Waktu mulai: 11:30 (Europe/Madrid) · Piala Turki\nStadion: Bat
+ man\, Batman
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-batman-petrolspor-malatya-yesilyurtspor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261202T103000Z
+DTEND:20261202T121500Z
+SUMMARY:Batman Petrolspor 1-2 Malatya Yeşilyurtspor
+DESCRIPTION:Piala Turki
+LOCATION:Batman\, Batman
+END:VEVENT
+END:VCALENDAR

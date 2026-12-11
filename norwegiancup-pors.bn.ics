@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pors · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ur-dd-pors-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:PORS | নরওয়েজিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Urædd 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Urædd Kunstgre
+ ss\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ur-dd-pors@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260821T160000Z
+DTEND:20260821T174500Z
+SUMMARY:Urædd 0-3 Pors
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Urædd Kunstgress\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-pors-stab-k-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PORS | নরওয়েজিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Stabæk 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Pors Stadion\, 
+ Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-pors-stab-k@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Pors 2-1 Stabæk
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-pors-kongsvinger-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PORS | নরওয়েজিয়ান কাপ | তৃত
+ ীয় রাউন্ড | 🏟️ | Kongsvinger 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Pors Stadion\, 
+ Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-pors-kongsvinger@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Pors 3-1 Kongsvinger
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:PORS | নরওয়েজিয়ান কাপ | চতু
+ র্থ রাউন্ড | 🏟️ | Fredrikstad 🇳🇴
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ন
+ রওয়েজিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pors - Fredrikstad · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · নরওয়েজিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

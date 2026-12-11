@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kryvbas Kryvyi Rih · ইউক্রেনীয় কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-fc-rokyta-kryvbas-kryvyi-rih-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KRYVBAS | ইউক্রেনীয় কাপ | রাউন
+ ্ড অব 64 | ✈️ | FC Rokyta 🇺🇦
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · ইউক্রেন
+ ীয় কাপ\nস্টেডিয়াম: Rokyta\, Rokyta\, Pol
+ tava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-fc-rokyta-kryvbas-kryvyi-rih@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:FC Rokyta 0-3 Kryvbas Kryvyi Rih
+DESCRIPTION:ইউক্রেনীয় কাপ
+LOCATION:Rokyta\, Rokyta\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260908-olympiya-savyntsi-kryvbas-kryvyi-rih-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:KRYVBAS | ইউক্রেনীয় কাপ | রাউন
+ ্ড অব 32 | ✈️ | Olympiya Savyntsi 🇺🇦
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · ইউক্রেন
+ ীয় কাপ\nস্টেডিয়াম: Start\, Myrhorod\, Po
+ ltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260908-olympiya-savyntsi-kryvbas-kryvyi-rih@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260908T100000Z
+DTEND:20260908T114500Z
+SUMMARY:Olympiya Savyntsi 0-2 Kryvbas Kryvyi Rih
+DESCRIPTION:ইউক্রেনীয় কাপ
+LOCATION:Start\, Myrhorod\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:KRYVBAS | ইউক্রেনীয় কাপ | রাউন
+ ্ড অব 16 | ✈️ | Zorya Luhansk 🇺🇦
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · ইউক্রেন
+ ীয় কাপ\nস্টেডিয়াম: Dynamo imeni Lobanovs
+ koho\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261029T110000Z
+DTEND:20261029T124500Z
+SUMMARY:Zorya Luhansk 1-1 Kryvbas Kryvyi Rih
+DESCRIPTION:ইউক্রেনীয় কাপ\nKryvbas Kryvyi Rih wo
+ n 3–2 on penalties.
+LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
+END:VEVENT
+END:VCALENDAR

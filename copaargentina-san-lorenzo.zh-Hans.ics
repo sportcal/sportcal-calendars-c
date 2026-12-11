@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Lorenzo · 阿根廷杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260321-san-lorenzo-deportivo-rincon-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SAN LORENZO | 阿根廷杯 | 64强赛 | 🏟️ | Deportivo Rincón
+  🇦🇷
+DESCRIPTION:开赛: 01:15 (Europe/Madrid) · 阿根廷杯\n球场: Centenar
+ io Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260321-san-lorenzo-deportivo-rincon@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260321T001500Z
+DTEND:20260321T020000Z
+SUMMARY:San Lorenzo 5-0 Deportivo Rincón
+DESCRIPTION:阿根廷杯
+LOCATION:Centenario Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260717-san-lorenzo-deportivo-riestra-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:SAN LORENZO | 阿根廷杯 | 32强赛 | 🏟️ | Deportivo Riestra
+  🇦🇷
+DESCRIPTION:开赛: 23:45 (Europe/Madrid) · 阿根廷杯\n球场: Nuevo Fr
+ ancisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260717-san-lorenzo-deportivo-riestra@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260717T214500Z
+DTEND:20260717T233000Z
+SUMMARY:San Lorenzo 1-1 Deportivo Riestra
+DESCRIPTION:阿根廷杯
+LOCATION:Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

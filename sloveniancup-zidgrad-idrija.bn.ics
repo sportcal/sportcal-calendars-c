@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zidgrad Idrija · স্লোভেনিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-primorje-zidgrad-idrija-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:IDRIJA | স্লোভেনিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Primorje 🇸🇮
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: ŠC Police Ajdo
+ vščina\, Ajdovščina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-primorje-zidgrad-idrija@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Primorje 1-0 Zidgrad Idrija
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:ŠC Police Ajdovščina\, Ajdovščina
+END:VEVENT
+END:VCALENDAR

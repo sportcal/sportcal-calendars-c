@@ -1,0 +1,165 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barnet · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-cambridge-united-barnet-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BARNET | लीग कप | पहला दौर - दक्ष
+ िणी खंड | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-cambridge-united-barnet@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T120000Z
+DTEND:20260808T134500Z
+SUMMARY:Cambridge United 2-1 Barnet
+DESCRIPTION:लीग कप
+LOCATION:Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-barnet-arsenal-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:BARNET | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | 🏟️ | Arsenal U21 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-barnet-arsenal-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T184500Z
+DTEND:20260818T203000Z
+SUMMARY:Barnet 5-1 Arsenal U21
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:BARNET | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | ✈️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: The Cherry Red Records Stadi
+ um\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:AFC Wimbledon 0-0 Barnet
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-barnet-tranmere-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BARNET | एफए कप | पहला दौर | 🏟️ | Tran
+ mere Rovers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-barnet-tranmere-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Barnet 3-0 Tranmere Rovers
+DESCRIPTION:एफए कप
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:BARNET | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | 🏟️ | Leyton Orient 🇬
+ 🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Barnet 4-2 Leyton Orient
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-plymouth-parkway-barnet-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:BARNET | एफए कप | दूसरा दौर | ✈️ | Pl
+ ymouth Parkway 🇬🇧
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Bolitho Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-plymouth-parkway-barnet@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261206T173000Z
+DTEND:20261206T191500Z
+SUMMARY:Plymouth Parkway 0-1 Barnet
+DESCRIPTION:एफए कप
+LOCATION:Bolitho Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:BARNET | ईएफएल ट्रॉफी | राउंड ऑ
+ फ़ 32 - दक्षिणी खंड | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Barnet - Leicester City
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BARNET | एफए कप | तीसरा दौर | 🏟️ | Y
+ ork City 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · एफए क
+ प
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Barnet - York City · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एफए कप
+END:VEVENT
+END:VCALENDAR

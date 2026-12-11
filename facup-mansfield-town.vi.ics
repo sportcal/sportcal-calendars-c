@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mansfield Town · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MANSFIELD | Cúp FA | Vòng thứ nhất | 🏟️ | Macclesfield 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp FA\nSân vậ
+ n động: Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Mansfield Town 3-0 Macclesfield
+DESCRIPTION:Cúp FA
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:MANSFIELD | Cúp FA | Vòng thứ hai | ✈️ | Colchester United 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp FA\nSân vậ
+ n động: Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Colchester United 0-1 Mansfield Town
+DESCRIPTION:Cúp FA
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MANSFIELD | Cúp FA | Vòng thứ ba | 🏟️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Chờ xác nhận giờ · Cúp FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
+DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · C
+ úp FA
+END:VEVENT
+END:VCALENDAR

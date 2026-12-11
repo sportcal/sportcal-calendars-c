@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hungary · फीबा WWC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:fibawwc-20260904-hungary-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:HUNGARY | फीबा WWC | ग्रुप B | 🏟️ | France
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · फीबा म
+ हिला विश्व कप\nस्टेडियम: Berlin Aren
+ a\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260904-hungary-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260904T190000Z
+DTEND:20260904T204500Z
+SUMMARY:Hungary - France
+DESCRIPTION:फीबा महिला विश्व कप
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260905-nigeria-hungary-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:HUNGARY | फीबा WWC | ग्रुप B | ✈️ | Nigeria
+DESCRIPTION:किकऑफ़: 14:15 (Europe/Madrid) · फीबा म
+ हिला विश्व कप\nस्टेडियम: Max-Schmeli
+ ng-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260905-nigeria-hungary@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260905T121500Z
+DTEND:20260905T140000Z
+SUMMARY:Nigeria - Hungary
+DESCRIPTION:फीबा महिला विश्व कप
+LOCATION:Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-hungary-south-korea-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:HUNGARY | फीबा WWC | ग्रुप B | 🏟️ | South Ko
+ rea
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · फीबा म
+ हिला विश्व कप\nस्टेडियम: Max-Schmeli
+ ng-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-hungary-south-korea@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260907T123000Z
+DTEND:20260907T141500Z
+SUMMARY:Hungary - South Korea
+DESCRIPTION:फीबा महिला विश्व कप
+LOCATION:Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260908-hungary-japan-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:HUNGARY | फीबा WWC | क्वार्टर फाइन
+ ल के लिए क्वालिफ़िकेशन | 🏟️ | J
+ apan
+DESCRIPTION:किकऑफ़: 17:45 (Europe/Madrid) · फीबा म
+ हिला विश्व कप\nस्टेडियम: Berlin Aren
+ a\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260908-hungary-japan@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260908T154500Z
+DTEND:20260908T173000Z
+SUMMARY:Hungary - Japan
+DESCRIPTION:फीबा महिला विश्व कप
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260910-usa-hungary-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:HUNGARY | फीबा WWC | क्वार्टर फाइन
+ ल | ✈️ | USA
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · फीबा म
+ हिला विश्व कप\nस्टेडियम: Berlin Aren
+ a\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260910-usa-hungary@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260910T093000Z
+DTEND:20260910T111500Z
+SUMMARY:USA - Hungary
+DESCRIPTION:फीबा महिला विश्व कप
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plymouth Argyle · Piala FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-plymouth-argyle-alvechurch-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:PLYMOUTH | Piala FA | Babak pertama | 🏟️ | Alvechurch 🇬🇧
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala FA\nStadion: Home P
+ ark\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-plymouth-argyle-alvechurch@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Plymouth Argyle 4-0 Alvechurch
+DESCRIPTION:Piala FA
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-crewe-alexandra-plymouth-argyle-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:PLYMOUTH | Piala FA | Babak kedua | ✈️ | Crewe Alexandra 🇬
+ 🇧
+DESCRIPTION:Waktu mulai: 16:15 (Europe/Madrid) · Piala FA\nStadion: Gresty
+  Road\, Crewe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-crewe-alexandra-plymouth-argyle@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261206T151500Z
+DTEND:20261206T170000Z
+SUMMARY:Crewe Alexandra 3-2 Plymouth Argyle
+DESCRIPTION:Piala FA
+LOCATION:Gresty Road\, Crewe
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Swiss Open · बीडब्ल्यूएफ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bwf-0405286d10f366f1@wikipedia-sports-calendar
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260316
+SUMMARY:बीडब्ल्यूएफ | Swiss Open
+DESCRIPTION:Swiss Open · बीडब्ल्यूएफ वर्ल्
+ ड टूर
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ajax · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261203-ajax-2-den-bosch-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:AJAX | केएनवीबी बेकर | दूसरा द
+ ौर | 🏟️ | (2) Den Bosch 🇳🇱
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Johan Cruyff Arena\, Amster
+ dam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261203-ajax-2-den-bosch@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261203T200000Z
+DTEND:20261203T214500Z
+SUMMARY:Ajax 5-2 (2) Den Bosch
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Johan Cruyff Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-ajax-3-gvvv-1-feyenoord-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:AJAX | केएनवीबी बेकर | राउंड ऑ
+ फ़ 16 | 🏟️ | (3) GVVV / (1) Feyenoord 🇳🇱
+DESCRIPTION:समय पुष्टि लंबित · केएनव
+ ीबी बेकर
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-ajax-3-gvvv-1-feyenoord@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ajax - (3) GVVV / (1) Feyenoord · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · केएनवीबी बेकर
+END:VEVENT
+END:VCALENDAR

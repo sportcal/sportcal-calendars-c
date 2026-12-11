@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Trostianets · ইউক্রেনীয় কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROSTIANETS | ইউক্রেনীয় কাপ | রাউ
+ ন্ড অব 64 | ✈️ | Kolos Polonne 🇺🇦
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · ইউক্রেন
+ ীয় কাপ\nস্টেডিয়াম: Avanhard\, Zviahel\, 
+ Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:Kolos Polonne 1-2 FC Trostianets
+DESCRIPTION:ইউক্রেনীয় কাপ
+LOCATION:Avanhard\, Zviahel\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:TROSTIANETS | ইউক্রেনীয় কাপ | রাউ
+ ন্ড অব 32 | 🏟️ | FC Chernihiv 🇺🇦
+DESCRIPTION:কিকঅফ: 10:00 (Europe/Madrid) · ইউক্রেন
+ ীয় কাপ\nস্টেডিয়াম: imeni Kutsa\, Trostya
+ nets
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261006T080000Z
+DTEND:20261006T094500Z
+SUMMARY:FC Trostianets 2-4 FC Chernihiv
+DESCRIPTION:ইউক্রেনীয় কাপ
+LOCATION:imeni Kutsa\, Trostyanets
+END:VEVENT
+END:VCALENDAR

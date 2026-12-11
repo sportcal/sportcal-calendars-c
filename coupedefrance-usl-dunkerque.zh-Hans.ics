@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USL Dunkerque · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-usl-dunkerque-us-quevilly-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:DUNKERQUE | 法国杯 | 第7轮 | 🏟️ | US Quevilly 🇫🇷
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade Marce
+ l-Tribut\, Dunkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-usl-dunkerque-us-quevilly@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:USL Dunkerque 0-3 US Quevilly
+DESCRIPTION:法国杯
+LOCATION:Stade Marcel-Tribut\, Dunkirk
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pors · 노르웨이컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ur-dd-pors-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:PORS | 노르웨이컵 | 첫 번째 라운드 | ✈️ | Urædd 
+ 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Urædd Kunstgress\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260821-ur-dd-pors@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260821T160000Z
+DTEND:20260821T174500Z
+SUMMARY:Urædd 0-3 Pors
+DESCRIPTION:노르웨이컵
+LOCATION:Urædd Kunstgress\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-pors-stab-k-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:PORS | 노르웨이컵 | 두 번째 라운드 | 🏟️ | Stabæk 
+ 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-pors-stab-k@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Pors 2-1 Stabæk
+DESCRIPTION:노르웨이컵
+LOCATION:Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-pors-kongsvinger-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PORS | 노르웨이컵 | 세 번째 라운드 | 🏟️ | Kongsving
+ er 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-pors-kongsvinger@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Pors 3-1 Kongsvinger
+DESCRIPTION:노르웨이컵
+LOCATION:Pors Stadion\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:PORS | 노르웨이컵 | 네 번째 라운드 | 🏟️ | Fredrikst
+ ad 🇳🇴
+DESCRIPTION:시작 시간 미확정 · 노르웨이컵
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pors - Fredrikstad · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 노르웨이컵
+END:VEVENT
+END:VCALENDAR

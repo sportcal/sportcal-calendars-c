@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Fleury 91 · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-vesoul-fc-fleury-91-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:FLEURY 91 | 쿠프 드 프랑스 | 7라운드 | ✈️ | FC Vesoul 
+ 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade René Hologne\, Vesoul
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-vesoul-fc-fleury-91@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T130000Z
+DTEND:20261114T144500Z
+SUMMARY:FC Vesoul 2-2 FC Fleury 91
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade René Hologne\, Vesoul
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-as-etoile-de-matoury-fc-fleury-91-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:FLEURY 91 | 쿠프 드 프랑스 | 8라운드 | ✈️ | AS Étoile
+  de Matoury 🇫🇷
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Municipal Dr. Edmard Lama\, Remire-Montjoly\, French Guiana
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-as-etoile-de-matoury-fc-fleury-91@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T183000Z
+DTEND:20261128T201500Z
+SUMMARY:AS Étoile de Matoury 2-6 FC Fleury 91
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Municipal Dr. Edmard Lama\, Remire-Montjoly\, French Guiana
+END:VEVENT
+END:VCALENDAR

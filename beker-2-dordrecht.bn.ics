@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(2) Dordrecht · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261028-genemuiden-2-dordrecht-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:DORDRECHT | কেএনভিবি বেকার | প্রথ
+ ম রাউন্ড | ✈️ | Genemuiden 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Sportpark de Wetering
+ \, Genemuiden
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-genemuiden-2-dordrecht@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:Genemuiden 3-2 (2) Dordrecht
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Sportpark de Wetering\, Genemuiden
+END:VEVENT
+END:VCALENDAR

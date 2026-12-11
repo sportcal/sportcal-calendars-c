@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pogoń Szczecin · 폴란드컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:POGOŃ SZCZECIN | 폴란드컵 | 첫 번째 라운드 | ✈️ | Ś
+ ląsk Wrocław 🇵🇱
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 폴란드컵\n경기장: Ta
+ rczyński Arena Wrocław\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260903-slask-wroc-aw-pogon-szczecin@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260903T183000Z
+DTEND:20260903T201500Z
+SUMMARY:Śląsk Wrocław 2-1 Pogoń Szczecin
+DESCRIPTION:폴란드컵
+LOCATION:Tarczyński Arena Wrocław\, Wrocław
+END:VEVENT
+END:VCALENDAR

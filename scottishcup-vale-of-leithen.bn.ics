@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vale of Leithen · স্কটিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20260822-vale-of-leithen-drumchapel-united-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:VALE LEITHEN | স্কটিশ কাপ | দ্বিতীয
+ ় প্রাথমিক পর্ব | 🏟️ | Drumchapel United 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Victoria Park\, Innerleithen
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20260822-vale-of-leithen-drumchapel-united@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Vale of Leithen 0-4 Drumchapel United
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Victoria Park\, Innerleithen
+END:VEVENT
+END:VCALENDAR

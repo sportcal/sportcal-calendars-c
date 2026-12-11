@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Miguel · কোপা আর্জেন্টিনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:SAN MIGUEL | কোপা আর্জেন্টিনা | র
+ াউন্ড অব 64 | ✈️ | Aldosivi 🇦🇷
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Norberto "Tit
+ o" Tomaghello\, Florencio Varela\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260217-aldosivi-san-miguel@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260217T200000Z
+DTEND:20260217T214500Z
+SUMMARY:Aldosivi 3-0 San Miguel
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Norberto "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+END:VCALENDAR

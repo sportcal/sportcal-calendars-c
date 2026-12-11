@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ceará · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260227-ceara-primavera-sp-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260227
+DTEND;VALUE=DATE:20260228
+SUMMARY:CEARÁ | কোপা দো ব্রাজিল | দ্বি
+ তীয় রাউন্ড | 🏟️ | Primavera-SP 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Castelão\, Fortale
+ za
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260227-ceara-primavera-sp@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260226T230000Z
+DTEND:20260227T004500Z
+SUMMARY:Ceará 2-1 Primavera-SP
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-maranhao-ceara-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:CEARÁ | কোপা দো ব্রাজিল | তৃতী
+ য় রাউন্ড | ✈️ | Maranhão 🇧🇷
+DESCRIPTION:কিকঅফ: 23:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Castelão\, São Lu
+ ís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-maranhao-ceara@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T223000Z
+DTEND:20260313T001500Z
+SUMMARY:Maranhão 0-1 Ceará
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Castelão\, São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-sao-bernardo-ceara-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:CEARÁ | কোপা দো ব্রাজিল | চতুর
+ ্থ রাউন্ড | ✈️ | São Bernardo 🇧🇷
+DESCRIPTION:কিকঅফ: 23:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: 1º de Maio\, São 
+ Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-sao-bernardo-ceara@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260317T223000Z
+DTEND:20260318T001500Z
+SUMMARY:São Bernardo 0-0 Ceará
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:1º de Maio\, São Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-atletico-mineiro-ceara-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:CEARÁ | কোপা দো ব্রাজিল | পঞ্চ
+ ম রাউন্ড | ✈️ | Atlético Mineiro 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena MRV\, Belo Ho
+ rizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-atletico-mineiro-ceara@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260423T220000Z
+DTEND:20260423T234500Z
+SUMMARY:Atlético Mineiro 2-1 Ceará
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-ceara-atletico-mineiro-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:CEARÁ | কোপা দো ব্রাজিল | পঞ্চ
+ ম রাউন্ড | 🏟️ | Atlético Mineiro 🇧🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena Castelão\, F
+ ortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-ceara-atletico-mineiro@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T003000Z
+DTEND:20260514T021500Z
+SUMMARY:Ceará 2-1 Atlético Mineiro
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena Castelão\, Fortaleza
+END:VEVENT
+END:VCALENDAR

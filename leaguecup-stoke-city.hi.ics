@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stoke City · लीग कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-stoke-city-oldham-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:STOKE | लीग कप | पहला दौर - उत्तर
+ ी खंड | 🏟️ | Oldham Athletic 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Bet365 Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-stoke-city-oldham-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Stoke City 2-0 Oldham Athletic
+DESCRIPTION:लीग कप
+LOCATION:Bet365 Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stoke-city-hull-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:STOKE | लीग कप | दूसरा दौर - उत्त
+ री खंड | 🏟️ | Hull City 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Bet365 Stadium\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stoke-city-hull-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stoke City 1-1 Hull City
+DESCRIPTION:लीग कप
+LOCATION:Bet365 Stadium\, Stoke-on-Trent
+END:VEVENT
+END:VCALENDAR

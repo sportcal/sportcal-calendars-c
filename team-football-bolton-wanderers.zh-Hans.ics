@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bolton Wanderers · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-sheffield-wednesday-bolton-wanderers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BOLTON | 联赛杯 | 第一轮 - 北区 | ✈️ | Sheffield Wednes
+ day 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 联赛杯\n球场: Hillsboroug
+ h Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-sheffield-wednesday-bolton-wanderers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Sheffield Wednesday 1-0 Bolton Wanderers
+DESCRIPTION:联赛杯
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BOLTON | 足总杯 | 第三轮 | 🏟️ | Burnley 🇬🇧
+DESCRIPTION:开赛时间待确认 · 足总杯
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bolton Wanderers - Burnley · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+END:VEVENT
+END:VCALENDAR

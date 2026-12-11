@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VV Germania · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260923-vv-germania-3-kozakken-boys-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:GERMANIA | কেএনভিবি বেকার | দ্বি
+ তীয় প্রাথমিক পর্ব | 🏟️ | (3) Kozakke
+ n Boys 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260923-vv-germania-3-kozakken-boys@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260923T180000Z
+DTEND:20260923T194500Z
+SUMMARY:VV Germania 1-5 (3) Kozakken Boys
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Groesbeek
+END:VEVENT
+END:VCALENDAR

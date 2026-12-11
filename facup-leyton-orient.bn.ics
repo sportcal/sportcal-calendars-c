@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leyton Orient · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-leyton-orient-harborough-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:LEYTON | এফএ কাপ | প্রথম রাউন্ড |
+  🏟️ | Harborough Town 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-leyton-orient-harborough-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Leyton Orient 5-1 Harborough Town
+DESCRIPTION:এফএ কাপ
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-port-vale-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LEYTON | এফএ কাপ | দ্বিতীয় রাউ
+ ন্ড | ✈️ | Port Vale 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Vale Park\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-port-vale-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Port Vale 2-2 Leyton Orient
+DESCRIPTION:এফএ কাপ
+LOCATION:Vale Park\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEYTON | এফএ কাপ | তৃতীয় রাউন্
+ ড | 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
+ ফএ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leyton Orient - Chesterfield · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · এফএ কাপ
+END:VEVENT
+END:VCALENDAR

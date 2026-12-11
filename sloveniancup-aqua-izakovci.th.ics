@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aqua Ižakovci · สโลวีเนียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | รอบแ
+ รก | 🏟️ | Apače 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče Ižakovci\, Beltin
+ ci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Aqua Ižakovci 1-1 Apače
+DESCRIPTION:สโลวีเนียนคัพ\nAqua Ižakovci won 4
+ –2 on penalties.
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-aqua-izakovci-beltinci-klima-tratnjek-dia@sportca
+ l
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | รอบท
+ ี่สอง | 🏟️ | Beltinci Klima Tratnjek 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče Ižakovci\, Beltin
+ ci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260916-aqua-izakovci-beltinci-klima-tratnjek@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T150000Z
+DTEND:20260916T164500Z
+SUMMARY:Aqua Ižakovci 0-1 Beltinci Klima Tratnjek
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+END:VCALENDAR

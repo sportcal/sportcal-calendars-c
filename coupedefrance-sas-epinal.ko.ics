@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SAS Épinal · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-us-vand-uvre-sas-epinal-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:ÉPINAL | 쿠프 드 프랑스 | 7라운드 | ✈️ | US Vandœuvr
+ e 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Jacques Sonnet\, Vandœuvre-lès-Nancy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-us-vand-uvre-sas-epinal@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:US Vandœuvre 0-3 SAS Épinal
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Jacques Sonnet\, Vandœuvre-lès-Nancy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-sas-epinal-amiens-sc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:ÉPINAL | 쿠프 드 프랑스 | 8라운드 | 🏟️ | Amiens SC 
+ 🇫🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade de la Colombière\, Épinal
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-sas-epinal-amiens-sc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T140000Z
+DTEND:20261128T154500Z
+SUMMARY:SAS Épinal 2-0 Amiens SC
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade de la Colombière\, Épinal
+END:VEVENT
+END:VCALENDAR

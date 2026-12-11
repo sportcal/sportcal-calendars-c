@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hasselt · বেলজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-mandel-united-hasselt-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:HASSELT | বেলজিয়ান কাপ | ষষ্ঠ র
+ াউন্ড | ✈️ | Mandel United 🇧🇪
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Skyline Arena\, Izegem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-mandel-united-hasselt@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260926T180000Z
+DTEND:20260926T194500Z
+SUMMARY:Mandel United 1-3 Hasselt
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Skyline Arena\, Izegem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261016-hasselt-cercle-brugge-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:HASSELT | বেলজিয়ান কাপ | সপ্তম 
+ রাউন্ড | 🏟️ | Cercle Brugge 🇧🇪
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Stedelijk Sportstadion H
+ asselt\, Hasselt
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261016-hasselt-cercle-brugge@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261016T183000Z
+DTEND:20261016T201500Z
+SUMMARY:Hasselt 1-2 Cercle Brugge
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Stedelijk Sportstadion Hasselt\, Hasselt
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,183 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leyton Orient · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-leyton-orient-oxford-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LEYTON | ลีกคัพ | รอบแรก - โซนใต
+ ้ | 🏟️ | Oxford United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-leyton-orient-oxford-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Leyton Orient 2-0 Oxford United
+DESCRIPTION:ลีกคัพ
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:LEYTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | AFC Wimbledon 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-leyton-orient-afc-wimbledon@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T180000Z
+DTEND:20260818T194500Z
+SUMMARY:Leyton Orient 1-1 AFC Wimbledon
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:LEYTON | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | Walsall 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Walsall 0-0 Leyton Orient
+DESCRIPTION:ลีกคัพ
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-leyton-orient-bradford-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:LEYTON | ลีกคัพ | รอบที่สาม | 🏟️
+  | Bradford City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260908-leyton-orient-bradford-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260908T184500Z
+DTEND:20260908T203000Z
+SUMMARY:Leyton Orient 1-3 Bradford City
+DESCRIPTION:ลีกคัพ
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-leyton-orient-arsenal-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:LEYTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Arsenal U21 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-leyton-orient-arsenal-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260915T180000Z
+DTEND:20260915T194500Z
+SUMMARY:Leyton Orient 1-2 Arsenal U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-leyton-orient-harborough-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:LEYTON | เอฟเอคัพ | รอบแรก | 🏟️ | 
+ Harborough Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-leyton-orient-harborough-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Leyton Orient 5-1 Harborough Town
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Brisbane Road\, Leyton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:LEYTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | ✈️ | Barnet 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Barnet 4-2 Leyton Orient
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-port-vale-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LEYTON | เอฟเอคัพ | รอบที่สอง | 
+ ✈️ | Port Vale 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Vale Park\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-port-vale-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Port Vale 2-2 Leyton Orient
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Vale Park\, Stoke-on-Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEYTON | เอฟเอคัพ | รอบที่สาม | 
+ 🏟️ | Chesterfield 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
+ พ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leyton Orient - Chesterfield · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เอ
+ ฟเอคัพ
+END:VEVENT
+END:VCALENDAR

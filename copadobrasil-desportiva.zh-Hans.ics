@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Desportiva · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-sampaio-correa-rj-desportiva-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:DESPORTIVA | 巴西杯 | 第一轮 | ✈️ | Sampaio Corrêa-RJ 
+ 🇧🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 巴西杯\n球场: Lourival Go
+ mes\, Saquarema
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-sampaio-correa-rj-desportiva@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260217T230000Z
+DTEND:20260218T004500Z
+SUMMARY:Sampaio Corrêa-RJ 1-1 Desportiva
+DESCRIPTION:巴西杯
+LOCATION:Lourival Gomes\, Saquarema
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-desportiva-sport-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:DESPORTIVA | 巴西杯 | 第二轮 | 🏟️ | Sport 🇧🇷
+DESCRIPTION:开赛: 23:00 (Europe/Madrid) · 巴西杯\n球场: Kleber Andr
+ ade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-desportiva-sport@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260305T220000Z
+DTEND:20260305T234500Z
+SUMMARY:Desportiva 0-0 Sport
+DESCRIPTION:巴西杯
+LOCATION:Kleber Andrade\, Cariacica
+END:VEVENT
+END:VCALENDAR

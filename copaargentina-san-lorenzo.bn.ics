@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Lorenzo · কোপা আর্জেন্টিনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260321-san-lorenzo-deportivo-rincon-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:SAN LORENZO | কোপা আর্জেন্টিনা | র
+ াউন্ড অব 64 | 🏟️ | Deportivo Rincón 🇦🇷
+DESCRIPTION:কিকঅফ: 01:15 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Centenario Ci
+ udad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260321-san-lorenzo-deportivo-rincon@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260321T001500Z
+DTEND:20260321T020000Z
+SUMMARY:San Lorenzo 5-0 Deportivo Rincón
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Centenario Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260717-san-lorenzo-deportivo-riestra-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:SAN LORENZO | কোপা আর্জেন্টিনা | র
+ াউন্ড অব 32 | 🏟️ | Deportivo Riestra 🇦🇷
+DESCRIPTION:কিকঅফ: 23:45 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Nuevo Francis
+ co Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260717-san-lorenzo-deportivo-riestra@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260717T214500Z
+DTEND:20260717T233000Z
+SUMMARY:San Lorenzo 1-1 Deportivo Riestra
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

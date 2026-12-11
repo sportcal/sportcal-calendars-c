@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Union SG · เบลเยียมคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-union-sg-nijlen-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:UNION SG | เบลเยียมคัพ | รอบที่
+ เจ็ด | 🏟️ | Nijlen 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-union-sg-nijlen@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T113000Z
+DTEND:20261018T131500Z
+SUMMARY:Union SG 3-0 Nijlen
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261204-union-sg-westerlo-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:UNION SG | เบลเยียมคัพ | รอบที่
+ แปด | 🏟️ | Westerlo 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261204-union-sg-westerlo@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261204T200000Z
+DTEND:20261204T214500Z
+SUMMARY:Union SG 3-2 Westerlo
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Joseph Marien Stadium\, Forest
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-zulte-waregem-union-sg-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:UNION SG | เบลเยียมคัพ | รอบก่อ
+ นรองชนะเลิศ | ✈️ | Zulte Waregem 🇧🇪
+DESCRIPTION:รอยืนยันเวลา · เบลเยีย
+ มคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-zulte-waregem-union-sg@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Zulte Waregem - Union SG · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เบ
+ ลเยียมคัพ
+END:VEVENT
+END:VCALENDAR

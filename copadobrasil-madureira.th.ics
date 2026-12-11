@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Madureira · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-bare-madureira-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:MADUREIRA | โกปา ดู บราซิล | รอบแ
+ รก | ✈️ | Baré 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Canarinho\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-bare-madureira@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T200000Z
+DTEND:20260218T214500Z
+SUMMARY:Baré 0-3 Madureira
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Canarinho\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-madureira-abc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:MADUREIRA | โกปา ดู บราซิล | รอบท
+ ี่สอง | 🏟️ | ABC 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Aniceto Moscoso\, Rio de Jane
+ iro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-madureira-abc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T210000Z
+DTEND:20260225T224500Z
+SUMMARY:Madureira 1-0 ABC
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Aniceto Moscoso\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-madureira-aguia-de-maraba-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:MADUREIRA | โกปา ดู บราซิล | รอบท
+ ี่สาม | 🏟️ | Águia de Marabá 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Aniceto Moscoso\, Rio de Jane
+ iro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-madureira-aguia-de-maraba@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T210000Z
+DTEND:20260312T224500Z
+SUMMARY:Madureira 0-1 Águia de Marabá
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Aniceto Moscoso\, Rio de Janeiro
+END:VEVENT
+END:VCALENDAR

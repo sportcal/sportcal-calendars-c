@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TA Rennes · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-gsi-pontivy-ta-rennes-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:TA RENNES | 法國盃 | 第7輪 | ✈️ | GSI Pontivy 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Munic
+ ipal du Faubourg de Verdun\, Pontivy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-gsi-pontivy-ta-rennes@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:GSI Pontivy 2-2 TA Rennes
+DESCRIPTION:法國盃
+LOCATION:Stade Municipal du Faubourg de Verdun\, Pontivy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-ta-rennes-fc-rouen-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:TA RENNES | 法國盃 | 第8輪 | 🏟️ | FC Rouen 🇫🇷
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 法國盃\n球場: Stade Roger
+  Salengro\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-ta-rennes-fc-rouen@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T180000Z
+DTEND:20261128T194500Z
+SUMMARY:TA Rennes 1-2 FC Rouen
+DESCRIPTION:法國盃
+LOCATION:Stade Roger Salengro\, Rennes
+END:VEVENT
+END:VCALENDAR

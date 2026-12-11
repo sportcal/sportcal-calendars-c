@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kvik Halden · 挪威杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-asker-kvik-halden-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:KVIK HALDEN | 挪威杯 | 第一轮 | ✈️ | Asker 🇳🇴
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 挪威杯\n球场: Føyka Stad
+ ion\, Asker
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-asker-kvik-halden@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T120000Z
+DTEND:20260822T134500Z
+SUMMARY:Asker 7-0 Kvik Halden
+DESCRIPTION:挪威杯
+LOCATION:Føyka Stadion\, Asker
+END:VEVENT
+END:VCALENDAR

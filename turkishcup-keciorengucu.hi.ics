@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Keçiörengücü · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-keciorengucu-mardin-1969-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:KEÇIÖRENGÜCÜ | तुर्की कप | चौथा दौ
+ र | 🏟️ | Mardin 1969 🇹🇷
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Aktepe\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-keciorengucu-mardin-1969@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T103000Z
+DTEND:20261202T121500Z
+SUMMARY:Keçiörengücü 4-1 Mardin 1969
+DESCRIPTION:तुर्की कप
+LOCATION:Aktepe\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-keciorengucu-kocaelispor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:KEÇIÖRENGÜCÜ | तुर्की कप | पाँचवा
+ ँ दौर | 🏟️ | Kocaelispor 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Aktepe\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261224-keciorengucu-kocaelispor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261224T120000Z
+DTEND:20261224T134500Z
+SUMMARY:Keçiörengücü - Kocaelispor
+DESCRIPTION:तुर्की कप
+LOCATION:Aktepe\, Ankara
+END:VEVENT
+END:VCALENDAR

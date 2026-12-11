@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huddersfield Town · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:HUDDERSFIELD | एफए कप | पहला दौर | 🏟️ 
+ | Exeter City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Huddersfield Town 1-2 Exeter City
+DESCRIPTION:एफए कप
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+END:VCALENDAR

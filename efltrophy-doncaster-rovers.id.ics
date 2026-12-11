@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Doncaster Rovers · Trofi EFL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260908-doncaster-rovers-huddersfield-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:DONCASTER | Trofi EFL | Fase grup - Wilayah utara | 🏟️ | Hudde
+ rsfield Town 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Keepm
+ oat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-doncaster-rovers-huddersfield-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T180000Z
+DTEND:20260908T194500Z
+SUMMARY:Doncaster Rovers 1-3 Huddersfield Town
+DESCRIPTION:Trofi EFL
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-doncaster-rovers-liverpool-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:DONCASTER | Trofi EFL | Fase grup - Wilayah utara | 🏟️ | Liver
+ pool U21 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Keepm
+ oat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-doncaster-rovers-liverpool-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Doncaster Rovers 1-0 Liverpool U21
+DESCRIPTION:Trofi EFL
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261103-rochdale-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:DONCASTER | Trofi EFL | Fase grup - Wilayah utara | ✈️ | Rochda
+ le 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Spotl
+ and Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261103-rochdale-doncaster-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261103T190000Z
+DTEND:20261103T204500Z
+SUMMARY:Rochdale 1-4 Doncaster Rovers
+DESCRIPTION:Trofi EFL
+LOCATION:Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:DONCASTER | Trofi EFL | Babak 32 besar - Wilayah utara | ✈️ | W
+ igan Athletic 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: The B
+ rick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Wigan Athletic 0-2 Doncaster Rovers
+DESCRIPTION:Trofi EFL
+LOCATION:The Brick Community Stadium\, Wigan
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Temperley · โกปา อาร์เจนตินา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260206-barracas-central-temperley-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260206
+DTEND;VALUE=DATE:20260207
+SUMMARY:TEMPERLEY | โกปา อาร์เจนตินา | รอ
+ บ 64 ทีม | ✈️ | Barracas Central 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Julio Humberto Grondo
+ na\, Sarandí\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260206-barracas-central-temperley@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260206T001500Z
+DTEND:20260206T020000Z
+SUMMARY:Barracas Central 2-2 Temperley
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

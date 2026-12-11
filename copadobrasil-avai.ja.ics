@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avaí · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260304-avai-porto-vitoria-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:AVAÍ | コパ・ド・ブラジル | 第2ラウンド | 🏟️ | 
+ Porto Vitória 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260304-avai-porto-vitoria@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260304T223000Z
+DTEND:20260305T001500Z
+SUMMARY:Avaí 3-0 Porto Vitória
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-portuguesa-avai-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:AVAÍ | コパ・ド・ブラジル | 第3ラウンド | ✈️ | P
+ ortuguesa 🇧🇷
+DESCRIPTION:キックオフ: 23:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Canindé\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-portuguesa-avai@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260310T220000Z
+DTEND:20260310T234500Z
+SUMMARY:Portuguesa 1-1 Avaí
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Canindé\, São Paulo
+END:VEVENT
+END:VCALENDAR

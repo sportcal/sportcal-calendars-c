@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Odranci · สโลวีเนียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-polana-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:ODRANCI | สโลวีเนียนคัพ | รอบแร
+ ก | ✈️ | Polana 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: PC Poljana\, Velika Polana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-polana-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T170000Z
+DTEND:20260826T184500Z
+SUMMARY:Polana 1-6 Odranci
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:PC Poljana\, Velika Polana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-bistrica-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:ODRANCI | สโลวีเนียนคัพ | รอบที
+ ่สอง | ✈️ | Bistrica 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče Bistrica\, Bistric
+ a ob Sotli
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-bistrica-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Bistrica 1-6 Odranci
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Igrišče Bistrica\, Bistrica ob Sotli
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-marjeta-na-dravskem-polju-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ODRANCI | สโลวีเนียนคัพ | รอบ 32 
+ ทีม | ✈️ | Marjeta na Dravskem polju 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-marjeta-na-dravskem-polju-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Marjeta na Dravskem polju 2-3 Odranci
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:ODRANCI | สโลวีเนียนคัพ | รอบ 16 
+ ทีม | ✈️ | Bravo 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-bravo-odranci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Bravo 6-1 Odranci
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+END:VCALENDAR

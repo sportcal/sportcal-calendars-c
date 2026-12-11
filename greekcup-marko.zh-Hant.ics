@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marko · 希臘盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260824-hellas-syros-marko-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:MARKO | 希臘盃 | 第二資格賽輪 | ✈️ | Hellas Syros 🇬
+ 🇷
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 希臘盃\n球場: Municipal S
+ tadium of Ermoupoli\, Ermoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260824-hellas-syros-marko@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260824T143000Z
+DTEND:20260824T161500Z
+SUMMARY:Hellas Syros 1-1 Marko
+DESCRIPTION:希臘盃
+LOCATION:Municipal Stadium of Ermoupoli\, Ermoupoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260902-marko-a-e-kifisia-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:MARKO | 希臘盃 | 聯賽階段 | 🏟️ | A.E. Kifisia 🇬🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 希臘盃\n球場: Michalis Kr
+ itikopoulos Stadium\, Kaisariani
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260902-marko-a-e-kifisia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T160000Z
+DTEND:20260902T174500Z
+SUMMARY:Marko 2-2 A.E. Kifisia
+DESCRIPTION:希臘盃
+LOCATION:Michalis Kritikopoulos Stadium\, Kaisariani
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-aris-marko-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:MARKO | 希臘盃 | 聯賽階段 | ✈️ | Aris 🇬🇷
+DESCRIPTION:開賽: 15:45 (Europe/Madrid) · 希臘盃\n球場: Kleanthis V
+ ikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260916-aris-marko@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260916T134500Z
+DTEND:20260916T153000Z
+SUMMARY:Aris 1-0 Marko
+DESCRIPTION:希臘盃
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-marko-olympiacos-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:MARKO | 希臘盃 | 聯賽階段 | 🏟️ | Olympiacos 🇬🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 希臘盃\n球場: Municipal S
+ tadium of Markopoulo\, Markopoulo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261028-marko-olympiacos@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261028T130000Z
+DTEND:20261028T144500Z
+SUMMARY:Marko 0-2 Olympiacos
+DESCRIPTION:希臘盃
+LOCATION:Municipal Stadium of Markopoulo\, Markopoulo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-niki-volos-marko-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:MARKO | 希臘盃 | 聯賽階段 | ✈️ | Niki Volos 🇬🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 希臘盃\n球場: Panthessali
+ ko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20261202-niki-volos-marko@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261202T170000Z
+DTEND:20261202T184500Z
+SUMMARY:Niki Volos 2-1 Marko
+DESCRIPTION:希臘盃
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+END:VCALENDAR

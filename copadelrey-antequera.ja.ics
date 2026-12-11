@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Antequera · コパ・デル・レイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261029-antequera-aguilas-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ANTEQUERA | コパ・デル・レイ | 第1ラウンド - Grup 3 | 
+ 🏟️ | Águilas 🇪🇸
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-antequera-aguilas@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:Antequera 2-0 Águilas
+DESCRIPTION:コパ・デル・レイ
+LOCATION:El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261201-antequera-levante-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ANTEQUERA | コパ・デル・レイ | 第2ラウンド - Grup 2 | 
+ 🏟️ | Levante 🇪🇸
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261201-antequera-levante@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Antequera 2-0 Levante
+DESCRIPTION:コパ・デル・レイ
+LOCATION:El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261215-antequera-villarreal-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:ANTEQUERA | コパ・デル・レイ | ラウンド32 | 🏟️ | V
+ illarreal 🇪🇸
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: El Maulí\, Antequera
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261215-antequera-villarreal@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261215T200000Z
+DTEND:20261215T214500Z
+SUMMARY:Antequera - Villarreal
+DESCRIPTION:コパ・デル・レイ
+LOCATION:El Maulí\, Antequera
+END:VEVENT
+END:VCALENDAR

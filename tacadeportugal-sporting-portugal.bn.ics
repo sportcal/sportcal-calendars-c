@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting Portugal · তাসা দে পোর্তুগ
+ াল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:SPORTING | তাসা দে পোর্তুগাল | চত
+ ুর্থ রাউন্ড | 🏟️ | União da Serra 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261121-sporting-portugal-uniao-da-serra@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Sporting Portugal 4-0 União da Serra
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:SPORTING | তাসা দে পোর্তুগাল | পঞ
+ ্চম রাউন্ড | 🏟️ | Atlético CP 🇵🇹
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ত
+ াসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261216-sporting-portugal-atletico-cp@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Sporting Portugal - Atlético CP · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · তাসা দে পোর্তুগাল
+END:VEVENT
+END:VCALENDAR

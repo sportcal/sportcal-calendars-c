@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coventry City · লিগ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260825-plymouth-argyle-coventry-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:COVENTRY | লিগ কাপ | দ্বিতীয় রাউ
+ ন্ড - দক্ষিণ বিভাগ | ✈️ | Plymouth Argyle 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-plymouth-argyle-coventry-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Plymouth Argyle 2-4 Coventry City
+DESCRIPTION:লিগ কাপ
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-coventry-city-aston-villa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:COVENTRY | লিগ কাপ | তৃতীয় রাউন্
+ ড | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Coventry Building Society Arena\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260916-coventry-city-aston-villa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260916T190000Z
+DTEND:20260916T204500Z
+SUMMARY:Coventry City 1-3 Aston Villa
+DESCRIPTION:লিগ কাপ
+LOCATION:Coventry Building Society Arena\, Coventry
+END:VEVENT
+END:VCALENDAR

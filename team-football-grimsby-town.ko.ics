@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grimsby Town · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:GRIMSBY | 리그컵 | 첫 번째 라운드 - 북부 지역 | 🏟
+ ️ | Blackpool 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 리그컵\n경기장: Blund
+ ell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-grimsby-town-blackpool@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Grimsby Town 1-3 Blackpool
+DESCRIPTION:리그컵
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-notts-county-grimsby-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:GRIMSBY | EFL 트로피 | 조별 리그 - 북부 지역 | ✈️ | 
+ Notts County 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: M
+ eadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-notts-county-grimsby-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Notts County 2-1 Grimsby Town
+DESCRIPTION:EFL 트로피
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-grimsby-town-burton-albion-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:GRIMSBY | EFL 트로피 | 조별 리그 - 북부 지역 | 🏟️ |
+  Burton Albion 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: B
+ lundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-grimsby-town-burton-albion@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Grimsby Town 0-0 Burton Albion
+DESCRIPTION:EFL 트로피
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-stafford-rangers-grimsby-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:GRIMSBY | FA컵 | 첫 번째 라운드 | ✈️ | Stafford Rangers 
+ 🇬🇧
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · FA컵\n경기장: Marston R
+ oad\, Stafford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261108-stafford-rangers-grimsby-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261108T120000Z
+DTEND:20261108T134500Z
+SUMMARY:Stafford Rangers 3-3 Grimsby Town
+DESCRIPTION:FA컵
+LOCATION:Marston Road\, Stafford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:GRIMSBY | EFL 트로피 | 조별 리그 - 북부 지역 | 🏟️ |
+  Nottingham Forest U21 🇬🇧
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · EFL 트로피\n경기장: B
+ lundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Grimsby Town 0-3 Nottingham Forest U21
+DESCRIPTION:EFL 트로피
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-grimsby-town-oldham-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:GRIMSBY | FA컵 | 두 번째 라운드 | 🏟️ | Oldham Athletic 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · FA컵\n경기장: Blundell 
+ Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-grimsby-town-oldham-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Grimsby Town 3-2 Oldham Athletic
+DESCRIPTION:FA컵
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:GRIMSBY | FA컵 | 세 번째 라운드 | 🏟️ | Reading 🇬🇧
+DESCRIPTION:시작 시간 미확정 · FA컵
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · FA컵
+END:VEVENT
+END:VCALENDAR

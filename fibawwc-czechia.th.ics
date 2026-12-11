@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Czechia · บาสเกตบอลหญิงชิงแ
+ ชมป์โลก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:fibawwc-20260904-czechia-italy-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:CZECHIA | บาสเกตบอลหญิงชิงแชม
+ ป์โลก | กลุ่ม D | 🏟️ | Italy
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · บาส
+ เกตบอลหญิงชิงแชมป์โลก\nสนา
+ ม: Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260904-czechia-italy@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260904T181500Z
+DTEND:20260904T200000Z
+SUMMARY:Czechia - Italy
+DESCRIPTION:บาสเกตบอลหญิงชิงแชมป์
+ โลก
+LOCATION:Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260906-china-czechia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:CZECHIA | บาสเกตบอลหญิงชิงแชม
+ ป์โลก | กลุ่ม D | ✈️ | China
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · บาส
+ เกตบอลหญิงชิงแชมป์โลก\nสนา
+ ม: Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260906-china-czechia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260906T123000Z
+DTEND:20260906T141500Z
+SUMMARY:China - Czechia
+DESCRIPTION:บาสเกตบอลหญิงชิงแชมป์
+ โลก
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-usa-czechia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:CZECHIA | บาสเกตบอลหญิงชิงแชม
+ ป์โลก | กลุ่ม D | ✈️ | USA
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · บาส
+ เกตบอลหญิงชิงแชมป์โลก\nสนา
+ ม: Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-usa-czechia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260907T184500Z
+DTEND:20260907T203000Z
+SUMMARY:USA - Czechia
+DESCRIPTION:บาสเกตบอลหญิงชิงแชมป์
+ โลก
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+END:VCALENDAR

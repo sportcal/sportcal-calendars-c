@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cumbernauld Colts · स्कॉटिश कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261003-haddington-athletic-cumbernauld-colts-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:CUMBERNAULD | स्कॉटिश कप | पहला दौर
+  | ✈️ | Haddington Athletic 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
+ श कप\nस्टेडियम: Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-haddington-athletic-cumbernauld-colts@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Haddington Athletic 0-2 Cumbernauld Colts
+DESCRIPTION:स्कॉटिश कप
+LOCATION:Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261031-cumbernauld-colts-banks-o-dee-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:CUMBERNAULD | स्कॉटिश कप | दूसरा दौ
+ र | 🏟️ | Banks o' Dee 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
+ श कप\nस्टेडियम: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261031-cumbernauld-colts-banks-o-dee@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261031T150000Z
+DTEND:20261031T164500Z
+SUMMARY:Cumbernauld Colts 3-1 Banks o' Dee
+DESCRIPTION:स्कॉटिश कप
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-renfrew-cumbernauld-colts-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:CUMBERNAULD | स्कॉटिश कप | तीसरा दौ
+ र | ✈️ | Renfrew 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
+ श कप\nस्टेडियम: New Western Park\, Renfrew
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-renfrew-cumbernauld-colts@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Renfrew 0-4 Cumbernauld Colts
+DESCRIPTION:स्कॉटिश कप
+LOCATION:New Western Park\, Renfrew
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-heart-of-midlothian-cumbernauld-colts-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:CUMBERNAULD | स्कॉटिश कप | चौथा दौर
+  | ✈️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
+ श कप\nस्टेडियम: Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20270116-heart-of-midlothian-cumbernauld-colts@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20270116T150000Z
+DTEND:20270116T164500Z
+SUMMARY:Heart of Midlothian - Cumbernauld Colts
+DESCRIPTION:स्कॉटिश कप
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+END:VCALENDAR

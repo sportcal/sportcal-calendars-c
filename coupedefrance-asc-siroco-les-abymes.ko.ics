@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASC Siroco Les Abymes · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261105-sc-baie-mahault-asc-siroco-les-abymes-dia@sportc
+ al
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:SIROCO | 쿠프 드 프랑스 | 7라운드 | ✈️ | SC Baie-Mahau
+ lt 🇫🇷
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Fiesque Duchesne\, Baie-Mahault\, Guadeloupe
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261105-sc-baie-mahault-asc-siroco-les-abymes@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261105T000000Z
+DTEND:20261105T014500Z
+SUMMARY:SC Baie-Mahault 0-1 ASC Siroco Les Abymes
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Fiesque Duchesne\, Baie-Mahault\, Guadeloupe
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-ca-pontarlier-asc-siroco-les-abymes-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:SIROCO | 쿠프 드 프랑스 | 8라운드 | ✈️ | CA Pontarlier
+  🇫🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Paul Robbe\, Pontarlier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-ca-pontarlier-asc-siroco-les-abymes@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T140000Z
+DTEND:20261128T154500Z
+SUMMARY:CA Pontarlier 6-1 ASC Siroco Les Abymes
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Paul Robbe\, Pontarlier
+END:VEVENT
+END:VCALENDAR

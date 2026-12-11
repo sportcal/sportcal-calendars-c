@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basel · 스위스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261016-stade-nyonnais-basel-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:BASEL | 스위스컵 | 두 번째 라운드 | ✈️ | Stade Nyonna
+ is 🇨🇭
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 스위스컵\n경기장: Co
+ lovray\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261016-stade-nyonnais-basel@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261016T170000Z
+DTEND:20261016T184500Z
+SUMMARY:Stade Nyonnais 0-3 Basel
+DESCRIPTION:스위스컵
+LOCATION:Colovray\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-young-boys-basel-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:BASEL | 스위스컵 | 세 번째 라운드 | ✈️ | Young Boys 
+ 🇨🇭
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 스위스컵\n경기장: St
+ adion Wankdorf\, Bern
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261202-young-boys-basel@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T193000Z
+DTEND:20261202T211500Z
+SUMMARY:Young Boys 4-0 Basel
+DESCRIPTION:스위스컵
+LOCATION:Stadion Wankdorf\, Bern
+END:VEVENT
+END:VCALENDAR

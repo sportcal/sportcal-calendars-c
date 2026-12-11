@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laguna · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:LAGUNA | কোপা দো ব্রাজিল | প্রথ
+ ম রাউন্ড | ✈️ | Maguary 🇧🇷
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arthusão\, Bonito
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T193000Z
+DTEND:20260218T211500Z
+SUMMARY:Maguary 1-0 Laguna
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arthusão\, Bonito
+END:VEVENT
+END:VCALENDAR

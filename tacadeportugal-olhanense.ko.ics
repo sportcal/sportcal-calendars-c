@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olhanense · 타사 드 포르투갈
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260920-olhanense-portel-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:OLHANENSE | 타사 드 포르투갈 | 두 번째 라운드 | 🏟
+ ️ | Portel 🇵🇹
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260920-olhanense-portel@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Olhanense 1-0 Portel
+DESCRIPTION:타사 드 포르투갈\n연장전 끝에.
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261018-olhanense-oliveira-do-hospital-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:OLHANENSE | 타사 드 포르투갈 | 세 번째 라운드 | 🏟
+ ️ | Oliveira do Hospital 🇵🇹
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261018-olhanense-oliveira-do-hospital@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Olhanense 1-1 Oliveira do Hospital
+DESCRIPTION:타사 드 포르투갈\nOlhanense won 6–5 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:OLHANENSE | 타사 드 포르투갈 | 네 번째 라운드 | ✈️
+  | Gil Vicente 🇵🇹
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Gil Vicente 3-1 Olhanense
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zagorets · บัลแกเรียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261004-zagorets-rilski-sportist-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ZAGORETS | บัลแกเรียนคัพ | รอบเ
+ บื้องต้น | 🏟️ | Rilski Sportist 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Zagorets\, Nova Zago
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261004-zagorets-rilski-sportist@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261004T120000Z
+DTEND:20261004T134500Z
+SUMMARY:Zagorets 0-4 Rilski Sportist
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Zagorets\, Nova Zagora
+END:VEVENT
+END:VCALENDAR

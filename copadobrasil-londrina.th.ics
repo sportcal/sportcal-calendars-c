@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Londrina · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-londrina-penedense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:LONDRINA | โกปา ดู บราซิล | รอบที
+ ่สอง | 🏟️ | Penedense 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 23:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-londrina-penedense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T220000Z
+DTEND:20260225T234500Z
+SUMMARY:Londrina 1-0 Penedense
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-manaus-londrina-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:LONDRINA | โกปา ดู บราซิล | รอบที
+ ่สาม | ✈️ | Manaus 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Carlos Zamith\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-manaus-londrina@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T003000Z
+DTEND:20260312T021500Z
+SUMMARY:Manaus 0-0 Londrina
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Carlos Zamith\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260318-londrina-operario-ferroviario-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:LONDRINA | โกปา ดู บราซิล | รอบที
+ ่สี่ | 🏟️ | Operário Ferroviário 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260318-londrina-operario-ferroviario@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260318T003000Z
+DTEND:20260318T021500Z
+SUMMARY:Londrina 0-1 Operário Ferroviário
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Do Café\, Londrina
+END:VEVENT
+END:VCALENDAR

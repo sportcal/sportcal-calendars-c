@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Capital-DF · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-juazeirense-capital-df-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:CAPITAL-DF | 巴西杯 | 第二轮 | ✈️ | Juazeirense 🇧🇷
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 巴西杯\n球场: Adauto Mora
+ es\, Juazeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-juazeirense-capital-df@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T183000Z
+DTEND:20260225T201500Z
+SUMMARY:Juazeirense 1-1 Capital-DF
+DESCRIPTION:巴西杯
+LOCATION:Adauto Moraes\, Juazeiro
+END:VEVENT
+END:VCALENDAR

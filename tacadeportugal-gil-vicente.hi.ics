@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gil Vicente · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:GIL VICENTE | तासा दे पुर्तगाल | ती
+ सरा दौर | ✈️ | União de Santarém 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:União de Santarém 2-3 Gil Vicente
+DESCRIPTION:तासा दे पुर्तगाल\nअतिरि
+ क्त समय के बाद।
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:GIL VICENTE | तासा दे पुर्तगाल | चौ
+ था दौर | 🏟️ | Olhanense 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Gil Vicente 3-1 Olhanense
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:GIL VICENTE | तासा दे पुर्तगाल | पा
+ ँचवाँ दौर | 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:समय पुष्टि लंबित · तासा 
+ दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Gil Vicente - Sporting Braga · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · तासा दे पुर्तगाल
+END:VEVENT
+END:VCALENDAR

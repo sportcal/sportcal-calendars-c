@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barcelona · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261215-zaragoza-barcelona-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:BARÇA | কোপা দেল রে | রাউন্ড অব 
+ 32 | ✈️ | Zaragoza 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Ibercaja Stadium\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261215-zaragoza-barcelona@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261215T200000Z
+DTEND:20261215T214500Z
+SUMMARY:Zaragoza - Barcelona
+DESCRIPTION:কোপা দেল রে
+LOCATION:Ibercaja Stadium\, Zaragoza
+END:VEVENT
+END:VCALENDAR

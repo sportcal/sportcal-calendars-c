@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Zealand · RLWC
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwc-20261015-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:NEW ZEALAND | RLWC | 1R | ✈️ | Australia
+DESCRIPTION:킥오프: 11:05 (Europe/Madrid) · 럭비리그 월드컵\n경
+ 기장: Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261015-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261015T090500Z
+DTEND:20261015T105000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:럭비리그 월드컵
+LOCATION:Sydney Football Stadium\, Sydney
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261025-new-zealand-cook-islands-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:NEW ZEALAND | RLWC | 2R | 🏟️ | Cook Islands
+DESCRIPTION:킥오프: 06:05 (Europe/Madrid) · 럭비리그 월드컵\n경
+ 기장: Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261025-new-zealand-cook-islands@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261025T050500Z
+DTEND:20261025T065000Z
+SUMMARY:New Zealand - Cook Islands
+DESCRIPTION:럭비리그 월드컵
+LOCATION:Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261031-new-zealand-fiji-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:NEW ZEALAND | RLWC | 3R | 🏟️ | Fiji
+DESCRIPTION:킥오프: 05:45 (Europe/Madrid) · 럭비리그 월드컵\n경
+ 기장: Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261031-new-zealand-fiji@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261031T044500Z
+DTEND:20261031T063000Z
+SUMMARY:New Zealand - Fiji
+DESCRIPTION:럭비리그 월드컵
+LOCATION:Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261107-new-zealand-tonga-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NEW ZEALAND | RLWC | 4R | 🏟️ | Tonga
+DESCRIPTION:킥오프: 10:05 (Europe/Madrid) · 럭비리그 월드컵\n경
+ 기장: Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261107-new-zealand-tonga@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261107T090500Z
+DTEND:20261107T105000Z
+SUMMARY:New Zealand - Tonga
+DESCRIPTION:럭비리그 월드컵
+LOCATION:Newcastle International Sports Centre\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261115-australia-new-zealand-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:NEW ZEALAND | RLWC | 5R | ✈️ | Australia
+DESCRIPTION:킥오프: 09:35 (Europe/Madrid) · 럭비리그 월드컵\n경
+ 기장: Lang Park\, Brisbane
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwc-20261115-australia-new-zealand@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261115T083500Z
+DTEND:20261115T102000Z
+SUMMARY:Australia - New Zealand
+DESCRIPTION:럭비리그 월드컵
+LOCATION:Lang Park\, Brisbane
+END:VEVENT
+END:VCALENDAR

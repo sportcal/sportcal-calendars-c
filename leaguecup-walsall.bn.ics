@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walsall · লিগ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:WALSALL | লিগ কাপ | প্রথম রাউন্ড 
+ - দক্ষিণ বিভাগ | ✈️ | Bristol City 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260806T184500Z
+DTEND:20260806T203000Z
+SUMMARY:Bristol City 0-1 Walsall
+DESCRIPTION:লিগ কাপ
+LOCATION:Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:WALSALL | লিগ কাপ | দ্বিতীয় রাউ
+ ন্ড - দক্ষিণ বিভাগ | 🏟️ | Leyton Orient 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Walsall 0-0 Leyton Orient
+DESCRIPTION:লিগ কাপ
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+END:VCALENDAR

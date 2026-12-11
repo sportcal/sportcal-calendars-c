@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carrarese · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260815-torino-carrarese-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:CARRARESE | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Torino 🇮🇹
+DESCRIPTION:কিকঅফ: 21:15 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Olimpico 
+ Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260815-torino-carrarese@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260815T191500Z
+DTEND:20260815T210000Z
+SUMMARY:Torino 1-0 Carrarese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+END:VCALENDAR

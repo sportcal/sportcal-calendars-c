@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Molde · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-midsund-molde-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:MOLDE | নরওয়েজিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Midsund 🇳🇴
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Midsund stadion
+ \, Midsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-midsund-molde@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Midsund 0-11 Molde
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Midsund stadion\, Midsund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-trygg-lade-molde-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:MOLDE | নরওয়েজিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | ✈️ | Trygg/Lade 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Obosbanen\, Tro
+ ndheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-trygg-lade-molde@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Trygg/Lade 0-5 Molde
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Obosbanen\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-molde-str-msgodset-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:MOLDE | নরওয়েজিয়ান কাপ | তৃত
+ ীয় রাউন্ড | 🏟️ | Strømsgodset 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Aker Stadion\, 
+ Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-molde-str-msgodset@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Molde 4-1 Strømsgodset
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-molde-odd-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:MOLDE | নরওয়েজিয়ান কাপ | চতু
+ র্থ রাউন্ড | 🏟️ | Odd 🇳🇴
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ন
+ রওয়েজিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-molde-odd@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Molde - Odd · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · নরওয়েজিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

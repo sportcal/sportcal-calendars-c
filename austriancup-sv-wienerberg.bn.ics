@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Wienerberg · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260726-sv-wienerberg-sk-rapid-wien-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:WIENERBERG | অস্ট্রিয়ান কাপ | প্
+ রথম রাউন্ড | 🏟️ | SK Rapid Wien 🇦🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Wienerberg Arena\,
+  Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260726-sv-wienerberg-sk-rapid-wien@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260726T183000Z
+DTEND:20260726T201500Z
+SUMMARY:SV Wienerberg 0-3 SK Rapid Wien
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Wienerberg Arena\, Vienna
+END:VEVENT
+END:VCALENDAR

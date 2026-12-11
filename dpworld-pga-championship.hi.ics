@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PGA Championship · डीपी वर्ल्ड टूर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:dpworld-20260514-pga-championship@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260518
+SUMMARY:डीपी वर्ल्ड टूर | PGA Championship
+DESCRIPTION:PGA Championship · डीपी वर्ल्ड टूर
+END:VEVENT
+END:VCALENDAR

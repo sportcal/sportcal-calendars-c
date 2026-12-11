@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Henan · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260619-jiangxi-lushan-henan-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:HENAN | Cúp FA | Vòng thứ tư | ✈️ | Jiangxi Lushan 🇨
+ 🇳
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Ruichang Sports Park Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260619-jiangxi-lushan-henan@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260619T113000Z
+DTEND:20260619T131500Z
+SUMMARY:Jiangxi Lushan 0-2 Henan
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Ruichang Sports Park Stadium\, Jiujiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260721-henan-dalian-yingbo-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:HENAN | Cúp FA | Vòng thứ năm | 🏟️ | Dalian Yingbo 🇨
+ 🇳
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Hanghai Stadium\, Zhengzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260721-henan-dalian-yingbo@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260721T120000Z
+DTEND:20260721T134500Z
+SUMMARY:Henan 1-1 Dalian Yingbo
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Hanghai Stadium\, Zhengzhou
+END:VEVENT
+END:VCALENDAR

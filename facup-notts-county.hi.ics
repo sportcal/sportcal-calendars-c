@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Notts County · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-altrincham-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NOTTS | एफए कप | पहला दौर | ✈️ | Altrin
+ cham 🇬🇧
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-altrincham-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T173000Z
+DTEND:20261107T191500Z
+SUMMARY:Altrincham 2-2 Notts County
+DESCRIPTION:एफए कप
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:NOTTS | एफए कप | दूसरा दौर | ✈️ | Gui
+ seley 🇬🇧
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Nethermoor Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261207T193000Z
+DTEND:20261207T211500Z
+SUMMARY:Guiseley 2-4 Notts County
+DESCRIPTION:एफए कप
+LOCATION:Nethermoor Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-crewe-alexandra-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NOTTS | एफए कप | तीसरा दौर | ✈️ | Cre
+ we Alexandra 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · एफए क
+ प
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-crewe-alexandra-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Crewe Alexandra - Notts County · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एफए कप
+END:VEVENT
+END:VCALENDAR

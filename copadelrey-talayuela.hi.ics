@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Talayuela · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-talayuela-sporting-de-alcazar-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:TALAYUELA | कोपा डेल रे | प्रारंभ
+ िक दौर - पहला लेग | 🏟️ | Sporting de Alcázar
+  🇪🇸
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Ciudad Deportiva Rodrigo Sánchez
+ \, Talayuela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-talayuela-sporting-de-alcazar@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T153000Z
+DTEND:20260927T171500Z
+SUMMARY:Talayuela 1-2 Sporting de Alcázar
+DESCRIPTION:कोपा डेल रे
+LOCATION:Ciudad Deportiva Rodrigo Sánchez\, Talayuela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-sporting-de-alcazar-talayuela-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:TALAYUELA | कोपा डेल रे | प्रारंभ
+ िक दौर - दूसरा लेग | ✈️ | Sporting de Alcáz
+ ar 🇪🇸
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Campo de Fútbol Manuel Delgado M
+ eco\, Alcázar de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-sporting-de-alcazar-talayuela@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261004T153000Z
+DTEND:20261004T171500Z
+SUMMARY:Sporting de Alcázar 1-0 Talayuela
+DESCRIPTION:कोपा डेल रे
+LOCATION:Campo de Fútbol Manuel Delgado Meco\, Alcázar de San Juan
+END:VEVENT
+END:VCALENDAR

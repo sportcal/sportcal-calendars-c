@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leicester City · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-leicester-city-northampton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:LEICESTER | Piala Liga | Babak pertama - Wilayah selatan | 🏟️ 
+ | Northampton Town 🇬🇧
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala Liga\nStadion: King
+  Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-leicester-city-northampton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Leicester City 1-0 Northampton Town
+DESCRIPTION:Piala Liga
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:LEICESTER | Piala Liga | Babak kedua - Wilayah selatan | ✈️ | I
+ pswich Town 🇬🇧
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Piala Liga\nStadion: Port
+ man Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-ipswich-town-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Ipswich Town 3-1 Leicester City
+DESCRIPTION:Piala Liga
+LOCATION:Portman Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-leicester-city-fulham-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:LEICESTER | Trofi EFL | Fase grup - Wilayah selatan | 🏟️ | Ful
+ ham U21 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: King 
+ Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-leicester-city-fulham-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Leicester City 6-1 Fulham U21
+DESCRIPTION:Trofi EFL
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:LEICESTER | Trofi EFL | Fase grup - Wilayah selatan | ✈️ | Stev
+ enage 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Broad
+ hall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Stevenage 2-1 Leicester City
+DESCRIPTION:Trofi EFL
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:LEICESTER | Piala FA | Babak pertama | ✈️ | Oxford City 🇬
+ 🇧
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Piala FA\nStadion: The MG
+ roup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261106T194500Z
+DTEND:20261106T213000Z
+SUMMARY:Oxford City 2-4 Leicester City
+DESCRIPTION:Piala FA
+LOCATION:The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:LEICESTER | Trofi EFL | Fase grup - Wilayah selatan | 🏟️ | Wal
+ sall 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: King 
+ Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Leicester City 2-1 Walsall
+DESCRIPTION:Trofi EFL
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LEICESTER | Piala FA | Babak kedua | ✈️ | Dover Athletic 🇬
+ 🇧
+DESCRIPTION:Waktu mulai: 18:15 (Europe/Madrid) · Piala FA\nStadion: Crabbl
+ e Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T171500Z
+DTEND:20261205T190000Z
+SUMMARY:Dover Athletic 0-5 Leicester City
+DESCRIPTION:Piala FA
+LOCATION:Crabble Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LEICESTER | Trofi EFL | Babak 32 besar - Wilayah selatan | ✈️ |
+  Barnet 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: The H
+ ive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Barnet - Leicester City
+DESCRIPTION:Trofi EFL
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEICESTER | Piala FA | Babak ketiga | 🏟️ | Wigan Athletic 🇬
+ 🇧
+DESCRIPTION:Waktu belum terkonfirmasi · Piala FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala FA
+END:VEVENT
+END:VCALENDAR

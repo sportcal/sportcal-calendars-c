@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Luton Town · อีเอฟแอลโทรฟี
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260922-luton-town-ipswich-town-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:LUTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Ipswich Town U21 
+ 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-luton-town-ipswich-town-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Luton Town 6-0 Ipswich Town U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261003-colchester-united-luton-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:LUTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | ✈️ | Colchester United 
+ 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Colchester Community Stadium
+ \, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261003-colchester-united-luton-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Colchester United 1-1 Luton Town
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261117-luton-town-peterborough-united-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:LUTON | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Peterborough United
+  🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261117-luton-town-peterborough-united@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261117T190000Z
+DTEND:20261117T204500Z
+SUMMARY:Luton Town 3-0 Peterborough United
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-luton-town-crystal-palace-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:LUTON | อีเอฟแอลโทรฟี | รอบ 32 ท
+ ีม - โซนใต้ | 🏟️ | Crystal Palace U21 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-luton-town-crystal-palace-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Luton Town - Crystal Palace U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+END:VCALENDAR

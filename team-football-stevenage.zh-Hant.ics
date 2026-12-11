@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stevenage · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260807-wycombe-wanderers-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:STEVENAGE | 聯賽盃 | 第一輪 - 南區 | ✈️ | Wycombe Wande
+ rers 🇬🇧
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 聯賽盃\n球場: Adams Park\
+ , High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-wycombe-wanderers-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T184500Z
+DTEND:20260807T203000Z
+SUMMARY:Wycombe Wanderers 1-2 Stevenage
+DESCRIPTION:聯賽盃
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:STEVENAGE | 聯賽盃 | 第二輪 - 南區 | 🏟️ | Reading 🇬
+ 🇧
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 聯賽盃\n球場: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:聯賽盃
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-walsall-stevenage-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:STEVENAGE | 英錦賽 | 小組賽階段 - 南區 | ✈️ | Walsall
+  🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Bescot Stad
+ ium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-walsall-stevenage@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Walsall 1-6 Stevenage
+DESCRIPTION:英錦賽
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:STEVENAGE | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Leices
+ ter City 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-stevenage-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Stevenage 2-1 Leicester City
+DESCRIPTION:英錦賽
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-oxford-united-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:STEVENAGE | 足總盃 | 第一輪 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Kassam Stad
+ ium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-oxford-united-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Oxford United 0-1 Stevenage
+DESCRIPTION:足總盃
+LOCATION:Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stevenage-fulham-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:STEVENAGE | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Fulham
+  U21 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stevenage-fulham-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Stevenage 2-2 Fulham U21
+DESCRIPTION:英錦賽
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:STEVENAGE | 足總盃 | 第二輪 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: St James Pa
+ rk\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:足總盃
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stevenage-gillingham-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:STEVENAGE | 英錦賽 | 32強賽 - 南區 | 🏟️ | Gillingham 
+ 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: Broadhall W
+ ay\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-stevenage-gillingham@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Stevenage 4-2 Gillingham
+DESCRIPTION:英錦賽
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+END:VCALENDAR

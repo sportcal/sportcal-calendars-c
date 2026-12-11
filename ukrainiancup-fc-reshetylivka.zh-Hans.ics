@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Reshetylivka · 乌克兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260809-ukrainian-team-dnipro-fc-reshetylivka-dia@sportca
+ l
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:RESHETYLIVKA | 乌克兰杯 | 资格赛轮 | ✈️ | Ukrainian Tea
+ m Dnipro 🇺🇦
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 乌克兰杯\n球场: Olimpiys
+ ki Rezervy\, Dnipro
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260809-ukrainian-team-dnipro-fc-reshetylivka@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260809T110000Z
+DTEND:20260809T124500Z
+SUMMARY:Ukrainian Team Dnipro 0-5 FC Reshetylivka
+DESCRIPTION:乌克兰杯
+LOCATION:Olimpiyski Rezervy\, Dnipro
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-fc-reshetylivka-prykarpattia-ivano-frankivsk-dia@
+ sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:RESHETYLIVKA | 乌克兰杯 | 64强赛 | 🏟️ | Prykarpattia Iva
+ no-Frankivsk 🇺🇦
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 乌克兰杯\n球场: Molodizh
+ nyi\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-fc-reshetylivka-prykarpattia-ivano-frankivsk@spor
+ tcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:FC Reshetylivka 1-4 Prykarpattia Ivano-Frankivsk
+DESCRIPTION:乌克兰杯
+LOCATION:Molodizhnyi\, Poltava
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zakynthos · ग्रीक कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260819-zakynthos-a-e-kifisia-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:ZAKYNTHOS | ग्रीक कप | दूसरा क्वा
+ लिफ़ाइंग दौर | 🏟️ | A.E. Kifisia 🇬🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · ग्रीक 
+ कप\nस्टेडियम: Michalis Kritikopoulos Stadium\, Kaisari
+ ani
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260819-zakynthos-a-e-kifisia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260819T140000Z
+DTEND:20260819T154500Z
+SUMMARY:Zakynthos 1-6 A.E. Kifisia
+DESCRIPTION:ग्रीक कप
+LOCATION:Michalis Kritikopoulos Stadium\, Kaisariani
+END:VEVENT
+END:VCALENDAR

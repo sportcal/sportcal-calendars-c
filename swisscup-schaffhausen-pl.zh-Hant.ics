@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Schaffhausen (PL) · 瑞士盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261018-schaffhausen-pl-thun-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:SCHAFFHAUSEN | 瑞士盃 | 第二輪 | 🏟️ | Thun 🇨🇭
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 瑞士盃\n球場: FCS Arena\,
+  Schaffhausen
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-schaffhausen-pl-thun@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Schaffhausen (PL) 2-2 Thun
+DESCRIPTION:瑞士盃
+LOCATION:FCS Arena\, Schaffhausen
+END:VEVENT
+END:VCALENDAR

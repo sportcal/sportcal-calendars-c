@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gloria Bistrița · কুপা রোমানিয়ে
+ ই
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-zalau-gloria-bistrita-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:BISTRIȚA | কুপা রোমানিয়েই | তৃত
+ ীয় রাউন্ড | ✈️ | Zalău 🇷🇴
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Municipal\, Zal
+ ău
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-zalau-gloria-bistrita@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Zalău 0-1 Gloria Bistrița
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Municipal\, Zalău
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-gloria-bistrita-metalul-buzau-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:BISTRIȚA | কুপা রোমানিয়েই | প্ল
+ ে-অফ পর্ব | 🏟️ | Metalul Buzău 🇷🇴
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Jean Pădureanu\
+ , Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-gloria-bistrita-metalul-buzau@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Gloria Bistrița 0-0 Metalul Buzău
+DESCRIPTION:কুপা রোমানিয়েই\nGloria Bistrița w
+ on 4–1 on penalties.
+LOCATION:Jean Pădureanu\, Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260902-gloria-bistrita-csikszereda-miercurea-ciuc-dia@sp
+ ortcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:BISTRIȚA | কুপা রোমানিয়েই | গ্র
+ ুপ পর্ব - গ্রুপ C | 🏟️ | Csíkszereda Miercurea
+  Ciuc 🇷🇴
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Jean Pădureanu\
+ , Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260902-gloria-bistrita-csikszereda-miercurea-ciuc@sportc
+ al
+DTSTAMP:20261211T191459Z
+DTSTART:20260902T150000Z
+DTEND:20260902T164500Z
+SUMMARY:Gloria Bistrița 0-2 Csíkszereda Miercurea Ciuc
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Jean Pădureanu\, Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261029-gloria-bistrita-fcsb-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:BISTRIȚA | কুপা রোমানিয়েই | গ্র
+ ুপ পর্ব - গ্রুপ C | 🏟️ | FCSB 🇷🇴
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Jean Pădureanu\
+ , Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261029-gloria-bistrita-fcsb@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261029T193000Z
+DTEND:20261029T211500Z
+SUMMARY:Gloria Bistrița 1-0 FCSB
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Jean Pădureanu\, Bistrița
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-corona-brasov-gloria-bistrita-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:BISTRIȚA | কুপা রোমানিয়েই | গ্র
+ ুপ পর্ব - গ্রুপ C | ✈️ | Corona Brașov 🇷🇴
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Baza Sportivă C
+ arpați\, Brașov
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-corona-brasov-gloria-bistrita@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Corona Brașov 2-2 Gloria Bistrița
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Baza Sportivă Carpați\, Brașov
+END:VEVENT
+END:VCALENDAR

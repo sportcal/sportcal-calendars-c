@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Harkemase Boys · 荷蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260901-harkemase-boys-4-excelsior-31-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:HARKEMASE BOYS | 荷蘭盃 | 第一預賽輪 | 🏟️ | (4) Excels
+ ior '31 🇳🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Harkema
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-harkemase-boys-4-excelsior-31@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Harkemase Boys 0-1 (4) Excelsior '31
+DESCRIPTION:荷蘭盃
+LOCATION:Harkema
+END:VEVENT
+END:VCALENDAR

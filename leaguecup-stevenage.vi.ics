@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stevenage · Cúp Liên đoàn
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260807-wycombe-wanderers-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:STEVENAGE | Cúp Liên đoàn | Vòng thứ nhất - Khu vực mi
+ ền Nam | ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Liên đoàn\
+ nSân vận động: Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-wycombe-wanderers-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T184500Z
+DTEND:20260807T203000Z
+SUMMARY:Wycombe Wanderers 1-2 Stevenage
+DESCRIPTION:Cúp Liên đoàn
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:STEVENAGE | Cúp Liên đoàn | Vòng thứ hai - Khu vực miền 
+ Nam | 🏟️ | Reading 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Liên đoàn\
+ nSân vận động: Broadhall Way\, Stevenage
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-stevenage-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Stevenage 0-3 Reading
+DESCRIPTION:Cúp Liên đoàn
+LOCATION:Broadhall Way\, Stevenage
+END:VEVENT
+END:VCALENDAR

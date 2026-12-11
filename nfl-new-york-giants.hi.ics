@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York Giants · एनएफएल
+BEGIN:VEVENT
+UID:nfl-20261213-seattle-seahawks-new-york-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NEW YORK GIANTS | एनएफएल | मै14 | ✈️ | Seattle 
+ Seahawks 🇺🇸
+DESCRIPTION:किकऑफ़: 22:25 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-seattle-seahawks-new-york-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T212500Z
+DTEND:20261213T231000Z
+SUMMARY:Seattle Seahawks - New York Giants
+DESCRIPTION:एनएफएल
+LOCATION:Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-new-york-giants-cleveland-browns-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:NEW YORK GIANTS | एनएफएल | मै15 | 🏟️ | Clevela
+ nd Browns 🇺🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-new-york-giants-cleveland-browns@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:New York Giants - Cleveland Browns
+DESCRIPTION:एनएफएल
+LOCATION:MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261229-detroit-lions-new-york-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:NEW YORK GIANTS | एनएफएल | मै16 | ✈️ | Detroit 
+ Lions 🇺🇸
+DESCRIPTION:किकऑफ़: 02:15 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Ford Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261229-detroit-lions-new-york-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261229T011500Z
+DTEND:20261229T030000Z
+SUMMARY:Detroit Lions - New York Giants
+DESCRIPTION:एनएफएल
+LOCATION:Ford Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-dallas-cowboys-new-york-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:NEW YORK GIANTS | एनएफएल | मै17 | ✈️ | Dallas C
+ owboys 🇺🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-dallas-cowboys-new-york-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270103T180000Z
+DTEND:20270103T194500Z
+SUMMARY:Dallas Cowboys - New York Giants
+DESCRIPTION:एनएफएल
+LOCATION:AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-york-giants-philadelphia-eagles-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NEW YORK GIANTS | एनएफएल | मै18 | 🏟️ | Philade
+ lphia Eagles 🇺🇸
+DESCRIPTION:समय पुष्टि लंबित · एनएफए
+ ल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-new-york-giants-philadelphia-eagles@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:New York Giants - Philadelphia Eagles · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एनएफएल
+END:VEVENT
+END:VCALENDAR

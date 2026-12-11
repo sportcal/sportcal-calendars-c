@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Borussia Dortmund · क्लब विश्व कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250617-fluminense-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250617
+DTEND;VALUE=DATE:20250618
+SUMMARY:DORTMUND | क्लब विश्व कप | ग्रुप F 
+ | ✈️ | Fluminense
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: MetLife Stadiu
+ m\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250617-fluminense-borussia-dortmund@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250617T160000Z
+DTEND:20250617T174500Z
+SUMMARY:Fluminense 0-0 Borussia Dortmund
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:DORTMUND | क्लब विश्व कप | ग्रुप F 
+ | ✈️ | Mamelodi Sundowns
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: TQL Stadium\, 
+ Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250621-mamelodi-sundowns-borussia-dortmund@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250621T160000Z
+DTEND:20250621T174500Z
+SUMMARY:Mamelodi Sundowns 3-4 Borussia Dortmund
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250625-borussia-dortmund-ulsan-hd-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250625
+DTEND;VALUE=DATE:20250626
+SUMMARY:DORTMUND | क्लब विश्व कप | ग्रुप F 
+ | 🏟️ | Ulsan HD
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: TQL Stadium\, 
+ Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250625-borussia-dortmund-ulsan-hd@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250625T190000Z
+DTEND:20250625T204500Z
+SUMMARY:Borussia Dortmund 1-0 Ulsan HD
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250702-borussia-dortmund-monterrey-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250702
+DTEND;VALUE=DATE:20250703
+SUMMARY:DORTMUND | क्लब विश्व कप | राउंड 
+ ऑफ़ 16 | 🏟️ | Monterrey
+DESCRIPTION:किकऑफ़: 03:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Mercedes-Benz 
+ Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250702-borussia-dortmund-monterrey@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250702T010000Z
+DTEND:20250702T024500Z
+SUMMARY:Borussia Dortmund 2-1 Monterrey
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-real-madrid-borussia-dortmund-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:DORTMUND | क्लब विश्व कप | क्वार्
+ टर फाइनल | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:किकऑफ़: 22:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: MetLife Stadiu
+ m\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-real-madrid-borussia-dortmund@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250705T200000Z
+DTEND:20250705T214500Z
+SUMMARY:Real Madrid 3-2 Borussia Dortmund
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+END:VCALENDAR

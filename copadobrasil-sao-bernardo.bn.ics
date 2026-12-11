@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:São Bernardo · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260226-sao-bernardo-atletico-de-alagoinhas-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:SÃO BERNARDO | কোপা দো ব্রাজিল | দ্
+ বিতীয় রাউন্ড | 🏟️ | Atlético de Alagoinhas 
+ 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: 1º de Maio\, São 
+ Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260226-sao-bernardo-atletico-de-alagoinhas@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T230000Z
+DTEND:20260226T004500Z
+SUMMARY:São Bernardo 2-0 Atlético de Alagoinhas
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:1º de Maio\, São Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-joinville-sao-bernardo-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:SÃO BERNARDO | কোপা দো ব্রাজিল | তৃ
+ তীয় রাউন্ড | ✈️ | Joinville 🇧🇷
+DESCRIPTION:কিকঅফ: 23:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena Joinville\, J
+ oinville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-joinville-sao-bernardo@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260310T223000Z
+DTEND:20260311T001500Z
+SUMMARY:Joinville 0-1 São Bernardo
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena Joinville\, Joinville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-sao-bernardo-ceara-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:SÃO BERNARDO | কোপা দো ব্রাজিল | চত
+ ুর্থ রাউন্ড | 🏟️ | Ceará 🇧🇷
+DESCRIPTION:কিকঅফ: 23:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: 1º de Maio\, São 
+ Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260317-sao-bernardo-ceara@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260317T223000Z
+DTEND:20260318T001500Z
+SUMMARY:São Bernardo 0-0 Ceará
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:1º de Maio\, São Bernardo do Campo
+END:VEVENT
+END:VCALENDAR

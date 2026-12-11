@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seattle Seahawks · एनएफएल
+BEGIN:VEVENT
+UID:nfl-20261213-seattle-seahawks-new-york-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:SEATTLE SEAHAWKS | एनएफएल | मै14 | 🏟️ | New Yo
+ rk Giants 🇺🇸
+DESCRIPTION:किकऑफ़: 22:25 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-seattle-seahawks-new-york-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T212500Z
+DTEND:20261213T231000Z
+SUMMARY:Seattle Seahawks - New York Giants
+DESCRIPTION:एनएफएल
+LOCATION:Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261219-philadelphia-eagles-seattle-seahawks-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SEATTLE SEAHAWKS | एनएफएल | मै15 | ✈️ | Philade
+ lphia Eagles 🇺🇸
+DESCRIPTION:किकऑफ़: 23:00 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Lincoln Financial Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261219-philadelphia-eagles-seattle-seahawks@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261219T220000Z
+DTEND:20261219T234500Z
+SUMMARY:Philadelphia Eagles - Seattle Seahawks
+DESCRIPTION:एनएफएल
+LOCATION:Lincoln Financial Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261226-seattle-seahawks-los-angeles-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:SEATTLE SEAHAWKS | एनएफएल | मै16 | 🏟️ | Los An
+ geles Rams 🇺🇸
+DESCRIPTION:किकऑफ़: 02:15 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261226-seattle-seahawks-los-angeles-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261226T011500Z
+DTEND:20261226T030000Z
+SUMMARY:Seattle Seahawks - Los Angeles Rams
+DESCRIPTION:एनएफएल
+LOCATION:Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-carolina-panthers-seattle-seahawks-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:SEATTLE SEAHAWKS | एनएफएल | मै17 | ✈️ | Carolin
+ a Panthers 🇺🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Bank of America Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-carolina-panthers-seattle-seahawks@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270103T180000Z
+DTEND:20270103T194500Z
+SUMMARY:Carolina Panthers - Seattle Seahawks
+DESCRIPTION:एनएफएल
+LOCATION:Bank of America Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-los-angeles-rams-seattle-seahawks-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:SEATTLE SEAHAWKS | एनएफएल | मै18 | ✈️ | Los Ang
+ eles Rams 🇺🇸
+DESCRIPTION:समय पुष्टि लंबित · एनएफए
+ ल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-los-angeles-rams-seattle-seahawks@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Los Angeles Rams - Seattle Seahawks · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एनएफएल
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apače · 슬로베니아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:APAČE | 슬로베니아컵 | 첫 번째 라운드 | ✈️ | Aqua 
+ Ižakovci 🇸🇮
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 슬로베니아컵\n경기
+ 장: Igrišče Ižakovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Aqua Ižakovci 1-1 Apače
+DESCRIPTION:슬로베니아컵\nAqua Ižakovci won 4–2 on penalties.
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+END:VCALENDAR

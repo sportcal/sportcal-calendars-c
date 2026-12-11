@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chelsea U21 · อีเอฟแอลโทรฟี
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260825-bristol-rovers-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:CHELSEA U21 | อีเอฟแอลโทรฟี | รอบ
+ แบ่งกลุ่ม - โซนใต้ | ✈️ | Bristol Rovers
+  🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260825-bristol-rovers-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260825T180000Z
+DTEND:20260825T194500Z
+SUMMARY:Bristol Rovers 2-2 Chelsea U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Memorial Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-wycombe-wanderers-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:CHELSEA U21 | อีเอฟแอลโทรฟี | รอบ
+ แบ่งกลุ่ม - โซนใต้ | ✈️ | Wycombe Wander
+ ers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-wycombe-wanderers-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260915T180000Z
+DTEND:20260915T194500Z
+SUMMARY:Wycombe Wanderers 2-1 Chelsea U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:CHELSEA U21 | อีเอฟแอลโทรฟี | รอบ
+ แบ่งกลุ่ม - โซนใต้ | ✈️ | Reading 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-reading-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Reading 0-2 Chelsea U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:CHELSEA U21 | อีเอฟแอลโทรฟี | รอบ 3
+ 2 ทีม - โซนใต้ | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Milton Keynes Dons 4-1 Chelsea U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+END:VCALENDAR

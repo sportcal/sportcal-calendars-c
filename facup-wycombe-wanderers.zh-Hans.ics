@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wycombe Wanderers · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-accrington-stanley-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:WYCOMBE | 足总杯 | 第一轮 | ✈️ | Accrington Stanley 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: Crown Groun
+ d\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-accrington-stanley-wycombe-wanderers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Accrington Stanley 0-2 Wycombe Wanderers
+DESCRIPTION:足总杯
+LOCATION:Crown Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:WYCOMBE | 足总杯 | 第二轮 | 🏟️ | Milton Keynes Dons 🇬
+ 🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 足总杯\n球场: Adams Park\
+ , High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T194500Z
+DTEND:20261204T213000Z
+SUMMARY:Wycombe Wanderers 0-2 Milton Keynes Dons
+DESCRIPTION:足总杯
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+END:VCALENDAR

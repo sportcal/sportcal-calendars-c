@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leicester City · Piala FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:LEICESTER | Piala FA | Babak pertama | ✈️ | Oxford City 🇬
+ 🇧
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Piala FA\nStadion: The MG
+ roup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261106-oxford-city-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261106T194500Z
+DTEND:20261106T213000Z
+SUMMARY:Oxford City 2-4 Leicester City
+DESCRIPTION:Piala FA
+LOCATION:The MGroup Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:LEICESTER | Piala FA | Babak kedua | ✈️ | Dover Athletic 🇬
+ 🇧
+DESCRIPTION:Waktu mulai: 18:15 (Europe/Madrid) · Piala FA\nStadion: Crabbl
+ e Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-dover-athletic-leicester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T171500Z
+DTEND:20261205T190000Z
+SUMMARY:Dover Athletic 0-5 Leicester City
+DESCRIPTION:Piala FA
+LOCATION:Crabble Athletic Ground\, Dover
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:LEICESTER | Piala FA | Babak ketiga | 🏟️ | Wigan Athletic 🇬
+ 🇧
+DESCRIPTION:Waktu belum terkonfirmasi · Piala FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leicester-city-wigan-athletic@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leicester City - Wigan Athletic · TBD
+DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala FA
+END:VEVENT
+END:VCALENDAR

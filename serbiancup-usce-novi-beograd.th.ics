@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ušće Novi Beograd · เซอร์เบียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20260902-buducnost-krusik-usce-novi-beograd-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:UŠĆE | เซอร์เบียนคัพ | รอบเบ
+ ื้องต้น | ✈️ | Budućnost Krušik 🇷🇸
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · เซอ
+ ร์เบียนคัพ\nสนาม: Stadion Park Pećina\, Valje
+ vo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20260902-buducnost-krusik-usce-novi-beograd@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20260902T143000Z
+DTEND:20260902T161500Z
+SUMMARY:Budućnost Krušik 3-1 Ušće Novi Beograd
+DESCRIPTION:เซอร์เบียนคัพ
+LOCATION:Stadion Park Pećina\, Valjevo
+END:VEVENT
+END:VCALENDAR

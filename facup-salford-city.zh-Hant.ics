@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salford City · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-carlisle-united-salford-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:SALFORD | 足總盃 | 第一輪 | ✈️ | Carlisle United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Brunton Par
+ k\, Carlisle
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-carlisle-united-salford-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Carlisle United 1-0 Salford City
+DESCRIPTION:足總盃
+LOCATION:Brunton Park\, Carlisle
+END:VEVENT
+END:VCALENDAR

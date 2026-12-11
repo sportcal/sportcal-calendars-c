@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Braga · तासा दा लीगा
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20261029-braga-famalicao-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:BRAGA | तासा दा लीगा | क्वार्टर
+  फाइनल | 🏟️ | Famalicão 🇵🇹
+DESCRIPTION:किकऑफ़: 19:45 (Europe/Madrid) · तासा द
+ ा लीगा\nस्टेडियम: Estádio Municipal de Braga\, 
+ Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20261029-braga-famalicao@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261029T184500Z
+DTEND:20261029T203000Z
+SUMMARY:Braga 2-2 Famalicão
+DESCRIPTION:तासा दा लीगा
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+END:VCALENDAR

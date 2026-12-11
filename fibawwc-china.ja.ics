@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:China · 女子バスケットボール・ワールドカッ
+ プ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:fibawwc-20260904-usa-china-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:CHINA | 女子バスケットボール・ワールドカップ | 
+ グループD | ✈️ | USA
+DESCRIPTION:キックオフ: 14:15 (Europe/Madrid) · 女子バスケット
+ ボール・ワールドカップ\nスタジアム: Max-Schmeling-Halle\, 
+ Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260904-usa-china@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260904T121500Z
+DTEND:20260904T140000Z
+SUMMARY:USA - China
+DESCRIPTION:女子バスケットボール・ワールドカップ
+LOCATION:Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260906-china-czechia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:CHINA | 女子バスケットボール・ワールドカップ | 
+ グループD | 🏟️ | Czechia
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · 女子バスケット
+ ボール・ワールドカップ\nスタジアム: Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260906-china-czechia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260906T123000Z
+DTEND:20260906T141500Z
+SUMMARY:China - Czechia
+DESCRIPTION:女子バスケットボール・ワールドカップ
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-italy-china-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:CHINA | 女子バスケットボール・ワールドカップ | 
+ グループD | ✈️ | Italy
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · 女子バスケット
+ ボール・ワールドカップ\nスタジアム: Max-Schmeling-Halle\, 
+ Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260907-italy-china@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260907T184500Z
+DTEND:20260907T203000Z
+SUMMARY:Italy - China
+DESCRIPTION:女子バスケットボール・ワールドカップ
+LOCATION:Max-Schmeling-Halle\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260909-puerto-rico-china-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:CHINA | 女子バスケットボール・ワールドカップ | 
+ 準々決勝進出 | ✈️ | Puerto Rico
+DESCRIPTION:キックオフ: 17:45 (Europe/Madrid) · 女子バスケット
+ ボール・ワールドカップ\nスタジアム: Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260909-puerto-rico-china@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260909T154500Z
+DTEND:20260909T173000Z
+SUMMARY:Puerto Rico - China
+DESCRIPTION:女子バスケットボール・ワールドカップ
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260910-china-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:CHINA | 女子バスケットボール・ワールドカップ | 
+ 準々決勝 | 🏟️ | France
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · 女子バスケット
+ ボール・ワールドカップ\nスタジアム: Berlin Arena\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:fibawwc-20260910-china-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260910T123000Z
+DTEND:20260910T141500Z
+SUMMARY:China - France
+DESCRIPTION:女子バスケットボール・ワールドカップ
+LOCATION:Berlin Arena\, Berlin
+END:VEVENT
+END:VCALENDAR

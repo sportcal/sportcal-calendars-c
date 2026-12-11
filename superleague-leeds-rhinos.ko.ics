@@ -1,0 +1,517 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leeds Rhinos · 슈퍼리그
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:superleague-20260213-leigh-leopards-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260213
+DTEND;VALUE=DATE:20260214
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 1R | ✈️ | Leigh Leopards 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260213-leigh-leopards-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260213T200000Z
+DTEND:20260213T214500Z
+SUMMARY:Leigh Leopards - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260220-leeds-rhinos-york-knights-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 2R | 🏟️ | York Knights 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260220-leeds-rhinos-york-knights@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260220T200000Z
+DTEND:20260220T214500Z
+SUMMARY:Leeds Rhinos - York Knights
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260301-hull-kr-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 3R | ✈️ | Hull KR 🇬🇧
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 슈퍼리그\n경기장: Al
+ legiant Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260301-hull-kr-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260301T000000Z
+DTEND:20260301T014500Z
+SUMMARY:Hull KR - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Allegiant Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260308-leeds-rhinos-castleford-tigers-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 4R | 🏟️ | Castleford Tigers 🇬
+ 🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260308-leeds-rhinos-castleford-tigers@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260308T150000Z
+DTEND:20260308T164500Z
+SUMMARY:Leeds Rhinos - Castleford Tigers
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260322-hull-f-c-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 5R | ✈️ | Hull F.C. 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그\n경기장: MK
+ M Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260322-hull-f-c-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260322T150000Z
+DTEND:20260322T164500Z
+SUMMARY:Hull F.C. - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:MKM Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260329-leeds-rhinos-warrington-wolves-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 6R | 🏟️ | Warrington Wolves 🇬
+ 🇧
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260329-leeds-rhinos-warrington-wolves@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260329T163000Z
+DTEND:20260329T181500Z
+SUMMARY:Leeds Rhinos - Warrington Wolves
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260403-bradford-bulls-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 7R | ✈️ | Bradford Bulls 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Od
+ sal Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260403-bradford-bulls-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260403T190000Z
+DTEND:20260403T204500Z
+SUMMARY:Bradford Bulls - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Odsal Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260417-huddersfield-giants-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 8R | ✈️ | Huddersfield Giants 
+ 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Ac
+ cu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260417-huddersfield-giants-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260417T190000Z
+DTEND:20260417T204500Z
+SUMMARY:Huddersfield Giants - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Accu Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260424-leeds-rhinos-catalans-dragons-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 9R | 🏟️ | Catalans Dragons 🇫
+ 🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260424-leeds-rhinos-catalans-dragons@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260424T190000Z
+DTEND:20260424T204500Z
+SUMMARY:Leeds Rhinos - Catalans Dragons
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260501-leeds-rhinos-wakefield-trinity-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 10R | 🏟️ | Wakefield Trinity 
+ 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260501-leeds-rhinos-wakefield-trinity@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260501T190000Z
+DTEND:20260501T204500Z
+SUMMARY:Leeds Rhinos - Wakefield Trinity
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260515-wigan-warriors-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 11R | ✈️ | Wigan Warriors 🇬
+ 🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Br
+ ick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260515-wigan-warriors-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260515T190000Z
+DTEND:20260515T204500Z
+SUMMARY:Wigan Warriors - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Brick Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260522-leeds-rhinos-huddersfield-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 12R | 🏟️ | Huddersfield Giants 
+ 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260522-leeds-rhinos-huddersfield-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260522T190000Z
+DTEND:20260522T204500Z
+SUMMARY:Leeds Rhinos - Huddersfield Giants
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260604-leeds-rhinos-st-helens-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260604
+DTEND;VALUE=DATE:20260605
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 13R | 🏟️ | St Helens 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260604-leeds-rhinos-st-helens@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260604T190000Z
+DTEND:20260604T204500Z
+SUMMARY:Leeds Rhinos - St Helens
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260612-toulouse-olympique-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 14R | ✈️ | Toulouse Olympique 
+ 🇫🇷
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 슈퍼리그\n경기장: St
+ ade Ernest Wallon
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260612-toulouse-olympique-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260612T170000Z
+DTEND:20260612T184500Z
+SUMMARY:Toulouse Olympique - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Stade Ernest Wallon
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260618-warrington-wolves-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260618
+DTEND;VALUE=DATE:20260619
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 15R | ✈️ | Warrington Wolves 🇬
+ 🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Ha
+ lliwell Jones Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260618-warrington-wolves-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260618T190000Z
+DTEND:20260618T204500Z
+SUMMARY:Warrington Wolves - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Halliwell Jones Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260626-leeds-rhinos-hull-kr-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260626
+DTEND;VALUE=DATE:20260627
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 16R | 🏟️ | Hull KR 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260626-leeds-rhinos-hull-kr@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260626T190000Z
+DTEND:20260626T204500Z
+SUMMARY:Leeds Rhinos - Hull KR
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260705-leeds-rhinos-bradford-bulls-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 17R | 🏟️ | Bradford Bulls 🇬
+ 🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260705-leeds-rhinos-bradford-bulls@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260705T140000Z
+DTEND:20260705T154500Z
+SUMMARY:Leeds Rhinos - Bradford Bulls
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260711-catalans-dragons-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260711
+DTEND;VALUE=DATE:20260712
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 18R | ✈️ | Catalans Dragons 🇫
+ 🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: St
+ ade Gilbert Brutus
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260711-catalans-dragons-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260711T190000Z
+DTEND:20260711T204500Z
+SUMMARY:Catalans Dragons - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:Stade Gilbert Brutus
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260719-castleford-tigers-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 19R | ✈️ | Castleford Tigers 🇬
+ 🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그\n경기장: On
+ eBore Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260719-castleford-tigers-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260719T140000Z
+DTEND:20260719T154500Z
+SUMMARY:Castleford Tigers - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+LOCATION:OneBore Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260726-leeds-rhinos-bradford-bulls-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 20R | 🏟️ | Bradford Bulls 🇬
+ 🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260726-leeds-rhinos-bradford-bulls@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260726T140000Z
+DTEND:20260726T154500Z
+SUMMARY:Leeds Rhinos - Bradford Bulls
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260731-leeds-rhinos-toulouse-olympique-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260731
+DTEND;VALUE=DATE:20260801
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 21R | 🏟️ | Toulouse Olympique 
+ 🇫🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Ta
+ ra Jones
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260731-leeds-rhinos-toulouse-olympique@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260731T190000Z
+DTEND:20260731T204500Z
+SUMMARY:Leeds Rhinos - Toulouse Olympique
+DESCRIPTION:슈퍼리그
+LOCATION:Tara Jones
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260807-wakefield-trinity-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 22R | ✈️ | Wakefield Trinity 🇬
+ 🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260807-wakefield-trinity-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260807T190000Z
+DTEND:20260807T204500Z
+SUMMARY:Wakefield Trinity - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260813-leeds-rhinos-leigh-leopards-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260813
+DTEND;VALUE=DATE:20260814
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 23R | 🏟️ | Leigh Leopards 🇬
+ 🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: Ch
+ ris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260813-leeds-rhinos-leigh-leopards@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260813T190000Z
+DTEND:20260813T204500Z
+SUMMARY:Leeds Rhinos - Leigh Leopards
+DESCRIPTION:슈퍼리그
+LOCATION:Chris Kendall
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260823-york-knights-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 24R | ✈️ | York Knights 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260823-york-knights-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260823T140000Z
+DTEND:20260823T154500Z
+SUMMARY:York Knights - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260828-st-helens-leeds-rhinos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 25R | ✈️ | St Helens 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260828-st-helens-leeds-rhinos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260828T190000Z
+DTEND:20260828T204500Z
+SUMMARY:St Helens - Leeds Rhinos
+DESCRIPTION:슈퍼리그
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260905-leeds-rhinos-wigan-warriors-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 26R | 🏟️ | Wigan Warriors 🇬
+ 🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260905-leeds-rhinos-wigan-warriors@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260905T190000Z
+DTEND:20260905T204500Z
+SUMMARY:Leeds Rhinos - Wigan Warriors
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260911-leeds-rhinos-hull-f-c-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 27R | 🏟️ | Hull F.C. 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260911-leeds-rhinos-hull-f-c@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260911T190000Z
+DTEND:20260911T204500Z
+SUMMARY:Leeds Rhinos - Hull F.C.
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley Rugby Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260925-leeds-rhinos-warrington-wolves-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:LEEDS RHINOS | 슈퍼리그 | 28R | 🏟️ | Warrington Wolves 
+ 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 슈퍼리그\n경기장: He
+ adingley
+END:VEVENT
+BEGIN:VEVENT
+UID:superleague-20260925-leeds-rhinos-warrington-wolves@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20260925T190000Z
+DTEND:20260925T204500Z
+SUMMARY:Leeds Rhinos - Warrington Wolves
+DESCRIPTION:슈퍼리그
+LOCATION:Headingley
+END:VEVENT
+END:VCALENDAR

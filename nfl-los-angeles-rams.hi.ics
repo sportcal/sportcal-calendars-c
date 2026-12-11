@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Angeles Rams · एनएफएल
+BEGIN:VEVENT
+UID:nfl-20261213-san-francisco-49ers-los-angeles-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:LOS ANGELES RAMS | एनएफएल | मै14 | ✈️ | San Fra
+ ncisco 49ers 🇺🇸
+DESCRIPTION:किकऑफ़: 22:25 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-san-francisco-49ers-los-angeles-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T212500Z
+DTEND:20261213T231000Z
+SUMMARY:San Francisco 49ers - Los Angeles Rams
+DESCRIPTION:एनएफएल
+LOCATION:Levi's Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-los-angeles-rams-dallas-cowboys-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:LOS ANGELES RAMS | एनएफएल | मै15 | 🏟️ | Dallas
+  Cowboys 🇺🇸
+DESCRIPTION:किकऑफ़: 22:25 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-los-angeles-rams-dallas-cowboys@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T212500Z
+DTEND:20261220T231000Z
+SUMMARY:Los Angeles Rams - Dallas Cowboys
+DESCRIPTION:एनएफएल
+LOCATION:SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261226-seattle-seahawks-los-angeles-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:LOS ANGELES RAMS | एनएफएल | मै16 | ✈️ | Seattle
+  Seahawks 🇺🇸
+DESCRIPTION:किकऑफ़: 02:15 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261226-seattle-seahawks-los-angeles-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261226T011500Z
+DTEND:20261226T030000Z
+SUMMARY:Seattle Seahawks - Los Angeles Rams
+DESCRIPTION:एनएफएल
+LOCATION:Lumen Field
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-tampa-bay-buccaneers-los-angeles-rams-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:LOS ANGELES RAMS | एनएफएल | मै17 | ✈️ | Tampa B
+ ay Buccaneers 🇺🇸
+DESCRIPTION:समय पुष्टि लंबित · एनएफए
+ ल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-tampa-bay-buccaneers-los-angeles-rams@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Tampa Bay Buccaneers - Los Angeles Rams · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एनएफएल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-los-angeles-rams-seattle-seahawks-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:LOS ANGELES RAMS | एनएफएल | मै18 | 🏟️ | Seattl
+ e Seahawks 🇺🇸
+DESCRIPTION:समय पुष्टि लंबित · एनएफए
+ ल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-los-angeles-rams-seattle-seahawks@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Los Angeles Rams - Seattle Seahawks · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एनएफएल
+END:VEVENT
+END:VCALENDAR

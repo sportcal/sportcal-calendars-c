@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Poltava · यूक्रेनी कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-mayak-sarny-sc-poltava-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:POLTAVA | यूक्रेनी कप | राउंड ऑफ
+ ़ 64 | ✈️ | Mayak Sarny 🇺🇦
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Sarny Arena\, Sarny\, Rivne Oblas
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-mayak-sarny-sc-poltava@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:Mayak Sarny 0-0 SC Poltava
+DESCRIPTION:यूक्रेनी कप\nMayak Sarny won 4–2 on penal
+ ties.
+LOCATION:Sarny Arena\, Sarny\, Rivne Oblast
+END:VEVENT
+END:VCALENDAR

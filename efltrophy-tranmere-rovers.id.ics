@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tranmere Rovers · Trofi EFL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:TRANMERE | Trofi EFL | Fase grup - Wilayah utara | 🏟️ | Shrews
+ bury Town 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Prent
+ on Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-tranmere-rovers-shrewsbury-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Tranmere Rovers 1-0 Shrewsbury Town
+DESCRIPTION:Trofi EFL
+LOCATION:Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stockport-county-tranmere-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:TRANMERE | Trofi EFL | Fase grup - Wilayah utara | ✈️ | Stockpo
+ rt County 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Edgel
+ ey Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-stockport-county-tranmere-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Stockport County 0-0 Tranmere Rovers
+DESCRIPTION:Trofi EFL
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261124-tranmere-rovers-everton-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:TRANMERE | Trofi EFL | Fase grup - Wilayah utara | 🏟️ | Everto
+ n U21 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Prent
+ on Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261124-tranmere-rovers-everton-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261124T190000Z
+DTEND:20261124T204500Z
+SUMMARY:Tranmere Rovers 2-1 Everton U21
+DESCRIPTION:Trofi EFL
+LOCATION:Prenton Park\, Birkenhead
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-accrington-stanley-tranmere-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:TRANMERE | Trofi EFL | Babak 32 besar - Wilayah utara | ✈️ | Ac
+ crington Stanley 🇬🇧
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Trofi EFL\nStadion: Crown
+  Ground\, Accrington
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-accrington-stanley-tranmere-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Accrington Stanley 0-3 Tranmere Rovers
+DESCRIPTION:Trofi EFL
+LOCATION:Crown Ground\, Accrington
+END:VEVENT
+END:VCALENDAR

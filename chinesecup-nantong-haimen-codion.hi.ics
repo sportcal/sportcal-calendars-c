@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nantong Haimen Codion · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260419-hubei-istar-nantong-haimen-codion-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:NANTONG HAIMEN CODION | एफए कप | दूसरा दौ
+ र | ✈️ | Hubei Istar 🇨🇳
+DESCRIPTION:किकऑफ़: 10:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Hubei Sports Bureau Football Admi
+ nistration Center Football Field\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-hubei-istar-nantong-haimen-codion@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260419T083000Z
+DTEND:20260419T101500Z
+SUMMARY:Hubei Istar 0-0 Nantong Haimen Codion
+DESCRIPTION:चीनी एफए कप
+LOCATION:Hubei Sports Bureau Football Administration Center Football Field\
+ , Wuhan
+END:VEVENT
+END:VCALENDAR

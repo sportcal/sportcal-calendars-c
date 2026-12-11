@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alta · नॉर्वेजियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-bossekop-alta-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:ALTA | नॉर्वेजियन कप | पहला दौ
+ र | ✈️ | Bossekop 🇳🇴
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: COOP Arena Kunstgress\, Alt
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-bossekop-alta@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Bossekop 1-2 Alta
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:COOP Arena Kunstgress\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:ALTA | नॉर्वेजियन कप | दूसरा द
+ ौर | 🏟️ | Tromsø 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-alta-troms@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Alta 1-2 Tromsø
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+END:VCALENDAR

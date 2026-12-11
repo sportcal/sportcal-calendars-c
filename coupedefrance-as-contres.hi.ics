@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Contres · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-as-contres-esa-linas-montlhery-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CONTRES | कूप दे फ्रांस | दौर 7 | 🏟
+ ️ | ESA Linas-Montlhéry 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Henri Chartier\, Contr
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-as-contres-esa-linas-montlhery@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:AS Contres 0-4 ESA Linas-Montlhéry
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Henri Chartier\, Contres
+END:VEVENT
+END:VCALENDAR

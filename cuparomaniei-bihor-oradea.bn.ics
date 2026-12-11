@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bihor Oradea · কুপা রোমানিয়েই
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-crisul-santandrei-bihor-oradea-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:BIHOR ORADEA | কুপা রোমানিয়েই | তৃ
+ তীয় রাউন্ড | ✈️ | Crișul Sântandrei 🇷🇴
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Crișul\, Sânta
+ ndrei
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-crisul-santandrei-bihor-oradea@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Crișul Sântandrei 0-3 Bihor Oradea
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Crișul\, Sântandrei
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-bihor-oradea-farul-constanta-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:BIHOR ORADEA | কুপা রোমানিয়েই | প্
+ লে-অফ পর্ব | 🏟️ | Farul Constanța 🇷🇴
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Iuliu Bodola\, O
+ radea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-bihor-oradea-farul-constanta@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Bihor Oradea 1-0 Farul Constanța
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Iuliu Bodola\, Oradea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260901-corona-brasov-bihor-oradea-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:BIHOR ORADEA | কুপা রোমানিয়েই | গ্
+ রুপ পর্ব - গ্রুপ C | ✈️ | Corona Brașov 🇷
+ 🇴
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Baza Sportivă C
+ arpați\, Brașov
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260901-corona-brasov-bihor-oradea@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Corona Brașov 2-2 Bihor Oradea
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Baza Sportivă Carpați\, Brașov
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261027-csikszereda-miercurea-ciuc-bihor-oradea-dia@sport
+ cal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:BIHOR ORADEA | কুপা রোমানিয়েই | গ্
+ রুপ পর্ব - গ্রুপ C | ✈️ | Csíkszereda Miercur
+ ea Ciuc 🇷🇴
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Municipal\, Mier
+ curea Ciuc
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261027-csikszereda-miercurea-ciuc-bihor-oradea@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261027T130000Z
+DTEND:20261027T144500Z
+SUMMARY:Csíkszereda Miercurea Ciuc 1-2 Bihor Oradea
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Municipal\, Miercurea Ciuc
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-bihor-oradea-arges-pitesti-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:BIHOR ORADEA | কুপা রোমানিয়েই | গ্
+ রুপ পর্ব - গ্রুপ C | 🏟️ | Argeș Pitești 
+ 🇷🇴
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Iuliu Bodola\, O
+ radea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261201-bihor-oradea-arges-pitesti@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261201T180000Z
+DTEND:20261201T194500Z
+SUMMARY:Bihor Oradea 1-1 Argeș Pitești
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Iuliu Bodola\, Oradea
+END:VEVENT
+END:VCALENDAR

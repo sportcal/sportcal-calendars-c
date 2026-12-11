@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CS Sedan Ardennes · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-cs-sedan-ardennes-bourges-foot-18-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:SEDAN | কুপ দে ফ্রান্স | রাউন্ড
+  7 | 🏟️ | Bourges Foot 18 🇫🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Louis Dugauguez\
+ , Sedan\, Ardennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-cs-sedan-ardennes-bourges-foot-18@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:CS Sedan Ardennes 2-0 Bourges Foot 18
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Louis Dugauguez\, Sedan\, Ardennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:SEDAN | কুপ দে ফ্রান্স | রাউন্ড
+  8 | ✈️ | Cosne UCS 🇫🇷
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Raphaël Giraux\
+ , Cosne-Cours-sur-Loire
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-cosne-ucs-cs-sedan-ardennes@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T160000Z
+DTEND:20261128T174500Z
+SUMMARY:Cosne UCS 3-1 CS Sedan Ardennes
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Raphaël Giraux\, Cosne-Cours-sur-Loire
+END:VEVENT
+END:VCALENDAR

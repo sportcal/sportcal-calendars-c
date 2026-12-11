@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Reading · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:READING | 足總盃 | 第一輪 | ✈️ | Peterborough United 🇬
+ 🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 足總盃\n球場: London Road
+  Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-peterborough-united-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T200000Z
+DTEND:20261107T214500Z
+SUMMARY:Peterborough United 0-5 Reading
+DESCRIPTION:足總盃
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:READING | 足總盃 | 第二輪 | 🏟️ | Stockport County 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Madejski St
+ adium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-reading-stockport-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Reading 2-1 Stockport County
+DESCRIPTION:足總盃
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:READING | 足總盃 | 第三輪 | ✈️ | Grimsby Town 🇬🇧
+DESCRIPTION:開賽時間待確認 · 足總盃
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-grimsby-town-reading@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Grimsby Town - Reading · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+END:VEVENT
+END:VCALENDAR

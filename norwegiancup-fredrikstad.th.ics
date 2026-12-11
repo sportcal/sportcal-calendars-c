@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fredrikstad · นอร์เวย์คัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-eidsvold-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:FREDRIKSTAD | นอร์เวย์คัพ | รอบแร
+ ก | ✈️ | Eidsvold 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Eidsvoll Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-eidsvold-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Eidsvold 1-7 Fredrikstad
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Eidsvoll Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:FREDRIKSTAD | นอร์เวย์คัพ | รอบที
+ ่สอง | ✈️ | Stjørdals-Blink 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: TMT Stadion Sandskogan\, Stjørdal
+ shalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Stjørdals-Blink 0-1 Fredrikstad
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:TMT Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-ranheim-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FREDRIKSTAD | นอร์เวย์คัพ | รอบที
+ ่สาม | ✈️ | Ranheim 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-ranheim-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Ranheim 2-5 Fredrikstad
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FREDRIKSTAD | นอร์เวย์คัพ | รอบที
+ ่สี่ | ✈️ | Pors 🇳🇴
+DESCRIPTION:รอยืนยันเวลา · นอร์เวย
+ ์คัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pors - Fredrikstad · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · นอ
+ ร์เวย์คัพ
+END:VEVENT
+END:VCALENDAR

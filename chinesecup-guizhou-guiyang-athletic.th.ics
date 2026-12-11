@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guizhou Guiyang Athletic · เอฟเอคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260418-beijing-pengrui-a-guizhou-guiyang-athletic-dia@spor
+ tcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260418
+DTEND;VALUE=DATE:20260419
+SUMMARY:GUIZHOU GUIYANG ATHLETIC | เอฟเอคัพ | รอบท
+ ี่สอง | ✈️ | Beijing Pengrui (A) 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Tongzhou Canal Olympic Spor
+ ts Center Stadium\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260418-beijing-pengrui-a-guizhou-guiyang-athletic@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260418T070000Z
+DTEND:20260418T084500Z
+SUMMARY:Beijing Pengrui (A) 2-1 Guizhou Guiyang Athletic
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Tongzhou Canal Olympic Sports Center Stadium\, Beijing
+END:VEVENT
+END:VCALENDAR

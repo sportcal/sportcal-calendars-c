@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Voltigeurs de Châteaubriant · กุปเดอฟร็อ
+ งซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-voltigeurs-de-chateaubriant-as-horizon-patho-dia
+ @sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CHÂTEAUBRIANT | กุปเดอฟร็องซ์ | รอ
+ บที่ 7 | 🏟️ | AS Horizon Patho 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de la Ville en Bois\, 
+ Châteaubriant
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-voltigeurs-de-chateaubriant-as-horizon-patho@spo
+ rtcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:Voltigeurs de Châteaubriant 5-0 AS Horizon Patho
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de la Ville en Bois\, Châteaubriant
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-vfc-la-roche-sur-yon-voltigeurs-de-chateaubriant
+ -dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:CHÂTEAUBRIANT | กุปเดอฟร็องซ์ | รอ
+ บที่ 8 | ✈️ | VFC La Roche-sur-Yon 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Henri-Desgrange\, La R
+ oche-sur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-vfc-la-roche-sur-yon-voltigeurs-de-chateaubriant
+ @sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T160000Z
+DTEND:20261128T174500Z
+SUMMARY:VFC La Roche-sur-Yon 0-0 Voltigeurs de Châteaubriant
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Henri-Desgrange\, La Roche-sur-Yon
+END:VEVENT
+END:VCALENDAR

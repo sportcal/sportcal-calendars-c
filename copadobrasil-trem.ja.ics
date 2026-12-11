@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trem · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:TREM | コパ・ド・ブラジル | 第2ラウンド | 🏟️ | F
+ luminense-PI 🇧🇷
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Augusto Antunes\, Santana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260305T190000Z
+DTEND:20260305T204500Z
+SUMMARY:Trem 0-0 Fluminense-PI
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Augusto Antunes\, Santana
+END:VEVENT
+END:VCALENDAR

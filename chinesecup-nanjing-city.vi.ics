@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nanjing City · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260515-qingdao-red-lions-nanjing-city-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ ba | ✈️ | Qingdao Red Lion
+ s 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Qingdao West Coast University City Sports Center
+ \, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260515-qingdao-red-lions-nanjing-city@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260515T113000Z
+DTEND:20260515T131500Z
+SUMMARY:Qingdao Red Lions 1-0 Nanjing City
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Qingdao West Coast University City Sports Center\, Qingdao
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ümraniyespor · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261028-umraniyespor-kucukcekmece-sinopspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ÜMRANIYESPOR | तुर्की कप | तीसरा दौ
+ र | 🏟️ | Küçükçekmece Sinopspor 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Ümraniye Belediyesi Şehir\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-umraniyespor-kucukcekmece-sinopspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Ümraniyespor 2-1 Küçükçekmece Sinopspor
+DESCRIPTION:तुर्की कप
+LOCATION:Ümraniye Belediyesi Şehir\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-sanl-urfaspor-umraniyespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ÜMRANIYESPOR | तुर्की कप | चौथा दौर 
+ | ✈️ | Şanlıurfaspor 🇹🇷
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: 11 Nisan\, Sanliurfa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-sanl-urfaspor-umraniyespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T103000Z
+DTEND:20261201T121500Z
+SUMMARY:Şanlıurfaspor 0-7 Ümraniyespor
+DESCRIPTION:तुर्की कप
+LOCATION:11 Nisan\, Sanliurfa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261222-konyaspor-umraniyespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:ÜMRANIYESPOR | तुर्की कप | पाँचवाँ 
+ दौर | ✈️ | Konyaspor 🇹🇷
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261222-konyaspor-umraniyespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261222T113000Z
+DTEND:20261222T131500Z
+SUMMARY:Konyaspor - Ümraniyespor
+DESCRIPTION:तुर्की कप
+LOCATION:Medaş Konya Büyükşehir\, Konya
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strømmen · 노르웨이컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-lillehammer-str-mmen-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:STRØMMEN | 노르웨이컵 | 첫 번째 라운드 | ✈️ | Lille
+ hammer 🇳🇴
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Stampesletta\, Lillehammer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-lillehammer-str-mmen@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T130000Z
+DTEND:20260822T144500Z
+SUMMARY:Lillehammer 2-4 Strømmen
+DESCRIPTION:노르웨이컵
+LOCATION:Stampesletta\, Lillehammer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-tromsdalen-str-mmen-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:STRØMMEN | 노르웨이컵 | 두 번째 라운드 | ✈️ | Troms
+ dalen 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-tromsdalen-str-mmen@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T160000Z
+DTEND:20260908T174500Z
+SUMMARY:Tromsdalen 9-1 Strømmen
+DESCRIPTION:노르웨이컵
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+END:VCALENDAR

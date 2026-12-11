@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sant Rafel · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-sant-rafel-prat-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:SANT RAFEL | কোপা দেল রে | প্রাথমি
+ ক পর্ব - প্রথম লেগ | 🏟️ | Prat 🇪🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Municipal\, Sant Rafel de sa C
+ reu
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-sant-rafel-prat@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Sant Rafel 1-5 Prat
+DESCRIPTION:কোপা দেল রে
+LOCATION:Municipal\, Sant Rafel de sa Creu
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261011-prat-sant-rafel-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:SANT RAFEL | কোপা দেল রে | প্রাথমি
+ ক পর্ব - দ্বিতীয় লেগ | ✈️ | Prat 🇪
+ 🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: CEM Sagnier\, El Prat de Llobr
+ egat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261011-prat-sant-rafel@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261011T140000Z
+DTEND:20261011T154500Z
+SUMMARY:Prat 5-0 Sant Rafel
+DESCRIPTION:কোপা দেল রে
+LOCATION:CEM Sagnier\, El Prat de Llobregat
+END:VEVENT
+END:VCALENDAR

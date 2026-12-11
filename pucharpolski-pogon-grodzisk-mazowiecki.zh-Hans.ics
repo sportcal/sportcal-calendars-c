@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pogoń Grodzisk Mazowiecki · 波兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki-dia@s
+ portcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:POGOŃ GRODZISK MAZOWIECKI | 波兰杯 | 第一轮 | ✈️ | Podha
+ le Nowy Targ 🇵🇱
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 波兰杯\n球场: Stadion Mie
+ jski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T133000Z
+DTEND:20260901T151500Z
+SUMMARY:Podhale Nowy Targ 3-1 Pogoń Grodzisk Mazowiecki
+DESCRIPTION:波兰杯
+LOCATION:Stadion Miejski\, Nowy Targ
+END:VEVENT
+END:VCALENDAR

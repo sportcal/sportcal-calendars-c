@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rogoznica · স্লোভেনিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260902-rogoznica-gerecja-vas-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:ROGOZNICA | স্লোভেনিয়ান কাপ | প্
+ রথম রাউন্ড | 🏟️ | Gerečja Vas 🇸🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Igrišče Rogoz
+ nica\, Hajdina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260902-rogoznica-gerecja-vas@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260902T150000Z
+DTEND:20260902T164500Z
+SUMMARY:Rogoznica 0-3 Gerečja Vas
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Igrišče Rogoznica\, Hajdina
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inter Milan · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20261201-inter-milan-genoa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:INTER | কোপ্পা ইতালিয়া | রাউন
+ ্ড অব 16 | 🏟️ | Genoa 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20261201-inter-milan-genoa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261201T200000Z
+DTEND:20261201T214500Z
+SUMMARY:Inter Milan 1-0 Genoa
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:San Siro\, Milan
+END:VEVENT
+END:VCALENDAR

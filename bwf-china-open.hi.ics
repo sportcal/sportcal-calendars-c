@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:China Open · बीडब्ल्यूएफ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bwf-947f4436c5e98e8f@wikipedia-sports-calendar
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260727
+SUMMARY:बीडब्ल्यूएफ | China Open
+DESCRIPTION:China Open · बीडब्ल्यूएफ वर्ल्
+ ड टूर
+END:VEVENT
+END:VCALENDAR

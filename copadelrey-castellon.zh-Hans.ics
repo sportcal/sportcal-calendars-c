@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Castellón · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261029-conquense-castellon-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:CASTELLÓN | 国王杯 | 第一轮 - Grup 3 | ✈️ | Conquense 
+ 🇪🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 国王杯\n球场: La Fuensant
+ a\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-conquense-castellon@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:Conquense 0-3 Castellón
+DESCRIPTION:国王杯
+LOCATION:La Fuensanta\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-cultural-leonesa-castellon-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:CASTELLÓN | 国王杯 | 第二轮 - Grup 1 | ✈️ | Cultural Leo
+ nesa 🇪🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 国王杯\n球场: Estadio Rei
+ no de León\, León
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261202-cultural-leonesa-castellon@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261202T190000Z
+DTEND:20261202T204500Z
+SUMMARY:Cultural Leonesa 0-4 Castellón
+DESCRIPTION:国王杯
+LOCATION:Estadio Reino de León\, León
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261216-castellon-albacete-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:CASTELLÓN | 国王杯 | 32强赛 | 🏟️ | Albacete 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Estadio Sky
+ Fi Castalia\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261216-castellon-albacete@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261216T180000Z
+DTEND:20261216T194500Z
+SUMMARY:Castellón - Albacete
+DESCRIPTION:国王杯
+LOCATION:Estadio SkyFi Castalia\, Castellón de la Plana
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bristol City · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:BRISTOL CITY | 联赛杯 | 第一轮 - 南区 | 🏟️ | Walsall 
+ 🇬🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 联赛杯\n球场: Ashton Gate
+ \, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260806T184500Z
+DTEND:20260806T203000Z
+SUMMARY:Bristol City 0-1 Walsall
+DESCRIPTION:联赛杯
+LOCATION:Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-aston-villa-bristol-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRISTOL CITY | 足总杯 | 第三轮 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:开赛时间待确认 · 足总杯
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-aston-villa-bristol-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Aston Villa - Bristol City · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+END:VEVENT
+END:VCALENDAR

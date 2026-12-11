@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(5) AFC '34 · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260922-excelsior-31-5-afc-34-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:AFC '34 | কেএনভিবি বেকার | দ্বি
+ তীয় প্রাথমিক পর্ব | ✈️ | Excelsior '3
+ 1 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Rijssen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-excelsior-31-5-afc-34@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Excelsior '31 4-3 (5) AFC '34
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Rijssen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Walsall · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260806
+DTEND;VALUE=DATE:20260807
+SUMMARY:WALSALL | লিগ কাপ | প্রথম রাউন্ড 
+ - দক্ষিণ বিভাগ | ✈️ | Bristol City 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260806-bristol-city-walsall@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260806T184500Z
+DTEND:20260806T203000Z
+SUMMARY:Bristol City 0-1 Walsall
+DESCRIPTION:লিগ কাপ
+LOCATION:Ashton Gate\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:WALSALL | লিগ কাপ | দ্বিতীয় রাউ
+ ন্ড - দক্ষিণ বিভাগ | 🏟️ | Leyton Orient 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-walsall-leyton-orient@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Walsall 0-0 Leyton Orient
+DESCRIPTION:লিগ কাপ
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-walsall-stevenage-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:WALSALL | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | 🏟️ | Stevenage 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-walsall-stevenage@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Walsall 1-6 Stevenage
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-walsall-fulham-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:WALSALL | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | 🏟️ | Fulham U21 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-walsall-fulham-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Walsall 3-2 Fulham U21
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-newport-county-walsall-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:WALSALL | এফএ কাপ | প্রথম রাউন্ড 
+ | ✈️ | Newport County 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Rodney Parade\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-newport-county-walsall@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Newport County 3-1 Walsall
+DESCRIPTION:এফএ কাপ
+LOCATION:Rodney Parade\, Newport
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:WALSALL | ইএফএল ট্রফি | গ্রুপ পর
+ ্ব - দক্ষিণ বিভাগ | ✈️ | Leicester City 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: King Power Stadium\, Leicest
+ er
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-leicester-city-walsall@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Leicester City 2-1 Walsall
+DESCRIPTION:ইএফএল ট্রফি
+LOCATION:King Power Stadium\, Leicester
+END:VEVENT
+END:VCALENDAR

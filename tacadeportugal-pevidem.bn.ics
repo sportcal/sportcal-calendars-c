@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pevidém · তাসা দে পোর্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-celoricense-pevidem-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:PEVIDÉM | তাসা দে পোর্তুগাল | প্
+ রথম রাউন্ড | ✈️ | Celoricense 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-celoricense-pevidem@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Celoricense 1-0 Pevidém
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+END:VCALENDAR

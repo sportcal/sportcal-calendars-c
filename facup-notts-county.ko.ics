@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Notts County · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-altrincham-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:NOTTS | FA컵 | 첫 번째 라운드 | ✈️ | Altrincham 🇬🇧
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · FA컵\n경기장: Moss Lane
+ \, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-altrincham-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T173000Z
+DTEND:20261107T191500Z
+SUMMARY:Altrincham 2-2 Notts County
+DESCRIPTION:FA컵
+LOCATION:Moss Lane\, Altrincham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:NOTTS | FA컵 | 두 번째 라운드 | ✈️ | Guiseley 🇬🇧
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · FA컵\n경기장: Nethermoo
+ r Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261207-guiseley-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261207T193000Z
+DTEND:20261207T211500Z
+SUMMARY:Guiseley 2-4 Notts County
+DESCRIPTION:FA컵
+LOCATION:Nethermoor Park\, Guiseley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-crewe-alexandra-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:NOTTS | FA컵 | 세 번째 라운드 | ✈️ | Crewe Alexandra 
+ 🇬🇧
+DESCRIPTION:시작 시간 미확정 · FA컵
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-crewe-alexandra-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Crewe Alexandra - Notts County · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · FA컵
+END:VEVENT
+END:VCALENDAR

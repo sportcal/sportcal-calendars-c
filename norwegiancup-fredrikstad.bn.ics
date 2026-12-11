@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fredrikstad · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-eidsvold-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:FREDRIKSTAD | নরওয়েজিয়ান কাপ | প
+ ্রথম রাউন্ড | ✈️ | Eidsvold 🇳🇴
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Eidsvoll Stadio
+ n\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-eidsvold-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Eidsvold 1-7 Fredrikstad
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Eidsvoll Stadion\, Eidsvoll
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:FREDRIKSTAD | নরওয়েজিয়ান কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | Stjørdals-Blink 🇳
+ 🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: TMT Stadion San
+ dskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-stj-rdals-blink-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Stjørdals-Blink 0-1 Fredrikstad
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:TMT Stadion Sandskogan\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-ranheim-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FREDRIKSTAD | নরওয়েজিয়ান কাপ | ত
+ ৃতীয় রাউন্ড | ✈️ | Ranheim 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: EXTRA Arena\, T
+ rondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-ranheim-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Ranheim 2-5 Fredrikstad
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:EXTRA Arena\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FREDRIKSTAD | নরওয়েজিয়ান কাপ | চ
+ তুর্থ রাউন্ড | ✈️ | Pors 🇳🇴
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ন
+ রওয়েজিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-pors-fredrikstad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pors - Fredrikstad · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · নরওয়েজিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

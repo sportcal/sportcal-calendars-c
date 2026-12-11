@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Platense · 阿根廷盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260205-platense-argentino-mm-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:PLATENSE | 阿根廷盃 | 64強賽 | 🏟️ | Argentino (MM) 🇦
+ 🇷
+DESCRIPTION:開賽: 01:15 (Europe/Madrid) · 阿根廷盃\n球場: Ciudad d
+ e Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260205-platense-argentino-mm@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260205T001500Z
+DTEND:20260205T020000Z
+SUMMARY:Platense 1-0 Argentino (MM)
+DESCRIPTION:阿根廷盃
+LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260513-platense-san-martin-sj-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:PLATENSE | 阿根廷盃 | 32強賽 | 🏟️ | San Martín (SJ) 
+ 🇦🇷
+DESCRIPTION:開賽: 21:15 (Europe/Madrid) · 阿根廷盃\n球場: Alfredo 
+ Beranger\, Turdera\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260513-platense-san-martin-sj@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260513T191500Z
+DTEND:20260513T210000Z
+SUMMARY:Platense 0-0 San Martín (SJ)
+DESCRIPTION:阿根廷盃
+LOCATION:Alfredo Beranger\, Turdera\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260828-platense-instituto-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260828
+DTEND;VALUE=DATE:20260829
+SUMMARY:PLATENSE | 阿根廷盃 | 16強賽 | 🏟️ | Instituto 🇦🇷
+DESCRIPTION:開賽: 02:15 (Europe/Madrid) · 阿根廷盃\n球場: Marcelo 
+ Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260828-platense-instituto@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260828T001500Z
+DTEND:20260828T020000Z
+SUMMARY:Platense 1-1 Instituto
+DESCRIPTION:阿根廷盃
+LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261002-platense-estudiantes-lp-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:PLATENSE | 阿根廷盃 | 八強賽 | 🏟️ | Estudiantes (LP) 
+ 🇦🇷
+DESCRIPTION:開賽: 02:15 (Europe/Madrid) · 阿根廷盃\n球場: Norberto
+  "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261002-platense-estudiantes-lp@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261002T001500Z
+DTEND:20261002T020000Z
+SUMMARY:Platense 1-0 Estudiantes (LP)
+DESCRIPTION:阿根廷盃
+LOCATION:Norberto "Tito" Tomaghello\, Florencio Varela\, Pcia. de Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261029-atletico-tucuman-platense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:PLATENSE | 阿根廷盃 | 準決賽 | ✈️ | Atlético Tucumán 
+ 🇦🇷
+DESCRIPTION:開賽: 01:15 (Europe/Madrid) · 阿根廷盃\n球場: Padre Er
+ nesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261029-atletico-tucuman-platense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261029T001500Z
+DTEND:20261029T020000Z
+SUMMARY:Atlético Tucumán 1-1 Platense
+DESCRIPTION:阿根廷盃
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261203-boca-juniors-platense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:PLATENSE | 阿根廷盃 | 決賽 | ✈️ | Boca Juniors 🇦🇷
+DESCRIPTION:開賽: 00:00 (Europe/Madrid) · 阿根廷盃\n球場: Estadio 
+ Único Madre de Ciudades\, Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20261203-boca-juniors-platense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261202T230000Z
+DTEND:20261203T004500Z
+SUMMARY:Boca Juniors 3-0 Platense
+DESCRIPTION:阿根廷盃
+LOCATION:Estadio Único Madre de Ciudades\, Santiago del Estero
+END:VEVENT
+END:VCALENDAR

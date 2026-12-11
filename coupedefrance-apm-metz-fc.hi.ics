@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:APM Metz FC · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:APM METZ | कूप दे फ्रांस | दौर 7 | ✈
+ ️ | Racing Besançon 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Léo Lagrange\, Besan
+ çon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-racing-besancon-apm-metz-fc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:Racing Besançon 4-1 APM Metz FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Léo Lagrange\, Besançon
+END:VEVENT
+END:VCALENDAR

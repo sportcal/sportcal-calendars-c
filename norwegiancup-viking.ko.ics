@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viking · 노르웨이컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260902-brodd-viking-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:VIKING | 노르웨이컵 | 첫 번째 라운드 | ✈️ | Brodd 
+ 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Midjord idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260902-brodd-viking@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260902T160000Z
+DTEND:20260902T174500Z
+SUMMARY:Brodd 1-3 Viking
+DESCRIPTION:노르웨이컵
+LOCATION:Midjord idrettspark\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-madla-viking-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:VIKING | 노르웨이컵 | 두 번째 라운드 | ✈️ | Madla 
+ 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Madla Handelslag stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261001-madla-viking@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261001T160000Z
+DTEND:20261001T174500Z
+SUMMARY:Madla 0-3 Viking
+DESCRIPTION:노르웨이컵
+LOCATION:Madla Handelslag stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VIKING | 노르웨이컵 | 세 번째 라운드 | 🏟️ | KFUM Os
+ lo 🇳🇴
+DESCRIPTION:시작 시간 미확정 · 노르웨이컵
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270228-viking-kfum-oslo@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Viking - KFUM Oslo · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 노르웨이컵
+END:VEVENT
+END:VCALENDAR

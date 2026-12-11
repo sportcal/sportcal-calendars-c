@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beerschot · বেলজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:BEERSCHOT | বেলজিয়ান কাপ | ষষ্ঠ 
+ রাউন্ড | ✈️ | Crossing Schaerbeek 🇧🇪
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Stade communal de Schaer
+ beek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260927-crossing-schaerbeek-beerschot@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260927T140000Z
+DTEND:20260927T154500Z
+SUMMARY:Crossing Schaerbeek 3-5 Beerschot
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Stade communal de Schaerbeek\, Schaerbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:BEERSCHOT | বেলজিয়ান কাপ | সপ্তম
+  রাউন্ড | 🏟️ | Anderlecht 🇧🇪
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Olympisch Stadion\, Antw
+ erp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261018-beerschot-anderlecht@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261018T160000Z
+DTEND:20261018T174500Z
+SUMMARY:Beerschot 2-1 Anderlecht
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:BEERSCHOT | বেলজিয়ান কাপ | অষ্টম
+  রাউন্ড | 🏟️ | Genk 🇧🇪
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Olympisch Stadion\, Antw
+ erp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-beerschot-genk@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261205T194500Z
+DTEND:20261205T213000Z
+SUMMARY:Beerschot 0-4 Genk
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+END:VCALENDAR

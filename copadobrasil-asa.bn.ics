@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASA · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260226-asa-operario-ms-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260226
+DTEND;VALUE=DATE:20260227
+SUMMARY:ASA | কোপা দো ব্রাজিল | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Operário-MS 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Coaracy Fonseca\, A
+ rapiraca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260226-asa-operario-ms@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T230000Z
+DTEND:20260226T004500Z
+SUMMARY:ASA 1-2 Operário-MS
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Coaracy Fonseca\, Arapiraca
+END:VEVENT
+END:VCALENDAR

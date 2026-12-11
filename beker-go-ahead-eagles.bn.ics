@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Go Ahead Eagles · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261201-go-ahead-eagles-2-top-oss-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:GO AHEAD | কেএনভিবি বেকার | দ্বি
+ তীয় রাউন্ড | 🏟️ | (2) TOP Oss 🇳🇱
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: De Adelaarshorst\, De
+ venter
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261201-go-ahead-eagles-2-top-oss@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261201T200000Z
+DTEND:20261201T214500Z
+SUMMARY:Go Ahead Eagles 3-0 (2) TOP Oss
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:De Adelaarshorst\, Deventer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GO AHEAD | কেএনভিবি বেকার | রাউন
+ ্ড অব 16 | 🏟️ | (2) NAC Breda 🇳🇱
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ক
+ েএনভিবি বেকার
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-go-ahead-eagles-2-nac-breda@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Go Ahead Eagles - (2) NAC Breda · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · কেএনভিবি বেকার
+END:VEVENT
+END:VCALENDAR

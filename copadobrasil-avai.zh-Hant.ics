@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avaí · 巴西盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260304-avai-porto-vitoria-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:AVAÍ | 巴西盃 | 第二輪 | 🏟️ | Porto Vitória 🇧🇷
+DESCRIPTION:開賽: 23:30 (Europe/Madrid) · 巴西盃\n球場: Ressacada\,
+  Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260304-avai-porto-vitoria@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260304T223000Z
+DTEND:20260305T001500Z
+SUMMARY:Avaí 3-0 Porto Vitória
+DESCRIPTION:巴西盃
+LOCATION:Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-portuguesa-avai-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:AVAÍ | 巴西盃 | 第三輪 | ✈️ | Portuguesa 🇧🇷
+DESCRIPTION:開賽: 23:00 (Europe/Madrid) · 巴西盃\n球場: Canindé\, 
+ São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260310-portuguesa-avai@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260310T220000Z
+DTEND:20260310T234500Z
+SUMMARY:Portuguesa 1-1 Avaí
+DESCRIPTION:巴西盃
+LOCATION:Canindé\, São Paulo
+END:VEVENT
+END:VCALENDAR

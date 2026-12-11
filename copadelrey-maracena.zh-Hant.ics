@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maracena · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-maracena-tavernes-de-la-valldigna-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:MARACENA | 國王盃 | 預賽輪 - 首回合 | 🏟️ | Tavernes d
+ e la Valldigna 🇪🇸
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 國王盃\n球場: Ciudad Depo
+ rtiva de Maracena\, Maracena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-maracena-tavernes-de-la-valldigna@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T160000Z
+DTEND:20260927T174500Z
+SUMMARY:Maracena 1-1 Tavernes de la Valldigna
+DESCRIPTION:國王盃
+LOCATION:Ciudad Deportiva de Maracena\, Maracena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-tavernes-de-la-valldigna-maracena-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:MARACENA | 國王盃 | 預賽輪 - 次回合 | ✈️ | Tavernes de
+  la Valldigna 🇪🇸
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 國王盃\n球場: Municipal\,
+  Tavernes de la Valldigna
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-tavernes-de-la-valldigna-maracena@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261004T160000Z
+DTEND:20261004T174500Z
+SUMMARY:Tavernes de la Valldigna 0-0 Maracena
+DESCRIPTION:國王盃
+LOCATION:Municipal\, Tavernes de la Valldigna
+END:VEVENT
+END:VCALENDAR

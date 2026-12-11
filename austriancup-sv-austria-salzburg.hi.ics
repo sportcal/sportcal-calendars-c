@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Austria Salzburg · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260725-sv-wals-grunau-sv-austria-salzburg-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:AUSTRIA SALZBURG | ऑस्ट्रियाई कप | पह
+ ला दौर | ✈️ | SV Wals-Grünau 🇦🇹
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Hans-Ludwig-Stadion\, Wals-
+ Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260725-sv-wals-grunau-sv-austria-salzburg@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260725T133000Z
+DTEND:20260725T151500Z
+SUMMARY:SV Wals-Grünau 1-5 SV Austria Salzburg
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Hans-Ludwig-Stadion\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-sv-austria-salzburg-first-vienna-fc-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:AUSTRIA SALZBURG | ऑस्ट्रियाई कप | दू
+ सरा दौर | 🏟️ | First Vienna FC 🇦🇹
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Max-Aicher-Stadion\, Salzbu
+ rg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-sv-austria-salzburg-first-vienna-fc@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260905T143000Z
+DTEND:20260905T161500Z
+SUMMARY:SV Austria Salzburg 0-4 First Vienna FC
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Max-Aicher-Stadion\, Salzburg
+END:VEVENT
+END:VCALENDAR

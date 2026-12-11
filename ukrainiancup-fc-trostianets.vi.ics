@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Trostianets · Cúp Ukraina
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TROSTIANETS | Cúp Ukraina | Vòng 1/32 | ✈️ | Kolos Polonne 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Avanhard\, Zviahel\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20260822-kolos-polonne-fc-trostianets@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260822T100000Z
+DTEND:20260822T114500Z
+SUMMARY:Kolos Polonne 1-2 FC Trostianets
+DESCRIPTION:Cúp Ukraina
+LOCATION:Avanhard\, Zviahel\, Zhytomyr Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:TROSTIANETS | Cúp Ukraina | Vòng 1/16 | 🏟️ | FC Chernihiv 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 10:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: imeni Kutsa\, Trostyanets
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20261006-fc-trostianets-fc-chernihiv@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20261006T080000Z
+DTEND:20261006T094500Z
+SUMMARY:FC Trostianets 2-4 FC Chernihiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:imeni Kutsa\, Trostyanets
+END:VEVENT
+END:VCALENDAR

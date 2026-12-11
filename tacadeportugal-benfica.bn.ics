@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benfica · তাসা দে পোর্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:BENFICA | তাসা দে পোর্তুগাল | চত
+ ুর্থ রাউন্ড | ✈️ | Torreense 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261122-torreense-benfica@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Torreense 1-3 Benfica
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-benfica-tondela-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:BENFICA | তাসা দে পোর্তুগাল | পঞ
+ ্চম রাউন্ড | 🏟️ | Tondela 🇵🇹
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ত
+ াসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261217-benfica-tondela@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Benfica - Tondela · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · তাসা দে পোর্তুগাল
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lecce · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260817-palermo-lecce-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:LECCE | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Paler
+ mo 🇮🇹
+DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260817-palermo-lecce@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260817T191500Z
+DTEND:20260817T210000Z
+SUMMARY:Palermo 2-0 Lecce
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dallas Cowboys · एनएफएल
+BEGIN:VEVENT
+UID:nfl-20261220-los-angeles-rams-dallas-cowboys-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:DALLAS COWBOYS | एनएफएल | मै15 | ✈️ | Los Angel
+ es Rams 🇺🇸
+DESCRIPTION:किकऑफ़: 22:25 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-los-angeles-rams-dallas-cowboys@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T212500Z
+DTEND:20261220T231000Z
+SUMMARY:Los Angeles Rams - Dallas Cowboys
+DESCRIPTION:एनएफएल
+LOCATION:SoFi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:DALLAS COWBOYS | एनएफएल | मै16 | 🏟️ | Jacksonv
+ ille Jaguars 🇺🇸
+DESCRIPTION:किकऑफ़: 02:20 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261228-dallas-cowboys-jacksonville-jaguars@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261228T012000Z
+DTEND:20261228T030500Z
+SUMMARY:Dallas Cowboys - Jacksonville Jaguars
+DESCRIPTION:एनएफएल
+LOCATION:AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-dallas-cowboys-new-york-giants-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DALLAS COWBOYS | एनएफएल | मै17 | 🏟️ | New York
+  Giants 🇺🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · एनएफएल
+ \nस्टेडियम: AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-dallas-cowboys-new-york-giants@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270103T180000Z
+DTEND:20270103T194500Z
+SUMMARY:Dallas Cowboys - New York Giants
+DESCRIPTION:एनएफएल
+LOCATION:AT&T Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-washington-commanders-dallas-cowboys-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DALLAS COWBOYS | एनएफएल | मै18 | ✈️ | Washingto
+ n Commanders 🇺🇸
+DESCRIPTION:समय पुष्टि लंबित · एनएफए
+ ल
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-washington-commanders-dallas-cowboys@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Washington Commanders - Dallas Cowboys · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एनएफएल
+END:VEVENT
+END:VCALENDAR

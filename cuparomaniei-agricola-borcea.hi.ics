@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agricola Borcea · कूपा रोमानिएई
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-axiopolis-cernavoda-agricola-borcea-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:BORCEA | कूपा रोमानिएई | दूसरा 
+ दौर | ✈️ | Axiopolis Cernavodă 🇷🇴
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · कूपा र
+ ोमानिएई\nस्टेडियम: Trust\, Cernavodă
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260805-axiopolis-cernavoda-agricola-borcea@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260805T143000Z
+DTEND:20260805T161500Z
+SUMMARY:Axiopolis Cernavodă 1-3 Agricola Borcea
+DESCRIPTION:कूपा रोमानिएई
+LOCATION:Trust\, Cernavodă
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-agricola-borcea-unirea-slobozia-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:BORCEA | कूपा रोमानिएई | तीसरा 
+ दौर | 🏟️ | Unirea Slobozia 🇷🇴
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · कूपा र
+ ोमानिएई\nस्टेडियम: Comunal\, Borcea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-agricola-borcea-unirea-slobozia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Agricola Borcea 1-4 Unirea Slobozia
+DESCRIPTION:कूपा रोमानिएई
+LOCATION:Comunal\, Borcea
+END:VEVENT
+END:VCALENDAR

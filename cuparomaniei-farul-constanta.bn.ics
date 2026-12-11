@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farul Constanța · কুপা রোমানিয়ে
+ ই
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-bihor-oradea-farul-constanta-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:FARUL | কুপা রোমানিয়েই | প্লে-
+ অফ পর্ব | ✈️ | Bihor Oradea 🇷🇴
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কুপা রো
+ মানিয়েই\nস্টেডিয়াম: Iuliu Bodola\, O
+ radea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-bihor-oradea-farul-constanta@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Bihor Oradea 1-0 Farul Constanța
+DESCRIPTION:কুপা রোমানিয়েই
+LOCATION:Iuliu Bodola\, Oradea
+END:VEVENT
+END:VCALENDAR

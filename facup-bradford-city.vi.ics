@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bradford City · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BRADFORD | Cúp FA | Vòng thứ nhất | 🏟️ | Marine 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp FA\nSân vậ
+ n động: Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-bradford-city-marine@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Bradford City 7-0 Marine
+DESCRIPTION:Cúp FA
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:BRADFORD | Cúp FA | Vòng thứ hai | ✈️ | Wimborne Town 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · Cúp FA\nSân vậ
+ n động: The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wimborne-town-bradford-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T193000Z
+DTEND:20261204T211500Z
+SUMMARY:Wimborne Town 0-2 Bradford City
+DESCRIPTION:Cúp FA
+LOCATION:The Wyatt Homes Stadium\, Wimborne Minster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRADFORD | Cúp FA | Vòng thứ ba | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Chờ xác nhận giờ · Cúp FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bradford-city-arsenal@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bradford City - Arsenal · TBD
+DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · C
+ úp FA
+END:VEVENT
+END:VCALENDAR

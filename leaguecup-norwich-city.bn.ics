@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norwich City · লিগ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:NORWICH | লিগ কাপ | প্রথম রাউন্ড 
+ - দক্ষিণ বিভাগ | 🏟️ | Milton Keynes Dons 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Norwich City 4-1 Milton Keynes Dons
+DESCRIPTION:লিগ কাপ
+LOCATION:Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:NORWICH | লিগ কাপ | দ্বিতীয় রাউ
+ ন্ড - দক্ষিণ বিভাগ | ✈️ | Cardiff City 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-cardiff-city-norwich-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T180000Z
+DTEND:20260825T194500Z
+SUMMARY:Cardiff City 1-2 Norwich City
+DESCRIPTION:লিগ কাপ
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260917-manchester-city-norwich-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:NORWICH | লিগ কাপ | তৃতীয় রাউন্
+ ড | ✈️ | Manchester City 🇬🇧
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260917-manchester-city-norwich-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260917T183000Z
+DTEND:20260917T201500Z
+SUMMARY:Manchester City 5-0 Norwich City
+DESCRIPTION:লিগ কাপ
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+END:VCALENDAR

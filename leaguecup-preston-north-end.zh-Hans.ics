@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Preston North End · 联赛杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:PRESTON | 联赛杯 | 第一轮 - 北区 | 🏟️ | Huddersfield T
+ own 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 联赛杯\n球场: Goodison Pa
+ rk\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-preston-north-end-huddersfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Preston North End 1-1 Huddersfield Town
+DESCRIPTION:联赛杯
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:PRESTON | 联赛杯 | 第二轮 - 北区 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 联赛杯\n球场: Deepdale\, 
+ Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-preston-north-end-everton@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T190000Z
+DTEND:20260826T204500Z
+SUMMARY:Preston North End 0-4 Everton
+DESCRIPTION:联赛杯
+LOCATION:Deepdale\, Preston
+END:VEVENT
+END:VCALENDAR

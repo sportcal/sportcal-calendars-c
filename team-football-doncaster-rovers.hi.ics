@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Doncaster Rovers · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-stockport-county-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:DONCASTER | लीग कप | पहला दौर - उत्
+ तरी खंड | ✈️ | Stockport County 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-stockport-county-doncaster-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Stockport County 1-1 Doncaster Rovers
+DESCRIPTION:लीग कप
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-doncaster-rovers-middlesbrough-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:DONCASTER | लीग कप | दूसरा दौर - उत
+ ्तरी खंड | 🏟️ | Middlesbrough 🇬🇧
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-doncaster-rovers-middlesbrough@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T183000Z
+DTEND:20260825T201500Z
+SUMMARY:Doncaster Rovers 1-3 Middlesbrough
+DESCRIPTION:लीग कप
+LOCATION:Eco-Power Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-doncaster-rovers-huddersfield-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:DONCASTER | ईएफएल ट्रॉफी | ग्रुप 
+ चरण - उत्तरी खंड | 🏟️ | Huddersfield Town 
+ 🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-doncaster-rovers-huddersfield-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T180000Z
+DTEND:20260908T194500Z
+SUMMARY:Doncaster Rovers 1-3 Huddersfield Town
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-doncaster-rovers-liverpool-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:DONCASTER | ईएफएल ट्रॉफी | ग्रुप 
+ चरण - उत्तरी खंड | 🏟️ | Liverpool U21 🇬
+ 🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-doncaster-rovers-liverpool-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Doncaster Rovers 1-0 Liverpool U21
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261103-rochdale-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:DONCASTER | ईएफएल ट्रॉफी | ग्रुप 
+ चरण - उत्तरी खंड | ✈️ | Rochdale 🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261103-rochdale-doncaster-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261103T190000Z
+DTEND:20261103T204500Z
+SUMMARY:Rochdale 1-4 Doncaster Rovers
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-kidderminster-harriers-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:DONCASTER | एफए कप | पहला दौर | ✈️ | Ki
+ dderminster Harriers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-kidderminster-harriers-doncaster-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Kidderminster Harriers 3-0 Doncaster Rovers
+DESCRIPTION:एफए कप
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:DONCASTER | ईएफएल ट्रॉफी | राउंड 
+ ऑफ़ 32 - उत्तरी खंड | ✈️ | Wigan Athletic 🇬
+ 🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: The Brick Community Stadium\
+ , Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-wigan-athletic-doncaster-rovers@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Wigan Athletic 0-2 Doncaster Rovers
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:The Brick Community Stadium\, Wigan
+END:VEVENT
+END:VCALENDAR

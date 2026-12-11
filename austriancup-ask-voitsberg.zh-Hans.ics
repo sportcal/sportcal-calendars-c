@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASK Voitsberg · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260724-dsv-leoben-ask-voitsberg-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260724
+DTEND;VALUE=DATE:20260725
+SUMMARY:VOITSBERG | 奥地利杯 | 第一轮 | ✈️ | DSV Leoben 🇦🇹
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 奥地利杯\n球场: Kartnigs
+  Werbeprofi Arena\, Leoben
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260724-dsv-leoben-ask-voitsberg@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260724T173000Z
+DTEND:20260724T191500Z
+SUMMARY:DSV Leoben 0-6 ASK Voitsberg
+DESCRIPTION:奥地利杯
+LOCATION:Kartnigs Werbeprofi Arena\, Leoben
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-ask-voitsberg-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:VOITSBERG | 奥地利杯 | 第二轮 | 🏟️ | SK Sturm Graz 🇦
+ 🇹
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 奥地利杯\n球场: Münzer 
+ Bioindustrie Sportpark\, Voitsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260905-ask-voitsberg-sk-sturm-graz@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260905T133000Z
+DTEND:20260905T151500Z
+SUMMARY:ASK Voitsberg 1-4 SK Sturm Graz
+DESCRIPTION:奥地利杯
+LOCATION:Münzer Bioindustrie Sportpark\, Voitsberg
+END:VEVENT
+END:VCALENDAR

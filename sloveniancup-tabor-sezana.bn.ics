@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tabor Sežana · স্লোভেনিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-tabor-sezana-jadran-hrpelje-kozina-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:TABOR SEŽANA | স্লোভেনিয়ান কাপ | 
+ প্রথম রাউন্ড | 🏟️ | Jadran Hrpelje-Kozina 🇸
+ 🇮
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Rajko Štolfa S
+ tadium\, Sežana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-tabor-sezana-jadran-hrpelje-kozina@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T173000Z
+DTEND:20260901T191500Z
+SUMMARY:Tabor Sežana 7-0 Jadran Hrpelje-Kozina
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Rajko Štolfa Stadium\, Sežana
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:TABOR SEŽANA | স্লোভেনিয়ান কাপ | 
+ দ্বিতীয় রাউন্ড | ✈️ | Izola 🇸🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Mestni stadion 
+ Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-izola-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T153000Z
+DTEND:20260908T171500Z
+SUMMARY:Izola 0-3 Tabor Sežana
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Mestni stadion Izola\, Izola
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-tabor-sezana-koper-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:TABOR SEŽANA | স্লোভেনিয়ান কাপ | 
+ রাউন্ড অব 32 | 🏟️ | Koper 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-tabor-sezana-koper@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Tabor Sežana 1-0 Koper
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-tabor-sezana-fuzinar-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:TABOR SEŽANA | স্লোভেনিয়ান কাপ | 
+ রাউন্ড অব 16 | 🏟️ | Fužinar 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261125-tabor-sezana-fuzinar@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Tabor Sežana 6-1 Fužinar
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:TABOR SEŽANA | স্লোভেনিয়ান কাপ | 
+ কোয়ার্টার-ফাইনাল | ✈️ | Brežice 1919
+  🇸🇮
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
+ ্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-brezice-1919-tabor-sezana@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Brežice 1919 - Tabor Sežana · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · স্লোভেনিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

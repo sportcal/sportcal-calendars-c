@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aviron Bayonnais FC · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-sag-cestas-aviron-bayonnais-fc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:BAYONNAIS | กุปเดอฟร็องซ์ | รอบท
+ ี่ 7 | ✈️ | SAG Cestas 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Complexe Sportif du Bouzet\,
+  Cestas
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-sag-cestas-aviron-bayonnais-fc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:SAG Cestas 0-1 Aviron Bayonnais FC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Complexe Sportif du Bouzet\, Cestas
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-aviron-bayonnais-fc-club-franciscain-dia@sportca
+ l
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:BAYONNAIS | กุปเดอฟร็องซ์ | รอบท
+ ี่ 8 | 🏟️ | Club Franciscain 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Didier Deschamps\, Bay
+ onne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-aviron-bayonnais-fc-club-franciscain@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Aviron Bayonnais FC 2-0 Club Franciscain
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Didier Deschamps\, Bayonne
+END:VEVENT
+END:VCALENDAR

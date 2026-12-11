@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paris Saint-Germain · ฟุตบอลชิงแชมป
+ ์สโมสรโลก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250615
+DTEND;VALUE=DATE:20250616
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | กลุ่ม B | 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250615-paris-saint-germain-atletico-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250615T190000Z
+DTEND:20250615T204500Z
+SUMMARY:Paris Saint-Germain 4-0 Atlético de Madrid
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250620
+DTEND;VALUE=DATE:20250621
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | กลุ่ม B | 🏟️ | Botafogo
+DESCRIPTION:เริ่มแข่ง: 03:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250620-paris-saint-germain-botafogo@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250620T010000Z
+DTEND:20250620T024500Z
+SUMMARY:Paris Saint-Germain 0-1 Botafogo
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:Rose Bowl\, Pasadena
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain-dia@sport
+ cal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | กลุ่ม B | ✈️ | Seattle Sounders FC
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250623-seattle-sounders-fc-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250623T190000Z
+DTEND:20250623T204500Z
+SUMMARY:Seattle Sounders FC 0-2 Paris Saint-Germain
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:Lumen Field\, Seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250629
+DTEND;VALUE=DATE:20250630
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | รอบ 16 ทีม | 🏟️ | Inter Miami CF
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250629-paris-saint-germain-inter-miami-cf@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250629T160000Z
+DTEND:20250629T174500Z
+SUMMARY:Paris Saint-Germain 4-0 Inter Miami CF
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250705
+DTEND;VALUE=DATE:20250706
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | รอบก่อนรองชนะเลิศ | 🏟️ | B
+ ayern Munich 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250705-paris-saint-germain-bayern-munich@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250705T160000Z
+DTEND:20250705T174500Z
+SUMMARY:Paris Saint-Germain 2-0 Bayern Munich
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:Mercedes-Benz Stadium\, Atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250709
+DTEND;VALUE=DATE:20250710
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | รอบรองชนะเลิศ | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:10 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250709-paris-saint-germain-real-madrid@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250709T191000Z
+DTEND:20250709T205500Z
+SUMMARY:Paris Saint-Germain 4-0 Real Madrid
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain-dia@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART;VALUE=DATE:20250713
+DTEND;VALUE=DATE:20250714
+SUMMARY:PSG | ฟุตบอลชิงแชมป์สโมสรโ
+ ลก | รอบชิงชนะเลิศ | ✈️ | Chelsea
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: MetLife Stadium\, East Rutherford
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250713-chelsea-paris-saint-germain@sportcal
+DTSTAMP:20261211T112023Z
+DTSTART:20250713T190000Z
+DTEND:20250713T204500Z
+SUMMARY:Chelsea 3-0 Paris Saint-Germain
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:MetLife Stadium\, East Rutherford
+END:VEVENT
+END:VCALENDAR

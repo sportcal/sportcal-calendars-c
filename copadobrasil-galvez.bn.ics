@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galvez · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260219-galvez-guapore-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:GALVEZ | কোপা দো ব্রাজিল | প্রথ
+ ম রাউন্ড | 🏟️ | Guaporé 🇧🇷
+DESCRIPTION:কিকঅফ: 01:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena da Floresta\,
+  Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260219-galvez-guapore@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260219T000000Z
+DTEND:20260219T014500Z
+SUMMARY:Galvez 1-1 Guaporé
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+END:VCALENDAR

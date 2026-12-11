@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:French Open · বিডব্লিউএফ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bwf-56dde755aa61da0a@wikipedia-sports-calendar
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261026
+SUMMARY:বিডব্লিউএফ | French Open
+DESCRIPTION:French Open · বিডব্লিউএফ ওয়ার
+ ্ল্ড ট্যুর
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sandefjord · 노르웨이컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-eidanger-sandefjord-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:SANDEFJORD | 노르웨이컵 | 첫 번째 라운드 | ✈️ | Eida
+ nger 🇳🇴
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Eidangerbanen\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-eidanger-sandefjord@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T140000Z
+DTEND:20260823T154500Z
+SUMMARY:Eidanger 0-15 Sandefjord
+DESCRIPTION:노르웨이컵
+LOCATION:Eidangerbanen\, Porsgrunn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-flint-sandefjord-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:SANDEFJORD | 노르웨이컵 | 두 번째 라운드 | ✈️ | Flin
+ t 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Flint Esso Arena\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260930-flint-sandefjord@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260930T160000Z
+DTEND:20260930T174500Z
+SUMMARY:Flint 0-1 Sandefjord
+DESCRIPTION:노르웨이컵
+LOCATION:Flint Esso Arena\, Tønsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-odd-sandefjord-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SANDEFJORD | 노르웨이컵 | 세 번째 라운드 | ✈️ | Odd 
+ 🇳🇴
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 노르웨이컵\n경기장:
+  Skagerak Arena\, Skien
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-odd-sandefjord@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Odd 3-1 Sandefjord
+DESCRIPTION:노르웨이컵
+LOCATION:Skagerak Arena\, Skien
+END:VEVENT
+END:VCALENDAR

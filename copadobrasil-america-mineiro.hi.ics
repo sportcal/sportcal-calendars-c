@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:América Mineiro · कोपा दो ब्रासील
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260305-america-mineiro-tirol-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:AMÉRICA MINEIRO | कोपा दो ब्रासील | द
+ ूसरा दौर | 🏟️ | Tirol 🇧🇷
+DESCRIPTION:किकऑफ़: 01:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Independência\, Belo
+  Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-america-mineiro-tirol@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260305T003000Z
+DTEND:20260305T021500Z
+SUMMARY:América Mineiro 1-1 Tirol
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Independência\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-barra-america-mineiro-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260313
+DTEND;VALUE=DATE:20260314
+SUMMARY:AMÉRICA MINEIRO | कोपा दो ब्रासील | त
+ ीसरा दौर | ✈️ | Barra 🇧🇷
+DESCRIPTION:किकऑफ़: 01:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Arena Barra FC\, Itaj
+ aí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260313-barra-america-mineiro@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260313T003000Z
+DTEND:20260313T021500Z
+SUMMARY:Barra 0-0 América Mineiro
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Arena Barra FC\, Itajaí
+END:VEVENT
+END:VCALENDAR

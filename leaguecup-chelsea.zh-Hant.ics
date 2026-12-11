@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chelsea · 聯賽盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260827-chelsea-luton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:CHELSEA | 聯賽盃 | 第二輪 - 南區 | 🏟️ | Luton Town 
+ 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 聯賽盃\n球場: Stamford Br
+ idge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-chelsea-luton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T183000Z
+DTEND:20260827T201500Z
+SUMMARY:Chelsea 2-0 Luton Town
+DESCRIPTION:聯賽盃
+LOCATION:Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260909-chelsea-leeds-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:CHELSEA | 聯賽盃 | 第三輪 | 🏟️ | Leeds United 🇬🇧
+DESCRIPTION:開賽: 21:15 (Europe/Madrid) · 聯賽盃\n球場: Stamford Br
+ idge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260909-chelsea-leeds-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260909T191500Z
+DTEND:20260909T210000Z
+SUMMARY:Chelsea 6-3 Leeds United
+DESCRIPTION:聯賽盃
+LOCATION:Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-liverpool-chelsea-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:CHELSEA | 聯賽盃 | 第四輪 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 聯賽盃\n球場: Anfield\, L
+ iverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-liverpool-chelsea@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T200000Z
+DTEND:20261028T214500Z
+SUMMARY:Liverpool 1-1 Chelsea
+DESCRIPTION:聯賽盃
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+END:VCALENDAR

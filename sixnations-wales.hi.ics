@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wales · सिक्स नेशंस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sixnations-20270206-france-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:WALES | सिक्स नेशंस | मै1 | ✈️ | France
+DESCRIPTION:किकऑफ़: 17:40 (Europe/Madrid) · सिक्स 
+ नेशंस\nस्टेडियम: Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270206-france-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270206T164000Z
+DTEND:20270206T182500Z
+SUMMARY:France - Wales
+DESCRIPTION:सिक्स नेशंस
+LOCATION:Stade de France\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270213-scotland-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:WALES | सिक्स नेशंस | मै2 | ✈️ | Scotla
+ nd
+DESCRIPTION:किकऑफ़: 17:40 (Europe/Madrid) · सिक्स 
+ नेशंस\nस्टेडियम: Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270213-scotland-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270213T164000Z
+DTEND:20270213T182500Z
+SUMMARY:Scotland - Wales
+DESCRIPTION:सिक्स नेशंस
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270220-wales-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:WALES | सिक्स नेशंस | मै3 | 🏟️ | Irela
+ nd
+DESCRIPTION:किकऑफ़: 15:10 (Europe/Madrid) · सिक्स 
+ नेशंस\nस्टेडियम: Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270220-wales-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270220T141000Z
+DTEND:20270220T155500Z
+SUMMARY:Wales - Ireland
+DESCRIPTION:सिक्स नेशंस
+LOCATION:Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270306-wales-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:WALES | सिक्स नेशंस | मै4 | 🏟️ | Engla
+ nd
+DESCRIPTION:किकऑफ़: 17:40 (Europe/Madrid) · सिक्स 
+ नेशंस\nस्टेडियम: Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270306-wales-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270306T164000Z
+DTEND:20270306T182500Z
+SUMMARY:Wales - England
+DESCRIPTION:सिक्स नेशंस
+LOCATION:Millennium Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270313-italy-wales-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:WALES | सिक्स नेशंस | मै5 | ✈️ | Italy
+DESCRIPTION:किकऑफ़: 15:10 (Europe/Madrid) · सिक्स 
+ नेशंस\nस्टेडियम: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:sixnations-20270313-italy-wales@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270313T141000Z
+DTEND:20270313T155500Z
+SUMMARY:Italy - Wales
+DESCRIPTION:सिक्स नेशंस
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+END:VCALENDAR

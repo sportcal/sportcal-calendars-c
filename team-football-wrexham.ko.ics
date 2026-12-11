@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrexham · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:WREXHAM | 리그컵 | 첫 번째 라운드 - 북부 지역 | ✈️
+  | Middlesbrough 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 리그컵\n경기장: River
+ side Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T190000Z
+DTEND:20260807T204500Z
+SUMMARY:Middlesbrough 1-0 Wrexham
+DESCRIPTION:리그컵
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WREXHAM | FA컵 | 세 번째 라운드 | 🏟️ | Watford 🇬🇧
+DESCRIPTION:시작 시간 미확정 · FA컵
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wrexham - Watford · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · FA컵
+END:VEVENT
+END:VCALENDAR

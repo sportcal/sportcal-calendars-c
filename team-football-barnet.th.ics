@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barnet · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-cambridge-united-barnet-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BARNET | ลีกคัพ | รอบแรก - โซนใต
+ ้ | ✈️ | Cambridge United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-cambridge-united-barnet@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T120000Z
+DTEND:20260808T134500Z
+SUMMARY:Cambridge United 2-1 Barnet
+DESCRIPTION:ลีกคัพ
+LOCATION:Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-barnet-arsenal-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260818
+DTEND;VALUE=DATE:20260819
+SUMMARY:BARNET | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Arsenal U21 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260818-barnet-arsenal-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260818T184500Z
+DTEND:20260818T203000Z
+SUMMARY:Barnet 5-1 Arsenal U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:BARNET | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | ✈️ | AFC Wimbledon 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: The Cherry Red Records Stadi
+ um\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-afc-wimbledon-barnet@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:AFC Wimbledon 0-0 Barnet
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:The Cherry Red Records Stadium\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-barnet-tranmere-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BARNET | เอฟเอคัพ | รอบแรก | 🏟️ | 
+ Tranmere Rovers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-barnet-tranmere-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Barnet 3-0 Tranmere Rovers
+DESCRIPTION:เอฟเอคัพ
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:BARNET | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Leyton Orient 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-barnet-leyton-orient@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Barnet 4-2 Leyton Orient
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-plymouth-parkway-barnet-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:BARNET | เอฟเอคัพ | รอบที่สอง | 
+ ✈️ | Plymouth Parkway 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Bolitho Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261206-plymouth-parkway-barnet@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261206T173000Z
+DTEND:20261206T191500Z
+SUMMARY:Plymouth Parkway 0-1 Barnet
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Bolitho Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:BARNET | อีเอฟแอลโทรฟี | รอบ 32 ท
+ ีม - โซนใต้ | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261222-barnet-leicester-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261222T190000Z
+DTEND:20261222T204500Z
+SUMMARY:Barnet - Leicester City
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:The Hive Stadium\, Edgware
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BARNET | เอฟเอคัพ | รอบที่สาม | 
+ 🏟️ | York City 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
+ พ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Barnet - York City · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เอ
+ ฟเอคัพ
+END:VEVENT
+END:VCALENDAR

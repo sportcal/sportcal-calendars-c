@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pafos · সাইপ্রাস কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:PAFOS | সাইপ্রাস কাপ | দ্বিতীয
+ ় রাউন্ড | ✈️ | Nea Salamis Famagusta 🇨🇾
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
+ াইপ্রাস কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Nea Salamis Famagusta - Pafos · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · সাইপ্রাস কাপ
+END:VEVENT
+END:VCALENDAR

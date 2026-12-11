@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Goianiense · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-atletico-goianiense-primavera-mt-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:ATLÉTICO GOIANIENSE | コパ・ド・ブラジル | 第2ラウン
+ ド | 🏟️ | Primavera-MT 🇧🇷
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-atletico-goianiense-primavera-mt@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T190000Z
+DTEND:20260225T204500Z
+SUMMARY:Atlético Goianiense 1-0 Primavera-MT
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-porto-velho-atletico-goianiense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:ATLÉTICO GOIANIENSE | コパ・ド・ブラジル | 第3ラウン
+ ド | ✈️ | Porto Velho 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Aluizio Ferreira\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-porto-velho-atletico-goianiense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260311T233000Z
+DTEND:20260312T011500Z
+SUMMARY:Porto Velho 0-1 Atlético Goianiense
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Aluizio Ferreira\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-atletico-goianiense-ponte-preta-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:ATLÉTICO GOIANIENSE | コパ・ド・ブラジル | 第4ラウン
+ ド | 🏟️ | Ponte Preta 🇧🇷
+DESCRIPTION:キックオフ: 00:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-atletico-goianiense-ponte-preta@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260318T230000Z
+DTEND:20260319T004500Z
+SUMMARY:Atlético Goianiense 1-0 Ponte Preta
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-athletico-paranaense-atletico-goianiense-dia@spor
+ tcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:ATLÉTICO GOIANIENSE | コパ・ド・ブラジル | 第5ラウン
+ ド | ✈️ | Athletico Paranaense 🇧🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-athletico-paranaense-atletico-goianiense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260424T003000Z
+DTEND:20260424T021500Z
+SUMMARY:Athletico Paranaense 0-0 Atlético Goianiense
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-atletico-goianiense-athletico-paranaense-dia@spor
+ tcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:ATLÉTICO GOIANIENSE | コパ・ド・ブラジル | 第5ラウン
+ ド | 🏟️ | Athletico Paranaense 🇧🇷
+DESCRIPTION:キックオフ: 00:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-atletico-goianiense-athletico-paranaense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T220000Z
+DTEND:20260514T234500Z
+SUMMARY:Atlético Goianiense 0-0 Athletico Paranaense
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Antônio Accioly\, Goiânia
+END:VEVENT
+END:VCALENDAR

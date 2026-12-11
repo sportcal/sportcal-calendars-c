@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radomlje · Piala Slovenia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-radomlje-smartno-infostyle-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:RADOMLJE | Piala Slovenia | Pusingan pertama | 🏟️ | Šmartno I
+ nfostyle 🇸🇮
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Slovenia\nStadium: 
+ Športni park Domžale\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-radomlje-smartno-infostyle@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T150000Z
+DTEND:20260826T164500Z
+SUMMARY:Radomlje 11-0 Šmartno Infostyle
+DESCRIPTION:Piala Slovenia
+LOCATION:Športni park Domžale\, Domžale
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-trbovlje-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:RADOMLJE | Piala Slovenia | Pusingan kedua | ✈️ | Rudar Trbovlj
+ e 🇸🇮
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Piala Slovenia\nStadium: 
+ Športni park Rudar Trbovlje\, Trbovlje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-trbovlje-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T143000Z
+DTEND:20260909T161500Z
+SUMMARY:Rudar Trbovlje 0-2 Radomlje
+DESCRIPTION:Piala Slovenia
+LOCATION:Športni park Rudar Trbovlje\, Trbovlje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-podvinci-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:RADOMLJE | Piala Slovenia | Pusingan 32 | ✈️ | Podvinci 🇸
+ 🇮
+DESCRIPTION:Piala Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261024-podvinci-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Podvinci 0-1 Radomlje
+DESCRIPTION:Piala Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261118-race-radomlje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:RADOMLJE | Piala Slovenia | Pusingan 16 | ✈️ | Rače 🇸🇮
+DESCRIPTION:Piala Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261118-race-radomlje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Rače 1-2 Radomlje
+DESCRIPTION:Piala Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:RADOMLJE | Piala Slovenia | Suku akhir | 🏟️ | Celje 🇸🇮
+DESCRIPTION:Masa belum disahkan · Piala Slovenia
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20270303-radomlje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Radomlje - Celje · TBD
+DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala Slovenia
+END:VEVENT
+END:VCALENDAR

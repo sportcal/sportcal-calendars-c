@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Milton Keynes Dons · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:MK DONS | ลีกคัพ | รอบแรก - โซนใต
+ ้ | ✈️ | Norwich City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-norwich-city-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Norwich City 4-1 Milton Keynes Dons
+DESCRIPTION:ลีกคัพ
+LOCATION:Carrow Road\, Norwich
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:MK DONS | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Crawley Town 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-milton-keynes-dons-crawley-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Milton Keynes Dons 4-1 Crawley Town
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-milton-keynes-dons-brentford-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:MK DONS | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | 🏟️ | Brentford U21 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-milton-keynes-dons-brentford-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Milton Keynes Dons 7-1 Brentford U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-milton-keynes-dons-swindon-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MK DONS | เอฟเอคัพ | รอบแรก | 🏟️ |
+  Swindon Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-milton-keynes-dons-swindon-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Milton Keynes Dons 2-1 Swindon Town
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bromley-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:MK DONS | อีเอฟแอลโทรฟี | รอบแบ
+ ่งกลุ่ม - โซนใต้ | ✈️ | Bromley 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-bromley-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T193000Z
+DTEND:20261110T211500Z
+SUMMARY:Bromley 1-2 Milton Keynes Dons
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:MK DONS | เอฟเอคัพ | รอบที่สอง | 
+ ✈️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261204-wycombe-wanderers-milton-keynes-dons@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261204T194500Z
+DTEND:20261204T213000Z
+SUMMARY:Wycombe Wanderers 0-2 Milton Keynes Dons
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:MK DONS | อีเอฟแอลโทรฟี | รอบ 32 
+ ทีม - โซนใต้ | 🏟️ | Chelsea U21 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · อีเ
+ อฟแอลโทรฟี\nสนาม: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-milton-keynes-dons-chelsea-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Milton Keynes Dons 4-1 Chelsea U21
+DESCRIPTION:อีเอฟแอลโทรฟี
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-milton-keynes-dons-cardiff-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MK DONS | เอฟเอคัพ | รอบที่สาม | 
+ 🏟️ | Cardiff City 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
+ พ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-milton-keynes-dons-cardiff-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Milton Keynes Dons - Cardiff City · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เอ
+ ฟเอคัพ
+END:VEVENT
+END:VCALENDAR

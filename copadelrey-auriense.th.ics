@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Auriense · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-auriense-san-jose-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:AURIENSE | โกปา เดล เรย์ | รอบเบื
+ ้องต้น - เลกแรก | 🏟️ | San José 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Campo de Oira\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-auriense-san-jose@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T100000Z
+DTEND:20260927T114500Z
+SUMMARY:Auriense 2-0 San José
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Campo de Oira\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-san-jose-auriense-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:AURIENSE | โกปา เดล เรย์ | รอบเบื
+ ้องต้น - เลกที่สอง | ✈️ | San José 🇪
+ 🇸
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: San Juan de Garray\, Soria
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-san-jose-auriense@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261004T140000Z
+DTEND:20261004T154500Z
+SUMMARY:San José 1-0 Auriense
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:San Juan de Garray\, Soria
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-auriense-deportivo-a-coruna-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:AURIENSE | โกปา เดล เรย์ | รอบแรก
+  - Grup 1 | 🏟️ | Deportivo A Coruña 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: O Couto\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-auriense-deportivo-a-coruna@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T200000Z
+DTEND:20261029T214500Z
+SUMMARY:Auriense 0-3 Deportivo A Coruña
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:O Couto\, Ourense
+END:VEVENT
+END:VCALENDAR

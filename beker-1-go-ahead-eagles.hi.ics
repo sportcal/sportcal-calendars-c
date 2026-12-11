@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(1) Go Ahead Eagles · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20261027-koninklijke-hfc-1-go-ahead-eagles-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:GO AHEAD | केएनवीबी बेकर | पहला द
+ ौर | ✈️ | Koninklijke HFC 🇳🇱
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Spanjaardslaan\, 
+ Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261027-koninklijke-hfc-1-go-ahead-eagles@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261027T200000Z
+DTEND:20261027T214500Z
+SUMMARY:Koninklijke HFC 0-5 (1) Go Ahead Eagles
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Spanjaardslaan\, Haarlem
+END:VEVENT
+END:VCALENDAR

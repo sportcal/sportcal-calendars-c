@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:York City · Piala FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-york-city-northampton-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:YORK | Piala FA | Pusingan pertama | 🏟️ | Northampton Town 
+ 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala FA\nStadium: York Co
+ mmunity Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-york-city-northampton-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:York City 4-0 Northampton Town
+DESCRIPTION:Piala FA
+LOCATION:York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-york-city-carlisle-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:YORK | Piala FA | Pusingan kedua | 🏟️ | Carlisle United 🇬
+ 🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala FA\nStadium: York Co
+ mmunity Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-york-city-carlisle-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:York City 6-2 Carlisle United
+DESCRIPTION:Piala FA
+LOCATION:York Community Stadium\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:YORK | Piala FA | Pusingan ketiga | ✈️ | Barnet 🇬🇧
+DESCRIPTION:Masa belum disahkan · Piala FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-barnet-york-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Barnet - York City · TBD
+DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala FA
+END:VEVENT
+END:VCALENDAR

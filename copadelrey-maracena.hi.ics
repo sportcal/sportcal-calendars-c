@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maracena · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260927-maracena-tavernes-de-la-valldigna-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:MARACENA | कोपा डेल रे | प्रारंभि
+ क दौर - पहला लेग | 🏟️ | Tavernes de la Valldign
+ a 🇪🇸
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Ciudad Deportiva de Maracena\, Ma
+ racena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260927-maracena-tavernes-de-la-valldigna@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260927T160000Z
+DTEND:20260927T174500Z
+SUMMARY:Maracena 1-1 Tavernes de la Valldigna
+DESCRIPTION:कोपा डेल रे
+LOCATION:Ciudad Deportiva de Maracena\, Maracena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-tavernes-de-la-valldigna-maracena-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:MARACENA | कोपा डेल रे | प्रारंभि
+ क दौर - दूसरा लेग | ✈️ | Tavernes de la Valldi
+ gna 🇪🇸
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Municipal\, Tavernes de la Valldi
+ gna
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261004-tavernes-de-la-valldigna-maracena@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261004T160000Z
+DTEND:20261004T174500Z
+SUMMARY:Tavernes de la Valldigna 0-0 Maracena
+DESCRIPTION:कोपा डेल रे
+LOCATION:Municipal\, Tavernes de la Valldigna
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newell's Old Boys · কোপা আর্জেন্টি
+ না
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260330-newell-s-old-boys-acassuso-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:NEWELL'S OLD BOYS | কোপা আর্জেন্টিনা 
+ | রাউন্ড অব 64 | 🏟️ | Acassuso 🇦🇷
+DESCRIPTION:কিকঅফ: 01:15 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Nuevo Monumen
+ tal\, Rafaela\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260330-newell-s-old-boys-acassuso@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260329T231500Z
+DTEND:20260330T010000Z
+SUMMARY:Newell's Old Boys 0-2 Acassuso
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
+END:VEVENT
+END:VCALENDAR

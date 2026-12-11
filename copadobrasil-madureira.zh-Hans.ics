@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Madureira · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-bare-madureira-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:MADUREIRA | 巴西杯 | 第一轮 | ✈️ | Baré 🇧🇷
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 巴西杯\n球场: Canarinho\,
+  Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-bare-madureira@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T200000Z
+DTEND:20260218T214500Z
+SUMMARY:Baré 0-3 Madureira
+DESCRIPTION:巴西杯
+LOCATION:Canarinho\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-madureira-abc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:MADUREIRA | 巴西杯 | 第二轮 | 🏟️ | ABC 🇧🇷
+DESCRIPTION:开赛: 22:00 (Europe/Madrid) · 巴西杯\n球场: Aniceto Mos
+ coso\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-madureira-abc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T210000Z
+DTEND:20260225T224500Z
+SUMMARY:Madureira 1-0 ABC
+DESCRIPTION:巴西杯
+LOCATION:Aniceto Moscoso\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-madureira-aguia-de-maraba-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:MADUREIRA | 巴西杯 | 第三轮 | 🏟️ | Águia de Marabá 
+ 🇧🇷
+DESCRIPTION:开赛: 22:00 (Europe/Madrid) · 巴西杯\n球场: Aniceto Mos
+ coso\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-madureira-aguia-de-maraba@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260312T210000Z
+DTEND:20260312T224500Z
+SUMMARY:Madureira 0-1 Águia de Marabá
+DESCRIPTION:巴西杯
+LOCATION:Aniceto Moscoso\, Rio de Janeiro
+END:VEVENT
+END:VCALENDAR

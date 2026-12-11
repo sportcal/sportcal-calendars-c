@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrexham · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:WREXHAM | Piala Liga | Pusingan pertama - Zon utara | ✈️ | Midd
+ lesbrough 🇬🇧
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Piala Liga\nStadium: River
+ side Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260807T190000Z
+DTEND:20260807T204500Z
+SUMMARY:Middlesbrough 1-0 Wrexham
+DESCRIPTION:Piala Liga
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:WREXHAM | Piala FA | Pusingan ketiga | 🏟️ | Watford 🇬🇧
+DESCRIPTION:Masa belum disahkan · Piala FA
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-wrexham-watford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Wrexham - Watford · TBD
+DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala FA
+END:VEVENT
+END:VCALENDAR

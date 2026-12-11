@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pisa · โคปปาอิตาเลีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260817-pisa-empoli-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:PISA | โคปปาอิตาเลีย | รอบแรก
+  | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Arena Garibaldi\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260817-pisa-empoli@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260817T160000Z
+DTEND:20260817T174500Z
+SUMMARY:Pisa 1-1 Empoli
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Arena Garibaldi\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-fiorentina-pisa-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:PISA | โคปปาอิตาเลีย | รอบที่
+ สอง | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Artemio Franchi\, Flo
+ rence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260915-fiorentina-pisa@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Fiorentina 3-0 Pisa
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+END:VCALENDAR

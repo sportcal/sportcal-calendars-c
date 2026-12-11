@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trem · 巴西盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:TREM | 巴西盃 | 第二輪 | 🏟️ | Fluminense-PI 🇧🇷
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 巴西盃\n球場: Augusto Ant
+ unes\, Santana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260305T190000Z
+DTEND:20260305T204500Z
+SUMMARY:Trem 0-0 Fluminense-PI
+DESCRIPTION:巴西盃
+LOCATION:Augusto Antunes\, Santana
+END:VEVENT
+END:VCALENDAR

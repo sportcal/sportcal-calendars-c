@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santos · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260423-santos-coritiba-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | পঞ্চ
+ ম রাউন্ড | 🏟️ | Coritiba 🇧🇷
+DESCRIPTION:কিকঅফ: 00:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Vila Belmiro\, Sant
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260423-santos-coritiba@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260422T223000Z
+DTEND:20260423T001500Z
+SUMMARY:Santos 0-0 Coritiba
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-coritiba-santos-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260514
+DTEND;VALUE=DATE:20260515
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | পঞ্চ
+ ম রাউন্ড | ✈️ | Coritiba 🇧🇷
+DESCRIPTION:কিকঅফ: 00:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Estádio Couto Pere
+ ira\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260514-coritiba-santos@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260513T223000Z
+DTEND:20260514T001500Z
+SUMMARY:Coritiba 0-2 Santos
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio Couto Pereira\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-santos-remo-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | রাউন
+ ্ড অব 16 | 🏟️ | Remo 🇧🇷
+DESCRIPTION:কিকঅফ: 02:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Vila Belmiro\, Sant
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260802-santos-remo@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260802T000000Z
+DTEND:20260802T014500Z
+SUMMARY:Santos 0-0 Remo
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260805-remo-santos-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | রাউন
+ ্ড অব 16 | ✈️ | Remo 🇧🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Mangueirão\, Belé
+ m
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260805-remo-santos@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260805T003000Z
+DTEND:20260805T021500Z
+SUMMARY:Remo 0-1 Santos
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Mangueirão\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260827-palmeiras-santos-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | কোয়
+ ার্টার-ফাইনাল | ✈️ | Palmeiras 🇧🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Nubank Parque\, Sã
+ o Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260827-palmeiras-santos@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260827T003000Z
+DTEND:20260827T021500Z
+SUMMARY:Palmeiras 3-0 Santos
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Nubank Parque\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260903-santos-palmeiras-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:SANTOS | কোপা দো ব্রাজিল | কোয়
+ ার্টার-ফাইনাল | 🏟️ | Palmeiras 🇧🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Vila Belmiro\, Sant
+ os
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260903-santos-palmeiras@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260903T003000Z
+DTEND:20260903T021500Z
+SUMMARY:Santos 0-0 Palmeiras
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Vila Belmiro\, Santos
+END:VEVENT
+END:VCALENDAR

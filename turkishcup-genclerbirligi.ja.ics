@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gençlerbirliği · トルコカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GENÇLER | トルコカップ | 第3ラウンド | 🏟️ | Karak
+ öprü Belediyespor 🇹🇷
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261029-genclerbirligi-karakopru-belediyespor@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261029T123000Z
+DTEND:20261029T141500Z
+SUMMARY:Gençlerbirliği 5-0 Karaköprü Belediyespor
+DESCRIPTION:トルコカップ
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:GENÇLER | トルコカップ | 第4ラウンド | ✈️ | Ankarag
+ ücü 🇹🇷
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261203-ankaragucu-genclerbirligi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261203T150000Z
+DTEND:20261203T164500Z
+SUMMARY:Ankaragücü 1-3 Gençlerbirliği
+DESCRIPTION:トルコカップ
+LOCATION:Eryaman\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-band-rmaspor-genclerbirligi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:GENÇLER | トルコカップ | 第5ラウンド | ✈️ | Bandır
+ maspor 🇹🇷
+DESCRIPTION:キックオフ: 11:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Bandırma 17 Eylül\, Balikesir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-band-rmaspor-genclerbirligi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261223T100000Z
+DTEND:20261223T114500Z
+SUMMARY:Bandırmaspor - Gençlerbirliği
+DESCRIPTION:トルコカップ
+LOCATION:Bandırma 17 Eylül\, Balikesir
+END:VEVENT
+END:VCALENDAR

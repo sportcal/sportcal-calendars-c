@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ireland · सिक्स नेशंस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:wsixnations-20270410-scotland-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:IRELAND | सिक्स नेशंस | मै1 | ✈️ | Scot
+ land
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · महिला 
+ सिक्स नेशंस\nस्टेडियम: Murrayfield Sta
+ dium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270410-scotland-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270410T160000Z
+DTEND:20270410T174500Z
+SUMMARY:Scotland - Ireland
+DESCRIPTION:महिला सिक्स नेशंस
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:IRELAND | सिक्स नेशंस | मै2 | 🏟️ | Fra
+ nce
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · महिला 
+ सिक्स नेशंस\nस्टेडियम: Dexcom Stadium\
+ , Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270417-ireland-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270417T133000Z
+DTEND:20270417T151500Z
+SUMMARY:Ireland - France
+DESCRIPTION:महिला सिक्स नेशंस
+LOCATION:Dexcom Stadium\, Galway
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-wales-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:IRELAND | सिक्स नेशंस | मै3 | ✈️ | Wale
+ s
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · महिला 
+ सिक्स नेशंस\nस्टेडियम: Cardiff Arms Pa
+ rk\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270424-wales-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270424T113000Z
+DTEND:20270424T131500Z
+SUMMARY:Wales - Ireland
+DESCRIPTION:महिला सिक्स नेशंस
+LOCATION:Cardiff Arms Park\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:IRELAND | सिक्स नेशंस | मै4 | 🏟️ | Eng
+ land
+DESCRIPTION:किकऑफ़: 15:45 (Europe/Madrid) · महिला 
+ सिक्स नेशंस\nस्टेडियम: Aviva Stadium\,
+  Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270508-ireland-england@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270508T134500Z
+DTEND:20270508T153000Z
+SUMMARY:Ireland - England
+DESCRIPTION:महिला सिक्स नेशंस
+LOCATION:Aviva Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:IRELAND | सिक्स नेशंस | मै5 | ✈️ | Ital
+ y
+DESCRIPTION:किकऑफ़: 13:15 (Europe/Madrid) · महिला 
+ सिक्स नेशंस
+END:VEVENT
+BEGIN:VEVENT
+UID:wsixnations-20270515-italy-ireland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270515T111500Z
+DTEND:20270515T130000Z
+SUMMARY:Italy - Ireland
+DESCRIPTION:महिला सिक्स नेशंस
+END:VEVENT
+END:VCALENDAR

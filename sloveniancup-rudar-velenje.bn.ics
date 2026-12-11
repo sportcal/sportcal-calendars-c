@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rudar Velenje · স্লোভেনিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-smartno-1928-rudar-velenje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:RUDAR VELENJE | স্লোভেনিয়ান কাপ | 
+ প্রথম রাউন্ড | ✈️ | Šmartno 1928 🇸🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Stadion Šmartn
+ o ob Paki\, Šmartno ob Paki
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-smartno-1928-rudar-velenje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Šmartno 1928 1-7 Rudar Velenje
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Stadion Šmartno ob Paki\, Šmartno ob Paki
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:RUDAR VELENJE | স্লোভেনিয়ান কাপ | 
+ দ্বিতীয় রাউন্ড | 🏟️ | Celje 🇸🇮
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Mestni stadion 
+ Ob jezeru\, Velenje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260909-rudar-velenje-celje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260909T163000Z
+DTEND:20260909T181500Z
+SUMMARY:Rudar Velenje 0-3 Celje
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Mestni stadion Ob jezeru\, Velenje
+END:VEVENT
+END:VCALENDAR

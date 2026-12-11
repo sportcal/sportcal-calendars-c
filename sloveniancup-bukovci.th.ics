@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bukovci · สโลวีเนียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-dornava-bukovci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:BUKOVCI | สโลวีเนียนคัพ | รอบแร
+ ก | ✈️ | Dornava 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče Dornava\, Dornava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-dornava-bukovci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Dornava 0-5 Bukovci
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Igrišče Dornava\, Dornava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260915-bukovci-podvinci-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:BUKOVCI | สโลวีเนียนคัพ | รอบที
+ ่สอง | 🏟️ | Podvinci 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Igrišče Bukovci\, Markovci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260915-bukovci-podvinci@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260915T170000Z
+DTEND:20260915T184500Z
+SUMMARY:Bukovci 2-6 Podvinci
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Igrišče Bukovci\, Markovci
+END:VEVENT
+END:VCALENDAR

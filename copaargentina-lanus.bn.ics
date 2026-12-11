@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lanús · কোপা আর্জেন্টিনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260119-lanus-sarmiento-lb-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260119
+DTEND;VALUE=DATE:20260120
+SUMMARY:LANÚS | কোপা আর্জেন্টিনা | রাউ
+ ন্ড অব 64 | 🏟️ | Sarmiento (LB) 🇦🇷
+DESCRIPTION:কিকঅফ: 01:15 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Ciudad de Cas
+ eros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260119-lanus-sarmiento-lb@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260119T001500Z
+DTEND:20260119T020000Z
+SUMMARY:Lanús 4-1 Sarmiento (LB)
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Ciudad de Caseros\, Caseros\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260530-instituto-lanus-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:LANÚS | কোপা আর্জেন্টিনা | রাউ
+ ন্ড অব 32 | ✈️ | Instituto 🇦🇷
+DESCRIPTION:কিকঅফ: 23:00 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Marcelo Biels
+ a\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260530-instituto-lanus@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260530T210000Z
+DTEND:20260530T224500Z
+SUMMARY:Instituto 2-1 Lanús
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Marcelo Bielsa\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+END:VCALENDAR

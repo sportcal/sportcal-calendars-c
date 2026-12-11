@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stevenage · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-oxford-united-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:STEVENAGE | 足總盃 | 第一輪 | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: Kassam Stad
+ ium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-oxford-united-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Oxford United 0-1 Stevenage
+DESCRIPTION:足總盃
+LOCATION:Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:STEVENAGE | 足總盃 | 第二輪 | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: St James Pa
+ rk\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:足總盃
+LOCATION:St James Park\, Exeter
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mansfield Town · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:MANSFIELD | FA컵 | 첫 번째 라운드 | 🏟️ | Macclesfield 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · FA컵\n경기장: Field Mil
+ l\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-mansfield-town-macclesfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Mansfield Town 3-0 Macclesfield
+DESCRIPTION:FA컵
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:MANSFIELD | FA컵 | 두 번째 라운드 | ✈️ | Colchester Unit
+ ed 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · FA컵\n경기장: Colcheste
+ r Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-colchester-united-mansfield-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Colchester United 0-1 Mansfield Town
+DESCRIPTION:FA컵
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:MANSFIELD | FA컵 | 세 번째 라운드 | 🏟️ | Tottenham Hots
+ pur 🇬🇧
+DESCRIPTION:시작 시간 미확정 · FA컵
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · FA컵
+END:VEVENT
+END:VCALENDAR

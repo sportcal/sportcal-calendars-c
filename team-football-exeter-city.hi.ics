@@ -1,0 +1,167 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Exeter City · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260810-plymouth-argyle-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:EXETER | लीग कप | पहला दौर - दक्ष
+ िणी खंड | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260810-plymouth-argyle-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260810T190000Z
+DTEND:20260810T204500Z
+SUMMARY:Plymouth Argyle 2-0 Exeter City
+DESCRIPTION:लीग कप
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-exeter-city-tottenham-hotspur-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:EXETER | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | 🏟️ | Tottenham Hotspur U21
+  🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260908-exeter-city-tottenham-hotspur-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260908T180000Z
+DTEND:20260908T194500Z
+SUMMARY:Exeter City 2-0 Tottenham Hotspur U21
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-cheltenham-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:EXETER | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | ✈️ | Cheltenham Town 🇬
+ 🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-cheltenham-town-exeter-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Cheltenham Town 2-2 Exeter City
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-exeter-city-oxford-united-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:EXETER | ईएफएल ट्रॉफी | ग्रुप च
+ रण - दक्षिणी खंड | 🏟️ | Oxford United 🇬
+ 🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261006-exeter-city-oxford-united@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261006T180000Z
+DTEND:20261006T194500Z
+SUMMARY:Exeter City 2-2 Oxford United
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:St. James' Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:EXETER | एफए कप | पहला दौर | ✈️ | Hudde
+ rsfield Town 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-huddersfield-town-exeter-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Huddersfield Town 1-2 Exeter City
+DESCRIPTION:एफए कप
+LOCATION:Kirklees Stadium\, Huddersfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:EXETER | एफए कप | दूसरा दौर | 🏟️ | S
+ tevenage 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-exeter-city-stevenage@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Exeter City 3-1 Stevenage
+DESCRIPTION:एफए कप
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-cambridge-united-exeter-city-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:EXETER | ईएफएल ट्रॉफी | राउंड ऑ
+ फ़ 32 - दक्षिणी खंड | ✈️ | Cambridge United 
+ 🇬🇧
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · ईएफएल 
+ ट्रॉफी\nस्टेडियम: Cledara Abbey Stadium\, Camb
+ ridge
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-cambridge-united-exeter-city@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Cambridge United 1-0 Exeter City
+DESCRIPTION:ईएफएल ट्रॉफी
+LOCATION:Cledara Abbey Stadium\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:EXETER | एफए कप | तीसरा दौर | 🏟️ | M
+ anchester City 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · एफए क
+ प
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-exeter-city-manchester-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Exeter City - Manchester City · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एफए कप
+END:VEVENT
+END:VCALENDAR

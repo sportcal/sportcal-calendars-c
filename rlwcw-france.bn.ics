@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:France · মহিলা রাগবি লিগ বিশ
+ ্বকাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:rlwcw-20261017-papua-new-guinea-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:FRANCE | মহিলা রাগবি লিগ বিশ্ব
+ কাপ | ম্যা1 | ✈️ | Papua New Guinea
+DESCRIPTION:কিকঅফ: 04:15 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261017-papua-new-guinea-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261017T021500Z
+DTEND:20261017T040000Z
+SUMMARY:Papua New Guinea - France
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:PNG Football Stadium\, Port Moresby
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261025-new-zealand-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:FRANCE | মহিলা রাগবি লিগ বিশ্ব
+ কাপ | ম্যা2 | ✈️ | New Zealand
+DESCRIPTION:কিকঅফ: 03:50 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261025-new-zealand-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261025T025000Z
+DTEND:20261025T043500Z
+SUMMARY:New Zealand - France
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:Te Kaha Stadium\, Christchurch
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-fiji-france-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:FRANCE | মহিলা রাগবি লিগ বিশ্ব
+ কাপ | ম্যা3 | ✈️ | Fiji
+DESCRIPTION:কিকঅফ: 03:35 (Europe/Madrid) · মহিলা র
+ াগবি লিগ বিশ্বকাপ\nস্টেডিয়
+ াম: Robina Stadium\, Gold Coast
+END:VEVENT
+BEGIN:VEVENT
+UID:rlwcw-20261031-fiji-france@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261031T023500Z
+DTEND:20261031T042000Z
+SUMMARY:Fiji - France
+DESCRIPTION:মহিলা রাগবি লিগ বিশ্বকা
+ প
+LOCATION:Robina Stadium\, Gold Coast
+END:VEVENT
+END:VCALENDAR

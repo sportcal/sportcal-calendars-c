@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuchâtel Xamax · 스위스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20261018-langenthal-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:XAMAX | 스위스컵 | 두 번째 라운드 | ✈️ | Langenthal 
+ 🇨🇭
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 스위스컵\n경기장: Ra
+ nkmatte\, Langenthal
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261018-langenthal-neuchatel-xamax@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261018T130000Z
+DTEND:20261018T144500Z
+SUMMARY:Langenthal 2-3 Neuchâtel Xamax
+DESCRIPTION:스위스컵
+LOCATION:Rankmatte\, Langenthal
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261203-neuchatel-xamax-servette-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:XAMAX | 스위스컵 | 세 번째 라운드 | 🏟️ | Servette 
+ 🇨🇭
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 스위스컵\n경기장: St
+ ade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20261203-neuchatel-xamax-servette@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261203T193000Z
+DTEND:20261203T211500Z
+SUMMARY:Neuchâtel Xamax 0-3 Servette
+DESCRIPTION:스위스컵
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brentford · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:BRENTFORD | ลีกคัพ | รอบที่สอง - โ
+ ซนใต้ | ✈️ | Birmingham City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-birmingham-city-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T190000Z
+DTEND:20260825T204500Z
+SUMMARY:Birmingham City 1-6 Brentford
+DESCRIPTION:ลีกคัพ
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:BRENTFORD | ลีกคัพ | รอบที่สาม | ✈
+ ️ | Reading 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-reading-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T190000Z
+DTEND:20260915T204500Z
+SUMMARY:Reading 1-2 Brentford
+DESCRIPTION:ลีกคัพ
+LOCATION:Madejski Stadium\, Reading
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-sunderland-brentford-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:BRENTFORD | ลีกคัพ | รอบที่สี่ | ✈
+ ️ | Sunderland 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-sunderland-brentford@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Sunderland 3-2 Brentford
+DESCRIPTION:ลีกคัพ
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-brentford-hull-city-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BRENTFORD | เอฟเอคัพ | รอบที่สาม 
+ | 🏟️ | Hull City 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
+ พ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-brentford-hull-city@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Brentford - Hull City · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เอ
+ ฟเอคัพ
+END:VEVENT
+END:VCALENDAR

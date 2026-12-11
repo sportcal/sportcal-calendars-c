@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Covadonga · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20261029-covadonga-valladolid-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:COVADONGA | 코파 델 레이 | 첫 번째 라운드 - Grup 1 | 
+ 🏟️ | Valladolid 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: El Bayu\, Pola de Siero
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261029-covadonga-valladolid@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261029T190000Z
+DTEND:20261029T204500Z
+SUMMARY:Covadonga 0-1 Valladolid
+DESCRIPTION:코파 델 레이
+LOCATION:El Bayu\, Pola de Siero
+END:VEVENT
+END:VCALENDAR

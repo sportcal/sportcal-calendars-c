@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diegem · 比利时杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-diegem-francs-borains-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:DIEGEM | 比利时杯 | 第六轮 | 🏟️ | Francs Borains 🇧
+ 🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 比利时杯\n球场: Gemeente
+ lijk Sportstadion\, Diegem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20260926-diegem-francs-borains@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260926T160000Z
+DTEND:20260926T174500Z
+SUMMARY:Diegem 0-1 Francs Borains
+DESCRIPTION:比利时杯
+LOCATION:Gemeentelijk Sportstadion\, Diegem
+END:VEVENT
+END:VCALENDAR

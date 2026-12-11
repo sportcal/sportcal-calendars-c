@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulham · リーグカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:FULHAM | リーグカップ | 第2ラウンド - 南部地区 | 
+ 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · リーグカップ\n
+ スタジアム: Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260827-fulham-afc-wimbledon@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260827T190000Z
+DTEND:20260827T204500Z
+SUMMARY:Fulham 3-0 AFC Wimbledon
+DESCRIPTION:リーグカップ
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:FULHAM | リーグカップ | 第3ラウンド | ✈️ | West Ham 
+ United 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · リーグカップ\n
+ スタジアム: London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260915-west-ham-united-fulham@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260915T184500Z
+DTEND:20260915T203000Z
+SUMMARY:West Ham United 2-3 Fulham
+DESCRIPTION:リーグカップ
+LOCATION:London Stadium\, Stratford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:FULHAM | リーグカップ | 第4ラウンド | 🏟️ | Crystal 
+ Palace 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · リーグカップ\n
+ スタジアム: Craven Cottage\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20261028-fulham-crystal-palace@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261028T194500Z
+DTEND:20261028T213000Z
+SUMMARY:Fulham 0-1 Crystal Palace
+DESCRIPTION:リーグカップ
+LOCATION:Craven Cottage\, Fulham
+END:VEVENT
+END:VCALENDAR

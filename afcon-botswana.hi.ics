@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Botswana · अफ्रीका कप ऑफ नेशं
+ स
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:afcon-20251223-senegal-botswana-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251223
+DTEND;VALUE=DATE:20251224
+SUMMARY:BOTSWANA | अफ्रीका कप ऑफ नेशंस | 
+ ग्रुप D | ✈️ | Senegal
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · अफ्रीक
+ ा कप ऑफ नेशंस\nस्टेडियम: Tangier Grand
+  Stadium\, Tangier
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251223-senegal-botswana@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251223T150000Z
+DTEND:20251223T164500Z
+SUMMARY:Senegal 3-0 Botswana
+DESCRIPTION:अफ्रीका कप ऑफ नेशंस
+LOCATION:Tangier Grand Stadium\, Tangier
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251227-benin-botswana-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251227
+DTEND;VALUE=DATE:20251228
+SUMMARY:BOTSWANA | अफ्रीका कप ऑफ नेशंस | 
+ ग्रुप D | ✈️ | Benin
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · अफ्रीक
+ ा कप ऑफ नेशंस\nस्टेडियम: Rabat Olympic
+  Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251227-benin-botswana@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251227T123000Z
+DTEND:20251227T141500Z
+SUMMARY:Benin 1-0 Botswana
+DESCRIPTION:अफ्रीका कप ऑफ नेशंस
+LOCATION:Rabat Olympic Stadium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251230-botswana-dr-congo-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20251230
+DTEND;VALUE=DATE:20251231
+SUMMARY:BOTSWANA | अफ्रीका कप ऑफ नेशंस | 
+ ग्रुप D | 🏟️ | DR Congo
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · अफ्रीक
+ ा कप ऑफ नेशंस\nस्टेडियम: Al Medina Sta
+ dium\, Rabat
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20251230-botswana-dr-congo@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20251230T190000Z
+DTEND:20251230T204500Z
+SUMMARY:Botswana 0-3 DR Congo
+DESCRIPTION:अफ्रीका कप ऑफ नेशंस
+LOCATION:Al Medina Stadium\, Rabat
+END:VEVENT
+END:VCALENDAR

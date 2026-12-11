@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HamKam · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:HAMKAM | নরওয়েজিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Trysil 🇳🇴
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Trysil idrettsp
+ lass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260823-trysil-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260823T130000Z
+DTEND:20260823T144500Z
+SUMMARY:Trysil 0-5 HamKam
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Trysil idrettsplass\, Innbygda
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:HAMKAM | নরওয়েজিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | ✈️ | Kjelsås 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Grefsen Stadion
+ \, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260916-kjelsas-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260916T160000Z
+DTEND:20260916T174500Z
+SUMMARY:Kjelsås 0-2 HamKam
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Grefsen Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:HAMKAM | নরওয়েজিয়ান কাপ | তৃত
+ ীয় রাউন্ড | ✈️ | Rosenborg 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Lerkendal Stadi
+ on\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-rosenborg-hamkam@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T170000Z
+DTEND:20261028T184500Z
+SUMMARY:Rosenborg 1-2 HamKam
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HAMKAM | নরওয়েজিয়ান কাপ | চতু
+ র্থ রাউন্ড | 🏟️ | Aalesund 🇳🇴
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ন
+ রওয়েজিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20270307-hamkam-aalesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:HamKam - Aalesund · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · নরওয়েজিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

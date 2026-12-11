@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vannes OC · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-us-perros-louannec-vannes-oc-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:VANNES | 法國盃 | 第7輪 | ✈️ | US Perros Louannec 🇫🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 法國盃\n球場: Stade Yves 
+ Le Jannou\, Perros-Guirec
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-us-perros-louannec-vannes-oc@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:US Perros Louannec 0-7 Vannes OC
+DESCRIPTION:法國盃
+LOCATION:Stade Yves Le Jannou\, Perros-Guirec
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-vannes-oc-us-concarneau-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:VANNES | 法國盃 | 第8輪 | 🏟️ | US Concarneau 🇫🇷
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 法國盃\n球場: Complexe Sp
+ ortif du Pérenno\, Theix-Noyalo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-vannes-oc-us-concarneau@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T190000Z
+DTEND:20261128T204500Z
+SUMMARY:Vannes OC 1-4 US Concarneau
+DESCRIPTION:法國盃
+LOCATION:Complexe Sportif du Pérenno\, Theix-Noyalo
+END:VEVENT
+END:VCALENDAR

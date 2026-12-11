@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trem · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:TREM | 코파 두 브라질 | 두 번째 라운드 | 🏟️ | Flum
+ inense-PI 🇧🇷
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Augusto Antunes\, Santana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260305-trem-fluminense-pi@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260305T190000Z
+DTEND:20260305T204500Z
+SUMMARY:Trem 0-0 Fluminense-PI
+DESCRIPTION:코파 두 브라질
+LOCATION:Augusto Antunes\, Santana
+END:VEVENT
+END:VCALENDAR

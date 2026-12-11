@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kidderminster Harriers · Piala FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-kidderminster-harriers-doncaster-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:KIDDERMINSTER | Piala FA | Pusingan pertama | 🏟️ | Doncaster R
+ overs 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala FA\nStadium: Aggboro
+ ugh Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-kidderminster-harriers-doncaster-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Kidderminster Harriers 3-0 Doncaster Rovers
+DESCRIPTION:Piala FA
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-barrow-kidderminster-harriers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:KIDDERMINSTER | Piala FA | Pusingan kedua | ✈️ | Barrow 🇬
+ 🇧
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Piala FA\nStadium: Holker 
+ Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-barrow-kidderminster-harriers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T200000Z
+DTEND:20261205T214500Z
+SUMMARY:Barrow 3-3 Kidderminster Harriers
+DESCRIPTION:Piala FA
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+END:VCALENDAR

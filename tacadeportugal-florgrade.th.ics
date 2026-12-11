@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florgrade · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-florgrade-sao-joao-de-ver-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:FLORGRADE | ตาซาเดโปรตุเกส | รอบ
+ แรก | 🏟️ | São João de Ver 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-florgrade-sao-joao-de-ver@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:Florgrade 0-0 São João de Ver
+DESCRIPTION:ตาซาเดโปรตุเกส\nFlorgrade won 13–
+ 12 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260927-camacha-florgrade-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:FLORGRADE | ตาซาเดโปรตุเกส | รอบ
+ ที่สอง | ✈️ | Camacha 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260927-camacha-florgrade@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Camacha 0-1 Florgrade
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-florgrade-portimonense-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:FLORGRADE | ตาซาเดโปรตุเกส | รอบ
+ ที่สาม | 🏟️ | Portimonense 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20261017-florgrade-portimonense@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Florgrade 1-2 Portimonense
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+END:VCALENDAR

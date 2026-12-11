@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marek · বুলগেরিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261004-chavdar-troyan-marek-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:MAREK | বুলগেরিয়ান কাপ | প্রা
+ থমিক পর্ব | ✈️ | Chavdar Troyan 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Chavdar\, 
+ Troyan
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261004-chavdar-troyan-marek@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261004T120000Z
+DTEND:20261004T134500Z
+SUMMARY:Chavdar Troyan 0-4 Marek
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Stadion Chavdar\, Troyan
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-marek-cherno-more-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:MAREK | বুলগেরিয়ান কাপ | রাউন
+ ্ড অব 32 | 🏟️ | Cherno More 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Bonchuk\, 
+ Dupnitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261017-marek-cherno-more@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261017T120000Z
+DTEND:20261017T134500Z
+SUMMARY:Marek 0-3 Cherno More
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Stadion Bonchuk\, Dupnitsa
+END:VEVENT
+END:VCALENDAR

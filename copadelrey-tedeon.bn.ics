@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tedeón · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20260926-anaitasuna-tedeon-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:TEDEÓN | কোপা দেল রে | প্রাথমিক 
+ পর্ব - প্রথম লেগ | ✈️ | Anaitasuna 🇪🇸
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Txerloia\, Azkoitia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20260926-anaitasuna-tedeon@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20260926T160000Z
+DTEND:20260926T174500Z
+SUMMARY:Anaitasuna 5-0 Tedeón
+DESCRIPTION:কোপা দেল রে
+LOCATION:Txerloia\, Azkoitia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261003-tedeon-anaitasuna-dia@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:TEDEÓN | কোপা দেল রে | প্রাথমিক 
+ পর্ব - দ্বিতীয় লেগ | 🏟️ | Anaitasuna 
+ 🇪🇸
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: San Miguel\, Navarrete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20261003-tedeon-anaitasuna@sportcal
+DTSTAMP:20261211T112035Z
+DTSTART:20261003T160000Z
+DTEND:20261003T174500Z
+SUMMARY:Tedeón 2-5 Anaitasuna
+DESCRIPTION:কোপা দেল রে
+LOCATION:San Miguel\, Navarrete
+END:VEVENT
+END:VCALENDAR

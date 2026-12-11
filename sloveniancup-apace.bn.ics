@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apače · স্লোভেনিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:APAČE | স্লোভেনিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Aqua Ižakovci 🇸🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Igrišče Ižak
+ ovci\, Beltinci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260901-aqua-izakovci-apace@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Aqua Ižakovci 1-1 Apače
+DESCRIPTION:স্লোভেনিয়ান কাপ\nAqua Ižakovci 
+ won 4–2 on penalties.
+LOCATION:Igrišče Ižakovci\, Beltinci
+END:VEVENT
+END:VCALENDAR

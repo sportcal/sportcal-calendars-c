@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Defensa y Justicia · कोपा अर्जेंटीन
+ ा
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20260402-defensa-y-justicia-chaco-for-ever-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:DEFENSA Y JUSTICIA | कोपा अर्जेंटीना | 
+ राउंड ऑफ़ 64 | 🏟️ | Chaco For Ever 🇦🇷
+DESCRIPTION:किकऑफ़: 00:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Florencio Sola\, Ba
+ nfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260402-defensa-y-justicia-chaco-for-ever@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260401T220000Z
+DTEND:20260401T234500Z
+SUMMARY:Defensa y Justicia 2-1 Chaco For Ever
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260716-racing-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:DEFENSA Y JUSTICIA | कोपा अर्जेंटीना | 
+ राउंड ऑफ़ 32 | ✈️ | Racing 🇦🇷
+DESCRIPTION:किकऑफ़: 23:45 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Centenario Ciudad d
+ e Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20260716-racing-defensa-y-justicia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260716T214500Z
+DTEND:20260716T233000Z
+SUMMARY:Racing 4-1 Defensa y Justicia
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Centenario Ciudad de Quilmes\, Quilmes\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USSA Vertou · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-vendee-poire-football-ussa-vertou-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:VERTOU | कूप दे फ्रांस | दौर 7 | ✈️
+  | Vendée Poiré Football 🇫🇷
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de l'Idonnière\, Le P
+ oiré-sur-Vie
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-vendee-poire-football-ussa-vertou@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T160000Z
+DTEND:20261114T174500Z
+SUMMARY:Vendée Poiré Football 2-1 USSA Vertou
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de l'Idonnière\, Le Poiré-sur-Vie
+END:VEVENT
+END:VCALENDAR

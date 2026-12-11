@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:União de Pombal · তাসা দে পোর্তুগ
+ াল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-uniao-da-serra-uniao-de-pombal-dia@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:U. POMBAL | তাসা দে পোর্তুগাল | প
+ ্রথম রাউন্ড | ✈️ | União da Serra 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20260830-uniao-da-serra-uniao-de-pombal@sportcal
+DTSTAMP:20261211T184357Z
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:União da Serra 5-0 União de Pombal
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+END:VCALENDAR

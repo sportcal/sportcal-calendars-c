@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chesterfield · Totes les competicions
+X-WR-CALDESC:Totes les competicions: EFL Trophy\, FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:efltrophy,facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-fleetwood-town-chesterfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:CHESTERFIELD | 联赛杯 | 第一轮 - 北区 | ✈️ | Fleetwood 
+ Town 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 联赛杯\n球场: Highbury St
+ adium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-fleetwood-town-chesterfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Fleetwood Town 1-0 Chesterfield
+DESCRIPTION:联赛杯
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-chesterfield-manchester-city-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:CHESTERFIELD | 英锦赛 | 小组赛阶段 - 北区 | 🏟️ | Man
+ chester City U21 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260915-chesterfield-manchester-city-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260915T180000Z
+DTEND:20260915T194500Z
+SUMMARY:Chesterfield 5-3 Manchester City U21
+DESCRIPTION:英锦赛
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-chesterfield-port-vale-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:CHESTERFIELD | 英锦赛 | 小组赛阶段 - 北区 | 🏟️ | Por
+ t Vale 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-chesterfield-port-vale@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Chesterfield 1-1 Port Vale
+DESCRIPTION:英锦赛
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-chesterfield-yeovil-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:CHESTERFIELD | 足总杯 | 第一轮 | 🏟️ | Yeovil Town 🇬
+ 🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-chesterfield-yeovil-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Chesterfield 4-3 Yeovil Town
+DESCRIPTION:足总杯
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-mansfield-town-chesterfield-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:CHESTERFIELD | 英锦赛 | 小组赛阶段 - 北区 | ✈️ | Mans
+ field Town 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: Field Mill\
+ , Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-mansfield-town-chesterfield@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Mansfield Town 3-5 Chesterfield
+DESCRIPTION:英锦赛
+LOCATION:Field Mill\, Mansfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-chesterfield-cheltenham-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHESTERFIELD | 足总杯 | 第二轮 | 🏟️ | Cheltenham Town 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-chesterfield-cheltenham-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Chesterfield 3-1 Cheltenham Town
+DESCRIPTION:足总杯
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-chesterfield-oldham-athletic-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:CHESTERFIELD | 英锦赛 | 32强赛 - 北区 | 🏟️ | Oldham Ath
+ letic 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: SMH Group S
+ tadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-chesterfield-oldham-athletic@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T190000Z
+DTEND:20261208T204500Z
+SUMMARY:Chesterfield 0-1 Oldham Athletic
+DESCRIPTION:英锦赛
+LOCATION:SMH Group Stadium\, Chesterfield
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:CHESTERFIELD | 足总杯 | 第三轮 | ✈️ | Leyton Orient 🇬
+ 🇧
+DESCRIPTION:开赛时间待确认 · 足总杯
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-leyton-orient-chesterfield@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Leyton Orient - Chesterfield · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+END:VEVENT
+END:VCALENDAR

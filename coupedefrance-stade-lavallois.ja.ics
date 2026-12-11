@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stade Lavallois · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-ea-saint-renan-stade-lavallois-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:LAVAL | クープ・ドゥ・フランス | ラウンド7 | ✈️ 
+ | EA Saint Renan 🇫🇷
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Abbé Le Gall\, Saint-Renan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-ea-saint-renan-stade-lavallois@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:EA Saint Renan 1-2 Stade Lavallois
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Abbé Le Gall\, Saint-Renan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-lannion-fc-stade-lavallois-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:LAVAL | クープ・ドゥ・フランス | ラウンド8 | ✈️ 
+ | Lannion FC 🇫🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade René Guillou\, Lannion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261128-lannion-fc-stade-lavallois@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261128T180000Z
+DTEND:20261128T194500Z
+SUMMARY:Lannion FC 1-1 Stade Lavallois
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade René Guillou\, Lannion
+END:VEVENT
+END:VCALENDAR

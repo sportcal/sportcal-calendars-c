@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charleroi · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:CHARLEROI | बेल्जियन कप | सातवाँ 
+ दौर | ✈️ | Mons 🇧🇪
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261017-mons-charleroi@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261017T153000Z
+DTEND:20261017T171500Z
+SUMMARY:Mons 0-1 Charleroi
+DESCRIPTION:बेल्जियन कप
+LOCATION:Stade Charles Tondreau\, Mons
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:CHARLEROI | बेल्जियन कप | आठवाँ द
+ ौर | 🏟️ | Sint-Truiden 🇧🇪
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Stade du Pays de Charleroi\, Char
+ leroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20261205-charleroi-sint-truiden@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART:20261205T163000Z
+DTEND:20261205T181500Z
+SUMMARY:Charleroi 2-1 Sint-Truiden
+DESCRIPTION:बेल्जियन कप
+LOCATION:Stade du Pays de Charleroi\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:CHARLEROI | बेल्जियन कप | क्वार्ट
+ र फाइनल | 🏟️ | Genk 🇧🇪
+DESCRIPTION:समय पुष्टि लंबित · बेल्ज
+ ियन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20270204-charleroi-genk@sportcal
+DTSTAMP:20261211T190046Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Charleroi - Genk · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · बेल्जियन कप
+END:VEVENT
+END:VCALENDAR

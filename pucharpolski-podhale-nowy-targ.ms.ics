@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Podhale Nowy Targ · Piala Poland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260805-podhale-nowy-targ-chojniczanka-chojnice-dia@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:PODHALE NOWY TARG | Piala Poland | Pusingan awal | 🏟️ | Chojni
+ czanka Chojnice 🇵🇱
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Piala Poland\nStadium: Sta
+ dion Miejski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260805-podhale-nowy-targ-chojniczanka-chojnice@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260805T143000Z
+DTEND:20260805T161500Z
+SUMMARY:Podhale Nowy Targ 2-0 Chojniczanka Chojnice
+DESCRIPTION:Piala Poland
+LOCATION:Stadion Miejski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki-dia@s
+ portcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:PODHALE NOWY TARG | Piala Poland | Pusingan pertama | 🏟️ | Pog
+ oń Grodzisk Mazowiecki 🇵🇱
+DESCRIPTION:Sepak mula: 15:30 (Europe/Madrid) · Piala Poland\nStadium: Sta
+ dion Miejski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260901-podhale-nowy-targ-pogon-grodzisk-mazowiecki@sport
+ cal
+DTSTAMP:20261211T112022Z
+DTSTART:20260901T133000Z
+DTEND:20260901T151500Z
+SUMMARY:Podhale Nowy Targ 3-1 Pogoń Grodzisk Mazowiecki
+DESCRIPTION:Piala Poland
+LOCATION:Stadion Miejski\, Nowy Targ
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-soko-kleczew-podhale-nowy-targ-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:PODHALE NOWY TARG | Piala Poland | Pusingan 32 | ✈️ | Sokół K
+ leczew 🇵🇱
+DESCRIPTION:Sepak mula: 12:30 (Europe/Madrid) · Piala Poland\nStadium: Sta
+ dion Miejski\, Kleczew
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20261028-soko-kleczew-podhale-nowy-targ@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T113000Z
+DTEND:20261028T131500Z
+SUMMARY:Sokół Kleczew 2-1 Podhale Nowy Targ
+DESCRIPTION:Piala Poland
+LOCATION:Stadion Miejski\, Kleczew
+END:VEVENT
+END:VCALENDAR

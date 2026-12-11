@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benevento · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20260809-benevento-ravenna-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:BENEVENTO | কোপ্পা ইতালিয়া | প্র
+ াথমিক পর্ব | 🏟️ | Ravenna 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Ciro Vigo
+ rito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260809-benevento-ravenna@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260809T190000Z
+DTEND:20260809T204500Z
+SUMMARY:Benevento 5-3 Ravenna
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-fiorentina-benevento-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260814
+DTEND;VALUE=DATE:20260815
+SUMMARY:BENEVENTO | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:কিকঅফ: 21:15 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Artemio F
+ ranchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20260814-fiorentina-benevento@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260814T191500Z
+DTEND:20260814T210000Z
+SUMMARY:Fiorentina 4-1 Benevento
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+END:VCALENDAR

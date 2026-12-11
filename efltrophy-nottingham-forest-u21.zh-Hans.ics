@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nottingham Forest U21 · 英锦赛
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260922-burton-albion-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:FOREST U21 | 英锦赛 | 小组赛阶段 - 北区 | ✈️ | Burton
+  Albion 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: Pirelli Sta
+ dium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-burton-albion-nottingham-forest-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Burton Albion 1-1 Nottingham Forest U21
+DESCRIPTION:英锦赛
+LOCATION:Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-notts-county-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:FOREST U21 | 英锦赛 | 小组赛阶段 - 北区 | ✈️ | Notts 
+ County 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: Meadow Lane
+ \, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261013-notts-county-nottingham-forest-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261013T180000Z
+DTEND:20261013T194500Z
+SUMMARY:Notts County 5-1 Nottingham Forest U21
+DESCRIPTION:英锦赛
+LOCATION:Meadow Lane\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:FOREST U21 | 英锦赛 | 小组赛阶段 - 北区 | ✈️ | Grimsb
+ y Town 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: Blundell Pa
+ rk\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-grimsby-town-nottingham-forest-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T190000Z
+DTEND:20261110T204500Z
+SUMMARY:Grimsby Town 0-3 Nottingham Forest U21
+DESCRIPTION:英锦赛
+LOCATION:Blundell Park\, Cleethorpes
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-bradford-city-nottingham-forest-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:FOREST U21 | 英锦赛 | 32强赛 - 北区 | ✈️ | Bradford City
+  🇬🇧
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 英锦赛\n球场: Valley Para
+ de\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261208-bradford-city-nottingham-forest-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261208T193000Z
+DTEND:20261208T211500Z
+SUMMARY:Bradford City 4-2 Nottingham Forest U21
+DESCRIPTION:英锦赛
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+END:VCALENDAR

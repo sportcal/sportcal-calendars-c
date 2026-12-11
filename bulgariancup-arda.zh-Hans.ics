@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arda · 保加利亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261018-spartak-plovdiv-arda-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:ARDA | 保加利亚杯 | 32强赛 | ✈️ | Spartak Plovdiv 🇧
+ 🇬
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 保加利亚杯\n球场: Stadi
+ on Todor Diev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261018-spartak-plovdiv-arda@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261018T120000Z
+DTEND:20261018T134500Z
+SUMMARY:Spartak Plovdiv 1-2 Arda
+DESCRIPTION:保加利亚杯
+LOCATION:Stadion Todor Diev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261211-arda-hebar-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ARDA | 保加利亚杯 | 16强赛 | 🏟️ | Hebar 🇧🇬
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 保加利亚杯\n球场: Arena
+  Arda\, Kardzhali
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261211-arda-hebar@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261211T160000Z
+DTEND:20261211T174500Z
+SUMMARY:Arda 1-0 Hebar
+DESCRIPTION:保加利亚杯
+LOCATION:Arena Arda\, Kardzhali
+END:VEVENT
+END:VCALENDAR

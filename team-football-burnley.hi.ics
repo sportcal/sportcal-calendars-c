@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burnley · Totes les competicions
+X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
+X-SPORTCAL-COMBINED:facup,leaguecup
+BEGIN:VEVENT
+UID:leaguecup-20260808-burnley-notts-county-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BURNLEY | लीग कप | पहला दौर - उत्त
+ री खंड | 🏟️ | Notts County 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Turf Moor\, Burnley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-burnley-notts-county@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Burnley 1-1 Notts County
+DESCRIPTION:लीग कप
+LOCATION:Turf Moor\, Burnley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-bradford-city-burnley-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BURNLEY | लीग कप | दूसरा दौर - उत्
+ तरी खंड | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · लीग कप\n
+ स्टेडियम: Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260826-bradford-city-burnley@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260826T184500Z
+DTEND:20260826T203000Z
+SUMMARY:Bradford City 0-0 Burnley
+DESCRIPTION:लीग कप
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BURNLEY | एफए कप | तीसरा दौर | ✈️ | B
+ olton Wanderers 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · एफए क
+ प
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-bolton-wanderers-burnley@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Bolton Wanderers - Burnley · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · एफए कप
+END:VEVENT
+END:VCALENDAR

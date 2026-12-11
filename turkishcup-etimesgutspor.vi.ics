@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Etimesgutspor · Cúp Thổ Nhĩ Kỳ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261007-tokat-belediyespor-etimesgutspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ETIMESGUTSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ hai | ✈️ | T
+ okat Belediyespor 🇹🇷
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Thổ Nhĩ K
+ ỳ\nSân vận động: Tokat Gaziosmanpaşa Üniversitesi\, Tokat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-tokat-belediyespor-etimesgutspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261007T110000Z
+DTEND:20261007T124500Z
+SUMMARY:Tokat Belediyespor 1-5 Etimesgutspor
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+LOCATION:Tokat Gaziosmanpaşa Üniversitesi\, Tokat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ETIMESGUTSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ ba | 🏟️ | G
+ aziantep 🇹🇷
+DESCRIPTION:Giờ bắt đầu: 11:30 (Europe/Madrid) · Cúp Thổ Nhĩ K
+ ỳ\nSân vận động: Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261027-etimesgutspor-gaziantep@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261027T103000Z
+DTEND:20261027T121500Z
+SUMMARY:Etimesgutspor 0-4 Gaziantep
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+LOCATION:Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+END:VCALENDAR

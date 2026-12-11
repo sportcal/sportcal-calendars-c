@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New York Jets · এনএফএল
+BEGIN:VEVENT
+UID:nfl-20261213-new-york-jets-denver-broncos-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NEW YORK JETS | এনএফএল | ম্যা14 | 🏟️ | Den
+ ver Broncos 🇺🇸
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · এনএফএল\n
+ স্টেডিয়াম: MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261213-new-york-jets-denver-broncos@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261213T180000Z
+DTEND:20261213T194500Z
+SUMMARY:New York Jets - Denver Broncos
+DESCRIPTION:এনএফএল
+LOCATION:MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-arizona-cardinals-new-york-jets-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:NEW YORK JETS | এনএফএল | ম্যা15 | ✈️ | Ariz
+ ona Cardinals 🇺🇸
+DESCRIPTION:কিকঅফ: 22:05 (Europe/Madrid) · এনএফএল\n
+ স্টেডিয়াম: State Farm Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261220-arizona-cardinals-new-york-jets@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261220T210500Z
+DTEND:20261220T225000Z
+SUMMARY:Arizona Cardinals - New York Jets
+DESCRIPTION:এনএফএল
+LOCATION:State Farm Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-york-jets-new-england-patriots-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:NEW YORK JETS | এনএফএল | ম্যা16 | 🏟️ | New
+  England Patriots 🇺🇸
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · এনএফএল\n
+ স্টেডিয়াম: MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20261227-new-york-jets-new-england-patriots@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20261227T180000Z
+DTEND:20261227T194500Z
+SUMMARY:New York Jets - New England Patriots
+DESCRIPTION:এনএফএল
+LOCATION:MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-new-york-jets-minnesota-vikings-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:NEW YORK JETS | এনএফএল | ম্যা17 | 🏟️ | Min
+ nesota Vikings 🇺🇸
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · এনএফএল\n
+ স্টেডিয়াম: MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270103-new-york-jets-minnesota-vikings@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270103T180000Z
+DTEND:20270103T194500Z
+SUMMARY:New York Jets - Minnesota Vikings
+DESCRIPTION:এনএফএল
+LOCATION:MetLife Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-buffalo-bills-new-york-jets-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:NEW YORK JETS | এনএফএল | ম্যা18 | ✈️ | Buff
+ alo Bills 🇺🇸
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
+ নএফএল
+END:VEVENT
+BEGIN:VEVENT
+UID:nfl-20270110-buffalo-bills-new-york-jets@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Buffalo Bills - New York Jets · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · এনএফএল
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unirea Slobozia · कूपा रोमानिएई
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-agricola-borcea-unirea-slobozia-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:SLOBOZIA | कूपा रोमानिएई | तीसरा 
+ दौर | ✈️ | Agricola Borcea 🇷🇴
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · कूपा र
+ ोमानिएई\nस्टेडियम: Comunal\, Borcea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-agricola-borcea-unirea-slobozia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Agricola Borcea 1-4 Unirea Slobozia
+DESCRIPTION:कूपा रोमानिएई
+LOCATION:Comunal\, Borcea
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-minerul-lupeni-unirea-slobozia-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:SLOBOZIA | कूपा रोमानिएई | प्ले-ऑ
+ फ़ दौर | ✈️ | Minerul Lupeni 🇷🇴
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · कूपा र
+ ोमानिएई\nस्टेडियम: Minerul\, Lupeni
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-minerul-lupeni-unirea-slobozia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Minerul Lupeni 1-0 Unirea Slobozia
+DESCRIPTION:कूपा रोमानिएई
+LOCATION:Minerul\, Lupeni
+END:VEVENT
+END:VCALENDAR

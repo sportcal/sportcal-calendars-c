@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tai'an Tiankuang · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20260419-guizhou-xufengtang-a-tai-an-tiankuang-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+SUMMARY:TAI'AN TIANKUANG | এফএ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Guizhou Xufengtang (A) 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Xingyi Lutun Football Town 
+ Field No.1\, Xingyi
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20260419-guizhou-xufengtang-a-tai-an-tiankuang@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260419T073000Z
+DTEND:20260419T091500Z
+SUMMARY:Guizhou Xufengtang (A) 2-1 Tai'an Tiankuang
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Xingyi Lutun Football Town Field No.1\, Xingyi
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SK Bischofshofen (∅) · অস্ট্রিয়ান 
+ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20260725-union-dietach-sk-bischofshofen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:BISCHOFSHOFEN | অস্ট্রিয়ান কাপ | প
+ ্রথম রাউন্ড | ✈️ | Union Dietach 🇦🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: DietachArena\, Die
+ tach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260725-union-dietach-sk-bischofshofen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260725T153000Z
+DTEND:20260725T171500Z
+SUMMARY:Union Dietach 3-3 SK Bischofshofen (∅)
+DESCRIPTION:অস্ট্রিয়ান কাপ\nSK Bischofshofen (
+ ∅) won 6–5 on penalties.
+LOCATION:DietachArena\, Dietach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260904-scr-altach-sk-bischofshofen-dia@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:BISCHOFSHOFEN | অস্ট্রিয়ান কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | SCR Altach 🇦🇹
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Schnabelho
+ lz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20260904-scr-altach-sk-bischofshofen@sportcal
+DTSTAMP:20261211T190045Z
+DTSTART:20260904T163000Z
+DTEND:20260904T181500Z
+SUMMARY:SCR Altach 7-0 SK Bischofshofen (∅)
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+END:VCALENDAR

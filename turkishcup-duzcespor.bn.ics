@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Düzcespor · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261007-zonguldakspor-duzcespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:DÜZCESPOR | তুর্কি কাপ | দ্বিতীয
+ ় রাউন্ড | ✈️ | Zonguldakspor 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Karaelmas Kemal Köksal\, Zongu
+ ldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261007-zonguldakspor-duzcespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261007T110000Z
+DTEND:20261007T124500Z
+SUMMARY:Zonguldakspor 0-1 Düzcespor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Karaelmas Kemal Köksal\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-duzcespor-isparta-32-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:DÜZCESPOR | তুর্কি কাপ | তৃতীয় র
+ াউন্ড | 🏟️ | Isparta 32 🇹🇷
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Düzce Şehir\, Duzce
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-duzcespor-isparta-32@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T103000Z
+DTEND:20261028T121500Z
+SUMMARY:Düzcespor 0-2 Isparta 32
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Düzce Şehir\, Duzce
+END:VEVENT
+END:VCALENDAR

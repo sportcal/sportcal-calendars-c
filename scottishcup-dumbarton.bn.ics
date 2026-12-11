@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dumbarton · স্কটিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20261024-dumbarton-keith-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:DUMBARTON | স্কটিশ কাপ | দ্বিতীয়
+  রাউন্ড | 🏟️ | Keith 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261024-dumbarton-keith@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261024T140000Z
+DTEND:20261024T154500Z
+SUMMARY:Dumbarton 1-0 Keith
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh-dia@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:DUMBARTON | স্কটিশ কাপ | তৃতীয় র
+ াউন্ড | 🏟️ | Johnstone Burgh 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: The Rock\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261128-dumbarton-johnstone-burgh@sportcal
+DTSTAMP:20261211T190318Z
+DTSTART:20261128T150000Z
+DTEND:20261128T164500Z
+SUMMARY:Dumbarton 3-4 Johnstone Burgh
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:The Rock\, Dumbarton
+END:VEVENT
+END:VCALENDAR

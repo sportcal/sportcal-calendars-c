@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Şanlıurfaspor · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261028-sanl-urfaspor-golcukspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ŞANLIURFASPOR | তুর্কি কাপ | তৃতীয় 
+ রাউন্ড | 🏟️ | Gölcükspor 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: 11 Nisan\, Sanliurfa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261028-sanl-urfaspor-golcukspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Şanlıurfaspor 3-1 Gölcükspor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:11 Nisan\, Sanliurfa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-sanl-urfaspor-umraniyespor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ŞANLIURFASPOR | তুর্কি কাপ | চতুর্থ 
+ রাউন্ড | 🏟️ | Ümraniyespor 🇹🇷
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: 11 Nisan\, Sanliurfa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261201-sanl-urfaspor-umraniyespor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261201T103000Z
+DTEND:20261201T121500Z
+SUMMARY:Şanlıurfaspor 0-7 Ümraniyespor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:11 Nisan\, Sanliurfa
+END:VEVENT
+END:VCALENDAR

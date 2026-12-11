@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dokležovje · स्लोवेनियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260902-goricanka-doklezovje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:DOKLEŽOVJE | स्लोवेनियाई कप | पहल
+ ा दौर | ✈️ | Goričanka 🇸🇮
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · स्लोवे
+ नियाई कप\nस्टेडियम: Igrišče Rogašovci\, R
+ ogašovci
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260902-goricanka-doklezovje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260902T150000Z
+DTEND:20260902T164500Z
+SUMMARY:Goričanka 4-4 Dokležovje
+DESCRIPTION:स्लोवेनियाई कप
+LOCATION:Igrišče Rogašovci\, Rogašovci
+END:VEVENT
+END:VCALENDAR

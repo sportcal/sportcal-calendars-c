@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bilje · স্লোভেনিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20260826-adria-bilje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260827
+SUMMARY:BILJE | স্লোভেনিয়ান কাপ | প্র
+ থম রাউন্ড | ✈️ | Adria 🇸🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Igrišče Pri 
+ Štantu Miren\, Miren-Kostanjevica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260826-adria-bilje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260826T170000Z
+DTEND:20260826T184500Z
+SUMMARY:Adria 1-3 Bilje
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:Igrišče Pri Štantu Miren\, Miren-Kostanjevica
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-primorje-bilje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:BILJE | স্লোভেনিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | ✈️ | Primorje 🇸🇮
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: SC Police Ajdov
+ ščina\, Ajdovščina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20260908-primorje-bilje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T180000Z
+DTEND:20260908T194500Z
+SUMMARY:Primorje 1-4 Bilje
+DESCRIPTION:স্লোভেনিয়ান কাপ
+LOCATION:SC Police Ajdovščina\, Ajdovščina
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-bistrica-bilje-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:BILJE | স্লোভেনিয়ান কাপ | রাউ
+ ন্ড অব 32 | ✈️ | Bistrica 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20261023-bistrica-bilje@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Bistrica 4-3 Bilje
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

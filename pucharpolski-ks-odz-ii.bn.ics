@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ŁKS Łódź II · পোলিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20260805-znicz-pruszkow-ks-odz-ii-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20260805
+DTEND;VALUE=DATE:20260806
+SUMMARY:ŁKS ŁÓDŹ II | পোলিশ কাপ | প্রাথমি
+ ক পর্ব | ✈️ | Znicz Pruszków 🇵🇱
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · পোলিশ ক
+ াপ\nস্টেডিয়াম: Stadion Znicza Pruszków\, Pruszk
+ ów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20260805-znicz-pruszkow-ks-odz-ii@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20260805T140000Z
+DTEND:20260805T154500Z
+SUMMARY:Znicz Pruszków 3-1 ŁKS Łódź II
+DESCRIPTION:পোলিশ কাপ
+LOCATION:Stadion Znicza Pruszków\, Pruszków
+END:VEVENT
+END:VCALENDAR

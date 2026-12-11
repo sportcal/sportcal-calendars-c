@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hellas Syros · ग्रीक कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20260824-hellas-syros-marko-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:HELLAS SYROS | ग्रीक कप | दूसरा क्व
+ ालिफ़ाइंग दौर | 🏟️ | Marko 🇬🇷
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · ग्रीक 
+ कप\nस्टेडियम: Municipal Stadium of Ermoupoli\, Ermoupo
+ li
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20260824-hellas-syros-marko@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260824T143000Z
+DTEND:20260824T161500Z
+SUMMARY:Hellas Syros 1-1 Marko
+DESCRIPTION:ग्रीक कप
+LOCATION:Municipal Stadium of Ermoupoli\, Ermoupoli
+END:VEVENT
+END:VCALENDAR

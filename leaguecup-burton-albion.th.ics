@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Burton Albion · ลีกคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-burton-albion-blackburn-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:BURTON | ลีกคัพ | รอบแรก - โซนเห
+ นือ | 🏟️ | Blackburn Rovers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-burton-albion-blackburn-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Burton Albion 1-2 Blackburn Rovers
+DESCRIPTION:ลีกคัพ
+LOCATION:Pirelli Stadium\, Burton upon Trent
+END:VEVENT
+END:VCALENDAR

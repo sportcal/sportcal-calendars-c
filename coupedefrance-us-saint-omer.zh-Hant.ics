@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Saint-Omer · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-us-saint-omer-af-virois-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:SAINT-OMER | 法國盃 | 第7輪 | 🏟️ | AF Virois 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Gasto
+ n Bonnet\, Saint-Omer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-us-saint-omer-af-virois@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T170000Z
+DTEND:20261114T184500Z
+SUMMARY:US Saint-Omer 2-2 AF Virois
+DESCRIPTION:法國盃
+LOCATION:Stade Gaston Bonnet\, Saint-Omer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261127-us-saint-omer-sm-caen-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:SAINT-OMER | 法國盃 | 第8輪 | 🏟️ | SM Caen 🇫🇷
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 法國盃\n球場: Stade Gasto
+ n Bonnet\, Saint-Omer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261127-us-saint-omer-sm-caen@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261127T190000Z
+DTEND:20261127T204500Z
+SUMMARY:US Saint-Omer 1-0 SM Caen
+DESCRIPTION:法國盃
+LOCATION:Stade Gaston Bonnet\, Saint-Omer
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SR Saint-Dié Kellermann · กุปเดอฟร็อง
+ ซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261115-sr-saint-die-kellermann-fc-metz-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:SAINT-DIÉ | กุปเดอฟร็องซ์ | รอบท
+ ี่ 7 | 🏟️ | FC Metz 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Émile Jeanpierre\, Sa
+ int-Dié-des-Vosges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261115-sr-saint-die-kellermann-fc-metz@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261115T130000Z
+DTEND:20261115T144500Z
+SUMMARY:SR Saint-Dié Kellermann 1-0 FC Metz
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Émile Jeanpierre\, Saint-Dié-des-Vosges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-sr-saint-die-kellermann-fc-sochaux-montbeliard-d
+ ia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:SAINT-DIÉ | กุปเดอฟร็องซ์ | รอบท
+ ี่ 8 | 🏟️ | FC Sochaux-Montbéliard 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Émile Jeanpierre\, Sa
+ int-Dié-des-Vosges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261129-sr-saint-die-kellermann-fc-sochaux-montbeliard@s
+ portcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261129T130000Z
+DTEND:20261129T144500Z
+SUMMARY:SR Saint-Dié Kellermann 0-0 FC Sochaux-Montbéliard
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Émile Jeanpierre\, Saint-Dié-des-Vosges
+END:VEVENT
+END:VCALENDAR

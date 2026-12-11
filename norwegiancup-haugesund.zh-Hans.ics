@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haugesund · 挪威杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20260822-vard-haugesund-haugesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:HAUGESUND | 挪威杯 | 第一轮 | ✈️ | Vard Haugesund 🇳
+ 🇴
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 挪威杯\n球场: Haugesund S
+ tadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260822-vard-haugesund-haugesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260822T140000Z
+DTEND:20260822T154500Z
+SUMMARY:Vard Haugesund 3-4 Haugesund
+DESCRIPTION:挪威杯
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-djerv-1919-haugesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:HAUGESUND | 挪威杯 | 第二轮 | ✈️ | Djerv 1919 🇳🇴
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 挪威杯\n球场: Djervbanen\
+ , Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20260908-djerv-1919-haugesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20260908T160000Z
+DTEND:20260908T174500Z
+SUMMARY:Djerv 1919 0-4 Haugesund
+DESCRIPTION:挪威杯
+LOCATION:Djervbanen\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:HAUGESUND | 挪威杯 | 第三轮 | ✈️ | Tromsø 🇳🇴
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 挪威杯\n球场: Romssa Aren
+ a\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20261028-troms-haugesund@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261028T180000Z
+DTEND:20261028T194500Z
+SUMMARY:Tromsø 3-2 Haugesund
+DESCRIPTION:挪威杯
+LOCATION:Romssa Arena\, Tromsø
+END:VEVENT
+END:VCALENDAR

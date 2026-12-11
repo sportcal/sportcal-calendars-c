@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Apollon Limassol · 키프로스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol-dia@spo
+ rtcal
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:APOLLON LIMASSOL | 키프로스컵 | 두 번째 라운드 | ✈️ 
+ | Karmiotissa Pano Polemidia 🇨🇾
+DESCRIPTION:시작 시간 미확정 · 키프로스컵
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20270127-karmiotissa-pano-polemidia-apollon-limassol@sportca
+ l
+DTSTAMP:20261211T191501Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Karmiotissa Pano Polemidia - Apollon Limassol · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 키프로스컵
+END:VEVENT
+END:VCALENDAR

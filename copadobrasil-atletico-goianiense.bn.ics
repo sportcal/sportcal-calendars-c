@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Goianiense · কোপা দো ব্রাজি
+ ল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260225-atletico-goianiense-primavera-mt-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:ATLÉTICO GOIANIENSE | কোপা দো ব্রাজিল | 
+ দ্বিতীয় রাউন্ড | 🏟️ | Primavera-MT 🇧
+ 🇷
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Antônio Accioly\, 
+ Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-atletico-goianiense-primavera-mt@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T190000Z
+DTEND:20260225T204500Z
+SUMMARY:Atlético Goianiense 1-0 Primavera-MT
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-porto-velho-atletico-goianiense-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:ATLÉTICO GOIANIENSE | কোপা দো ব্রাজিল | 
+ তৃতীয় রাউন্ড | ✈️ | Porto Velho 🇧🇷
+DESCRIPTION:কিকঅফ: 00:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Aluizio Ferreira\, 
+ Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260312-porto-velho-atletico-goianiense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260311T233000Z
+DTEND:20260312T011500Z
+SUMMARY:Porto Velho 0-1 Atlético Goianiense
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Aluizio Ferreira\, Porto Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-atletico-goianiense-ponte-preta-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260319
+DTEND;VALUE=DATE:20260320
+SUMMARY:ATLÉTICO GOIANIENSE | কোপা দো ব্রাজিল | 
+ চতুর্থ রাউন্ড | 🏟️ | Ponte Preta 🇧🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Antônio Accioly\, 
+ Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260319-atletico-goianiense-ponte-preta@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260318T230000Z
+DTEND:20260319T004500Z
+SUMMARY:Atlético Goianiense 1-0 Ponte Preta
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Antônio Accioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-athletico-paranaense-atletico-goianiense-dia@spor
+ tcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:ATLÉTICO GOIANIENSE | কোপা দো ব্রাজিল | 
+ পঞ্চম রাউন্ড | ✈️ | Athletico Paranaense 🇧
+ 🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena da Baixada\, 
+ Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260424-athletico-paranaense-atletico-goianiense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260424T003000Z
+DTEND:20260424T021500Z
+SUMMARY:Athletico Paranaense 0-0 Atlético Goianiense
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-atletico-goianiense-athletico-paranaense-dia@spor
+ tcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:ATLÉTICO GOIANIENSE | কোপা দো ব্রাজিল | 
+ পঞ্চম রাউন্ড | 🏟️ | Athletico Paranaense 🇧
+ 🇷
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Estádio Antônio A
+ ccioly\, Goiânia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260515-atletico-goianiense-athletico-paranaense@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260514T220000Z
+DTEND:20260514T234500Z
+SUMMARY:Atlético Goianiense 0-0 Athletico Paranaense
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio Antônio Accioly\, Goiânia
+END:VEVENT
+END:VCALENDAR

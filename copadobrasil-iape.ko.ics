@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IAPE · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260219-santa-catarina-iape-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260219
+DTEND;VALUE=DATE:20260220
+SUMMARY:IAPE | 코파 두 브라질 | 첫 번째 라운드 | ✈️ | Santa
+  Catarina 🇧🇷
+DESCRIPTION:킥오프: 00:00 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Alfredo João Krieck\, Rio do Sul
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260219-santa-catarina-iape@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T230000Z
+DTEND:20260219T004500Z
+SUMMARY:Santa Catarina 2-0 IAPE
+DESCRIPTION:코파 두 브라질
+LOCATION:Alfredo João Krieck\, Rio do Sul
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Chalon · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-chalon-hauts-lyonnais-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:CHALON | 法國盃 | 第7輪 | 🏟️ | Hauts Lyonnais 🇫🇷
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 法國盃\n球場: Stade Léo-
+ Lagrange (Chalon-sur-Saône)\, Chalon-sur-Saône
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20261114-fc-chalon-hauts-lyonnais@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20261114T150000Z
+DTEND:20261114T164500Z
+SUMMARY:FC Chalon 0-3 Hauts Lyonnais
+DESCRIPTION:法國盃
+LOCATION:Stade Léo-Lagrange (Chalon-sur-Saône)\, Chalon-sur-Saône
+END:VEVENT
+END:VCALENDAR

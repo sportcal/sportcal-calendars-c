@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Iceland · विश्व चैंपियनशिप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ihfwc-20270115-iceland-bahrain-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:ICELAND | विश्व चैंपियनशिप | Grup pre
+ liminar H | 🏟️ | Bahrain
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · आईएचएफ
+  विश्व चैंपियनशिप\nस्टेडियम:
+  GETEC Arena\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270115-iceland-bahrain@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270115T193000Z
+DTEND:20270115T211500Z
+SUMMARY:Iceland - Bahrain
+DESCRIPTION:आईएचएफ विश्व चैंपियनशि
+ प
+LOCATION:GETEC Arena\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270117-japan-iceland-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:ICELAND | विश्व चैंपियनशिप | Grup pre
+ liminar H | ✈️ | Japan
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · आईएचएफ
+  विश्व चैंपियनशिप\nस्टेडियम:
+  GETEC Arena\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270117-japan-iceland@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270117T193000Z
+DTEND:20270117T211500Z
+SUMMARY:Japan - Iceland
+DESCRIPTION:आईएचएफ विश्व चैंपियनशि
+ प
+LOCATION:GETEC Arena\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270119-iceland-north-macedonia-dia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:ICELAND | विश्व चैंपियनशिप | Grup pre
+ liminar H | 🏟️ | North Macedonia
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · आईएचएफ
+  विश्व चैंपियनशिप\nस्टेडियम:
+  GETEC Arena\, Magdeburg
+END:VEVENT
+BEGIN:VEVENT
+UID:ihfwc-20270119-iceland-north-macedonia@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART:20270119T193000Z
+DTEND:20270119T211500Z
+SUMMARY:Iceland - North Macedonia
+DESCRIPTION:आईएचएफ विश्व चैंपियनशि
+ प
+LOCATION:GETEC Arena\, Magdeburg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crown Australian Open · ডিপি ওয়ার্ল্
+ ড ট্যুর
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:dpworld-20251204-crown-australian-open@sportcal
+DTSTAMP:20261211T074903Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251208
+SUMMARY:ডিপি ওয়ার্ল্ড ট্যুর | Crown Au
+ stralian Open
+DESCRIPTION:Crown Australian Open · ডিপি ওয়ার্ল্
+ ড ট্যুর
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dongen · 荷蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20260902-dongen-5-jos-watergraafsmeer-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:DONGEN | 荷蘭盃 | 第一預賽輪 | 🏟️ | (5) JOS Watergraaf
+ smeer 🇳🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Dongen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260902-dongen-5-jos-watergraafsmeer@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260902T180000Z
+DTEND:20260902T194500Z
+SUMMARY:Dongen 2-4 (5) JOS Watergraafsmeer
+DESCRIPTION:荷蘭盃
+LOCATION:Dongen
+END:VEVENT
+END:VCALENDAR

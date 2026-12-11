@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shrewsbury Town · ลีกคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:leaguecup-20260808-salford-city-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:SHREWSBURY | ลีกคัพ | รอบแรก - โซนเ
+ หนือ | ✈️ | Salford City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260808-salford-city-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260808T140000Z
+DTEND:20260808T154500Z
+SUMMARY:Salford City 1-1 Shrewsbury Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Moor Lane\, Salford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:SHREWSBURY | ลีกคัพ | รอบที่สอง - โ
+ ซนเหนือ | ✈️ | Fleetwood Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20260825-fleetwood-town-shrewsbury-town@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20260825T184500Z
+DTEND:20260825T203000Z
+SUMMARY:Fleetwood Town 4-0 Shrewsbury Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+END:VCALENDAR

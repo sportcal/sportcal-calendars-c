@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samsunspor · 튀르키예컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:SAMSUNSPOR | 튀르키예컵 | 네 번째 라운드 | ✈️ | Eski
+ şehir Anadolu 🇹🇷
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261202-eskisehir-anadolu-samsunspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261202T110000Z
+DTEND:20261202T124500Z
+SUMMARY:Eskişehir Anadolu 0-3 Samsunspor
+DESCRIPTION:튀르키예컵
+LOCATION:Osmangazi Üniversitesi\, Eskisehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-sivasspor-samsunspor-dia@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:SAMSUNSPOR | 튀르키예컵 | 다섯 번째 라운드 | ✈️ | S
+ ivasspor 🇹🇷
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 튀르키예컵\n경기장:
+  BG Grup 4 Eylül\, Sivas
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20261223-sivasspor-samsunspor@sportcal
+DTSTAMP:20261211T112022Z
+DTSTART:20261223T120000Z
+DTEND:20261223T134500Z
+SUMMARY:Sivasspor - Samsunspor
+DESCRIPTION:튀르키예컵
+LOCATION:BG Grup 4 Eylül\, Sivas
+END:VEVENT
+END:VCALENDAR

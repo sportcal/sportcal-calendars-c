@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokomotiv Mezdra · বুলগেরিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20261004-lokomotiv-mezdra-pirin-blagoevgrad-dia@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:LOKO MEZDRA | বুলগেরিয়ান কাপ | প্
+ রাথমিক পর্ব | 🏟️ | Pirin Blagoevgrad 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Lokomotiv\
+ , Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20261004-lokomotiv-mezdra-pirin-blagoevgrad@sportcal
+DTSTAMP:20261211T191500Z
+DTSTART:20261004T120000Z
+DTEND:20261004T134500Z
+SUMMARY:Lokomotiv Mezdra 2-3 Pirin Blagoevgrad
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Stadion Lokomotiv\, Mezdra
+END:VEVENT
+END:VCALENDAR

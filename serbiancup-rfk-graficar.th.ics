@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RFK Grafičar · เซอร์เบียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20261028-rfk-graficar-imt-mrbit-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:GRAFIČAR | เซอร์เบียนคัพ | รอบ 32 
+ ทีม | 🏟️ | IMT MrBit 🇷🇸
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เซอ
+ ร์เบียนคัพ\nสนาม: Rajko Mitić pomoćni teren\
+ , Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261028-rfk-graficar-imt-mrbit@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:RFK Grafičar 2-0 IMT MrBit
+DESCRIPTION:เซอร์เบียนคัพ
+LOCATION:Rajko Mitić pomoćni teren\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-radnik-surdulica-rfk-graficar-dia@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:GRAFIČAR | เซอร์เบียนคัพ | รอบ 16 
+ ทีม | ✈️ | Radnik Surdulica 🇷🇸
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เซอ
+ ร์เบียนคัพ\nสนาม: Surdulica City Stadium\, Sur
+ dulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20261202-radnik-surdulica-rfk-graficar@sportcal
+DTSTAMP:20261211T191458Z
+DTSTART:20261202T143000Z
+DTEND:20261202T161500Z
+SUMMARY:Radnik Surdulica 2-1 RFK Grafičar
+DESCRIPTION:เซอร์เบียนคัพ
+LOCATION:Surdulica City Stadium\, Surdulica
+END:VEVENT
+END:VCALENDAR

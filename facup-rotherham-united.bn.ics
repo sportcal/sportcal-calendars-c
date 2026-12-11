@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rotherham United · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20261107-bromley-rotherham-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:ROTHERHAM | এফএ কাপ | প্রথম রাউন্
+ ড | ✈️ | Bromley 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261107-bromley-rotherham-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261107T150000Z
+DTEND:20261107T164500Z
+SUMMARY:Bromley 0-2 Rotherham United
+DESCRIPTION:এফএ কাপ
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-rotherham-united-bristol-rovers-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:ROTHERHAM | এফএ কাপ | দ্বিতীয় রা
+ উন্ড | 🏟️ | Bristol Rovers 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20261205-rotherham-united-bristol-rovers@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART:20261205T150000Z
+DTEND:20261205T164500Z
+SUMMARY:Rotherham United 3-0 Bristol Rovers
+DESCRIPTION:এফএ কাপ
+LOCATION:New York Stadium\, Rotherham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-charlton-athletic-rotherham-united-dia@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ROTHERHAM | এফএ কাপ | তৃতীয় রাউন
+ ্ড | ✈️ | Charlton Athletic 🇬🇧
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
+ ফএ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20270109-charlton-athletic-rotherham-united@sportcal
+DTSTAMP:20261211T112020Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Charlton Athletic - Rotherham United · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · এফএ কাপ
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olimpia Satu Mare · 쿠파 로므니에이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-minaur-baia-mare-olimpia-satu-mare-dia@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:SATU MARE | 쿠파 로므니에이 | 세 번째 라운드 | ✈️ 
+ | Minaur Baia Mare 🇷🇴
+DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · 쿠파 로므니에이\n경
+ 기장: Viorel Mateianu\, Baia Mare
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-minaur-baia-mare-olimpia-satu-mare@sportcal
+DTSTAMP:20261211T191459Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Minaur Baia Mare 5-0 Olimpia Satu Mare
+DESCRIPTION:쿠파 로므니에이
+LOCATION:Viorel Mateianu\, Baia Mare
+END:VEVENT
+END:VCALENDAR

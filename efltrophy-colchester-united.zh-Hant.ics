@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colchester United · 英錦賽
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20260922-peterborough-united-colchester-united-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:COLCHESTER | 英錦賽 | 小組賽階段 - 南區 | ✈️ | Peterb
+ orough United 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英錦賽\n球場: London Road
+  Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20260922-peterborough-united-colchester-united@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20260922T180000Z
+DTEND:20260922T194500Z
+SUMMARY:Peterborough United 3-1 Colchester United
+DESCRIPTION:英錦賽
+LOCATION:London Road Stadium\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261003-colchester-united-luton-town-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:COLCHESTER | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Luton
+  Town 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英錦賽\n球場: Colchester 
+ Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261003-colchester-united-luton-town@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Colchester United 1-1 Luton Town
+DESCRIPTION:英錦賽
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-colchester-united-ipswich-town-u21-dia@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:COLCHESTER | 英錦賽 | 小組賽階段 - 南區 | 🏟️ | Ipswi
+ ch Town U21 🇬🇧
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 英錦賽\n球場: Colchester 
+ Community Stadium\, Colchester
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20261110-colchester-united-ipswich-town-u21@sportcal
+DTSTAMP:20261211T112021Z
+DTSTART:20261110T194500Z
+DTEND:20261110T213000Z
+SUMMARY:Colchester United 0-0 Ipswich Town U21
+DESCRIPTION:英錦賽
+LOCATION:Colchester Community Stadium\, Colchester
+END:VEVENT
+END:VCALENDAR

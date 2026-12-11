@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maguary · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:MAGUARY | コパ・ド・ブラジル | 第1ラウンド | 🏟️ 
+ | Laguna 🇧🇷
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arthusão\, Bonito
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260218-maguary-laguna@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260218T193000Z
+DTEND:20260218T211500Z
+SUMMARY:Maguary 1-0 Laguna
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arthusão\, Bonito
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-fortaleza-maguary-dia@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+SUMMARY:MAGUARY | コパ・ド・ブラジル | 第2ラウンド | ✈️ |
+  Fortaleza 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20260225-fortaleza-maguary@sportcal
+DTSTAMP:20261211T112019Z
+DTSTART:20260225T003000Z
+DTEND:20260225T021500Z
+SUMMARY:Fortaleza 4-3 Maguary
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+END:VCALENDAR
