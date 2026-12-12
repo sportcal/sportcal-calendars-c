@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-west-bromwich-albion-stoke-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:STOKE | 足總盃 | 第三輪 | ✈️ | West Bromwich Albion 🇬
  🇧
-DESCRIPTION:開賽時間待確認 · 足總盃
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 足總盃\n球場: The Hawthor
+ ns\, West Bromwich
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-west-bromwich-albion-stoke-city@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:West Bromwich Albion - Stoke City · TBD
-DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:West Bromwich Albion - Stoke City
+DESCRIPTION:足總盃
+LOCATION:The Hawthorns\, West Bromwich
 END:VEVENT
 END:VCALENDAR

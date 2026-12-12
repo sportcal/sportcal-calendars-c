@@ -8,18 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LEEDS | Piala FA | Babak ketiga | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:Waktu belum terkonfirmasi · Piala FA
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala FA\nStadion: Elland
+  Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-leeds-united-crystal-palace@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Leeds United - Crystal Palace · TBD
-DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala FA
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Leeds United - Crystal Palace
+DESCRIPTION:Piala FA
+LOCATION:Elland Road\, Leeds
 END:VEVENT
 END:VCALENDAR

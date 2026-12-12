@@ -3,672 +3,742 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Leeds United · 英超
+X-WR-CALNAME:Leeds United · 白俄羅斯超級聯賽
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:LEEDS | 英超 | 第1輪 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:結果: 0 – 1 · 英超
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第1輪 | ✈️ | Nottingham Fo
+ rest 🇬🇧
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-nottingham-forest-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Nottingham Forest 0-1 Leeds United
-DESCRIPTION:結果: 0 – 1 · 英超
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-leeds-united-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:LEEDS | 英超 | 第2輪 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:結果: 1 – 1 · 英超
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第2輪 | 🏟️ | Brentford FC
+  🇬🇧
+DESCRIPTION:結果: 1 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-leeds-united-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Leeds United 1-1 Brentford FC
-DESCRIPTION:結果: 1 – 1 · 英超
+DESCRIPTION:結果: 1 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:LEEDS | 英超 | 第3輪 | ✈️ | Brighton & Hove Albion FC 🇬
- 🇧
-DESCRIPTION:結果: 1 – 1 · 英超
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第3輪 | ✈️ | Brighton & Ho
+ ve Albion FC 🇬🇧
+DESCRIPTION:結果: 1 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brighton-hove-albion-fc-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brighton & Hove Albion FC 1-1 Leeds United
-DESCRIPTION:結果: 1 – 1 · 英超
+DESCRIPTION:結果: 1 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260914-leeds-united-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
-SUMMARY:LEEDS | 英超 | 第4輪 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:結果: 4 – 1 · 英超
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第4輪 | 🏟️ | Newcastle Un
+ ited 🇬🇧
+DESCRIPTION:結果: 4 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260914-leeds-united-newcastle-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Leeds United 4-1 Newcastle United
-DESCRIPTION:結果: 4 – 1 · 英超
+DESCRIPTION:結果: 4 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-leeds-united-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:LEEDS | 英超 | 第5輪 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:結果: 0 – 0 · 英超
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第5輪 | 🏟️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-leeds-united-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Leeds United 0-0 Crystal Palace
-DESCRIPTION:結果: 0 – 0 · 英超
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-arsenal-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:LEEDS | 英超 | 第6輪 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第6輪 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-arsenal-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T113000Z
 DTEND:20261010T131500Z
 SUMMARY:Arsenal 2-1 Leeds United
-DESCRIPTION:結果: 2 – 1 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 2 – 1 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:LEEDS | 英超 | 第7輪 | 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第7輪 | 🏟️ | Manchester U
+ nited 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Leeds United 1-1 Manchester United
-DESCRIPTION:結果: 1 – 1 · 球場: Elland Road · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: Elland Road · 白俄羅斯超級聯
+ 賽
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-sunderland-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:LEEDS | 英超 | 第8輪 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: Stadium of Lig
- ht
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第8輪 | ✈️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-sunderland-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Sunderland 0-0 Leeds United
-DESCRIPTION:結果: 0 – 0 · 球場: Stadium of Light · 英超
+DESCRIPTION:結果: 0 – 0 · 球場: Stadium of Light · 白俄羅斯超
+ 級聯賽
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-afc-bournemouth-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:LEEDS | 英超 | 第9輪 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Dean Court
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第9輪 | ✈️ | AFC Bournemou
+ th 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-afc-bournemouth-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:AFC Bournemouth 2-0 Leeds United
-DESCRIPTION:結果: 2 – 0 · 球場: Dean Court · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: Dean Court · 白俄羅斯超級聯
+ 賽
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:LEEDS | 英超 | 第10輪 | 🏟️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第10輪 | 🏟️ | Tottenham H
+ otspur 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Leeds United 1-0 Tottenham Hotspur
-DESCRIPTION:結果: 1 – 0 · 球場: Elland Road · 英超
+DESCRIPTION:結果: 1 – 0 · 球場: Elland Road · 白俄羅斯超級聯
+ 賽
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-chelsea-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:LEEDS | 英超 | 第11輪 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Stamford Bridg
- e
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第11輪 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-chelsea-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Chelsea 1-4 Leeds United
-DESCRIPTION:結果: 1 – 4 · 球場: Stamford Bridge · 英超
+DESCRIPTION:結果: 1 – 4 · 球場: Stamford Bridge · 白俄羅斯超
+ 級聯賽
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-leeds-united-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:LEEDS | 英超 | 第12輪 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第12輪 | 🏟️ | Coventry Ci
+ ty 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-leeds-united-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Leeds United 3-0 Coventry City
-DESCRIPTION:結果: 3 – 0 · 球場: Elland Road · 英超
+DESCRIPTION:結果: 3 – 0 · 球場: Elland Road · 白俄羅斯超級聯
+ 賽
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-manchester-city-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:LEEDS | 英超 | 第13輪 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: City of Manche
- ster Stadium
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第13輪 | ✈️ | Manchester C
+ ity 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: City of Manchester Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-manchester-city-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Manchester City 2-0 Leeds United
-DESCRIPTION:結果: 2 – 0 · 球場: City of Manchester Stadium · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: City of Manchester Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:City of Manchester Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:LEEDS | 英超 | 第14輪 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第14輪 | 🏟️ | Ipswich Tow
+ n 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Leeds United 2-1 Ipswich Town
-DESCRIPTION:結果: 2 – 1 · 球場: Elland Road · 英超
+DESCRIPTION:結果: 2 – 1 · 球場: Elland Road · 白俄羅斯超級聯
+ 賽
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-liverpool-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:LEEDS | 英超 | 第15輪 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Anfield
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第15輪 | ✈️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-liverpool-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Liverpool - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-leeds-united-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:LEEDS | 英超 | 第16輪 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第16輪 | 🏟️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-leeds-united-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Leeds United - Fulham
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-aston-villa-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:LEEDS | 英超 | 第17輪 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 英超\n球場: Villa Park
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第17輪 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-aston-villa-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T123000Z
 DTEND:20261226T141500Z
 SUMMARY:Aston Villa - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:LEEDS | 英超 | 第18輪 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第18輪 | ✈️ | Hull City 
+ 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Hull City - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270101-leeds-united-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:LEEDS | 英超 | 第19輪 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第19輪 | 🏟️ | Everton 
+ 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270101-leeds-united-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270101T200000Z
 DTEND:20270101T214500Z
 SUMMARY:Leeds United - Everton
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-leeds-united-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:LEEDS | 英超 | 第20輪 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 21:15 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第20輪 | 🏟️ | Manchester 
+ City 🇬🇧
+DESCRIPTION:開賽: 21:15 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-leeds-united-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T201500Z
 DTEND:20270106T220000Z
 SUMMARY:Leeds United - Manchester City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:LEEDS | 英超 | 第21輪 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第21輪 | ✈️ | Tottenham Ho
+ tspur 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Tottenham Hotspur - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-leeds-united-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:LEEDS | 英超 | 第22輪 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第22輪 | 🏟️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-leeds-united-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Leeds United - Chelsea
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-coventry-city-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:LEEDS | 英超 | 第23輪 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Coventry Build
- ing Society Arena
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第23輪 | ✈️ | Coventry Cit
+ y 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-coventry-city-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Coventry City - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-leeds-united-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:LEEDS | 英超 | 第24輪 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第24輪 | 🏟️ | AFC Bournem
+ outh 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-leeds-united-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Leeds United - AFC Bournemouth
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-everton-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:LEEDS | 英超 | 第25輪 | ✈️ | Everton 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Hill Dickinson
-  Stadium
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第25輪 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-everton-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Everton - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-leeds-united-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:LEEDS | 英超 | 第26輪 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第26輪 | 🏟️ | Aston Villa
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-leeds-united-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Leeds United - Aston Villa
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-fulham-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:LEEDS | 英超 | 第27輪 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Craven Cottage
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第27輪 | ✈️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-fulham-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Fulham - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:LEEDS | 英超 | 第28輪 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第28輪 | 🏟️ | Hull City 
+ 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Leeds United - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:LEEDS | 英超 | 第29輪 | 🏟️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第29輪 | 🏟️ | Brighton & 
+ Hove Albion FC 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-leeds-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Leeds United - Brighton & Hove Albion FC
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-newcastle-united-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:LEEDS | 英超 | 第30輪 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: St James' Park
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第30輪 | ✈️ | Newcastle Un
+ ited 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-newcastle-united-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Newcastle United - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:LEEDS | 英超 | 第31輪 | 🏟️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第31輪 | 🏟️ | Nottingham 
+ Forest 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-leeds-united-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Leeds United - Nottingham Forest
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brentford-fc-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:LEEDS | 英超 | 第32輪 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Gtech Communit
- y Stadium
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第32輪 | ✈️ | Brentford FC
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brentford-fc-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Brentford FC - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:LEEDS | 英超 | 第33輪 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第33輪 | 🏟️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Leeds United - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:LEEDS | 英超 | 第34輪 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Portman Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第34輪 | ✈️ | Ipswich Town
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Ipswich Town - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-leeds-united-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:LEEDS | 英超 | 第35輪 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第35輪 | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-leeds-united-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Leeds United - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:LEEDS | 英超 | 第36輪 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Old Trafford
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第36輪 | ✈️ | Manchester U
+ nited 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Manchester United - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-leeds-united-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:LEEDS | 英超 | 第37輪 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第37輪 | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-leeds-united-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Leeds United - Sunderland
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-crystal-palace-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:LEEDS | 英超 | 第38輪 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英超\n球場: Selhurst Park
+SUMMARY:LEEDS | 白俄羅斯超級聯賽 | 第38輪 | ✈️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-crystal-palace-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Crystal Palace - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Selhurst Park
 END:VEVENT
 END:VCALENDAR

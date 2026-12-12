@@ -3,26 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Institute · यूनाइटेड किंगडम क
- प
+X-WR-CALNAME:Institute · Northern Ireland कप
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:INSTITUTE | यूनाइटेड किंगडम कप | 
- पहला दौर | 🏟️ | Loughgall 🇬🇧
-DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूनाइट
- ेड किंगडम कप
+SUMMARY:INSTITUTE | Northern Ireland कप | पहला दौर | 🏟
+ ️ | Loughgall 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · Northern Ireland 
+ कप
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
-DESCRIPTION:यूनाइटेड किंगडम कप
+DESCRIPTION:Northern Ireland कप
 END:VEVENT
 END:VCALENDAR

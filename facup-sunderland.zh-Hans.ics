@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-sunderland-middlesbrough-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:SUNDERLAND | 足总杯 | 第三轮 | 🏟️ | Middlesbrough 🇬
  🇧
-DESCRIPTION:开赛时间待确认 · 足总杯
+DESCRIPTION:开赛: 13:15 (Europe/Madrid) · 足总杯\n球场: Stadium of 
+ Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-sunderland-middlesbrough@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Sunderland - Middlesbrough · TBD
-DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T121500Z
+DTEND:20270109T140000Z
+SUMMARY:Sunderland - Middlesbrough
+DESCRIPTION:足总杯
+LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 END:VCALENDAR

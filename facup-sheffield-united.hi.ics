@@ -8,22 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-sheffield-united-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:SHEFFIELD UTD | एफए कप | तीसरा दौर | 🏟
  ️ | Lincoln City 🇬🇧
-DESCRIPTION:समय पुष्टि लंबित · एफए क
- प
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Bramall Lane\, Sheffield
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-sheffield-united-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Sheffield United - Lincoln City · TBD
-DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
- का समय अभी आधिकारिक नहीं है।
-  · एफए कप
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Sheffield United - Lincoln City
+DESCRIPTION:एफए कप
+LOCATION:Bramall Lane\, Sheffield
 END:VEVENT
 END:VCALENDAR

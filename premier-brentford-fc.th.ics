@@ -3,752 +3,791 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Brentford FC · พรีเมียร์ลีก
+X-WR-CALNAME:Brentford FC · พรีเมียร์ลีก เบล
+ ารุส
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด1 | 
- 🏟️ | Tottenham Hotspur 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด1 | 🏟️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Brentford FC 3-0 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-leeds-united-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด2 | 
- ✈️ | Leeds United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด2 | ✈️ | Leeds United 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-leeds-united-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Leeds United 1-1 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brentford-fc-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด3 | 
- 🏟️ | Sunderland 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด3 | 🏟️ | Sunderland 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-brentford-fc-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Brentford FC 1-1 Sunderland
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-afc-bournemouth-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด4 | 
- ✈️ | AFC Bournemouth 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด4 | ✈️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-afc-bournemouth-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:AFC Bournemouth 2-2 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260918-brentford-fc-chelsea-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด5 | 
- 🏟️ | Chelsea 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด5 | 🏟️ | Chelsea 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260918-brentford-fc-chelsea@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Brentford FC 3-0 Chelsea
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-aston-villa-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด6 | 
- ✈️ | Aston Villa 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด6 | ✈️ | Aston Villa 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Villa Park
+ เมียร์ลีก เบลารุส\nสนาม: Villa Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-aston-villa-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Aston Villa 2-2 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · สนาม: 
- Villa Park · พรีเมียร์ลีก
+ Villa Park · พรีเมียร์ลีก เบลารุส
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด7 | 
- 🏟️ | Liverpool 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด7 | 🏟️ | Liverpool 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Brentford Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Brentford
+  Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Brentford FC 1-2 Liverpool
 DESCRIPTION:ผลการแข่งขัน: 1 – 2 · สนาม: 
- Brentford Community Stadium · พรีเมียร์ลีก
+ Brentford Community Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด8 | 
- ✈️ | Hull City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด8 | ✈️ | Hull City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: MKM Stadium
+ เมียร์ลีก เบลารุส\nสนาม: MKM Stadi
+ um
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Hull City 1-1 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- MKM Stadium · พรีเมียร์ลีก
+ MKM Stadium · พรีเมียร์ลีก เบลารุส
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด9 | 
- 🏟️ | Nottingham Forest 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด9 | 🏟️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Brentford Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Brentford
+  Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-brentford-fc-nottingham-forest@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Brentford FC 2-0 Nottingham Forest
 DESCRIPTION:ผลการแข่งขัน: 2 – 0 · สนาม: 
- Brentford Community Stadium · พรีเมียร์ลีก
+ Brentford Community Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด10 |
-  ✈️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด10 | ✈️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Falmer Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Falmer St
+ adium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-brighton-hove-albion-fc-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Brighton & Hove Albion FC 2-0 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 2 – 0 · สนาม: 
- Falmer Stadium · พรีเมียร์ลีก
+ Falmer Stadium · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-brentford-fc-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด11 |
-  🏟️ | Everton 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด11 | 🏟️ | Everton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Brentford Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Brentford
+  Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-brentford-fc-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Brentford FC 4-0 Everton
 DESCRIPTION:ผลการแข่งขัน: 4 – 0 · สนาม: 
- Brentford Community Stadium · พรีเมียร์ลีก
+ Brentford Community Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด12 |
-  ✈️ | Manchester United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด12 | ✈️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Old Trafford
+ เมียร์ลีก เบลารุส\nสนาม: Old Traff
+ ord
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Manchester United 0-4 Brentford FC
 DESCRIPTION:ผลการแข่งขัน: 0 – 4 · สนาม: 
- Old Trafford · พรีเมียร์ลีก
+ Old Trafford · พรีเมียร์ลีก เบลารุส
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-brentford-fc-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด13 |
-  🏟️ | Arsenal 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด13 | 🏟️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Brentford Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Brentford
+  Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-brentford-fc-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Brentford FC 1-1 Arsenal
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Brentford Community Stadium · พรีเมียร์ลีก
+ Brentford Community Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-brentford-fc-manchester-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด14 |
-  🏟️ | Manchester City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด14 | 🏟️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Brentford Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Brentford
+  Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-brentford-fc-manchester-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Brentford FC 1-1 Manchester City
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Brentford Community Stadium · พรีเมียร์ลีก
+ Brentford Community Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-fulham-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด15 |
-  ✈️ | Fulham 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด15 | ✈️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Craven Cottage
+ เมียร์ลีก เบลารุส\nสนาม: Craven Co
+ ttage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-fulham-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Fulham - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brentford-fc-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด16 |
-  🏟️ | Newcastle United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด16 | 🏟️ | Newcastle United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brentford-fc-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Brentford FC - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด17 |
-  ✈️ | Ipswich Town 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด17 | ✈️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Portman Road
+ เมียร์ลีก เบลารุส\nสนาม: Portman R
+ oad
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Ipswich Town - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-coventry-city-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด18 |
-  ✈️ | Coventry City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด18 | ✈️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Coventry Building Society Arena
+ เมียร์ลีก เบลารุส\nสนาม: Coventry 
+ Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-coventry-city-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Coventry City - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brentford-fc-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด19 |
-  🏟️ | Crystal Palace 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด19 | 🏟️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brentford-fc-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Brentford FC - Crystal Palace
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-arsenal-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด20 |
-  ✈️ | Arsenal 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด20 | ✈️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Emirates Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Emirates 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-arsenal-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Arsenal - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด21 |
-  🏟️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด21 | 🏟️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-brentford-fc-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Brentford FC - Brighton & Hove Albion FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-everton-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด22 |
-  ✈️ | Everton 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด22 | ✈️ | Everton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Hill Dickinson Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Hill Dick
+ inson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-everton-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Everton - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด23 |
-  🏟️ | Manchester United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด23 | 🏟️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Brentford FC - Manchester United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด24 |
-  ✈️ | Nottingham Forest 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด24 | ✈️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: City Ground
+ เมียร์ลีก เบลารุส\nสนาม: City Grou
+ nd
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-nottingham-forest-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Nottingham Forest - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-crystal-palace-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด25 |
-  ✈️ | Crystal Palace 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด25 | ✈️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Selhurst Park
+ เมียร์ลีก เบลารุส\nสนาม: Selhurst 
+ Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-crystal-palace-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Crystal Palace - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brentford-fc-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด26 |
-  🏟️ | Coventry City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด26 | 🏟️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brentford-fc-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brentford FC - Coventry City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-newcastle-united-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด27 |
-  ✈️ | Newcastle United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด27 | ✈️ | Newcastle United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-newcastle-united-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Newcastle United - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด28 |
-  🏟️ | Ipswich Town 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด28 | 🏟️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Brentford FC - Ipswich Town
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-sunderland-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด29 |
-  ✈️ | Sunderland 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด29 | ✈️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stadium of Light
+ เมียร์ลีก เบลารุส\nสนาม: Stadium o
+ f Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-sunderland-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Sunderland - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brentford-fc-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด30 |
-  🏟️ | AFC Bournemouth 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด30 | 🏟️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-brentford-fc-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Brentford FC - AFC Bournemouth
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด31 |
-  ✈️ | Tottenham Hotspur 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด31 | ✈️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Tottenham Hotspur - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brentford-fc-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด32 |
-  🏟️ | Leeds United 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด32 | 🏟️ | Leeds United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-brentford-fc-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Brentford FC - Leeds United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-brentford-fc-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด33 |
-  🏟️ | Fulham 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด33 | 🏟️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-brentford-fc-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Brentford FC - Fulham
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-manchester-city-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด34 |
-  ✈️ | Manchester City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด34 | ✈️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Etihad Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Etihad St
+ adium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-manchester-city-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Manchester City - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brentford-fc-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด35 |
-  🏟️ | Aston Villa 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด35 | 🏟️ | Aston Villa 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-brentford-fc-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Brentford FC - Aston Villa
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด36 |
-  ✈️ | Liverpool 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด36 | ✈️ | Liverpool 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Anfield
+ เมียร์ลีก เบลารุส\nสนาม: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Liverpool - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด37 |
-  🏟️ | Hull City 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด37 | 🏟️ | Hull City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Brentford FC - Hull City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-chelsea-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:BRENTFORD FC | พรีเมียร์ลีก | นัด38 |
-  ✈️ | Chelsea 🇬🇧
+SUMMARY:BRENTFORD FC | พรีเมียร์ลีก เบลาร
+ ุส | นัด38 | ✈️ | Chelsea 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stamford Bridge
+ เมียร์ลีก เบลารุส\nสนาม: Stamford 
+ Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-chelsea-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Chelsea - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Stamford Bridge
 END:VEVENT
 END:VCALENDAR

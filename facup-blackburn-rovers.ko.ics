@@ -7,21 +7,22 @@ X-WR-CALNAME:Blackburn Rovers · FA컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-blackburn-rovers-newcastle-united-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270111-blackburn-rovers-newcastle-united-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:BLACKBURN | FA컵 | 세 번째 라운드 | 🏟️ | Newcastle Unit
  ed 🇬🇧
-DESCRIPTION:시작 시간 미확정 · FA컵
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · FA컵\n경기장: Ewood Par
+ k\, Blackburn
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-blackburn-rovers-newcastle-united@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Blackburn Rovers - Newcastle United · TBD
-DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
- 습니다. · FA컵
+UID:facup-20270111-blackburn-rovers-newcastle-united@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270111T193000Z
+DTEND:20270111T211500Z
+SUMMARY:Blackburn Rovers - Newcastle United
+DESCRIPTION:FA컵
+LOCATION:Ewood Park\, Blackburn
 END:VEVENT
 END:VCALENDAR

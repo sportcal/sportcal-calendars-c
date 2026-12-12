@@ -3,741 +3,742 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Manchester United · プレミアリーグ
+X-WR-CALNAME:Manchester United · ベラルーシプレミアリーグ
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:UNITED | プレミアリーグ | 第1節 | ✈️ | Hull City 🇬
- 🇧
-DESCRIPTION:結果: 2 – 0 · プレミアリーグ
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第1節 | ✈️ | 
+ Hull City 🇬🇧
+DESCRIPTION:結果: 2 – 0 · ベラルーシプレミアリーグ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Hull City 2-0 Manchester United
-DESCRIPTION:結果: 2 – 0 · プレミアリーグ
+DESCRIPTION:結果: 2 – 0 · ベラルーシプレミアリーグ
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:UNITED | プレミアリーグ | 第2節 | 🏟️ | Ipswich Town 
- 🇬🇧
-DESCRIPTION:結果: 5 – 2 · プレミアリーグ
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第2節 | 🏟️ |
+  Ipswich Town 🇬🇧
+DESCRIPTION:結果: 5 – 2 · ベラルーシプレミアリーグ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Manchester United 5-2 Ipswich Town
-DESCRIPTION:結果: 5 – 2 · プレミアリーグ
+DESCRIPTION:結果: 5 – 2 · ベラルーシプレミアリーグ
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:UNITED | プレミアリーグ | 第3節 | ✈️ | Everton 🇬
- 🇧
-DESCRIPTION:結果: 2 – 2 · プレミアリーグ
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第3節 | ✈️ | 
+ Everton 🇬🇧
+DESCRIPTION:結果: 2 – 2 · ベラルーシプレミアリーグ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Everton 2-2 Manchester United
-DESCRIPTION:結果: 2 – 2 · プレミアリーグ
+DESCRIPTION:結果: 2 – 2 · ベラルーシプレミアリーグ
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:UNITED | プレミアリーグ | 第4節 | 🏟️ | Manchester Cit
- y 🇬🇧
-DESCRIPTION:結果: 0 – 1 · プレミアリーグ
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第4節 | 🏟️ |
+  Manchester City 🇬🇧
+DESCRIPTION:結果: 0 – 1 · ベラルーシプレミアリーグ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Manchester United 0-1 Manchester City
-DESCRIPTION:結果: 0 – 1 · プレミアリーグ
+DESCRIPTION:結果: 0 – 1 · ベラルーシプレミアリーグ
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:UNITED | プレミアリーグ | 第5節 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:結果: 1 – 1 · プレミアリーグ
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第5節 | ✈️ | 
+ Fulham 🇬🇧
+DESCRIPTION:結果: 1 – 1 · ベラルーシプレミアリーグ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Fulham 1-1 Manchester United
-DESCRIPTION:結果: 1 – 1 · プレミアリーグ
+DESCRIPTION:結果: 1 – 1 · ベラルーシプレミアリーグ
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:UNITED | プレミアリーグ | 第6節 | 🏟️ | Tottenham Hots
- pur 🇬🇧
-DESCRIPTION:キックオフ: 18:30 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第6節 | 🏟️ |
+  Tottenham Hotspur 🇬🇧
+DESCRIPTION:キックオフ: 18:30 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Manchester United 1-1 Tottenham Hotspur
-DESCRIPTION:結果: 1 – 1 · スタジアム: Old Trafford · プレミ
- アリーグ
+DESCRIPTION:結果: 1 – 1 · スタジアム: Old Trafford · ベラル
+ ーシプレミアリーグ
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:UNITED | プレミアリーグ | 第7節 | ✈️ | Leeds United 
- 🇬🇧
-DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Elland Road
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第7節 | ✈️ | 
+ Leeds United 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Leeds United 1-1 Manchester United
-DESCRIPTION:結果: 1 – 1 · スタジアム: Elland Road · プレミア
- リーグ
+DESCRIPTION:結果: 1 – 1 · スタジアム: Elland Road · ベラルー
+ シプレミアリーグ
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-manchester-united-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:UNITED | プレミアリーグ | 第8節 | 🏟️ | AFC Bournemout
- h 🇬🇧
-DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第8節 | 🏟️ |
+  AFC Bournemouth 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-manchester-united-afc-bournemouth@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Manchester United 0-3 AFC Bournemouth
-DESCRIPTION:結果: 0 – 3 · スタジアム: Old Trafford · プレミ
- アリーグ
+DESCRIPTION:結果: 0 – 3 · スタジアム: Old Trafford · ベラル
+ ーシプレミアリーグ
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-chelsea-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:UNITED | プレミアリーグ | 第9節 | ✈️ | Chelsea 🇬
- 🇧
-DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Stamford Bridge
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第9節 | ✈️ | 
+ Chelsea 🇬🇧
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-chelsea-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T123000Z
 DTEND:20261031T141500Z
 SUMMARY:Chelsea 2-0 Manchester United
-DESCRIPTION:結果: 2 – 0 · スタジアム: Stamford Bridge · プレ
- ミアリーグ
+DESCRIPTION:結果: 2 – 0 · スタジアム: Stamford Bridge · ベラ
+ ルーシプレミアリーグ
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-manchester-united-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:UNITED | プレミアリーグ | 第10節 | 🏟️ | Aston Villa 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第10節 | 🏟️ 
+ | Aston Villa 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-manchester-united-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Manchester United 4-4 Aston Villa
-DESCRIPTION:結果: 4 – 4 · スタジアム: Old Trafford · プレミ
- アリーグ
+DESCRIPTION:結果: 4 – 4 · スタジアム: Old Trafford · ベラル
+ ーシプレミアリーグ
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:UNITED | プレミアリーグ | 第11節 | ✈️ | Liverpool 🇬
- 🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Anfield
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第11節 | ✈️ |
+  Liverpool 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Liverpool 4-0 Manchester United
-DESCRIPTION:結果: 4 – 0 · スタジアム: Anfield · プレミアリ
- ーグ
+DESCRIPTION:結果: 4 – 0 · スタジアム: Anfield · ベラルーシ
+ プレミアリーグ
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:UNITED | プレミアリーグ | 第12節 | 🏟️ | Brentford FC 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第12節 | 🏟️ 
+ | Brentford FC 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Manchester United 0-4 Brentford FC
-DESCRIPTION:結果: 0 – 4 · スタジアム: Old Trafford · プレミ
- アリーグ
+DESCRIPTION:結果: 0 – 4 · スタジアム: Old Trafford · ベラル
+ ーシプレミアリーグ
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-newcastle-united-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:UNITED | プレミアリーグ | 第13節 | ✈️ | Newcastle Unit
- ed 🇬🇧
-DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: St James' Park
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第13節 | ✈️ |
+  Newcastle United 🇬🇧
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-newcastle-united-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Newcastle United 2-1 Manchester United
-DESCRIPTION:結果: 2 – 1 · スタジアム: St James' Park · プレミ
- アリーグ
+DESCRIPTION:結果: 2 – 1 · スタジアム: St James' Park · ベラル
+ ーシプレミアリーグ
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:UNITED | プレミアリーグ | 第14節 | 🏟️ | Coventry City
-  🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第14節 | 🏟️ 
+ | Coventry City 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Manchester United 3-1 Coventry City
-DESCRIPTION:結果: 3 – 1 · スタジアム: Old Trafford · プレミ
- アリーグ
+DESCRIPTION:結果: 3 – 1 · スタジアム: Old Trafford · ベラル
+ ーシプレミアリーグ
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-crystal-palace-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:UNITED | プレミアリーグ | 第15節 | ✈️ | Crystal Palace
-  🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Selhurst Park
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第15節 | ✈️ |
+  Crystal Palace 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-crystal-palace-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Crystal Palace - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:UNITED | プレミアリーグ | 第16節 | ✈️ | Arsenal 🇬
- 🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Emirates Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第16節 | ✈️ |
+  Arsenal 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Arsenal - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:UNITED | プレミアリーグ | 第17節 | 🏟️ | Nottingham Fo
- rest 🇬🇧
-DESCRIPTION:キックオフ: 17:30 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第17節 | 🏟️ 
+ | Nottingham Forest 🇬🇧
+DESCRIPTION:キックオフ: 17:30 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261227T163000Z
 DTEND:20261227T181500Z
 SUMMARY:Manchester United - Nottingham Forest
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:UNITED | プレミアリーグ | 第18節 | 🏟️ | Sunderland 
- 🇬🇧
-DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第18節 | 🏟️ 
+ | Sunderland 🇬🇧
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Manchester United - Sunderland
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:UNITED | プレミアリーグ | 第19節 | ✈️ | Brighton & Hov
- e Albion FC 🇬🇧
-DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: American Express Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第19節 | ✈️ |
+  Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T123000Z
 DTEND:20270102T141500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270107-manchester-united-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:UNITED | プレミアリーグ | 第20節 | 🏟️ | Newcastle Uni
- ted 🇬🇧
-DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第20節 | 🏟️ 
+ | Newcastle United 🇬🇧
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270107-manchester-united-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270107T200000Z
 DTEND:20270107T214500Z
 SUMMARY:Manchester United - Newcastle United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-aston-villa-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:UNITED | プレミアリーグ | 第21節 | ✈️ | Aston Villa 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Villa Park
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第21節 | ✈️ |
+  Aston Villa 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-aston-villa-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Aston Villa - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:UNITED | プレミアリーグ | 第22節 | 🏟️ | Liverpool 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第22節 | 🏟️ 
+ | Liverpool 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Manchester United - Liverpool
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:UNITED | プレミアリーグ | 第23節 | ✈️ | Brentford FC 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Gtech Community Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第23節 | ✈️ |
+  Brentford FC 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Brentford FC - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-manchester-united-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:UNITED | プレミアリーグ | 第24節 | 🏟️ | Chelsea 🇬
- 🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第24節 | 🏟️ 
+ | Chelsea 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-manchester-united-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Manchester United - Chelsea
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:UNITED | プレミアリーグ | 第25節 | 🏟️ | Brighton & Ho
- ve Albion FC 🇬🇧
-DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第25節 | 🏟️ 
+ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Manchester United - Brighton & Hove Albion FC
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:UNITED | プレミアリーグ | 第26節 | ✈️ | Nottingham For
- est 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: City Ground
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第26節 | ✈️ |
+  Nottingham Forest 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Nottingham Forest - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:UNITED | プレミアリーグ | 第27節 | 🏟️ | Arsenal 🇬
- 🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第27節 | 🏟️ 
+ | Arsenal 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Manchester United - Arsenal
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:UNITED | プレミアリーグ | 第28節 | ✈️ | Sunderland 
- 🇬🇧
-DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Stadium of Light
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第28節 | ✈️ |
+  Sunderland 🇬🇧
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Sunderland - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:UNITED | プレミアリーグ | 第29節 | 🏟️ | Everton 🇬
- 🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第29節 | 🏟️ 
+ | Everton 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Manchester United - Everton
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:UNITED | プレミアリーグ | 第30節 | ✈️ | Manchester Cit
- y 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Etihad Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第30節 | ✈️ |
+  Manchester City 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Manchester City - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:UNITED | プレミアリーグ | 第31節 | 🏟️ | Hull City 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第31節 | 🏟️ 
+ | Hull City 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Manchester United - Hull City
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:UNITED | プレミアリーグ | 第32節 | ✈️ | Ipswich Town 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Portman Road
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第32節 | ✈️ |
+  Ipswich Town 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Ipswich Town - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:UNITED | プレミアリーグ | 第33節 | 🏟️ | Crystal Palac
- e 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第33節 | 🏟️ 
+ | Crystal Palace 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Manchester United - Crystal Palace
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:UNITED | プレミアリーグ | 第34節 | ✈️ | Coventry City 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Coventry Building Society Arena
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第34節 | ✈️ |
+  Coventry City 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Coventry City - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-afc-bournemouth-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:UNITED | プレミアリーグ | 第35節 | ✈️ | AFC Bournemout
- h 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Vitality Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第35節 | ✈️ |
+  AFC Bournemouth 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-afc-bournemouth-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:AFC Bournemouth - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:UNITED | プレミアリーグ | 第36節 | 🏟️ | Leeds United 
- 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第36節 | 🏟️ 
+ | Leeds United 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Manchester United - Leeds United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:UNITED | プレミアリーグ | 第37節 | ✈️ | Tottenham Hots
- pur 🇬🇧
-DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Tottenham Hotspur Stadium
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第37節 | ✈️ |
+  Tottenham Hotspur 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Tottenham Hotspur - Manchester United
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:UNITED | プレミアリーグ | 第38節 | 🏟️ | Fulham 🇬
- 🇧
-DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · プレミアリーグ
- \nスタジアム: Old Trafford
+SUMMARY:UNITED | ベラルーシプレミアリーグ | 第38節 | 🏟️ 
+ | Fulham 🇬🇧
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · ベラルーシプレ
+ ミアリーグ\nスタジアム: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Manchester United - Fulham
-DESCRIPTION:プレミアリーグ
+DESCRIPTION:ベラルーシプレミアリーグ
 LOCATION:Old Trafford
 END:VEVENT
 END:VCALENDAR

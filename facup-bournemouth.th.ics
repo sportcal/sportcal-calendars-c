@@ -8,22 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BOURNEMOUTH | เอฟเอคัพ | รอบที่สา
  ม | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
- พ
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-ipswich-town-bournemouth@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Ipswich Town - Bournemouth · TBD
-DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
- มแข่งยังไม่เป็นทางการ · เอ
- ฟเอคัพ
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Ipswich Town - Bournemouth
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 END:VCALENDAR

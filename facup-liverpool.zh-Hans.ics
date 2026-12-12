@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LIVERPOOL | 足总杯 | 第三轮 | ✈️ | Nottingham Forest 🇬
  🇧
-DESCRIPTION:开赛时间待确认 · 足总杯
+DESCRIPTION:开赛: 18:15 (Europe/Madrid) · 足总杯\n球场: City Ground
+ \, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Nottingham Forest - Liverpool · TBD
-DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T171500Z
+DTEND:20270109T190000Z
+SUMMARY:Nottingham Forest - Liverpool
+DESCRIPTION:足总杯
+LOCATION:City Ground\, West Bridgford
 END:VEVENT
 END:VCALENDAR

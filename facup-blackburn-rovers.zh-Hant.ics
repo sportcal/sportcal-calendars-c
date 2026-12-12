@@ -7,20 +7,22 @@ X-WR-CALNAME:Blackburn Rovers · 足總盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-blackburn-rovers-newcastle-united-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270111-blackburn-rovers-newcastle-united-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:BLACKBURN | 足總盃 | 第三輪 | 🏟️ | Newcastle United 🇬
  🇧
-DESCRIPTION:開賽時間待確認 · 足總盃
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 足總盃\n球場: Ewood Park\
+ , Blackburn
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-blackburn-rovers-newcastle-united@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Blackburn Rovers - Newcastle United · TBD
-DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+UID:facup-20270111-blackburn-rovers-newcastle-united@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270111T193000Z
+DTEND:20270111T211500Z
+SUMMARY:Blackburn Rovers - Newcastle United
+DESCRIPTION:足總盃
+LOCATION:Ewood Park\, Blackburn
 END:VEVENT
 END:VCALENDAR

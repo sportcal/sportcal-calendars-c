@@ -3,675 +3,737 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Liverpool · 英超
+X-WR-CALNAME:Liverpool · 白俄罗斯超级联赛
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:LIVERPOOL | 英超 | 第1轮 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:结果: 2 – 2 · 英超
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第1轮 | ✈️ | Newcastle
+  United 🇬🇧
+DESCRIPTION:结果: 2 – 2 · 白俄罗斯超级联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Newcastle United 2-2 Liverpool
-DESCRIPTION:结果: 2 – 2 · 英超
+DESCRIPTION:结果: 2 – 2 · 白俄罗斯超级联赛
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:LIVERPOOL | 英超 | 第2轮 | 🏟️ | Nottingham Forest 🇬🇧
-DESCRIPTION:结果: 2 – 2 · 英超
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第2轮 | 🏟️ | Nottingh
+ am Forest 🇬🇧
+DESCRIPTION:结果: 2 – 2 · 白俄罗斯超级联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-liverpool-nottingham-forest@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Liverpool 2-2 Nottingham Forest
-DESCRIPTION:结果: 2 – 2 · 英超
+DESCRIPTION:结果: 2 – 2 · 白俄罗斯超级联赛
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
-SUMMARY:LIVERPOOL | 英超 | 第3轮 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:结果: 0 – 2 · 英超
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第3轮 | ✈️ | Ipswich T
+ own 🇬🇧
+DESCRIPTION:结果: 0 – 2 · 白俄罗斯超级联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Ipswich Town 0-2 Liverpool
-DESCRIPTION:结果: 0 – 2 · 英超
+DESCRIPTION:结果: 0 – 2 · 白俄罗斯超级联赛
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:LIVERPOOL | 英超 | 第4轮 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:结果: 0 – 0 · 英超
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第4轮 | 🏟️ | Fulham 
+ 🇬🇧
+DESCRIPTION:结果: 0 – 0 · 白俄罗斯超级联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-liverpool-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Liverpool 0-0 Fulham
-DESCRIPTION:结果: 0 – 0 · 英超
+DESCRIPTION:结果: 0 – 0 · 白俄罗斯超级联赛
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-afc-bournemouth-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:LIVERPOOL | 英超 | 第5轮 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:结果: 0 – 1 · 英超
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第5轮 | ✈️ | AFC Bourn
+ emouth 🇬🇧
+DESCRIPTION:结果: 0 – 1 · 白俄罗斯超级联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-afc-bournemouth-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AFC Bournemouth 0-1 Liverpool
-DESCRIPTION:结果: 0 – 1 · 英超
+DESCRIPTION:结果: 0 – 1 · 白俄罗斯超级联赛
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:LIVERPOOL | 英超 | 第6轮 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第6轮 | 🏟️ | Manchest
+ er City 🇬🇧
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-liverpool-manchester-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261011T153000Z
 DTEND:20261011T171500Z
 SUMMARY:Liverpool 0-3 Manchester City
-DESCRIPTION:结果: 0 – 3 · 球场: Anfield · 英超
+DESCRIPTION:结果: 0 – 3 · 球场: Anfield · 白俄罗斯超级联赛
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:LIVERPOOL | 英超 | 第7轮 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Brentford Comm
- unity Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第7轮 | ✈️ | Brentford
+  FC 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Brentford Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-brentford-fc-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Brentford FC 1-2 Liverpool
-DESCRIPTION:结果: 1 – 2 · 球场: Brentford Community Stadium · 英
- 超
+DESCRIPTION:结果: 1 – 2 · 球场: Brentford Community Stadium · 白
+ 俄罗斯超级联赛
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:LIVERPOOL | 英超 | 第8轮 | 🏟️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第8轮 | 🏟️ | Brighton
+  & Hove Albion FC 🇬🇧
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-liverpool-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Liverpool 2-0 Brighton & Hove Albion FC
-DESCRIPTION:结果: 2 – 0 · 球场: Anfield · 英超
+DESCRIPTION:结果: 2 – 0 · 球场: Anfield · 白俄罗斯超级联赛
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:LIVERPOOL | 英超 | 第9轮 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第9轮 | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261101T163000Z
 DTEND:20261101T181500Z
 SUMMARY:Liverpool 0-1 Arsenal
-DESCRIPTION:结果: 0 – 1 · 球场: Anfield · 英超
+DESCRIPTION:结果: 0 – 1 · 球场: Anfield · 白俄罗斯超级联赛
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:LIVERPOOL | 英超 | 第10轮 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Selhurst Park
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第10轮 | ✈️ | Crystal 
+ Palace 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Crystal Palace 1-3 Liverpool
-DESCRIPTION:结果: 1 – 3 · 球场: Selhurst Park · 英超
+DESCRIPTION:结果: 1 – 3 · 球场: Selhurst Park · 白俄罗斯超级
+ 联赛
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:LIVERPOOL | 英超 | 第11轮 | 🏟️ | Manchester United 🇬
- 🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第11轮 | 🏟️ | Manches
+ ter United 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Liverpool 4-0 Manchester United
-DESCRIPTION:结果: 4 – 0 · 球场: Anfield · 英超
+DESCRIPTION:结果: 4 – 0 · 球场: Anfield · 白俄罗斯超级联赛
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:LIVERPOOL | 英超 | 第12轮 | ✈️ | Everton 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Hill Dickinson
-  Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第12轮 | ✈️ | Everton 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-everton-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Everton 1-1 Liverpool
-DESCRIPTION:结果: 1 – 1 · 球场: Hill Dickinson Stadium · 英超
+DESCRIPTION:结果: 1 – 1 · 球场: Hill Dickinson Stadium · 白俄罗
+ 斯超级联赛
 LOCATION:Hill Dickinson Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:LIVERPOOL | 英超 | 第13轮 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第13轮 | 🏟️ | Sunderl
+ and 🇬🇧
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-liverpool-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Liverpool 2-1 Sunderland
-DESCRIPTION:结果: 2 – 1 · 球场: Anfield · 英超
+DESCRIPTION:结果: 2 – 1 · 球场: Anfield · 白俄罗斯超级联赛
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-chelsea-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:LIVERPOOL | 英超 | 第14轮 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Stamford Bridg
- e
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第14轮 | ✈️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-chelsea-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Chelsea 3-0 Liverpool
-DESCRIPTION:结果: 3 – 0 · 球场: Stamford Bridge · 英超
+DESCRIPTION:结果: 3 – 0 · 球场: Stamford Bridge · 白俄罗斯超
+ 级联赛
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-liverpool-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:LIVERPOOL | 英超 | 第15轮 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第15轮 | 🏟️ | Leeds U
+ nited 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-liverpool-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Liverpool - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:LIVERPOOL | 英超 | 第16轮 | 🏟️ | Tottenham Hotspur 🇬
- 🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第16轮 | 🏟️ | Tottenh
+ am Hotspur 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Liverpool - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:LIVERPOOL | 英超 | 第17轮 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 英超\n球场: MKM Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第17轮 | ✈️ | Hull Cit
+ y 🇬🇧
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T173000Z
 DTEND:20261226T191500Z
 SUMMARY:Hull City - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-aston-villa-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:LIVERPOOL | 英超 | 第18轮 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:开赛: 21:15 (Europe/Madrid) · 英超\n球场: Villa Park
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第18轮 | ✈️ | Aston Vi
+ lla 🇬🇧
+DESCRIPTION:开赛: 21:15 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-aston-villa-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Aston Villa - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:LIVERPOOL | 英超 | 第19轮 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第19轮 | 🏟️ | Coventr
+ y City 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-liverpool-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Liverpool - Coventry City
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:LIVERPOOL | 英超 | 第20轮 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:开赛: 21:15 (Europe/Madrid) · 英超\n球场: Stadium of Lig
- ht
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第20轮 | ✈️ | Sunderla
+ nd 🇬🇧
+DESCRIPTION:开赛: 21:15 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-sunderland-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T201500Z
 DTEND:20270105T220000Z
 SUMMARY:Sunderland - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:LIVERPOOL | 英超 | 第21轮 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第21轮 | 🏟️ | Crystal
+  Palace 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Liverpool - Crystal Palace
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:LIVERPOOL | 英超 | 第22轮 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Old Trafford
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第22轮 | ✈️ | Manchest
+ er United 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Manchester United - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:LIVERPOOL | 英超 | 第23轮 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第23轮 | 🏟️ | Everton
+  🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-liverpool-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Liverpool - Everton
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:LIVERPOOL | 英超 | 第24轮 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Emirates Stadi
- um
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第24轮 | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Arsenal - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:LIVERPOOL | 英超 | 第25轮 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 英超\n球场: Coventry Build
- ing Society Arena
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第25轮 | ✈️ | Coventry
+  City 🇬🇧
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-coventry-city-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Coventry City - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:LIVERPOOL | 英超 | 第26轮 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第26轮 | 🏟️ | Hull Ci
+ ty 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Liverpool - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:LIVERPOOL | 英超 | 第27轮 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Tottenham Hots
- pur Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第27轮 | ✈️ | Tottenha
+ m Hotspur 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Tottenham Hotspur - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-liverpool-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:LIVERPOOL | 英超 | 第28轮 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第28轮 | 🏟️ | Aston V
+ illa 🇬🇧
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-liverpool-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Liverpool - Aston Villa
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:LIVERPOOL | 英超 | 第29轮 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第29轮 | 🏟️ | Ipswich
+  Town 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Liverpool - Ipswich Town
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:LIVERPOOL | 英超 | 第30轮 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Craven Cottage
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第30轮 | ✈️ | Fulham 
+ 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-fulham-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Fulham - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-liverpool-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:LIVERPOOL | 英超 | 第31轮 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第31轮 | 🏟️ | Newcast
+ le United 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-liverpool-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Liverpool - Newcastle United
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:LIVERPOOL | 英超 | 第32轮 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: City Ground
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第32轮 | ✈️ | Nottingh
+ am Forest 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-nottingham-forest-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Nottingham Forest - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:LIVERPOOL | 英超 | 第33轮 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Elland Road
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第33轮 | ✈️ | Leeds Un
+ ited 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-leeds-united-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Leeds United - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-liverpool-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:LIVERPOOL | 英超 | 第34轮 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第34轮 | 🏟️ | Chelsea
+  🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-liverpool-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Liverpool - Chelsea
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:LIVERPOOL | 英超 | 第35轮 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Etihad Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第35轮 | ✈️ | Manchest
+ er City 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-manchester-city-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Manchester City - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:LIVERPOOL | 英超 | 第36轮 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第36轮 | 🏟️ | Brentfo
+ rd FC 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-liverpool-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Liverpool - Brentford FC
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:LIVERPOOL | 英超 | 第37轮 | ✈️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 英超\n球场: American Expre
- ss Stadium
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第37轮 | ✈️ | Brighton
+  & Hove Albion FC 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brighton-hove-albion-fc-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Brighton & Hove Albion FC - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-liverpool-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:LIVERPOOL | 英超 | 第38轮 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 英超\n球场: Anfield
+SUMMARY:LIVERPOOL | 白俄罗斯超级联赛 | 第38轮 | 🏟️ | AFC Bou
+ rnemouth 🇬🇧
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 白俄罗斯超级联赛\n球
+ 场: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-liverpool-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Liverpool - AFC Bournemouth
-DESCRIPTION:英超
+DESCRIPTION:白俄罗斯超级联赛
 LOCATION:Anfield
 END:VEVENT
 END:VCALENDAR

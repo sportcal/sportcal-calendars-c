@@ -3,688 +3,741 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Arsenal · 英超
+X-WR-CALNAME:Arsenal · 白俄羅斯超級聯賽
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260821-arsenal-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:ARSENAL | 英超 | 第1輪 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:結果: 3 – 0 · 英超
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第1輪 | 🏟️ | Coventry C
+ ity 🇬🇧
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260821-arsenal-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Arsenal 3-0 Coventry City
-DESCRIPTION:結果: 3 – 0 · 英超
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260831-aston-villa-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
-SUMMARY:ARSENAL | 英超 | 第2輪 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:結果: 0 – 1 · 英超
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第2輪 | ✈️ | Aston Villa
+  🇬🇧
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260831-aston-villa-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Aston Villa 0-1 Arsenal
-DESCRIPTION:結果: 0 – 1 · 英超
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-arsenal-chelsea-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ARSENAL | 英超 | 第3輪 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:結果: 2 – 1 · 英超
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第3輪 | 🏟️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:結果: 2 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-arsenal-chelsea@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Arsenal 2-1 Chelsea
-DESCRIPTION:結果: 2 – 1 · 英超
+DESCRIPTION:結果: 2 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-sunderland-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:ARSENAL | 英超 | 第4輪 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:結果: 0 – 2 · 英超
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第4輪 | ✈️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:結果: 0 – 2 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-sunderland-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Sunderland 0-2 Arsenal
-DESCRIPTION:結果: 0 – 2 · 英超
+DESCRIPTION:結果: 0 – 2 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:ARSENAL | 英超 | 第5輪 | ✈️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:結果: 3 – 0 · 英超
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第5輪 | ✈️ | Brighton & 
+ Hove Albion FC 🇬🇧
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-brighton-hove-albion-fc-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Brighton & Hove Albion FC 3-0 Arsenal
-DESCRIPTION:結果: 3 – 0 · 英超
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-arsenal-leeds-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:ARSENAL | 英超 | 第6輪 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第6輪 | 🏟️ | Leeds Unit
+ ed 🇬🇧
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-arsenal-leeds-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T113000Z
 DTEND:20261010T131500Z
 SUMMARY:Arsenal 2-1 Leeds United
-DESCRIPTION:結果: 2 – 1 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 2 – 1 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:ARSENAL | 英超 | 第7輪 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: City Ground
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第7輪 | ✈️ | Nottingham 
+ Forest 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-nottingham-forest-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Nottingham Forest 0-1 Arsenal
-DESCRIPTION:結果: 0 – 1 · 球場: City Ground · 英超
+DESCRIPTION:結果: 0 – 1 · 球場: City Ground · 白俄羅斯超級聯
+ 賽
 LOCATION:City Ground
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-arsenal-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:ARSENAL | 英超 | 第8輪 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第8輪 | 🏟️ | Everton 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-arsenal-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Arsenal 2-0 Everton
-DESCRIPTION:結果: 2 – 0 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ARSENAL | 英超 | 第9輪 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: Anfield
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第9輪 | ✈️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261101-liverpool-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261101T163000Z
 DTEND:20261101T181500Z
 SUMMARY:Liverpool 0-1 Arsenal
-DESCRIPTION:結果: 0 – 1 · 球場: Anfield · 英超
+DESCRIPTION:結果: 0 – 1 · 球場: Anfield · 白俄羅斯超級聯賽
 LOCATION:Anfield
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:ARSENAL | 英超 | 第10輪 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第10輪 | 🏟️ | Hull City
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Arsenal 1-0 Hull City
-DESCRIPTION:結果: 1 – 0 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 1 – 0 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-newcastle-united-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:ARSENAL | 英超 | 第11輪 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: St James' Park
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第11輪 | ✈️ | Newcastle 
+ United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-newcastle-united-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Newcastle United 2-2 Arsenal
-DESCRIPTION:結果: 2 – 2 · 球場: St James' Park · 英超
+DESCRIPTION:結果: 2 – 2 · 球場: St James' Park · 白俄羅斯超級
+ 聯賽
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-arsenal-manchester-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:ARSENAL | 英超 | 第12輪 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第12輪 | 🏟️ | Mancheste
+ r City 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-arsenal-manchester-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Arsenal 2-2 Manchester City
-DESCRIPTION:結果: 2 – 2 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 2 – 2 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-brentford-fc-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:ARSENAL | 英超 | 第13輪 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Brentford Comm
- unity Stadium
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第13輪 | ✈️ | Brentford 
+ FC 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Brentford Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-brentford-fc-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Brentford FC 1-1 Arsenal
-DESCRIPTION:結果: 1 – 1 · 球場: Brentford Community Stadium · 英
- 超
+DESCRIPTION:結果: 1 – 1 · 球場: Brentford Community Stadium · 白
+ 俄羅斯超級聯賽
 LOCATION:Brentford Community Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ARSENAL | 英超 | 第14輪 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第14輪 | ✈️ | Tottenham 
+ Hotspur 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Tottenham Hotspur 1-1 Arsenal
-DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-arsenal-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:ARSENAL | 英超 | 第15輪 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第15輪 | 🏟️ | AFC Bourn
+ emouth 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-arsenal-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Arsenal - AFC Bournemouth
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:ARSENAL | 英超 | 第16輪 | 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第16輪 | 🏟️ | Mancheste
+ r United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Arsenal - Manchester United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-crystal-palace-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:ARSENAL | 英超 | 第17輪 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 英超\n球場: Selhurst Park
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第17輪 | ✈️ | Crystal Pa
+ lace 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-crystal-palace-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261227T190000Z
 DTEND:20261227T204500Z
 SUMMARY:Crystal Palace - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-fulham-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:ARSENAL | 英超 | 第18輪 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: Craven Cottage
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第18輪 | ✈️ | Fulham 
+ 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-fulham-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Fulham - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:ARSENAL | 英超 | 第19輪 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第19輪 | 🏟️ | Ipswich T
+ own 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Arsenal - Ipswich Town
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-arsenal-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:ARSENAL | 英超 | 第20輪 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第20輪 | 🏟️ | Brentford
+  FC 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-arsenal-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Arsenal - Brentford FC
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:ARSENAL | 英超 | 第21輪 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第21輪 | ✈️ | Hull City 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Hull City - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-arsenal-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:ARSENAL | 英超 | 第22輪 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第22輪 | 🏟️ | Newcastle
+  United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-arsenal-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Arsenal - Newcastle United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-manchester-city-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:ARSENAL | 英超 | 第23輪 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Etihad Stadium
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第23輪 | ✈️ | Manchester
+  City 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-manchester-city-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Manchester City - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:ARSENAL | 英超 | 第24輪 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第24輪 | 🏟️ | Liverpool
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-arsenal-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Arsenal - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:ARSENAL | 英超 | 第25輪 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Portman Road
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第25輪 | ✈️ | Ipswich To
+ wn 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Ipswich Town - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-arsenal-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ARSENAL | 英超 | 第26輪 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第26輪 | 🏟️ | Fulham 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-arsenal-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Arsenal - Fulham
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:ARSENAL | 英超 | 第27輪 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Old Trafford
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第27輪 | ✈️ | Manchester
+  United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Manchester United - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-arsenal-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:ARSENAL | 英超 | 第28輪 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第28輪 | 🏟️ | Crystal P
+ alace 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-arsenal-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Arsenal - Crystal Palace
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-chelsea-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:ARSENAL | 英超 | 第29輪 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Stamford Bridg
- e
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第29輪 | ✈️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-chelsea-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Chelsea - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-arsenal-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ARSENAL | 英超 | 第30輪 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第30輪 | 🏟️ | Sunderlan
+ d 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-arsenal-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Arsenal - Sunderland
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-coventry-city-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:ARSENAL | 英超 | 第31輪 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Coventry Build
- ing Society Arena
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第31輪 | ✈️ | Coventry C
+ ity 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-coventry-city-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Coventry City - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-arsenal-aston-villa-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:ARSENAL | 英超 | 第32輪 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第32輪 | 🏟️ | Aston Vil
+ la 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-arsenal-aston-villa@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Arsenal - Aston Villa
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-afc-bournemouth-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ARSENAL | 英超 | 第33輪 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Vitality Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第33輪 | ✈️ | AFC Bourne
+ mouth 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-afc-bournemouth-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:AFC Bournemouth - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:ARSENAL | 英超 | 第34輪 | 🏟️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第34輪 | 🏟️ | Tottenham
+  Hotspur 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Arsenal - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-leeds-united-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:ARSENAL | 英超 | 第35輪 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第35輪 | ✈️ | Leeds Unit
+ ed 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-leeds-united-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Leeds United - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:ARSENAL | 英超 | 第36輪 | 🏟️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第36輪 | 🏟️ | Nottingha
+ m Forest 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-arsenal-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Arsenal - Nottingham Forest
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-everton-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:ARSENAL | 英超 | 第37輪 | ✈️ | Everton 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Hill Dickinson
-  Stadium
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第37輪 | ✈️ | Everton 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-everton-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Everton - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:ARSENAL | 英超 | 第38輪 | 🏟️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:ARSENAL | 白俄羅斯超級聯賽 | 第38輪 | 🏟️ | Brighton 
+ & Hove Albion FC 🇬🇧
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-arsenal-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Arsenal - Brighton & Hove Albion FC
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 END:VCALENDAR

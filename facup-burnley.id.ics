@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20270109-bolton-wanderers-burnley-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BURNLEY | Piala FA | Babak ketiga | ✈️ | Bolton Wanderers 🇬
  🇧
-DESCRIPTION:Waktu belum terkonfirmasi · Piala FA
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala FA\nStadion: Toughs
+ heet Community Stadium\, Horwich
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-bolton-wanderers-burnley@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Bolton Wanderers - Burnley · TBD
-DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala FA
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Bolton Wanderers - Burnley
+DESCRIPTION:Piala FA
+LOCATION:Toughsheet Community Stadium\, Horwich
 END:VEVENT
 END:VCALENDAR

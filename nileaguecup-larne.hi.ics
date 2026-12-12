@@ -3,43 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Larne · यूनाइटेड किंगडम कप
+X-WR-CALNAME:Larne · Northern Ireland कप
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:LARNE | यूनाइटेड किंगडम कप | रा
- उंड ऑफ़ 16 | ✈️ | Glentoran 🇬🇧
-DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूनाइट
- ेड किंगडम कप
+SUMMARY:LARNE | Northern Ireland कप | राउंड ऑफ़ 16 | 
+ ✈️ | Glentoran 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · Northern Ireland 
+ कप
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
-DESCRIPTION:यूनाइटेड किंगडम कप
+DESCRIPTION:Northern Ireland कप
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:LARNE | यूनाइटेड किंगडम कप | क्
- वार्टर फाइनल | 🏟️ | Limavady United 🇬🇧
-DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूनाइट
- ेड किंगडम कप
+SUMMARY:LARNE | Northern Ireland कप | क्वार्टर फा
+ इनल | 🏟️ | Limavady United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · Northern Ireland 
+ कप
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
-DESCRIPTION:यूनाइटेड किंगडम कप
+DESCRIPTION:Northern Ireland कप
 END:VEVENT
 END:VCALENDAR

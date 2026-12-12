@@ -8,24 +8,25 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup\, Premier League.
 X-SPORTCAL-COMBINED:facup,leaguecup,premier
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:SPURS | 英超 | 第1輪 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:結果: 3 – 0 · 英超
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第1輪 | ✈️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Brentford FC 3-0 Tottenham Hotspur
-DESCRIPTION:結果: 3 – 0 · 英超
+DESCRIPTION:結果: 3 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:SPURS | 聯賽盃 | 第二輪 - 南區 | 🏟️ | Charlton Athleti
@@ -35,7 +36,7 @@ DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 聯賽盃\n球場: Tottenham H
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260826-tottenham-hotspur-charlton-athletic@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260826T184500Z
 DTEND:20260826T203000Z
 SUMMARY:Tottenham Hotspur 5-1 Charlton Athletic
@@ -44,58 +45,61 @@ LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:SPURS | 英超 | 第2輪 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:結果: 0 – 2 · 英超
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第2輪 | 🏟️ | Newcastle Un
+ ited 🇬🇧
+DESCRIPTION:結果: 0 – 2 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Tottenham Hotspur 0-2 Newcastle United
-DESCRIPTION:結果: 0 – 2 · 英超
+DESCRIPTION:結果: 0 – 2 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:SPURS | 英超 | 第3輪 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:結果: 0 – 0 · 英超
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第3輪 | ✈️ | Nottingham Fo
+ rest 🇬🇧
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
-DESCRIPTION:結果: 0 – 0 · 英超
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:SPURS | 英超 | 第4輪 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:結果: 0 – 0 · 英超
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第4輪 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Tottenham Hotspur 0-0 Everton
-DESCRIPTION:結果: 0 – 0 · 英超
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:SPURS | 聯賽盃 | 第三輪 | ✈️ | Liverpool 🇬🇧
@@ -104,7 +108,7 @@ DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 聯賽盃\n球場: Anfield\, L
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260915-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260915T190000Z
 DTEND:20260915T204500Z
 SUMMARY:Liverpool 3-1 Tottenham Hotspur
@@ -113,630 +117,683 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:SPURS | 英超 | 第5輪 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:結果: 2 – 3 · 英超
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第5輪 | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:結果: 2 – 3 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Tottenham Hotspur 2-3 Aston Villa
-DESCRIPTION:結果: 2 – 3 · 英超
+DESCRIPTION:結果: 2 – 3 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:SPURS | 英超 | 第6輪 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 英超\n球場: Old Trafford
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第6輪 | ✈️ | Manchester Un
+ ited 🇬🇧
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Manchester United 1-1 Tottenham Hotspur
-DESCRIPTION:結果: 1 – 1 · 球場: Old Trafford · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: Old Trafford · 白俄羅斯超級
+ 聯賽
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:SPURS | 英超 | 第7輪 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第7輪 | 🏟️ | Coventry Cit
+ y 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261019T190000Z
 DTEND:20261019T204500Z
 SUMMARY:Tottenham Hotspur 3-1 Coventry City
-DESCRIPTION:結果: 3 – 1 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 3 – 1 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:SPURS | 英超 | 第8輪 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 英超\n球場: Stamford Bridg
- e
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第8輪 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Chelsea 0-2 Tottenham Hotspur
-DESCRIPTION:結果: 0 – 2 · 球場: Stamford Bridge · 英超
+DESCRIPTION:結果: 0 – 2 · 球場: Stamford Bridge · 白俄羅斯超
+ 級聯賽
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:SPURS | 英超 | 第9輪 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第9輪 | 🏟️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Tottenham Hotspur 2-0 Crystal Palace
-DESCRIPTION:結果: 2 – 0 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:SPURS | 英超 | 第10輪 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第10輪 | ✈️ | Leeds United
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Leeds United 1-0 Tottenham Hotspur
-DESCRIPTION:結果: 1 – 0 · 球場: Elland Road · 英超
+DESCRIPTION:結果: 1 – 0 · 球場: Elland Road · 白俄羅斯超級聯
+ 賽
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:SPURS | 英超 | 第11輪 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第11輪 | 🏟️ | Ipswich Tow
+ n 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
-DESCRIPTION:結果: 2 – 0 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:SPURS | 英超 | 第12輪 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Stadium of Lig
- ht
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第12輪 | ✈️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Sunderland 0-2 Tottenham Hotspur
-DESCRIPTION:結果: 0 – 2 · 球場: Stadium of Light · 英超
+DESCRIPTION:結果: 0 – 2 · 球場: Stadium of Light · 白俄羅斯超
+ 級聯賽
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:SPURS | 英超 | 第13輪 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第13輪 | 🏟️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
 SUMMARY:Tottenham Hotspur 1-1 Fulham
-DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:SPURS | 英超 | 第14輪 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第14輪 | 🏟️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Tottenham Hotspur 1-1 Arsenal
-DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: Tottenham Hotspur Stadium · 白俄
+ 羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:SPURS | 英超 | 第15輪 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第15輪 | ✈️ | Hull City 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Hull City - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:SPURS | 英超 | 第16輪 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Anfield
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第16輪 | ✈️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Liverpool - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:SPURS | 英超 | 第17輪 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第17輪 | 🏟️ | AFC Bournem
+ outh 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Tottenham Hotspur - AFC Bournemouth
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:SPURS | 英超 | 第18輪 | 🏟️ | Brighton & Hove Albion FC 
- 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第18輪 | 🏟️ | Brighton & 
+ Hove Albion FC 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:SPURS | 英超 | 第19輪 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 英超\n球場: Etihad Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第19輪 | ✈️ | Manchester C
+ ity 🇬🇧
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Manchester City - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:SPURS | 英超 | 第20輪 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: Craven Cottage
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第20輪 | ✈️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Fulham - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:SPURS | 足總盃 | 第三輪 | ✈️ | Mansfield Town 🇬🇧
-DESCRIPTION:開賽時間待確認 · 足總盃
+DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 足總盃\n球場: Field Mill\
+ , Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:足總盃
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:SPURS | 英超 | 第21輪 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第21輪 | 🏟️ | Leeds Unite
+ d 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Tottenham Hotspur - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:SPURS | 英超 | 第22輪 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Selhurst Park
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第22輪 | ✈️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Crystal Palace - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:SPURS | 英超 | 第23輪 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第23輪 | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Tottenham Hotspur - Sunderland
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:SPURS | 英超 | 第24輪 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Portman Road
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第24輪 | ✈️ | Ipswich Town
+  🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Ipswich Town - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:SPURS | 英超 | 第25輪 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第25輪 | 🏟️ | Manchester 
+ City 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Tottenham Hotspur - Manchester City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:SPURS | 英超 | 第26輪 | ✈️ | Brighton & Hove Albion FC 🇬
- 🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: American Expre
- ss Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第26輪 | ✈️ | Brighton & H
+ ove Albion FC 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:SPURS | 英超 | 第27輪 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第27輪 | 🏟️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Tottenham Hotspur - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:SPURS | 英超 | 第28輪 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Vitality Stadi
- um
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第28輪 | ✈️ | AFC Bournemo
+ uth 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:AFC Bournemouth - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:SPURS | 英超 | 第29輪 | 🏟️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第29輪 | 🏟️ | Nottingham 
+ Forest 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Tottenham Hotspur - Nottingham Forest
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:SPURS | 英超 | 第30輪 | ✈️ | Everton 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Hill Dickinson
-  Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第30輪 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Everton - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:SPURS | 英超 | 第31輪 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第31輪 | 🏟️ | Brentford F
+ C 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Tottenham Hotspur - Brentford FC
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:SPURS | 英超 | 第32輪 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: St James' Park
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第32輪 | ✈️ | Newcastle Un
+ ited 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Newcastle United - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:SPURS | 英超 | 第33輪 | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第33輪 | 🏟️ | Hull City 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Tottenham Hotspur - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:SPURS | 英超 | 第34輪 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第34輪 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Arsenal - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:SPURS | 英超 | 第35輪 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第35輪 | 🏟️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Tottenham Hotspur - Chelsea
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:SPURS | 英超 | 第36輪 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Coventry Build
- ing Society Arena
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第36輪 | ✈️ | Coventry Cit
+ y 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Coventry City - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:SPURS | 英超 | 第37輪 | 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第37輪 | 🏟️ | Manchester 
+ United 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Tottenham Hotspur - Manchester United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:SPURS | 英超 | 第38輪 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英超\n球場: Villa Park
+SUMMARY:SPURS | 白俄羅斯超級聯賽 | 第38輪 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Aston Villa - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Villa Park
 END:VEVENT
 END:VCALENDAR

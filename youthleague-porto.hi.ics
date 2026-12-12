@@ -8,18 +8,18 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260908-porto-manchester-city-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:PORTO | यूथ लीग | Jornada 1 | 🏟️ | Manchester City
-  🇬🇧
+SUMMARY:PORTO | यूथ लीग | मै1 | 🏟️ | Manchester City 
+ 🇬🇧
 DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · यूईएफए
   यूथ लीग\nस्टेडियम: Estádio Luís Filipe Mene
  zes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260908-porto-manchester-city@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260908T110000Z
 DTEND:20260908T124500Z
 SUMMARY:Porto 3-1 Manchester City
@@ -28,10 +28,10 @@ LOCATION:Estádio Luís Filipe Menezes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-real-betis-porto-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:PORTO | यूथ लीग | Jornada 2 | ✈️ | Real Betis 🇪
+SUMMARY:PORTO | यूथ लीग | मै2 | ✈️ | Real Betis 🇪
  🇸
 DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · यूईएफए
   यूथ लीग\nस्टेडियम: Ciudad Deportiva Luis del 
@@ -39,7 +39,7 @@ DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-real-betis-porto@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261014T130000Z
 DTEND:20261014T144500Z
 SUMMARY:Real Betis 5-0 Porto
@@ -48,10 +48,10 @@ LOCATION:Ciudad Deportiva Luis del Sol\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-porto-psv-eindhoven-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
-SUMMARY:PORTO | यूथ लीग | Jornada 3 | 🏟️ | PSV Eindhoven 
+SUMMARY:PORTO | यूथ लीग | मै3 | 🏟️ | PSV Eindhoven 
  🇳🇱
 DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · यूईएफए
   यूथ लीग\nस्टेडियम: Estádio Luís Filipe Mene
@@ -59,7 +59,7 @@ DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261020-porto-psv-eindhoven@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261020T110000Z
 DTEND:20261020T124500Z
 SUMMARY:Porto 3-1 PSV Eindhoven
@@ -68,17 +68,17 @@ LOCATION:Estádio Luís Filipe Menezes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-porto-napoli-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-SUMMARY:PORTO | यूथ लीग | Jornada 4 | 🏟️ | Napoli 🇮🇹
+SUMMARY:PORTO | यूथ लीग | मै4 | 🏟️ | Napoli 🇮🇹
 DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · यूईएफए
   यूथ लीग\nस्टेडियम: Estádio Luís Filipe Mene
  zes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-porto-napoli@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261104T120000Z
 DTEND:20261104T134500Z
 SUMMARY:Porto 3-1 Napoli
@@ -87,18 +87,17 @@ LOCATION:Estádio Luís Filipe Menezes\, Vila Nova de Gaia
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-feyenoord-porto-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:PORTO | यूथ लीग | Jornada 5 | ✈️ | Feyenoord 🇳
- 🇱
+SUMMARY:PORTO | यूथ लीग | मै5 | ✈️ | Feyenoord 🇳🇱
 DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · यूईएफए
   यूथ लीग\nस्टेडियम: Sportcomplex Varkenoord\, 
  Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-feyenoord-porto@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T130000Z
 DTEND:20261124T144500Z
 SUMMARY:Feyenoord 0-1 Porto
@@ -107,16 +106,15 @@ LOCATION:Sportcomplex Varkenoord\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-liverpool-porto-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:PORTO | यूथ लीग | Jornada 6 | ✈️ | Liverpool 🇬
- 🇧
+SUMMARY:PORTO | यूथ लीग | मै6 | ✈️ | Liverpool 🇬🇧
 DESCRIPTION:यूईएफए यूथ लीग
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-liverpool-porto@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Liverpool 2-3 Porto

@@ -8,18 +8,18 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260909-sporting-cp-galatasaray-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 1 | ✈️ | Sporting CP
-  🇵🇹
+SUMMARY:GALATASARAY | ยูธลีก | นัด1 | ✈️ | Sporting C
+ P 🇵🇹
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Academia Cristiano Ronaldo\, Alco
  chete
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260909-sporting-cp-galatasaray@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260909T130000Z
 DTEND:20260909T144500Z
 SUMMARY:Sporting CP 2-2 Galatasaray
@@ -28,16 +28,16 @@ LOCATION:Academia Cristiano Ronaldo\, Alcochete
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-galatasaray-barcelona-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 2 | 🏟️ | Barcelona
+SUMMARY:GALATASARAY | ยูธลีก | นัด2 | 🏟️ | Barcelona
 DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Ümraniye Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-galatasaray-barcelona@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261013T120000Z
 DTEND:20261013T134500Z
 SUMMARY:Galatasaray 0-1 Barcelona
@@ -46,10 +46,10 @@ LOCATION:Ümraniye Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-lille-galatasaray-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 3 | ✈️ | Lille 🇫
+SUMMARY:GALATASARAY | ยูธลีก | นัด3 | ✈️ | Lille 🇫
  🇷
 DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Domaine de Luchin\, Camphin-en-P
@@ -57,7 +57,7 @@ DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-lille-galatasaray@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261021T120000Z
 DTEND:20261021T134500Z
 SUMMARY:Lille 3-1 Galatasaray
@@ -66,18 +66,18 @@ LOCATION:Domaine de Luchin\, Camphin-en-Pévèle
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-galatasaray-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 4 | 🏟️ | VfB Stuttg
- art 🇩🇪
+SUMMARY:GALATASARAY | ยูธลีก | นัด4 | 🏟️ | VfB Stutt
+ gart 🇩🇪
 DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Ümraniye Municipality City Stadi
  um\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261103-galatasaray-vfb-stuttgart@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261103T100000Z
 DTEND:20261103T114500Z
 SUMMARY:Galatasaray 2-2 VfB Stuttgart
@@ -86,18 +86,18 @@ LOCATION:Ümraniye Municipality City Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-galatasaray-aston-villa-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 5 | 🏟️ | Aston Vill
- a 🇬🇧
+SUMMARY:GALATASARAY | ยูธลีก | นัด5 | 🏟️ | Aston Vil
+ la 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Kasımpasa Recep Tayyip Erdoğan\
  , Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-galatasaray-aston-villa@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T100000Z
 DTEND:20261124T114500Z
 SUMMARY:Galatasaray 3-1 Aston Villa
@@ -106,16 +106,16 @@ LOCATION:Kasımpasa Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-aek-athens-galatasaray-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:GALATASARAY | ยูธลีก | Jornada 6 | ✈️ | AEK Athens
+SUMMARY:GALATASARAY | ยูธลีก | นัด6 | ✈️ | AEK Athens
 DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Spata Training Centre\, Spata
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-aek-athens-galatasaray@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261208T130000Z
 DTEND:20261208T144500Z
 SUMMARY:AEK Athens 2-2 Galatasaray

@@ -3,28 +3,27 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Coleraine · ซูเปอร์คัพ สหราชอ
- าณาจักร
+X-WR-CALNAME:Coleraine · ซูเปอร์คัพ Northern Ireland
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nicharityshield-20260703-larne-coleraine-dia@sportcal
-DTSTAMP:20261212T025348Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
-SUMMARY:COLERAINE | ซูเปอร์คัพ สหราชอาณ
- าจักร | Charity Shield | ✈️ | Larne 🇬🇧
-DESCRIPTION:ซูเปอร์คัพ สหราชอาณาจ
- ักร\nสนาม: Inver Park\, Larne
+SUMMARY:COLERAINE | ซูเปอร์คัพ Northern Ireland | Chari
+ ty Shield | ✈️ | Larne 🇬🇧
+DESCRIPTION:ซูเปอร์คัพ Northern Ireland\nสนาม: 
+ Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:nicharityshield-20260703-larne-coleraine@sportcal
-DTSTAMP:20261212T025348Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260703
 DTEND;VALUE=DATE:20260704
 SUMMARY:Larne 0-0 Coleraine
-DESCRIPTION:ซูเปอร์คัพ สหราชอาณาจ
- ักร\nLarne won 3–2 on penalties.
+DESCRIPTION:ซูเปอร์คัพ Northern Ireland\nLarne won 3–
+ 2 on penalties.
 LOCATION:Inver Park\, Larne
 END:VEVENT
 END:VCALENDAR

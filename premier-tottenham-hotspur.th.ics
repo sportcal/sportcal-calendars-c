@@ -3,752 +3,792 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Tottenham Hotspur · พรีเมียร์ลีก
+X-WR-CALNAME:Tottenham Hotspur · พรีเมียร์ลีก เ
+ บลารุส
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด1 | ✈️ 
- | Brentford FC 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด1 | ✈️ | Brentford FC 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-brentford-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Brentford FC 3-0 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 3 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด2 | 🏟️
-  | Newcastle United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด2 | 🏟️ | Newcastle United 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Tottenham Hotspur 0-2 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด3 | ✈️ 
- | Nottingham Forest 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด3 | ✈️ | Nottingham Forest 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 0 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-nottingham-forest-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Nottingham Forest 0-0 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 0 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด4 | 🏟️
-  | Everton 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด4 | 🏟️ | Everton 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 0 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-tottenham-hotspur-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Tottenham Hotspur 0-0 Everton
 DESCRIPTION:ผลการแข่งขัน: 0 – 0 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด5 | 🏟️
-  | Aston Villa 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด5 | 🏟️ | Aston Villa 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 2 – 3 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-tottenham-hotspur-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Tottenham Hotspur 2-3 Aston Villa
 DESCRIPTION:ผลการแข่งขัน: 2 – 3 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด6 | ✈️ 
- | Manchester United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด6 | ✈️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Old Trafford
+ เมียร์ลีก เบลารุส\nสนาม: Old Traff
+ ord
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Manchester United 1-1 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Old Trafford · พรีเมียร์ลีก
+ Old Trafford · พรีเมียร์ลีก เบลารุส
 LOCATION:Old Trafford
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261019
 DTEND;VALUE=DATE:20261020
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด7 | 🏟️
-  | Coventry City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด7 | 🏟️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261019-tottenham-hotspur-coventry-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261019T190000Z
 DTEND:20261019T204500Z
 SUMMARY:Tottenham Hotspur 3-1 Coventry City
 DESCRIPTION:ผลการแข่งขัน: 3 – 1 · สนาม: 
- Tottenham Hotspur Stadium · พรีเมียร์ลีก
+ Tottenham Hotspur Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด8 | ✈️ 
- | Chelsea 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด8 | ✈️ | Chelsea 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stamford Bridge
+ เมียร์ลีก เบลารุส\nสนาม: Stamford 
+ Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261024-chelsea-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261024T163000Z
 DTEND:20261024T181500Z
 SUMMARY:Chelsea 0-2 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · สนาม: 
- Stamford Bridge · พรีเมียร์ลีก
+ Stamford Bridge · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด9 | 🏟️
-  | Crystal Palace 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด9 | 🏟️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Tottenham Hotspur 2-0 Crystal Palace
 DESCRIPTION:ผลการแข่งขัน: 2 – 0 · สนาม: 
- Tottenham Hotspur Stadium · พรีเมียร์ลีก
+ Tottenham Hotspur Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด10 | ✈️
-  | Leeds United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด10 | ✈️ | Leeds United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Elland Road
+ เมียร์ลีก เบลารุส\nสนาม: Elland Ro
+ ad
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-leeds-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Leeds United 1-0 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 1 – 0 · สนาม: 
- Elland Road · พรีเมียร์ลีก
+ Elland Road · พรีเมียร์ลีก เบลารุส
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด11 | 🏟
- ️ | Ipswich Town 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด11 | 🏟️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
 DESCRIPTION:ผลการแข่งขัน: 2 – 0 · สนาม: 
- Tottenham Hotspur Stadium · พรีเมียร์ลีก
+ Tottenham Hotspur Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด12 | ✈️
-  | Sunderland 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด12 | ✈️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stadium of Light
+ เมียร์ลีก เบลารุส\nสนาม: Stadium o
+ f Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-sunderland-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Sunderland 0-2 Tottenham Hotspur
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · สนาม: 
- Stadium of Light · พรีเมียร์ลีก
+ Stadium of Light · พรีเมียร์ลีก เบลาร
+ ุส
 LOCATION:Stadium of Light
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด13 | 🏟
- ️ | Fulham 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด13 | 🏟️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261203-tottenham-hotspur-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
 SUMMARY:Tottenham Hotspur 1-1 Fulham
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Tottenham Hotspur Stadium · พรีเมียร์ลีก
+ Tottenham Hotspur Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด14 | 🏟
- ️ | Arsenal 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด14 | 🏟️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-tottenham-hotspur-arsenal@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261206T163000Z
 DTEND:20261206T181500Z
 SUMMARY:Tottenham Hotspur 1-1 Arsenal
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Tottenham Hotspur Stadium · พรีเมียร์ลีก
+ Tottenham Hotspur Stadium · พรีเมียร์ลีก เบ
+ ลารุส
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด15 | ✈️
-  | Hull City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด15 | ✈️ | Hull City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: MKM Stadium
+ เมียร์ลีก เบลารุส\nสนาม: MKM Stadi
+ um
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Hull City - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด16 | ✈️
-  | Liverpool 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด16 | ✈️ | Liverpool 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Anfield
+ เมียร์ลีก เบลารุส\nสนาม: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-liverpool-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Liverpool - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด17 | 🏟
- ️ | AFC Bournemouth 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด17 | 🏟️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-tottenham-hotspur-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Tottenham Hotspur - AFC Bournemouth
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด18 | 🏟
- ️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด18 | 🏟️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-tottenham-hotspur-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Tottenham Hotspur - Brighton & Hove Albion FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด19 | ✈️
-  | Manchester City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด19 | ✈️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Etihad Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Etihad St
+ adium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-manchester-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270103T163000Z
 DTEND:20270103T181500Z
 SUMMARY:Manchester City - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด20 | ✈️
-  | Fulham 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด20 | ✈️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Craven Cottage
+ เมียร์ลีก เบลารุส\nสนาม: Craven Co
+ ttage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-fulham-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Fulham - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด21 | 🏟
- ️ | Leeds United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด21 | 🏟️ | Leeds United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-tottenham-hotspur-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Tottenham Hotspur - Leeds United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด22 | ✈️
-  | Crystal Palace 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด22 | ✈️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Selhurst Park
+ เมียร์ลีก เบลารุส\nสนาม: Selhurst 
+ Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Crystal Palace - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด23 | 🏟
- ️ | Sunderland 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด23 | 🏟️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-tottenham-hotspur-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Tottenham Hotspur - Sunderland
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด24 | ✈️
-  | Ipswich Town 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด24 | ✈️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Portman Road
+ เมียร์ลีก เบลารุส\nสนาม: Portman R
+ oad
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Ipswich Town - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด25 | 🏟
- ️ | Manchester City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด25 | 🏟️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-tottenham-hotspur-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Tottenham Hotspur - Manchester City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด26 | ✈️
-  | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด26 | ✈️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: American Express Stadium
+ เมียร์ลีก เบลารุส\nสนาม: American 
+ Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-brighton-hove-albion-fc-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Brighton & Hove Albion FC - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด27 | 🏟
- ️ | Liverpool 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด27 | 🏟️ | Liverpool 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-tottenham-hotspur-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Tottenham Hotspur - Liverpool
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด28 | ✈️
-  | AFC Bournemouth 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด28 | ✈️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Vitality Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Vitality 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-afc-bournemouth-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:AFC Bournemouth - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด29 | 🏟
- ️ | Nottingham Forest 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด29 | 🏟️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-tottenham-hotspur-nottingham-forest@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Tottenham Hotspur - Nottingham Forest
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด30 | ✈️
-  | Everton 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด30 | ✈️ | Everton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Hill Dickinson Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Hill Dick
+ inson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-everton-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Everton - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด31 | 🏟
- ️ | Brentford FC 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด31 | 🏟️ | Brentford FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-tottenham-hotspur-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Tottenham Hotspur - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด32 | ✈️
-  | Newcastle United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด32 | ✈️ | Newcastle United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Newcastle United - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด33 | 🏟
- ️ | Hull City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด33 | 🏟️ | Hull City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Tottenham Hotspur - Hull City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด34 | ✈️
-  | Arsenal 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด34 | ✈️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Emirates Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Emirates 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-arsenal-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Arsenal - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด35 | 🏟
- ️ | Chelsea 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด35 | 🏟️ | Chelsea 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-tottenham-hotspur-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Tottenham Hotspur - Chelsea
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด36 | ✈️
-  | Coventry City 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด36 | ✈️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Coventry Building Society Arena
+ เมียร์ลีก เบลารุส\nสนาม: Coventry 
+ Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-coventry-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Coventry City - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด37 | 🏟
- ️ | Manchester United 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด37 | 🏟️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Tottenham Hotspur Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Tottenham
+  Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Tottenham Hotspur - Manchester United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:SPURS | พรีเมียร์ลีก | นัด38 | ✈️
-  | Aston Villa 🇬🇧
+SUMMARY:SPURS | พรีเมียร์ลีก เบลารุส 
+ | นัด38 | ✈️ | Aston Villa 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Villa Park
+ เมียร์ลีก เบลารุส\nสนาม: Villa Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-aston-villa-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Aston Villa - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Villa Park
 END:VEVENT
 END:VCALENDAR

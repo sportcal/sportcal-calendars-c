@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-virton-genk-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:GENK | বেলজিয়ান কাপ | সপ্তম র
@@ -19,7 +19,7 @@ DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · বেলজিয়
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261017-virton-genk@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261017T184500Z
 DTEND:20261017T203000Z
 SUMMARY:Virton 0-2 Genk
@@ -28,7 +28,7 @@ LOCATION:Stade Yvan Georges\, Virton
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-beerschot-genk-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GENK | বেলজিয়ান কাপ | অষ্টম র
@@ -39,7 +39,7 @@ DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · বেলজিয়
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20261205-beerschot-genk@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T194500Z
 DTEND:20261205T213000Z
 SUMMARY:Beerschot 0-4 Genk
@@ -47,23 +47,23 @@ DESCRIPTION:বেলজিয়ান কাপ
 LOCATION:Olympisch Stadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-charleroi-genk-dia@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
+UID:bekervanbelgie-20270202-charleroi-genk-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
 SUMMARY:GENK | বেলজিয়ান কাপ | কোয়ার
  ্টার-ফাইনাল | ✈️ | Charleroi 🇧🇪
-DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
- েলজিয়ান কাপ
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Stade du Pays de Charler
+ oi\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
-UID:bekervanbelgie-20270204-charleroi-genk@sportcal
-DTSTAMP:20261211T190046Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Charleroi - Genk · TBD
-DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
- র সময় এখনো আনুষ্ঠানিক নয়। 
- · বেলজিয়ান কাপ
+UID:bekervanbelgie-20270202-charleroi-genk@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270202T200000Z
+DTEND:20270202T214500Z
+SUMMARY:Charleroi - Genk
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Stade du Pays de Charleroi\, Charleroi
 END:VEVENT
 END:VCALENDAR

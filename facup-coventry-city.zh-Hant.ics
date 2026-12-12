@@ -7,19 +7,21 @@ X-WR-CALNAME:Coventry City · 足總盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-coventry-city-barrow-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-coventry-city-barrow-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:COVENTRY | 足總盃 | 第三輪 | 🏟️ | Barrow 🇬🇧
-DESCRIPTION:開賽時間待確認 · 足總盃
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 足總盃\n球場: Coventry Bu
+ ilding Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-coventry-city-barrow@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Coventry City - Barrow · TBD
-DESCRIPTION:待確認：開賽時間尚未正式公布。 · 足總盃
+UID:facup-20270110-coventry-city-barrow@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T120000Z
+DTEND:20270110T134500Z
+SUMMARY:Coventry City - Barrow
+DESCRIPTION:足總盃
+LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 END:VCALENDAR

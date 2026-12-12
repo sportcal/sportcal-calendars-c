@@ -3,722 +3,742 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Ipswich Town · 프리미어리그
+X-WR-CALNAME:Ipswich Town · 벨라루스 프리미어리그
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:IPSWICH | 프리미어리그 | 1R | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:결과: 2 – 1 · 프리미어리그
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 1R | 🏟️ | Sunderla
+ nd 🇬🇧
+DESCRIPTION:결과: 2 – 1 · 벨라루스 프리미어리그
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Ipswich Town 2-1 Sunderland
-DESCRIPTION:결과: 2 – 1 · 프리미어리그
+DESCRIPTION:결과: 2 – 1 · 벨라루스 프리미어리그
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
-SUMMARY:IPSWICH | 프리미어리그 | 2R | ✈️ | Manchester United 🇬
- 🇧
-DESCRIPTION:결과: 5 – 2 · 프리미어리그
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 2R | ✈️ | Mancheste
+ r United 🇬🇧
+DESCRIPTION:결과: 5 – 2 · 벨라루스 프리미어리그
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Manchester United 5-2 Ipswich Town
-DESCRIPTION:결과: 5 – 2 · 프리미어리그
+DESCRIPTION:결과: 5 – 2 · 벨라루스 프리미어리그
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
-SUMMARY:IPSWICH | 프리미어리그 | 3R | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:결과: 0 – 2 · 프리미어리그
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 3R | 🏟️ | Liverpoo
+ l 🇬🇧
+DESCRIPTION:결과: 0 – 2 · 벨라루스 프리미어리그
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Ipswich Town 0-2 Liverpool
-DESCRIPTION:결과: 0 – 2 · 프리미어리그
+DESCRIPTION:결과: 0 – 2 · 벨라루스 프리미어리그
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:IPSWICH | 프리미어리그 | 4R | ✈️ | Crystal Palace 🇬
- 🇧
-DESCRIPTION:결과: 2 – 3 · 프리미어리그
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 4R | ✈️ | Crystal P
+ alace 🇬🇧
+DESCRIPTION:결과: 2 – 3 · 벨라루스 프리미어리그
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
-DESCRIPTION:결과: 2 – 3 · 프리미어리그
+DESCRIPTION:결과: 2 – 3 · 벨라루스 프리미어리그
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:IPSWICH | 프리미어리그 | 5R | ✈️ | Everton 🇬🇧
-DESCRIPTION:결과: 1 – 0 · 프리미어리그
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 5R | ✈️ | Everton 
+ 🇬🇧
+DESCRIPTION:결과: 1 – 0 · 벨라루스 프리미어리그
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Everton 1-0 Ipswich Town
-DESCRIPTION:결과: 1 – 0 · 프리미어리그
+DESCRIPTION:결과: 1 – 0 · 벨라루스 프리미어리그
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:IPSWICH | 프리미어리그 | 6R | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 6R | 🏟️ | Fulham 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Ipswich Town 2-1 Fulham
-DESCRIPTION:결과: 2 – 1 · 경기장: Portman Road · 프리미어리
- 그
+DESCRIPTION:결과: 2 – 1 · 경기장: Portman Road · 벨라루스 프
+ 리미어리그
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:IPSWICH | 프리미어리그 | 7R | ✈️ | Manchester City 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: City of Manchester Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 7R | ✈️ | Mancheste
+ r City 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: City of Manchester Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Manchester City 3-2 Ipswich Town
-DESCRIPTION:결과: 3 – 2 · 경기장: City of Manchester Stadium · 프
- 리미어리그
+DESCRIPTION:결과: 3 – 2 · 경기장: City of Manchester Stadium · 벨
+ 라루스 프리미어리그
 LOCATION:City of Manchester Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
-SUMMARY:IPSWICH | 프리미어리그 | 8R | 🏟️ | Nottingham Forest 
- 🇬🇧
-DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 8R | 🏟️ | Nottingh
+ am Forest 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
-DESCRIPTION:결과: 1 – 1 · 경기장: Portman Road · 프리미어리
- 그
+DESCRIPTION:결과: 1 – 1 · 경기장: Portman Road · 벨라루스 프
+ 리미어리그
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:IPSWICH | 프리미어리그 | 9R | ✈️ | Hull City 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: MKM Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 9R | ✈️ | Hull City
+  🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Hull City 2-2 Ipswich Town
-DESCRIPTION:결과: 2 – 2 · 경기장: MKM Stadium · 프리미어리그
+DESCRIPTION:결과: 2 – 2 · 경기장: MKM Stadium · 벨라루스 프
+ 리미어리그
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:IPSWICH | 프리미어리그 | 10R | 🏟️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 10R | 🏟️ | AFC Bou
+ rnemouth 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Ipswich Town 1-2 AFC Bournemouth
-DESCRIPTION:결과: 1 – 2 · 경기장: Portman Road · 프리미어리
- 그
+DESCRIPTION:결과: 1 – 2 · 경기장: Portman Road · 벨라루스 프
+ 리미어리그
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:IPSWICH | 프리미어리그 | 11R | ✈️ | Tottenham Hotspur 
- 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Tottenham Hotspur Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 11R | ✈️ | Tottenha
+ m Hotspur 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
-DESCRIPTION:결과: 2 – 0 · 경기장: Tottenham Hotspur Stadium · 프
- 리미어리그
+DESCRIPTION:결과: 2 – 0 · 경기장: Tottenham Hotspur Stadium · 벨
+ 라루스 프리미어리그
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:IPSWICH | 프리미어리그 | 12R | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 12R | 🏟️ | Aston V
+ illa 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Ipswich Town 2-2 Aston Villa
-DESCRIPTION:결과: 2 – 2 · 경기장: Portman Road · 프리미어리
- 그
+DESCRIPTION:결과: 2 – 2 · 경기장: Portman Road · 벨라루스 프
+ 리미어리그
 LOCATION:Portman Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:IPSWICH | 프리미어리그 | 13R | ✈️ | Coventry City 🇬
- 🇧
-DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Coventry Building Society Arena
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 13R | ✈️ | Coventry
+  City 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Coventry City 2-0 Ipswich Town
 DESCRIPTION:결과: 2 – 0 · 경기장: Coventry Building Society Arena 
- · 프리미어리그
+ · 벨라루스 프리미어리그
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:IPSWICH | 프리미어리그 | 14R | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Elland Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 14R | ✈️ | Leeds Un
+ ited 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Leeds United 2-1 Ipswich Town
-DESCRIPTION:결과: 2 – 1 · 경기장: Elland Road · 프리미어리그
+DESCRIPTION:결과: 2 – 1 · 경기장: Elland Road · 벨라루스 프
+ 리미어리그
 LOCATION:Elland Road
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-ipswich-town-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:IPSWICH | 프리미어리그 | 15R | 🏟️ | Newcastle United 
- 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 15R | 🏟️ | Newcast
+ le United 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-ipswich-town-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Ipswich Town - Newcastle United
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:IPSWICH | 프리미어리그 | 16R | ✈️ | Brighton & Hove Albio
- n FC 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: American Express Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 16R | ✈️ | Brighton
+  & Hove Albion FC 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:IPSWICH | 프리미어리그 | 17R | 🏟️ | Brentford FC 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 17R | 🏟️ | Brentfo
+ rd FC 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Ipswich Town - Brentford FC
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:IPSWICH | 프리미어리그 | 18R | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 18R | 🏟️ | Chelsea
+  🇬🇧
+DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Ipswich Town - Chelsea
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:IPSWICH | 프리미어리그 | 19R | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Emirates Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 19R | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Arsenal - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:IPSWICH | 프리미어리그 | 20R | 🏟️ | Coventry City 🇬
- 🇧
-DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 20R | 🏟️ | Coventr
+ y City 🇬🇧
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Ipswich Town - Coventry City
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:IPSWICH | 프리미어리그 | 21R | ✈️ | AFC Bournemouth 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Vitality Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 21R | ✈️ | AFC Bour
+ nemouth 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:AFC Bournemouth - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:IPSWICH | 프리미어리그 | 22R | 🏟️ | Hull City 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 22R | 🏟️ | Hull Ci
+ ty 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Ipswich Town - Hull City
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:IPSWICH | 프리미어리그 | 23R | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Villa Park
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 23R | ✈️ | Aston Vi
+ lla 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Aston Villa - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:IPSWICH | 프리미어리그 | 24R | 🏟️ | Tottenham Hotspur 
- 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 24R | 🏟️ | Tottenh
+ am Hotspur 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Ipswich Town - Tottenham Hotspur
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:IPSWICH | 프리미어리그 | 25R | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 25R | 🏟️ | Arsenal
+  🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Ipswich Town - Arsenal
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:IPSWICH | 프리미어리그 | 26R | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Stamford Bridge
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 26R | ✈️ | Chelsea 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Chelsea - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:IPSWICH | 프리미어리그 | 27R | 🏟️ | Brighton & Hove Albi
- on FC 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 27R | 🏟️ | Brighto
+ n & Hove Albion FC 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:IPSWICH | 프리미어리그 | 28R | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Gtech Community Stadium
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 28R | ✈️ | Brentfor
+ d FC 🇬🇧
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Brentford FC - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:IPSWICH | 프리미어리그 | 29R | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Anfield
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 29R | ✈️ | Liverpoo
+ l 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Liverpool - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:IPSWICH | 프리미어리그 | 30R | 🏟️ | Crystal Palace 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 30R | 🏟️ | Crystal
+  Palace 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Ipswich Town - Crystal Palace
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:IPSWICH | 프리미어리그 | 31R | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Stadium of Light
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 31R | ✈️ | Sunderla
+ nd 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Sunderland - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:IPSWICH | 프리미어리그 | 32R | 🏟️ | Manchester United 
- 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 32R | 🏟️ | Manches
+ ter United 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Ipswich Town - Manchester United
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:IPSWICH | 프리미어리그 | 33R | ✈️ | Newcastle United 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: St James' Park
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 33R | ✈️ | Newcastl
+ e United 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Newcastle United - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:IPSWICH | 프리미어리그 | 34R | 🏟️ | Leeds United 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 34R | 🏟️ | Leeds U
+ nited 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Ipswich Town - Leeds United
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:IPSWICH | 프리미어리그 | 35R | ✈️ | Fulham 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Craven Cottage
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 35R | ✈️ | Fulham 
+ 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Fulham - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:IPSWICH | 프리미어리그 | 36R | 🏟️ | Manchester City 🇬
- 🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 36R | 🏟️ | Manches
+ ter City 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Ipswich Town - Manchester City
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:IPSWICH | 프리미어리그 | 37R | ✈️ | Nottingham Forest 
- 🇬🇧
-DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: City Ground
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 37R | ✈️ | Nottingh
+ am Forest 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Nottingham Forest - Ipswich Town
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:IPSWICH | 프리미어리그 | 38R | 🏟️ | Everton 🇬🇧
-DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 프리미어리그\n경기
- 장: Portman Road
+SUMMARY:IPSWICH | 벨라루스 프리미어리그 | 38R | 🏟️ | Everton
+  🇬🇧
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 벨라루스 프리미어
+ 리그\n경기장: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Ipswich Town - Everton
-DESCRIPTION:프리미어리그
+DESCRIPTION:벨라루스 프리미어리그
 LOCATION:Portman Road
 END:VEVENT
 END:VCALENDAR

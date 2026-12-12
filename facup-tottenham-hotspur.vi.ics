@@ -7,20 +7,21 @@ X-WR-CALNAME:Tottenham Hotspur · Cúp FA
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:SPURS | Cúp FA | Vòng thứ ba | ✈️ | Mansfield Town 🇬🇧
-DESCRIPTION:Chờ xác nhận giờ · Cúp FA
+DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Cúp FA\nSân vậ
+ n động: Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · C
- úp FA
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:Cúp FA
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 END:VCALENDAR

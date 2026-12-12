@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:facup-20261107-mansfield-town-macclesfield-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:MANSFIELD | 足总杯 | 第一轮 | 🏟️ | Macclesfield 🇬🇧
@@ -17,7 +17,7 @@ DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: Field Mill\
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-mansfield-town-macclesfield@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Mansfield Town 3-0 Macclesfield
@@ -26,7 +26,7 @@ LOCATION:Field Mill\, Mansfield
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-colchester-united-mansfield-town-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:MANSFIELD | 足总杯 | 第二轮 | ✈️ | Colchester United 🇬
@@ -36,7 +36,7 @@ DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 足总杯\n球场: Colchester
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261205-colchester-united-mansfield-town@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Colchester United 0-1 Mansfield Town
@@ -44,20 +44,22 @@ DESCRIPTION:足总杯
 LOCATION:Colchester Community Stadium\, Colchester
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+UID:facup-20270110-mansfield-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
 SUMMARY:MANSFIELD | 足总杯 | 第三轮 | 🏟️ | Tottenham Hotspur 
  🇬🇧
-DESCRIPTION:开赛时间待确认 · 足总杯
+DESCRIPTION:开赛: 14:30 (Europe/Madrid) · 足总杯\n球场: Field Mill\
+ , Mansfield
 END:VEVENT
 BEGIN:VEVENT
-UID:facup-20270109-mansfield-town-tottenham-hotspur@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Mansfield Town - Tottenham Hotspur · TBD
-DESCRIPTION:待确认：开赛时间尚未正式公布。 · 足总杯
+UID:facup-20270110-mansfield-town-tottenham-hotspur@sportcal
+DTSTAMP:20261212T074903Z
+DTSTART:20270110T133000Z
+DTEND:20270110T151500Z
+SUMMARY:Mansfield Town - Tottenham Hotspur
+DESCRIPTION:足总杯
+LOCATION:Field Mill\, Mansfield
 END:VEVENT
 END:VCALENDAR

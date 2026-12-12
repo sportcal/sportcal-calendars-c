@@ -8,10 +8,10 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260910-como-rb-leipzig-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
-SUMMARY:COMO | ยูธลีก | Jornada 1 | 🏟️ | RB Leipzig 🇩
+SUMMARY:COMO | ยูธลีก | นัด1 | 🏟️ | RB Leipzig 🇩
  🇪
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Campo Sportivo Comunale "Angelo V
@@ -19,7 +19,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260910-como-rb-leipzig@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260910T130000Z
 DTEND:20260910T144500Z
 SUMMARY:Como 1-1 RB Leipzig
@@ -28,17 +28,18 @@ LOCATION:Campo Sportivo Comunale "Angelo Volonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-feyenoord-como-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
-SUMMARY:COMO | ยูธลีก | Jornada 2 | ✈️ | Feyenoord 🇳🇱
+SUMMARY:COMO | ยูธลีก | นัด2 | ✈️ | Feyenoord 🇳
+ 🇱
 DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Sportcomplex Varkenoord\, Rotterd
  am
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261014-feyenoord-como@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261014T110000Z
 DTEND:20261014T124500Z
 SUMMARY:Feyenoord 1-0 Como
@@ -47,18 +48,18 @@ LOCATION:Sportcomplex Varkenoord\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-como-manchester-united-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
-SUMMARY:COMO | ยูธลีก | Jornada 3 | 🏟️ | Manchester United
-  🇬🇧
+SUMMARY:COMO | ยูธลีก | นัด3 | 🏟️ | Manchester Unite
+ d 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Campo Sportivo Comunale "Angelo V
  olonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-como-manchester-united@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261021T110000Z
 DTEND:20261021T124500Z
 SUMMARY:Como 2-1 Manchester United
@@ -67,16 +68,16 @@ LOCATION:Campo Sportivo Comunale "Angelo Volonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-lens-como-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-SUMMARY:COMO | ยูธลีก | Jornada 4 | ✈️ | Lens 🇫🇷
+SUMMARY:COMO | ยูธลีก | นัด4 | ✈️ | Lens 🇫🇷
 DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: CTS La Gaillette\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261104-lens-como@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261104T130000Z
 DTEND:20261104T144500Z
 SUMMARY:Lens 2-1 Como
@@ -85,17 +86,17 @@ LOCATION:CTS La Gaillette\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-como-aek-athens-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
-SUMMARY:COMO | ยูธลีก | Jornada 5 | 🏟️ | AEK Athens
+SUMMARY:COMO | ยูธลีก | นัด5 | 🏟️ | AEK Athens
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Campo Sportivo Comunale "Angelo V
  olonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261124-como-aek-athens@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261124T140000Z
 DTEND:20261124T154500Z
 SUMMARY:Como 1-1 AEK Athens
@@ -104,10 +105,10 @@ LOCATION:Campo Sportivo Comunale "Angelo Volonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-real-betis-como-dia@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:COMO | ยูธลีก | Jornada 6 | ✈️ | Real Betis 🇪
+SUMMARY:COMO | ยูธลีก | นัด6 | ✈️ | Real Betis 🇪
  🇸
 DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
  ่า ยูธลีก\nสนาม: Ciudad Deportiva Luis del Sol\, S
@@ -115,7 +116,7 @@ DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261209-real-betis-como@sportcal
-DTSTAMP:20261211T191501Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261209T120000Z
 DTEND:20261209T134500Z
 SUMMARY:Real Betis 4-1 Como

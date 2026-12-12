@@ -3,670 +3,742 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Hull City · 英超
+X-WR-CALNAME:Hull City · 白俄羅斯超級聯賽
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:HULL | 英超 | 第1輪 | 🏟️ | Manchester United 🇬🇧
-DESCRIPTION:結果: 2 – 0 · 英超
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第1輪 | 🏟️ | Manchester Un
+ ited 🇬🇧
+DESCRIPTION:結果: 2 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Hull City 2-0 Manchester United
-DESCRIPTION:結果: 2 – 0 · 英超
+DESCRIPTION:結果: 2 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:HULL | 英超 | 第2輪 | ✈️ | Coventry City 🇬🇧
-DESCRIPTION:結果: 0 – 1 · 英超
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第2輪 | ✈️ | Coventry City 
+ 🇬🇧
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-coventry-city-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Coventry City 0-1 Hull City
-DESCRIPTION:結果: 0 – 1 · 英超
+DESCRIPTION:結果: 0 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-hull-city-aston-villa-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:HULL | 英超 | 第3輪 | 🏟️ | Aston Villa 🇬🇧
-DESCRIPTION:結果: 0 – 0 · 英超
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第3輪 | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-hull-city-aston-villa@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Hull City 0-0 Aston Villa
-DESCRIPTION:結果: 0 – 0 · 英超
+DESCRIPTION:結果: 0 – 0 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-chelsea-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:HULL | 英超 | 第4輪 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:結果: 2 – 2 · 英超
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第4輪 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:結果: 2 – 2 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-chelsea-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Chelsea 2-2 Hull City
-DESCRIPTION:結果: 2 – 2 · 英超
+DESCRIPTION:結果: 2 – 2 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-newcastle-united-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:HULL | 英超 | 第5輪 | ✈️ | Newcastle United 🇬🇧
-DESCRIPTION:結果: 2 – 1 · 英超
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第5輪 | ✈️ | Newcastle Unit
+ ed 🇬🇧
+DESCRIPTION:結果: 2 – 1 · 白俄羅斯超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-newcastle-united-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Newcastle United 2-1 Hull City
-DESCRIPTION:結果: 2 – 1 · 英超
+DESCRIPTION:結果: 2 – 1 · 白俄羅斯超級聯賽
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:HULL | 英超 | 第6輪 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第6輪 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-hull-city-everton@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Hull City 2-2 Everton
-DESCRIPTION:結果: 2 – 2 · 球場: MKM Stadium · 英超
+DESCRIPTION:結果: 2 – 2 · 球場: MKM Stadium · 白俄羅斯超級聯
+ 賽
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:HULL | 英超 | 第7輪 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Craven Cottage
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第7輪 | ✈️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Craven Cottage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-fulham-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Fulham 1-0 Hull City
-DESCRIPTION:結果: 1 – 0 · 球場: Craven Cottage · 英超
+DESCRIPTION:結果: 1 – 0 · 球場: Craven Cottage · 白俄羅斯超級
+ 聯賽
 LOCATION:Craven Cottage
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:HULL | 英超 | 第8輪 | 🏟️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第8輪 | 🏟️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-hull-city-brentford-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Hull City 1-1 Brentford FC
-DESCRIPTION:結果: 1 – 1 · 球場: MKM Stadium · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: MKM Stadium · 白俄羅斯超級聯
+ 賽
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:HULL | 英超 | 第9輪 | 🏟️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第9輪 | 🏟️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Hull City 2-2 Ipswich Town
-DESCRIPTION:結果: 2 – 2 · 球場: MKM Stadium · 英超
+DESCRIPTION:結果: 2 – 2 · 球場: MKM Stadium · 白俄羅斯超級聯
+ 賽
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:HULL | 英超 | 第10輪 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Emirates Stadi
- um
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第10輪 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-arsenal-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Arsenal 1-0 Hull City
-DESCRIPTION:結果: 1 – 0 · 球場: Emirates Stadium · 英超
+DESCRIPTION:結果: 1 – 0 · 球場: Emirates Stadium · 白俄羅斯超
+ 級聯賽
 LOCATION:Emirates Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:HULL | 英超 | 第11輪 | 🏟️ | Brighton & Hove Albion FC 🇬
- 🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第11輪 | 🏟️ | Brighton & H
+ ove Albion FC 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-hull-city-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Hull City 2-0 Brighton & Hove Albion FC
-DESCRIPTION:結果: 2 – 0 · 球場: MKM Stadium · 英超
+DESCRIPTION:結果: 2 – 0 · 球場: MKM Stadium · 白俄羅斯超級聯
+ 賽
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:HULL | 英超 | 第12輪 | ✈️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Selhurst Park
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第12輪 | ✈️ | Crystal Palac
+ e 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Crystal Palace 2-3 Hull City
-DESCRIPTION:結果: 2 – 3 · 球場: Selhurst Park · 英超
+DESCRIPTION:結果: 2 – 3 · 球場: Selhurst Park · 白俄羅斯超級
+ 聯賽
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:HULL | 英超 | 第13輪 | 🏟️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第13輪 | 🏟️ | Nottingham F
+ orest 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-hull-city-nottingham-forest@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Hull City 1-1 Nottingham Forest
-DESCRIPTION:結果: 1 – 1 · 球場: MKM Stadium · 英超
+DESCRIPTION:結果: 1 – 1 · 球場: MKM Stadium · 白俄羅斯超級聯
+ 賽
 LOCATION:MKM Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-afc-bournemouth-hull-city-dia@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:HULL | 英超 | 第14輪 | ✈️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Dean Court
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第14輪 | ✈️ | AFC Bournemou
+ th 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Dean Court
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-afc-bournemouth-hull-city@sportcal
-DTSTAMP:20261212T013136Z
+DTSTAMP:20261212T075107Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:AFC Bournemouth 0-2 Hull City
-DESCRIPTION:結果: 0 – 2 · 球場: Dean Court · 英超
+DESCRIPTION:結果: 0 – 2 · 球場: Dean Court · 白俄羅斯超級聯
+ 賽
 LOCATION:Dean Court
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:HULL | 英超 | 第15輪 | 🏟️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第15輪 | 🏟️ | Tottenham Ho
+ tspur 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-hull-city-tottenham-hotspur@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Hull City - Tottenham Hotspur
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:HULL | 英超 | 第16輪 | ✈️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Etihad Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第16輪 | ✈️ | Manchester Ci
+ ty 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-manchester-city-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Manchester City - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:HULL | 英超 | 第17輪 | 🏟️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第17輪 | 🏟️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-hull-city-liverpool@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261226T173000Z
 DTEND:20261226T191500Z
 SUMMARY:Hull City - Liverpool
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-SUMMARY:HULL | 英超 | 第18輪 | 🏟️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第18輪 | 🏟️ | Leeds United
+  🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261229-hull-city-leeds-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20261229T193000Z
 DTEND:20261229T211500Z
 SUMMARY:Hull City - Leeds United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:HULL | 英超 | 第19輪 | ✈️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Stadium of Lig
- ht
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第19輪 | ✈️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-sunderland-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Sunderland - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:HULL | 英超 | 第20輪 | ✈️ | Nottingham Forest 🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英超\n球場: City Ground
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第20輪 | ✈️ | Nottingham Fo
+ rest 🇬🇧
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270105-nottingham-forest-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270105T193000Z
 DTEND:20270105T211500Z
 SUMMARY:Nottingham Forest - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:HULL | 英超 | 第21輪 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第21輪 | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-hull-city-arsenal@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Hull City - Arsenal
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:HULL | 英超 | 第22輪 | ✈️ | Ipswich Town 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Portman Road
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第22輪 | ✈️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Ipswich Town - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:HULL | 英超 | 第23輪 | 🏟️ | Crystal Palace 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第23輪 | 🏟️ | Crystal Pala
+ ce 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Hull City - Crystal Palace
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:HULL | 英超 | 第24輪 | ✈️ | Brighton & Hove Albion FC 🇬
- 🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: American Expre
- ss Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第24輪 | ✈️ | Brighton & Ho
+ ve Albion FC 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-brighton-hove-albion-fc-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Brighton & Hove Albion FC - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:American Express Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:HULL | 英超 | 第25輪 | 🏟️ | Sunderland 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第25輪 | 🏟️ | Sunderland 
+ 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-hull-city-sunderland@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Hull City - Sunderland
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:HULL | 英超 | 第26輪 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Anfield
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第26輪 | ✈️ | Liverpool 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-liverpool-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Liverpool - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:HULL | 英超 | 第27輪 | 🏟️ | Manchester City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第27輪 | 🏟️ | Manchester C
+ ity 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-hull-city-manchester-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Hull City - Manchester City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:HULL | 英超 | 第28輪 | ✈️ | Leeds United 🇬🇧
-DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 英超\n球場: Elland Road
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第28輪 | ✈️ | Leeds United 
+ 🇬🇧
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-leeds-united-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Leeds United - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Elland Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-aston-villa-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:HULL | 英超 | 第29輪 | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Villa Park
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第29輪 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-aston-villa-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Aston Villa - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-hull-city-chelsea-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:HULL | 英超 | 第30輪 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第30輪 | 🏟️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-hull-city-chelsea@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Hull City - Chelsea
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:HULL | 英超 | 第31輪 | ✈️ | Manchester United 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Old Trafford
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第31輪 | ✈️ | Manchester Un
+ ited 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Manchester United - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:HULL | 英超 | 第32輪 | 🏟️ | Coventry City 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第32輪 | 🏟️ | Coventry Cit
+ y 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-hull-city-coventry-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Hull City - Coventry City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:HULL | 英超 | 第33輪 | ✈️ | Tottenham Hotspur 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Tottenham Hots
- pur Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第33輪 | ✈️ | Tottenham Hot
+ spur 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-tottenham-hotspur-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Tottenham Hotspur - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-hull-city-afc-bournemouth-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:HULL | 英超 | 第34輪 | 🏟️ | AFC Bournemouth 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第34輪 | 🏟️ | AFC Bournemo
+ uth 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-hull-city-afc-bournemouth@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Hull City - AFC Bournemouth
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:HULL | 英超 | 第35輪 | ✈️ | Everton 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Hill Dickinson
-  Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第35輪 | ✈️ | Everton 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-everton-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Everton - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:HULL | 英超 | 第36輪 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第36輪 | 🏟️ | Fulham 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-hull-city-fulham@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Hull City - Fulham
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:HULL | 英超 | 第37輪 | ✈️ | Brentford FC 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英超\n球場: Gtech Communit
- y Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第37輪 | ✈️ | Brentford FC 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-brentford-fc-hull-city@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Brentford FC - Hull City
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-hull-city-newcastle-united-dia@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:HULL | 英超 | 第38輪 | 🏟️ | Newcastle United 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英超\n球場: MKM Stadium
+SUMMARY:HULL | 白俄羅斯超級聯賽 | 第38輪 | 🏟️ | Newcastle Un
+ ited 🇬🇧
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 白俄羅斯超級聯賽\n球
+ 場: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-hull-city-newcastle-united@sportcal
-DTSTAMP:20261212T013100Z
+DTSTAMP:20261212T074903Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Hull City - Newcastle United
-DESCRIPTION:英超
+DESCRIPTION:白俄羅斯超級聯賽
 LOCATION:MKM Stadium
 END:VEVENT
 END:VCALENDAR

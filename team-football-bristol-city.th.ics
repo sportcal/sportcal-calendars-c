@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260806-bristol-city-walsall-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20260806
 DTEND;VALUE=DATE:20260807
 SUMMARY:BRISTOL CITY | ลีกคัพ | รอบแรก - โซน
@@ -18,7 +18,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260806-bristol-city-walsall@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART:20260806T184500Z
 DTEND:20260806T203000Z
 SUMMARY:Bristol City 0-1 Walsall
@@ -27,22 +27,21 @@ LOCATION:Ashton Gate\, Bristol
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-aston-villa-bristol-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261212T074903Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BRISTOL CITY | เอฟเอคัพ | รอบที่สา
  ม | ✈️ | Aston Villa 🇬🇧
-DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
- พ
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เอฟ
+ เอคัพ\nสนาม: Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-aston-villa-bristol-city@sportcal
-DTSTAMP:20261211T112020Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Aston Villa - Bristol City · TBD
-DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
- มแข่งยังไม่เป็นทางการ · เอ
- ฟเอคัพ
+DTSTAMP:20261212T074903Z
+DTSTART:20270109T150000Z
+DTEND:20270109T164500Z
+SUMMARY:Aston Villa - Bristol City
+DESCRIPTION:เอฟเอคัพ
+LOCATION:Villa Park\, Birmingham
 END:VEVENT
 END:VCALENDAR
