@@ -1,0 +1,689 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vanspor · 1. Lig
+X-WR-CALDESC:Data from Wikipedia (tr.wikipedia.org\, en.wikipedia.org)\, li
+ censed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:lig1tr-20260809-vanspor-kayserispor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:VANSPOR | 1. Lig | นัด1 | 🏟️ | Kayserispor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260809-vanspor-kayserispor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260809T183000Z
+DTEND:20260809T201500Z
+SUMMARY:Vanspor 0-2 Kayserispor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260815-manisa-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:VANSPOR | 1. Lig | นัด2 | ✈️ | Manisa 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Manisa 19 Mayıs Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260815-manisa-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260815T183000Z
+DTEND:20260815T201500Z
+SUMMARY:Manisa 4-1 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Manisa 19 Mayıs Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260823-vanspor-istanbulspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:VANSPOR | 1. Lig | นัด3 | 🏟️ | İstanbulspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260823-vanspor-istanbulspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260823T183000Z
+DTEND:20260823T201500Z
+SUMMARY:Vanspor 3-2 İstanbulspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260829-mardin-1969-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:VANSPOR | 1. Lig | นัด4 | ✈️ | Mardin 1969 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: 21 Kasım Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260829-mardin-1969-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260829T183000Z
+DTEND:20260829T201500Z
+SUMMARY:Mardin 1969 1-1 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:21 Kasım Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260902-vanspor-batman-petrolspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:VANSPOR | 1. Lig | นัด5 | 🏟️ | Batman Petrolspor 🇹
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260902-vanspor-batman-petrolspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260902T140000Z
+DTEND:20260902T154500Z
+SUMMARY:Vanspor 0-2 Batman Petrolspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260906-muglaspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:VANSPOR | 1. Lig | นัด6 | ✈️ | Muğlaspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Muğla Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260906-muglaspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260906T170000Z
+DTEND:20260906T184500Z
+SUMMARY:Muğlaspor 2-2 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Muğla Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260912-vanspor-keciorengucu-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:VANSPOR | 1. Lig | นัด7 | 🏟️ | Keçiörengücü 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260912-vanspor-keciorengucu@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:Vanspor 1-1 Keçiörengücü
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Spor Toto Akhisar Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260920-antalyaspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:VANSPOR | 1. Lig | นัด8 | ✈️ | Antalyaspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 19:10 (Europe/Madrid) · ทีเ
+ อฟเอฟ 1. ลีก\nสนาม: Antalya Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20260920-antalyaspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART:20260920T171000Z
+DTEND:20260920T185500Z
+SUMMARY:Antalyaspor 3-0 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Antalya Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261011-vanspor-band-rmaspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:VANSPOR | 1. Lig | นัด9 | 🏟️ | Bandırmaspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261011-vanspor-band-rmaspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Vanspor 0-2 Bandırmaspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261014-pendikspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:VANSPOR | 1. Lig | นัด10 | ✈️ | Pendikspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก\nสนาม: Pendik Sta
+ dyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261014-pendikspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Pendikspor 1-2 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Pendik Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261018-vanspor-umraniyespor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:VANSPOR | 1. Lig | นัด11 | 🏟️ | Ümraniyespor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261018-vanspor-umraniyespor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Vanspor 0-2 Ümraniyespor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261025-boluspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:VANSPOR | 1. Lig | นัด12 | ✈️ | Boluspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก\nสนาม: Bolu Atat
+ ürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261025-boluspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Boluspor 0-3 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Bolu Atatürk Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261101-vanspor-sar-yer-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:VANSPOR | 1. Lig | นัด13 | 🏟️ | Sarıyer 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261101-vanspor-sar-yer@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Vanspor 1-0 Sarıyer
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261108-vanspor-sivasspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:VANSPOR | 1. Lig | นัด14 | 🏟️ | Sivasspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261108-vanspor-sivasspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Vanspor 3-1 Sivasspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261122-bodrum-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:VANSPOR | 1. Lig | นัด15 | ✈️ | Bodrum 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก\nสนาม: Bodrum İl
+ çe Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261122-bodrum-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Bodrum 2-1 Vanspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+LOCATION:Bodrum İlçe Stadyumu
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261129-vanspor-bursaspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:VANSPOR | 1. Lig | นัด16 | 🏟️ | Bursaspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261129-vanspor-bursaspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Vanspor 1-1 Bursaspor
+DESCRIPTION:ทีเอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261213-vanspor-esenler-erokspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:VANSPOR | 1. Lig | นัด18 | 🏟️ | Esenler Erokspor 🇹
+ 🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261213-vanspor-esenler-erokspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Vanspor - Esenler Erokspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261220-igd-r-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:VANSPOR | 1. Lig | นัด19 | ✈️ | Iğdır 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20261220-igd-r-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Iğdır - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270110-kayserispor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:VANSPOR | 1. Lig | นัด20 | ✈️ | Kayserispor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270110-kayserispor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Kayserispor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270117-vanspor-manisa-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:VANSPOR | 1. Lig | นัด21 | 🏟️ | Manisa 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270117-vanspor-manisa@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Vanspor - Manisa · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270124-istanbulspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:VANSPOR | 1. Lig | นัด22 | ✈️ | İstanbulspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270124-istanbulspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:İstanbulspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270131-vanspor-mardin-1969-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:VANSPOR | 1. Lig | นัด23 | 🏟️ | Mardin 1969 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270131-vanspor-mardin-1969@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Vanspor - Mardin 1969 · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270207-batman-petrolspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:VANSPOR | 1. Lig | นัด24 | ✈️ | Batman Petrolspor 🇹
+ 🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270207-batman-petrolspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Batman Petrolspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270214-vanspor-muglaspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:VANSPOR | 1. Lig | นัด25 | 🏟️ | Muğlaspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270214-vanspor-muglaspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Vanspor - Muğlaspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270217-keciorengucu-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:VANSPOR | 1. Lig | นัด26 | ✈️ | Keçiörengücü 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270217-keciorengucu-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Keçiörengücü - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270221-vanspor-antalyaspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:VANSPOR | 1. Lig | นัด27 | 🏟️ | Antalyaspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270221-vanspor-antalyaspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Vanspor - Antalyaspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270228-band-rmaspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:VANSPOR | 1. Lig | นัด28 | ✈️ | Bandırmaspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270228-band-rmaspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Bandırmaspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270307-vanspor-pendikspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:VANSPOR | 1. Lig | นัด29 | 🏟️ | Pendikspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270307-vanspor-pendikspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Vanspor - Pendikspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270314-umraniyespor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:VANSPOR | 1. Lig | นัด30 | ✈️ | Ümraniyespor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270314-umraniyespor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ümraniyespor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270321-vanspor-boluspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:VANSPOR | 1. Lig | นัด31 | 🏟️ | Boluspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270321-vanspor-boluspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Vanspor - Boluspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270404-sar-yer-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:VANSPOR | 1. Lig | นัด32 | ✈️ | Sarıyer 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270404-sar-yer-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Sarıyer - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270411-sivasspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:VANSPOR | 1. Lig | นัด33 | ✈️ | Sivasspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270411-sivasspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sivasspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270414-vanspor-bodrum-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:VANSPOR | 1. Lig | นัด34 | 🏟️ | Bodrum 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270414-vanspor-bodrum@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Vanspor - Bodrum · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270418-bursaspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:VANSPOR | 1. Lig | นัด35 | ✈️ | Bursaspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270418-bursaspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Bursaspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270425-vanspor-karagumruk-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:VANSPOR | 1. Lig | นัด36 | 🏟️ | Karagümrük 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270425-vanspor-karagumruk@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Vanspor - Karagümrük · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270502-esenler-erokspor-vanspor-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:VANSPOR | 1. Lig | นัด37 | ✈️ | Esenler Erokspor 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270502-esenler-erokspor-vanspor@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Esenler Erokspor - Vanspor · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270508-vanspor-igd-r-dia@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:VANSPOR | 1. Lig | นัด38 | 🏟️ | Iğdır 🇹🇷
+DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
+ ฟ 1. ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:lig1tr-20270508-vanspor-igd-r@sportcal
+DTSTAMP:20261211T233532Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Vanspor - Iğdır · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ที
+ เอฟเอฟ 1. ลีก
+END:VEVENT
+END:VCALENDAR
