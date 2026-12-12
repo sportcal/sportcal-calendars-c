@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Difai · अज़रबैजान कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:DIFAI | अज़रबैजान कप | पहला दौर
+  | 🏟️ | Zəngəzur 🇦🇿
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · अज़रबै
+ जान कप\nस्टेडियम: Neftçi Arena Fouth Pitch\, Ba
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261008T100000Z
+DTEND:20261008T114500Z
+SUMMARY:Difai 1-3 Zəngəzur
+DESCRIPTION:अज़रबैजान कप
+LOCATION:Neftçi Arena Fouth Pitch\, Baku
+END:VEVENT
+END:VCALENDAR

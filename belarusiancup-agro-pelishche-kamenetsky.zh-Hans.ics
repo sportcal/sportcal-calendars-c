@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agro-Pelishche Kamenetsky · 白俄罗斯杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260501-agro-pelishche-kamenetsky-krechet-bereza-dia@spo
+ rtcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+SUMMARY:AGRO-PELISHCHE KAMENETSKY | 白俄罗斯杯 | 第二轮 - Brest Reg
+ ion | 🏟️ | Krechet Bereza 🇧🇾
+DESCRIPTION:开赛: 03:00 (Europe/Madrid) · 白俄罗斯杯\n球场: Kolos
+  Stadium\, Kamyenyets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260501-agro-pelishche-kamenetsky-krechet-bereza@sportca
+ l
+DTSTAMP:20261212T025301Z
+DTSTART:20260501T010000Z
+DTEND:20260501T024500Z
+SUMMARY:Agro-Pelishche Kamenetsky 1-1 Krechet Bereza
+DESCRIPTION:白俄罗斯杯\nKrechet Bereza won 3–2 on penalties.
+LOCATION:Kolos Stadium\, Kamyenyets
+END:VEVENT
+END:VCALENDAR

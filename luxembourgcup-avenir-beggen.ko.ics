@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avenir Beggen · 룩셈부르크 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:AVENIR BEGGEN | 룩셈부르크 컵 | 두 번째 라운드 | ✈️
+  | Les Ardoisiers Perlé 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Les Ardoisiers Perlé 0-7 Avenir Beggen
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:AVENIR BEGGEN | 룩셈부르크 컵 | 32강전 | 🏟️ | UNA Stra
+ ssen 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Avenir Beggen 3-0 UNA Strassen
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:AVENIR BEGGEN | 룩셈부르크 컵 | 16강전 | 🏟️ | Union Ti
+ tus Pétange 🇱🇺
+DESCRIPTION:시작 시간 미확정 · 룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Avenir Beggen - Union Titus Pétange · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 룩셈부르크 컵
+END:VEVENT
+END:VCALENDAR

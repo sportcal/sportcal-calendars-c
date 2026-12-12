@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Čelik Zenica · ถ้วย บอสเนียและ
+ เฮอร์เซโกวีนา
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ČELIK | ถ้วย บอสเนียและเฮอร์
+ เซโกวีนา | รอบ 32 ทีม | ✈️ | Proleter Dvor
+ ovi 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-proleter-dvorovi-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Proleter Dvorovi 1-1 Čelik Zenica
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา\nČelik Zenica won 4–1 on penalties.
+LOCATION:Andrija Aco Ostojić\, Dvorovi
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ČELIK | ถ้วย บอสเนียและเฮอร์
+ เซโกวีนา | รอบ 16 ทีม | ✈️ | Zvijezda Grad
+ ačac 🇧🇦
+DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
+ เนียและเฮอร์เซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย บอสเนียและเฮอร์เซโกวีน
+ า
+END:VEVENT
+END:VCALENDAR

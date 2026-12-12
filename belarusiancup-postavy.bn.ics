@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Postavy · বেলারুশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260502-polotsk-2019-postavy-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260503
+SUMMARY:POSTAVY | বেলারুশ কাপ | দ্বিতীয
+ ় রাউন্ড - Vitebsk Region | ✈️ | Polotsk 2019 🇧🇾
+DESCRIPTION:কিকঅফ: 00:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260502-polotsk-2019-postavy@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260501T220000Z
+DTEND:20260501T234500Z
+SUMMARY:Polotsk 2019 4-1 Postavy
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+END:VCALENDAR

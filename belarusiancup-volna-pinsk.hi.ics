@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volna Pinsk · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260527-gazovik-vitebsk-volna-pinsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:VOLNA PINSK | बेलारूस कप | तीसरा दौ
+ र | ✈️ | Gazovik Vitebsk 🇧🇾
+DESCRIPTION:किकऑफ़: 05:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Vitebsk Central Sports Complex\, Vit
+ ebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-gazovik-vitebsk-volna-pinsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260527T030000Z
+DTEND:20260527T044500Z
+SUMMARY:Gazovik Vitebsk 1-4 Volna Pinsk
+DESCRIPTION:बेलारूस कप
+LOCATION:Vitebsk Central Sports Complex\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260719-volna-pinsk-slavia-mozyr-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:VOLNA PINSK | बेलारूस कप | राउंड ऑफ
+ ़ 32 | 🏟️ | Slavia Mozyr 🇧🇾
+DESCRIPTION:किकऑफ़: 03:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Football Academy Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260719-volna-pinsk-slavia-mozyr@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260719T010000Z
+DTEND:20260719T024500Z
+SUMMARY:Volna Pinsk 0-5 Slavia Mozyr
+DESCRIPTION:बेलारूस कप
+LOCATION:Football Academy Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

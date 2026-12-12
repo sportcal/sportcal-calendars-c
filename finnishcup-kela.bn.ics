@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KelA · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260315-tups-skavabole-kela-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:KELA | ফিনল্যান্ড কাপ | Group 5 (Uusimaa)
+  | ✈️ | TuPS/Skavaböle 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Hyrylä UK TN\, Tuusu
+ la
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260315-tups-skavabole-kela@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260315T160000Z
+DTEND:20260315T174500Z
+SUMMARY:TuPS/Skavaböle 0-1 KelA
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Hyrylä UK TN\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-kela-jokerit-fc-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:KELA | ফিনল্যান্ড কাপ | রাউন্
+ ড 2 - Grup 1 | 🏟️ | Jokerit FC 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Keskusurheilukenttä 
+ TN\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-kela-jokerit-fc@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T170000Z
+DTEND:20260326T184500Z
+SUMMARY:KelA 1-1 Jokerit FC
+DESCRIPTION:ফিনল্যান্ড কাপ\nJokerit FC won 8–7 
+ on penalties.
+LOCATION:Keskusurheilukenttä TN\, Järvenpää
+END:VEVENT
+END:VCALENDAR

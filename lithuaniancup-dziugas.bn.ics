@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Džiugas · লিথুয়ানিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260422-klaipedos-neptunas-dziugas-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:DŽIUGAS | লিথুয়ানিয়া কাপ | রা
+ উন্ড অব 32 | ✈️ | Klaipėdos Neptūnas 🇱🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Klaipėdos mies
+ to centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260422-klaipedos-neptunas-dziugas@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260422T160000Z
+DTEND:20260422T174500Z
+SUMMARY:Klaipėdos Neptūnas 0-2 Džiugas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Klaipėdos miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-dziugas-banga-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:DŽIUGAS | লিথুয়ানিয়া কাপ | রা
+ উন্ড অব 16 | 🏟️ | Banga 🇱🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Telšių miesto
+  centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260520-dziugas-banga@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260520T150000Z
+DTEND:20260520T164500Z
+SUMMARY:Džiugas 0-0 Banga
+DESCRIPTION:লিথুয়ানিয়া কাপ\nDžiugas won 4
+ –3 on penalties.
+LOCATION:Telšių miesto centrinis stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260624-fa-siauliai-dziugas-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:DŽIUGAS | লিথুয়ানিয়া কাপ | কো
+ য়ার্টার-ফাইনাল | ✈️ | FA Šiauliai 🇱
+ 🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Šiaulių miest
+ o stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260624-fa-siauliai-dziugas@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260624T150000Z
+DTEND:20260624T164500Z
+SUMMARY:FA Šiauliai 2-1 Džiugas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Šiaulių miesto stadionas
+END:VEVENT
+END:VCALENDAR

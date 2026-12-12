@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Željezničar Sarajevo · ถ้วย บอสเนีย
+ และเฮอร์เซโกวีนา
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-sloboda-tuzla-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ŽELJEZNIČAR | ถ้วย บอสเนียและเฮ
+ อร์เซโกวีนา | รอบ 32 ทีม | ✈️ | Slob
+ oda Tuzla 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Gradski stadion Tušanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-sloboda-tuzla-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T193000Z
+DTEND:20261027T211500Z
+SUMMARY:Sloboda Tuzla 0-1 Željezničar Sarajevo
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+LOCATION:Gradski stadion Tušanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ŽELJEZNIČAR | ถ้วย บอสเนียและเฮ
+ อร์เซโกวีนา | รอบ 16 ทีม | ✈️ | Zrin
+ jski Mostar 🇧🇦
+DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
+ เนียและเฮอร์เซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zrinjski Mostar - Željezničar Sarajevo · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย บอสเนียและเฮอร์เซโกวีน
+ า
+END:VEVENT
+END:VCALENDAR

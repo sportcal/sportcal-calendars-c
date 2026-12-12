@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Floriana · माल्टा सुपर कप
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesesupercup-20260907-floriana-valletta-dia@sportcal
+DTSTAMP:20261212T025332Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:FLORIANA | माल्टा सुपर कप | Super Cup | 
+ 🏟️ | Valletta 🇲🇹
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · माल्टा
+  सुपर कप\nस्टेडियम: National Stadium\, Ta' Qal
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20260907-floriana-valletta@sportcal
+DTSTAMP:20261212T025332Z
+DTSTART:20260907T170000Z
+DTEND:20260907T184500Z
+SUMMARY:Floriana 0-2 Valletta
+DESCRIPTION:माल्टा सुपर कप
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

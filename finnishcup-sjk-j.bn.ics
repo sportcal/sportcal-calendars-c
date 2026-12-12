@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SJK-j · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260307-esse-ik-sjk-j-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260307
+DTEND;VALUE=DATE:20260308
+SUMMARY:SJK-J | ফিনল্যান্ড কাপ | Group 9 (Ostrobo
+ thnia\, South Ostrobothnia\, Central Ostrobothnia) | ✈️ | Esse IK 🇫
+ 🇮
+DESCRIPTION:কিকঅফ: 14:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: LKI Arena TN\, Bennä
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260307-esse-ik-sjk-j@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260307T133000Z
+DTEND:20260307T151500Z
+SUMMARY:Esse IK 3-5 SJK-j
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:LKI Arena TN\, Bennäs
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-sjk-j-vpv-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:SJK-J | ফিনল্যান্ড কাপ | রাউন্
+ ড 2 - Grup 6 | 🏟️ | VPV 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: OmaSp Stadion\, Sein
+ äjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-sjk-j-vpv@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T170000Z
+DTEND:20260326T184500Z
+SUMMARY:SJK-j 1-1 VPV
+DESCRIPTION:ফিনল্যান্ড কাপ\nVPV won 5–3 on pena
+ lties.
+LOCATION:OmaSp Stadion\, Seinäjoki
+END:VEVENT
+END:VCALENDAR

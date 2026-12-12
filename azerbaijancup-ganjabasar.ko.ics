@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ganjabasar · 아제르바이잔 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-xank-ndi-ganjabasar-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:GANJABASAR | 아제르바이잔 컵 | 두 번째 라운드 | ✈️
+  | Xankəndi 🇦🇿
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-xank-ndi-ganjabasar@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261029T100000Z
+DTEND:20261029T114500Z
+SUMMARY:Xankəndi 2-3 Ganjabasar
+DESCRIPTION:아제르바이잔 컵
+LOCATION:City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:GANJABASAR | 아제르바이잔 컵 | Last 16 | 🏟️ | Shamakhi 
+ 🇦🇿
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-ganjabasar-shamakhi@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Ganjabasar 1-3 Shamakhi
+DESCRIPTION:아제르바이잔 컵
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+END:VCALENDAR

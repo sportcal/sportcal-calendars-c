@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mondorf-les-Bains · ถ้วย ลักเซมเบิ
+ ร์ก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-kiischpelt-wilwerwiltz-mondorf-les-bains-dia@spo
+ rtcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:MONDORF | ถ้วย ลักเซมเบิร์ก | ร
+ อบที่สอง | ✈️ | Kiischpelt Wilwerwiltz 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-kiischpelt-wilwerwiltz-mondorf-les-bains@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Kiischpelt Wilwerwiltz 1-10 Mondorf-les-Bains
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-mamer-32-mondorf-les-bains-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:MONDORF | ถ้วย ลักเซมเบิร์ก | ร
+ อบ 32 ทีม | ✈️ | Mamer 32 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-mamer-32-mondorf-les-bains@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Mamer 32 1-3 Mondorf-les-Bains
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:MONDORF | ถ้วย ลักเซมเบิร์ก | ร
+ อบ 16 ทีม | 🏟️ | Wiltz 71 🇱🇺
+DESCRIPTION:รอยืนยันเวลา · ถ้วย ลัก
+ เซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย ลักเซมเบิร์ก
+END:VEVENT
+END:VCALENDAR

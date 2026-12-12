@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vora · अल्बानिया कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:VORA | अल्बानिया कप | राउंड ऑफ
+ ़ 16 | 🏟️ | Flamurtari 🇦🇱
+DESCRIPTION:समय पुष्टि लंबित · अल्बा
+ निया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vora - Flamurtari · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · अल्बानिया कप
+LOCATION:Vora Stadium\, Vorë
+END:VEVENT
+END:VCALENDAR

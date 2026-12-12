@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ringmahon Rangers · 愛爾蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:RINGMAHON RANGERS | 愛爾蘭盃 | 第一輪 | ✈️ | Liffey Wand
+ erers 🇮🇪
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 愛爾蘭盃\n球場: Irishtow
+ n Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T120000Z
+DTEND:20260516T134500Z
+SUMMARY:Liffey Wanderers 1-1 Ringmahon Rangers
+DESCRIPTION:愛爾蘭盃\nRingmahon Rangers won 4–3 on penalties.
+LOCATION:Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:RINGMAHON RANGERS | 愛爾蘭盃 | 第二輪 | 🏟️ | Bohemians 
+ 🇮🇪
+DESCRIPTION:開賽時間待確認 · 愛爾蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Ringmahon Rangers - Bohemians · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 愛爾蘭盃
+LOCATION:N/A\, N/A
+END:VEVENT
+END:VCALENDAR

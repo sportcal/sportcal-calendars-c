@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zhetysu · 카자흐스탄 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-karshiga-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:ZHETYSU | 카자흐스탄 컵 | 첫 번째 라운드 | ✈️ | Kar
+ shiga 🇰🇿
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-karshiga-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T140000Z
+DTEND:20260408T154500Z
+SUMMARY:Karshiga 0-1 Zhetysu
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ZHETYSU | 카자흐스탄 컵 | 두 번째 라운드 | ✈️ | Aty
+ rau 🇰🇿
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T110000Z
+DTEND:20260429T124500Z
+SUMMARY:Atyrau 0-2 Zhetysu
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-ordabasy-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ZHETYSU | 카자흐스탄 컵 | 8강전 | ✈️ | Ordabasy 🇰
+ 🇿
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-ordabasy-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:Ordabasy 1-0 Zhetysu
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+END:VCALENDAR

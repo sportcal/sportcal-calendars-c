@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egnatia · अल्बानिया सुपर कप
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:superkupaal-20261227-egnatia-dinamo-city-dia@sportcal
+DTSTAMP:20261212T025317Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:EGNATIA | अल्बानिया सुपर कप | फा
+ इनल | 🏟️ | Dinamo City 🇦🇱
+DESCRIPTION:समय पुष्टि लंबित · अल्बा
+ निया सुपर कप
+END:VEVENT
+BEGIN:VEVENT
+UID:superkupaal-20261227-egnatia-dinamo-city@sportcal
+DTSTAMP:20261212T025317Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Egnatia - Dinamo City · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · अल्बानिया सुपर कप
+END:VEVENT
+END:VCALENDAR

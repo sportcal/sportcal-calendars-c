@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ringmahon Rangers · আয়ারল্যান্ড ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:RINGMAHON RANGERS | আয়ারল্যান্ড কাপ 
+ | প্রথম রাউন্ড | ✈️ | Liffey Wanderers 🇮🇪
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Irishtown Stadi
+ um\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-liffey-wanderers-ringmahon-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T120000Z
+DTEND:20260516T134500Z
+SUMMARY:Liffey Wanderers 1-1 Ringmahon Rangers
+DESCRIPTION:আয়ারল্যান্ড কাপ\nRingmahon Range
+ rs won 4–3 on penalties.
+LOCATION:Irishtown Stadium\, Ringsend\, Dublin 4
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:RINGMAHON RANGERS | আয়ারল্যান্ড কাপ 
+ | দ্বিতীয় রাউন্ড | 🏟️ | Bohemians 🇮
+ 🇪
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
+ য়ারল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260719-ringmahon-rangers-bohemians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SUMMARY:Ringmahon Rangers - Bohemians · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · আয়ারল্যান্ড কাপ
+LOCATION:N/A\, N/A
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Breiðablik · 冰岛杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260404-kormakur-hvot-brei-ablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260405
+SUMMARY:BREIÐABLIK | 冰岛杯 | 32强赛 | ✈️ | Kormákur/Hvöt 🇮
+ 🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 冰岛杯\n球场: Sauðárkr
+ óksvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260404-kormakur-hvot-brei-ablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260404T160000Z
+DTEND:20260404T174500Z
+SUMMARY:Kormákur/Hvöt 1-6 Breiðablik
+DESCRIPTION:冰岛杯
+LOCATION:Sauðárkróksvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-rottur-r-brei-ablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:BREIÐABLIK | 冰岛杯 | 16强赛 | ✈️ | Þróttur R. 🇮🇸
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 冰岛杯\n球场: AVIS völlu
+ rinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260513-rottur-r-brei-ablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260513T173000Z
+DTEND:20260513T191500Z
+SUMMARY:Þróttur R. 1-2 Breiðablik
+DESCRIPTION:冰岛杯
+LOCATION:AVIS völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260612-gir-brei-ablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:BREIÐABLIK | 冰岛杯 | 四分之一决赛 | ✈️ | Ægir 🇮
+ 🇸
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 冰岛杯\n球场: GeoSalmo v
+ öllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260612-gir-brei-ablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260612T173000Z
+DTEND:20260612T191500Z
+SUMMARY:Ægir 0-3 Breiðablik
+DESCRIPTION:冰岛杯
+LOCATION:GeoSalmo völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260628-brei-ablik-vikingur-r-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:BREIÐABLIK | 冰岛杯 | 半决赛 | 🏟️ | Víkingur R. 🇮
+ 🇸
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 冰岛杯\n球场: Kópavogsv
+ öllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260628-brei-ablik-vikingur-r@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260628T140000Z
+DTEND:20260628T154500Z
+SUMMARY:Breiðablik 3-0 Víkingur R.
+DESCRIPTION:冰岛杯
+LOCATION:Kópavogsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260911-afturelding-brei-ablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:BREIÐABLIK | 冰岛杯 | 决赛 | ✈️ | Afturelding 🇮🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 冰岛杯\n球场: Laugardalsv
+ öllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260911-afturelding-brei-ablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260911T190000Z
+DTEND:20260911T204500Z
+SUMMARY:Afturelding 1-2 Breiðablik
+DESCRIPTION:冰岛杯
+LOCATION:Laugardalsvöllur
+END:VEVENT
+END:VCALENDAR

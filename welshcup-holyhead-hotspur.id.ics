@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Holyhead Hotspur · Piala Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260919-holyhead-hotspur-caersws-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:HOLYHEAD HOTSPUR | Piala Wales | Babak pertama | 🏟️ | Caersws 
+ 🇬🇧
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260919-holyhead-hotspur-caersws@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Holyhead Hotspur 3-2 Caersws
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-bala-town-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:HOLYHEAD HOTSPUR | Piala Wales | Babak kedua | ✈️ | Bala Town 
+ 🇬🇧
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-bala-town-holyhead-hotspur@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Bala Town 3-4 Holyhead Hotspur
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-holyhead-hotspur-blaen-y-maes-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:HOLYHEAD HOTSPUR | Piala Wales | Babak ketiga | 🏟️ | Blaen-y-M
+ aes 🇬🇧
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-holyhead-hotspur-blaen-y-maes@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Holyhead Hotspur 5-0 Blaen-y-Maes
+DESCRIPTION:Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:HOLYHEAD HOTSPUR | Piala Wales | Babak keempat | ✈️ | Penybont 
+ 🇬🇧
+DESCRIPTION:Waktu belum terkonfirmasi · Piala Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Penybont - Holyhead Hotspur · TBD
+DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala Wales
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Kulmakikka · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260321-fc-kulmakikka-sibbo-vargarna-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:FC KULMAKIKKA | ফিনল্যান্ড কাপ | Group 5 
+ (Uusimaa) | 🏟️ | Sibbo-Vargarna 🇫🇮
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Monitoimihalli TN\, J
+ ärvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-fc-kulmakikka-sibbo-vargarna@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260321T120000Z
+DTEND:20260321T134500Z
+SUMMARY:FC Kulmakikka 2-3 Sibbo-Vargarna
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Monitoimihalli TN\, Järvenpää
+END:VEVENT
+END:VCALENDAR

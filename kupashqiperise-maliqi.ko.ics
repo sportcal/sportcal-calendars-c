@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maliqi · 알바니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-apolonia-maliqi-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:MALIQI | 알바니아 컵 | 64강전 | ✈️ | Apolonia 🇦🇱
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 알바니아 컵\n경기장
+ : Loni Papuçiu Stadium\, Fier
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-apolonia-maliqi@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Apolonia 3-1 Maliqi
+DESCRIPTION:알바니아 컵
+LOCATION:Loni Papuçiu Stadium\, Fier
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raasiku Joker · ถ้วย เอสโตเนีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20260722-arukula-vigri-raasiku-joker-dia@sportcal
+DTSTAMP:20261212T025235Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:RAASIKU JOKER | ถ้วย เอสโตเนีย | รอ
+ บ 64 ทีม | ✈️ | Aruküla Vigri 🇪🇪
+DESCRIPTION:ถ้วย เอสโตเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260722-arukula-vigri-raasiku-joker@sportcal
+DTSTAMP:20261212T025235Z
+DTSTART;VALUE=DATE:20260722
+DTEND;VALUE=DATE:20260723
+SUMMARY:Aruküla Vigri 0-1 Raasiku Joker
+DESCRIPTION:ถ้วย เอสโตเนีย\nหลังต่อ
+ เวลาพิเศษ
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260812-elva-raasiku-joker-dia@sportcal
+DTSTAMP:20261212T025235Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:RAASIKU JOKER | ถ้วย เอสโตเนีย | รอ
+ บ 32 ทีม | ✈️ | Elva 🇪🇪
+DESCRIPTION:รอยืนยันเวลา · ถ้วย เอส
+ โตเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20260812-elva-raasiku-joker@sportcal
+DTSTAMP:20261212T025235Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:Elva - Raasiku Joker · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย เอสโตเนีย
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tobol · カザフスタンカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-ansat-tobol-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:TOBOL | カザフスタンカップ | 第1ラウンド | ✈️ | A
+ nsat 🇰🇿
+DESCRIPTION:キックオフ: 11:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Dostyk Stadium\, Aksu
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-ansat-tobol@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T090000Z
+DTEND:20260408T104500Z
+SUMMARY:Ansat 0-8 Tobol
+DESCRIPTION:カザフスタンカップ
+LOCATION:Dostyk Stadium\, Aksu
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-astana-tobol-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:TOBOL | カザフスタンカップ | 第2ラウンド | ✈️ | A
+ stana 🇰🇿
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-astana-tobol@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T130000Z
+DTEND:20260429T144500Z
+SUMMARY:Astana 1-2 Tobol
+DESCRIPTION:カザフスタンカップ
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-kaisar-tobol-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:TOBOL | カザフスタンカップ | 準々決勝 | ✈️ | Kaisa
+ r 🇰🇿
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-kaisar-tobol@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:Kaisar 1-1 Tobol
+DESCRIPTION:カザフスタンカップ\nKaisar won 5–3 on penalties.
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+END:VCALENDAR

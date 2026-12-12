@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Qarabağ · ถ้วย อาเซอร์ไบจาน
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-sumgayit-qarabag-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:QARABAĞ | ถ้วย อาเซอร์ไบจาน | Last
+  16 | ✈️ | Sumgayit 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: City Stadium\, Sum
+ gait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261202-sumgayit-qarabag@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:Sumgayit 2-3 Qarabağ
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:City Stadium\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-qarabag-qabala-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:QARABAĞ | ถ้วย อาเซอร์ไบจาน | ร
+ อบก่อนรองชนะเลิศ | 🏟️ | Qabala 🇦
+ 🇿
+DESCRIPTION:รอยืนยันเวลา · ถ้วย อาเ
+ ซอร์ไบจาน
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20270202-qarabag-qabala@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Qarabağ - Qabala · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย อาเซอร์ไบจาน
+END:VEVENT
+END:VCALENDAR

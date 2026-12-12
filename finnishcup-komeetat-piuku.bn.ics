@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Komeetat/Piuku · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260314-komeetat-piuku-mipk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:KOMEETAT/PIUKU | ফিনল্যান্ড কাপ | Group 7
+  (Central Finland\, South Savo\, North Karelia) | 🏟️ | MiPK 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Leppäveden LP Ylipai
+ nehalli\, Leppävesi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260314-komeetat-piuku-mipk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260314T180000Z
+DTEND:20260314T194500Z
+SUMMARY:Komeetat/Piuku 0-2 MiPK
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Leppäveden LP Ylipainehalli\, Leppävesi
+END:VEVENT
+END:VCALENDAR

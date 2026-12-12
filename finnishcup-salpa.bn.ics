@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SalPa · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260414-fish-united-salpa-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:SALPA | ফিনল্যান্ড কাপ | রাউন্
+ ড 3 - Grup 2 | ✈️ | Fish United 🇫🇮
+DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Pyynikin urheilukentt
+ ä TN\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260414-fish-united-salpa@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260414T164500Z
+DTEND:20260414T183000Z
+SUMMARY:Fish United 0-4 SalPa
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Pyynikin urheilukenttä TN\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-salpa-tps-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:SALPA | ফিনল্যান্ড কাপ | রাউন্
+ ড 4 - Grup 2 | 🏟️ | TPS 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Urheilupuisto TN\, Sa
+ lo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-salpa-tps@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T150000Z
+DTEND:20260428T164500Z
+SUMMARY:SalPa 1-1 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nTPS won 7–6 on pena
+ lties.
+LOCATION:Urheilupuisto TN\, Salo
+END:VEVENT
+END:VCALENDAR

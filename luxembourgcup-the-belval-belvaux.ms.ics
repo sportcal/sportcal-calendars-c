@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Belval Belvaux · Piala Luxembourg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:THE BELVAL BELVAUX | Piala Luxembourg | Pusingan kedua | ✈️ | M
+ outfort-Medingen 🇱🇺
+DESCRIPTION:Piala Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
+DESCRIPTION:Piala Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
+ al
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:THE BELVAL BELVAUX | Piala Luxembourg | Pusingan 32 | 🏟️ | Etz
+ ella Ettelbruck 🇱🇺
+DESCRIPTION:Piala Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
+DESCRIPTION:Piala Luxembourg\nThe Belval Belvaux won 4–3 on penalties. Af
+ ter extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BELVAL BELVAUX | Piala Luxembourg | Pusingan 16 | 🏟️ | Dif
+ ferdange 03 🇱🇺
+DESCRIPTION:Masa belum disahkan · Piala Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Belval Belvaux - Differdange 03 · TBD
+DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala Luxembour
+ g
+END:VEVENT
+END:VCALENDAR

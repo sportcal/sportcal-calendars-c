@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Żebbuġ Rangers · মাল্টা কাপ
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20261202-zebbug-rangers-qala-saints-dia@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ŻEBBUĠ RANGERS | মাল্টা কাপ | প্রাথ
+ মিক পর্ব | 🏟️ | Qala Saints 🇲🇹
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · মাল্টা 
+ কাপ\nস্টেডিয়াম: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20261202-zebbug-rangers-qala-saints@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART:20261202T190000Z
+DTEND:20261202T204500Z
+SUMMARY:Żebbuġ Rangers 1-3 Qala Saints
+DESCRIPTION:মাল্টা কাপ
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

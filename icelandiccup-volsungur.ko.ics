@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Völsungur · 아이슬란드 컵
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260328-volsungur-kormakur-hvot-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260328
+DTEND;VALUE=DATE:20260329
+SUMMARY:VÖLSUNGUR | 아이슬란드 컵 | 64강전 | 🏟️ | Kormákur/H
+ vöt 🇮🇸
+DESCRIPTION:킥오프: 14:30 (Europe/Madrid) · 아이슬란드 컵\n경기
+ 장: GPG völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260328-volsungur-kormakur-hvot@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260328T133000Z
+DTEND:20260328T151500Z
+SUMMARY:Völsungur 2-3 Kormákur/Hvöt
+DESCRIPTION:아이슬란드 컵
+LOCATION:GPG völlurinn
+END:VEVENT
+END:VCALENDAR

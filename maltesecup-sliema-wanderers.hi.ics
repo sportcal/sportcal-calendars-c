@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sliema Wanderers · माल्टा कप
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20261220-sliema-wanderers-victoria-hotspurs-dia@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:SLIEMA | माल्टा कप | राउंड ऑफ़ 32 |
+  🏟️ | Victoria Hotspurs 🇲🇹
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · माल्टा
+  कप\nस्टेडियम: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20261220-sliema-wanderers-victoria-hotspurs@sportcal
+DTSTAMP:20261212T025330Z
+DTSTART:20261220T153000Z
+DTEND:20261220T171500Z
+SUMMARY:Sliema Wanderers - Victoria Hotspurs
+DESCRIPTION:माल्टा कप
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

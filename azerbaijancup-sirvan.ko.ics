@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Şirvan · 아제르바이잔 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-sirvan-kur-araz-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:ŞIRVAN | 아제르바이잔 컵 | 첫 번째 라운드 | 🏟️ |
+  Kür-Araz 🇦🇿
+DESCRIPTION:킥오프: 12:30 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: Shirvan City Olympic Spots Club\, Şirvan
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-sirvan-kur-araz@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261008T103000Z
+DTEND:20261008T121500Z
+SUMMARY:Şirvan 1-3 Kür-Araz
+DESCRIPTION:아제르바이잔 컵
+LOCATION:Shirvan City Olympic Spots Club\, Şirvan
+END:VEVENT
+END:VCALENDAR

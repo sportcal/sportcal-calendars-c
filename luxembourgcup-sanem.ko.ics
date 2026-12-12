@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sanem · 룩셈부르크 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-yellow-boys-weiler-la-tour-sanem-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:SANEM | 룩셈부르크 컵 | 첫 번째 라운드 | ✈️ | Yello
+ w Boys Weiler-la-Tour 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-yellow-boys-weiler-la-tour-sanem@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Yellow Boys Weiler-la-Tour 0-1 Sanem
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-sanem-victoria-rosport-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:SANEM | 룩셈부르크 컵 | 두 번째 라운드 | 🏟️ | Vict
+ oria Rosport 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-sanem-victoria-rosport@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Sanem 1-3 Victoria Rosport
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+END:VCALENDAR

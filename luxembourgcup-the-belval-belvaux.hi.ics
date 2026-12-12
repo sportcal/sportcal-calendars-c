@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Belval Belvaux · लग्ज़मबर्ग कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:THE BELVAL BELVAUX | लग्ज़मबर्ग कप | दू
+ सरा दौर | ✈️ | Moutfort-Medingen 🇱🇺
+DESCRIPTION:लग्ज़मबर्ग कप
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
+DESCRIPTION:लग्ज़मबर्ग कप
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
+ al
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:THE BELVAL BELVAUX | लग्ज़मबर्ग कप | रा
+ उंड ऑफ़ 32 | 🏟️ | Etzella Ettelbruck 🇱🇺
+DESCRIPTION:लग्ज़मबर्ग कप
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
+DESCRIPTION:लग्ज़मबर्ग कप\nThe Belval Belvaux won 4
+ –3 on penalties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BELVAL BELVAUX | लग्ज़मबर्ग कप | रा
+ उंड ऑफ़ 16 | 🏟️ | Differdange 03 🇱🇺
+DESCRIPTION:समय पुष्टि लंबित · लग्ज़
+ मबर्ग कप
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Belval Belvaux - Differdange 03 · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · लग्ज़मबर्ग कप
+END:VEVENT
+END:VCALENDAR

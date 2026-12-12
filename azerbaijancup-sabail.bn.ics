@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sabail · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261027-sabail-zira-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:SABAIL | আজারবাইজান কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Zira 🇦🇿
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Bank Respublika Arena
+ \, Masazir
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261027-sabail-zira@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261027T140000Z
+DTEND:20261027T154500Z
+SUMMARY:Sabail 2-2 Zira
+DESCRIPTION:আজারবাইজান কাপ\nZira won 3–2 on pen
+ alties.
+LOCATION:Bank Respublika Arena\, Masazir
+END:VEVENT
+END:VCALENDAR

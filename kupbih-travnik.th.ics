@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Travnik · ถ้วย บอสเนียและเฮ
+ อร์เซโกวีนา
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-brotnjo-travnik-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:TRAVNIK | ถ้วย บอสเนียและเฮอร
+ ์เซโกวีนา | รอบ 32 ทีม | ✈️ | Brotnjo 
+ 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Stadion Bare\, Čitluk
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-brotnjo-travnik@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Brotnjo 1-2 Travnik
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+LOCATION:Stadion Bare\, Čitluk
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-tomislav-travnik-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:TRAVNIK | ถ้วย บอสเนียและเฮอร
+ ์เซโกวีนา | รอบ 16 ทีม | ✈️ | Tomislav 
+ 🇧🇦
+DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
+ เนียและเฮอร์เซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-tomislav-travnik@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Tomislav - Travnik · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย บอสเนียและเฮอร์เซโกวีน
+ า
+END:VEVENT
+END:VCALENDAR

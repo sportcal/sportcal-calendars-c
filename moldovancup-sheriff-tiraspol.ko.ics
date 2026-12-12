@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheriff Tiraspol · 몰도바 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHERIFF | 몰도바 컵 | 16강전 | 🏟️ | Congaz 🇲🇩
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 몰도바 컵\n경기장: S
+ heriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Sheriff Tiraspol 11-0 Congaz
+DESCRIPTION:몰도바 컵
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:SHERIFF | 몰도바 컵 | 8강전 | 🏟️ | Milsami Orhei 🇲
+ 🇩
+DESCRIPTION:시작 시간 미확정 · 몰도바 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sheriff Tiraspol - Milsami Orhei · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 몰도바 컵
+LOCATION:Sheriff Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SHERIFF | 몰도바 컵 | 8강전 | ✈️ | Milsami Orhei 🇲🇩
+DESCRIPTION:시작 시간 미확정 · 몰도바 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Milsami Orhei - Sheriff Tiraspol · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 몰도바 컵
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

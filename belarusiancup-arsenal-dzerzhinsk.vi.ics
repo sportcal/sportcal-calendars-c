@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arsenal Dzerzhinsk · Cúp Belarus
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260718-bumprom-gomel-arsenal-dzerzhinsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:ARSENAL DZERZHINSK | Cúp Belarus | Vòng 1/16 | ✈️ | Bumprom G
+ omel 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 05:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: SDYuShOR-6 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260718-bumprom-gomel-arsenal-dzerzhinsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260718T033000Z
+DTEND:20260718T051500Z
+SUMMARY:Bumprom Gomel 0-0 Arsenal Dzerzhinsk
+DESCRIPTION:Cúp Belarus\nArsenal Dzerzhinsk won 6–5 on penalties.
+LOCATION:SDYuShOR-6 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260726-arsenal-dzerzhinsk-neman-grodno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+SUMMARY:ARSENAL DZERZHINSK | Cúp Belarus | Vòng 1/8 | 🏟️ | Neman Gro
+ dno 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 05:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Haradski Stadium\, Barysaw
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260726-arsenal-dzerzhinsk-neman-grodno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260726T030000Z
+DTEND:20260726T044500Z
+SUMMARY:Arsenal Dzerzhinsk 2-3 Neman Grodno
+DESCRIPTION:Cúp Belarus
+LOCATION:Haradski Stadium\, Barysaw
+END:VEVENT
+END:VCALENDAR

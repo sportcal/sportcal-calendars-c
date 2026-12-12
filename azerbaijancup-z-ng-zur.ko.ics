@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zəngəzur · 아제르바이잔 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:ZƏNGƏZUR | 아제르바이잔 컵 | 첫 번째 라운드 | ✈️
+  | Difai 🇦🇿
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: Neftçi Arena Fouth Pitch\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261008-difai-z-ng-zur@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261008T100000Z
+DTEND:20261008T114500Z
+SUMMARY:Difai 1-3 Zəngəzur
+DESCRIPTION:아제르바이잔 컵
+LOCATION:Neftçi Arena Fouth Pitch\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:ZƏNGƏZUR | 아제르바이잔 컵 | 두 번째 라운드 | 🏟
+ ️ | Karvan 🇦🇿
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: Bine Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261029T100000Z
+DTEND:20261029T114500Z
+SUMMARY:Zəngəzur 1-4 Karvan
+DESCRIPTION:아제르바이잔 컵
+LOCATION:Bine Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

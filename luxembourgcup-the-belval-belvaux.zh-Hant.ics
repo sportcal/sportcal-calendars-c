@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Belval Belvaux · 盧森堡盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:THE BELVAL BELVAUX | 盧森堡盃 | 第二輪 | ✈️ | Moutfort-M
+ edingen 🇱🇺
+DESCRIPTION:盧森堡盃
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
+DESCRIPTION:盧森堡盃
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
+ al
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:THE BELVAL BELVAUX | 盧森堡盃 | 32強賽 | 🏟️ | Etzella Et
+ telbruck 🇱🇺
+DESCRIPTION:盧森堡盃
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
+DESCRIPTION:盧森堡盃\nThe Belval Belvaux won 4–3 on penalties. After 
+ extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BELVAL BELVAUX | 盧森堡盃 | 16強賽 | 🏟️ | Differdang
+ e 03 🇱🇺
+DESCRIPTION:開賽時間待確認 · 盧森堡盃
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Belval Belvaux - Differdange 03 · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 盧森堡盃
+END:VEVENT
+END:VCALENDAR

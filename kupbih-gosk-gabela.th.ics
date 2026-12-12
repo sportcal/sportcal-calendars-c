@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GOŠK Gabela · ถ้วย บอสเนียและเ
+ ฮอร์เซโกวีนา
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-gosk-gabela-siroki-brijeg-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:GOŠK GABELA | ถ้วย บอสเนียและเฮอ
+ ร์เซโกวีนา | รอบ 32 ทีม | 🏟️ | Širok
+ i Brijeg 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Stadion Perica Pero Pavlović Gabela
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-gosk-gabela-siroki-brijeg@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T193000Z
+DTEND:20261028T211500Z
+SUMMARY:GOŠK Gabela 1-1 Široki Brijeg
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา\nGOŠK Gabela won 4–3 on penalties.
+LOCATION:Stadion Perica Pero Pavlović Gabela
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-gosk-gabela-borac-banja-luka-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:GOŠK GABELA | ถ้วย บอสเนียและเฮอ
+ ร์เซโกวีนา | รอบ 16 ทีม | 🏟️ | Borac 
+ Banja Luka 🇧🇦
+DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
+ เนียและเฮอร์เซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-gosk-gabela-borac-banja-luka@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:GOŠK Gabela - Borac Banja Luka · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย บอสเนียและเฮอร์เซโกวีน
+ า
+END:VEVENT
+END:VCALENDAR

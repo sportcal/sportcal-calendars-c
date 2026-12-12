@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karvan · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:KARVAN | আজারবাইজান কাপ | দ্বিত
+ ীয় রাউন্ড | ✈️ | Zəngəzur 🇦🇿
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Bine Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261029-z-ng-zur-karvan@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261029T100000Z
+DTEND:20261029T114500Z
+SUMMARY:Zəngəzur 1-4 Karvan
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Bine Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-karvan-zira-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:KARVAN | আজারবাইজান কাপ | Last 16 | 🏟
+ ️ | Zira 🇦🇿
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: City Stadium\, Yevlak
+ h
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-karvan-zira@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261201T100000Z
+DTEND:20261201T114500Z
+SUMMARY:Karvan 0-2 Zira
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:City Stadium\, Yevlakh
+END:VEVENT
+END:VCALENDAR

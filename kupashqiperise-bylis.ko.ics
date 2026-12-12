@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bylis · 알바니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:BYLIS | 알바니아 컵 | 64강전 | 🏟️ | Albpetrol 🇦🇱
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 알바니아 컵\n경기장
+ : Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-bylis-albpetrol@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Bylis 4-1 Albpetrol
+DESCRIPTION:알바니아 컵
+LOCATION:Adush Muçaj Stadium\, Ballsh
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-bylis-beselidhja-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:BYLIS | 알바니아 컵 | 32강전 | 🏟️ | Besëlidhja 🇦
+ 🇱
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 알바니아 컵\n경기장
+ : Gjirokastra Stadium\, Gjirokastër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-bylis-beselidhja@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Bylis 2-0 Besëlidhja
+DESCRIPTION:알바니아 컵
+LOCATION:Gjirokastra Stadium\, Gjirokastër
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-teuta-bylis-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:BYLIS | 알바니아 컵 | 16강전 | ✈️ | Teuta 🇦🇱
+DESCRIPTION:시작 시간 미확정 · 알바니아 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-teuta-bylis@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Teuta - Bylis · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 알바니아 컵
+LOCATION:Niko Dovana Stadium\, Durrës
+END:VEVENT
+END:VCALENDAR

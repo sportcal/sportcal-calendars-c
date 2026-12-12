@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tskhumi · জর্জিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20260417-meshakhte-2-tskhumi-dia@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:TSKHUMI | জর্জিয়া কাপ | প্রাথম
+ িক পর্ব | ✈️ | Meshakhte-2 🇬🇪
+DESCRIPTION:জর্জিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20260417-meshakhte-2-tskhumi@sportcal
+DTSTAMP:20261212T025246Z
+DTSTART;VALUE=DATE:20260417
+DTEND;VALUE=DATE:20260418
+SUMMARY:Meshakhte-2 2-1 Tskhumi
+DESCRIPTION:জর্জিয়া কাপ
+END:VEVENT
+END:VCALENDAR

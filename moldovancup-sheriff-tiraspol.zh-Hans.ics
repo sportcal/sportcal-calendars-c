@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheriff Tiraspol · 摩尔多瓦杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHERIFF | 摩尔多瓦杯 | 16强赛 | 🏟️ | Congaz 🇲🇩
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 摩尔多瓦杯\n球场: Sheri
+ ff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Sheriff Tiraspol 11-0 Congaz
+DESCRIPTION:摩尔多瓦杯
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:SHERIFF | 摩尔多瓦杯 | 四分之一决赛 | 🏟️ | Milsami 
+ Orhei 🇲🇩
+DESCRIPTION:开赛时间待确认 · 摩尔多瓦杯
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sheriff Tiraspol - Milsami Orhei · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 摩尔多瓦
+ 杯
+LOCATION:Sheriff Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SHERIFF | 摩尔多瓦杯 | 四分之一决赛 | ✈️ | Milsami O
+ rhei 🇲🇩
+DESCRIPTION:开赛时间待确认 · 摩尔多瓦杯
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Milsami Orhei - Sheriff Tiraspol · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 摩尔多瓦
+ 杯
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

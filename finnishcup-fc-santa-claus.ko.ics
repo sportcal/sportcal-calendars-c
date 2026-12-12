@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Santa Claus · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260308-hercules-j-fc-santa-claus-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:FC SANTA CLAUS | 핀란드 컵 | Group 10 (North Ostrobothnia\, Lap
+ land\, Kemi) | ✈️ | Hercules-j 🇫🇮
+DESCRIPTION:킥오프: 14:15 (Europe/Madrid) · 핀란드 컵\n경기장: H
+ einäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260308-hercules-j-fc-santa-claus@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260308T131500Z
+DTEND:20260308T150000Z
+SUMMARY:Hercules-j 1-1 FC Santa Claus
+DESCRIPTION:핀란드 컵\nFC Santa Claus won 4–3 on penalties.
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260322-fc-santa-claus-villan-pojat-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+SUMMARY:FC SANTA CLAUS | 핀란드 컵 | 2라운드 - Grup 7 | 🏟️ | Vi
+ llan Pojat 🇫🇮
+DESCRIPTION:킥오프: 14:30 (Europe/Madrid) · 핀란드 컵\n경기장: O
+ unashalli TN\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260322-fc-santa-claus-villan-pojat@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260322T133000Z
+DTEND:20260322T151500Z
+SUMMARY:FC Santa Claus 3-1 Villan Pojat
+DESCRIPTION:핀란드 컵
+LOCATION:Ounashalli TN\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260415-fc-santa-claus-ols-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:FC SANTA CLAUS | 핀란드 컵 | 3라운드 - Grup 4 | 🏟️ | OL
+ S 🇫🇮
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 핀란드 컵\n경기장: K
+ eskuskenttä TN\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260415-fc-santa-claus-ols@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260415T170000Z
+DTEND:20260415T184500Z
+SUMMARY:FC Santa Claus 1-9 OLS
+DESCRIPTION:핀란드 컵
+LOCATION:Keskuskenttä TN\, Rovaniemi
+END:VEVENT
+END:VCALENDAR

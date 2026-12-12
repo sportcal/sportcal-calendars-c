@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kapaz · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-kapaz-baku-sporting-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:KAPAZ | আজারবাইজান কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Baku Sporting 🇦🇿
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261028-kapaz-baku-sporting@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261028T150000Z
+DTEND:20261028T164500Z
+SUMMARY:Kapaz 3-1 Baku Sporting
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:City Stadium\, Ganja
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-turan-tovuz-kapaz-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:KAPAZ | আজারবাইজান কাপ | Last 16 | ✈️
+  | Turan Tovuz 🇦🇿
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: City Stadium\, Tovuz
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261201-turan-tovuz-kapaz@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261201T150000Z
+DTEND:20261201T164500Z
+SUMMARY:Turan Tovuz 2-0 Kapaz
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:City Stadium\, Tovuz
+END:VEVENT
+END:VCALENDAR

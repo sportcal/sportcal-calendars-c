@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jeunesse Canach · ถ้วย ลักเซมเบิร
+ ์ก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260918-sc-ell-jeunesse-canach-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:JEUNESSE CANACH | ถ้วย ลักเซมเบิร์ก
+  | รอบที่สอง | ✈️ | SC Ell 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260918-sc-ell-jeunesse-canach@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:SC Ell 1-4 Jeunesse Canach
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:JEUNESSE CANACH | ถ้วย ลักเซมเบิร์ก
+  | รอบ 32 ทีม | ✈️ | Luxembourg City 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Luxembourg City 1-2 Jeunesse Canach
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-jeunesse-canach-us-feulen-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:JEUNESSE CANACH | ถ้วย ลักเซมเบิร์ก
+  | รอบ 16 ทีม | 🏟️ | US Feulen 🇱🇺
+DESCRIPTION:รอยืนยันเวลา · ถ้วย ลัก
+ เซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-jeunesse-canach-us-feulen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Jeunesse Canach - US Feulen · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย ลักเซมเบิร์ก
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bumprom Gomel · 벨라루스 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260517-bobovnya-kopylsky-bumprom-gomel-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:BUMPROM GOMEL | 벨라루스 컵 | 세 번째 라운드 | ✈️ | 
+ Bobovnya Kopylsky 🇧🇾
+DESCRIPTION:킥오프: 05:00 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : City Stadium\, Kapyl
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260517-bobovnya-kopylsky-bumprom-gomel@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260517T030000Z
+DTEND:20260517T044500Z
+SUMMARY:Bobovnya Kopylsky 0-2 Bumprom Gomel
+DESCRIPTION:벨라루스 컵
+LOCATION:City Stadium\, Kapyl
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260718-bumprom-gomel-arsenal-dzerzhinsk-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:BUMPROM GOMEL | 벨라루스 컵 | 32강전 | 🏟️ | Arsenal Dze
+ rzhinsk 🇧🇾
+DESCRIPTION:킥오프: 05:30 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : SDYuShOR-6 Stadium\, Gomel
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260718-bumprom-gomel-arsenal-dzerzhinsk@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260718T033000Z
+DTEND:20260718T051500Z
+SUMMARY:Bumprom Gomel 0-0 Arsenal Dzerzhinsk
+DESCRIPTION:벨라루스 컵\nArsenal Dzerzhinsk won 6–5 on penalties.
+LOCATION:SDYuShOR-6 Stadium\, Gomel
+END:VEVENT
+END:VCALENDAR

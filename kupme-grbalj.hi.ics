@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grbalj · मोंटेनेग्रो कप
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20261013-arsenal-tivat-grbalj-dia@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:GRBALJ | मोंटेनेग्रो कप | राउंड
+  ऑफ़ 16 | ✈️ | Arsenal Tivat 🇲🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · मोंटेन
+ ेग्रो कप\nस्टेडियम: Stadion FK Arsenal
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20261013-arsenal-tivat-grbalj@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART:20261013T120000Z
+DTEND:20261013T134500Z
+SUMMARY:Arsenal Tivat 1-1 Grbalj
+DESCRIPTION:मोंटेनेग्रो कप\nGrbalj won 3–2 on p
+ enalties.
+LOCATION:Stadion FK Arsenal
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20261124-grbalj-mladost-donja-gorica-dia@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:GRBALJ | मोंटेनेग्रो कप | क्वार
+ ्टर फाइनल | 🏟️ | Mladost Donja Gorica 🇲🇪
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · मोंटेन
+ ेग्रो कप\nस्टेडियम: Stadion Donja Sutvara
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20261124-grbalj-mladost-donja-gorica@sportcal
+DTSTAMP:20261212T025324Z
+DTSTART:20261124T120000Z
+DTEND:20261124T134500Z
+SUMMARY:Grbalj 3-2 Mladost Donja Gorica
+DESCRIPTION:मोंटेनेग्रो कप
+LOCATION:Stadion Donja Sutvara
+END:VEVENT
+END:VCALENDAR

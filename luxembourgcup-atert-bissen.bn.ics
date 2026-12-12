@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atert Bissen · লাক্সেমবার্গ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-as-red-black-luxembourg-atert-bissen-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:ATERT BISSEN | লাক্সেমবার্গ কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | AS Red Black Luxembour
+ g 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-as-red-black-luxembourg-atert-bissen@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:AS Red Black Luxembourg 1-3 Atert Bissen
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-atert-bissen-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ATERT BISSEN | লাক্সেমবার্গ কাপ | র
+ াউন্ড অব 32 | 🏟️ | Differdange 03 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-atert-bissen-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Atert Bissen 1-3 Differdange 03
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+END:VCALENDAR

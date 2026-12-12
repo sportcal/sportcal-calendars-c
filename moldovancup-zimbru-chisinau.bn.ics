@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zimbru Chișinău · মলডোভা কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-zimbru-chisinau-oguz-comrat-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ZIMBRU | মলডোভা কাপ | রাউন্ড অব 1
+ 6 | 🏟️ | Oguz Comrat 🇲🇩
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Zimbru Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-zimbru-chisinau-oguz-comrat@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Zimbru Chișinău 6-0 Oguz Comrat
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Zimbru Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:ZIMBRU | মলডোভা কাপ | কোয়ার্টা
+ র-ফাইনাল | 🏟️ | Petrocub Hîncești 🇲🇩
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ম
+ লডোভা কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Zimbru Chișinău - Petrocub Hîncești · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · মলডোভা কাপ
+LOCATION:Zimbru Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:ZIMBRU | মলডোভা কাপ | কোয়ার্টা
+ র-ফাইনাল | ✈️ | Petrocub Hîncești 🇲🇩
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ম
+ লডোভা কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Petrocub Hîncești - Zimbru Chișinău · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · মলডোভা কাপ
+LOCATION:Hîncești Stadium\, Hîncești
+END:VEVENT
+END:VCALENDAR

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Hapoel Be'er Sheva · プレミアリーグ
+X-WR-CALNAME:Hapoel Be'er Sheva · ベラルーシプレミアリーグ
 X-WR-CALDESC:Data from Wikipedia (he.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:israelpremier-20260829-hapoel-ramat-gan-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第2節 | ✈️ | Hapoel Ram
- at Gan 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第2節 | ✈
+ ️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Rehovot Stadium\, Rehovot
 END:VEVENT
@@ -30,8 +30,8 @@ UID:israelpremier-20260902-hapoel-be-er-sheva-hapoel-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第1節 | 🏟️ | Hapoel Ha
- ifa 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第1節 | 🏟
+ ️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -49,8 +49,8 @@ UID:israelpremier-20260907-hapoel-be-er-sheva-maccabi-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第3節 | 🏟️ | Maccabi T
- el Aviv 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第3節 | 🏟
+ ️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -69,8 +69,8 @@ UID:israelpremier-20260913-hapoel-petah-tikva-hapoel-be-er-sheva-dia@sportc
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第4節 | ✈️ | Hapoel Pet
- ah Tikva 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第4節 | ✈
+ ️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -89,8 +89,8 @@ UID:israelpremier-20260919-hapoel-be-er-sheva-ironi-kiryat-shmona-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第5節 | 🏟️ | Ironi Kir
- yat Shmona 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第5節 | 🏟
+ ️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:キックオフ: 19:15 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -108,8 +108,8 @@ UID:israelpremier-20261010-ironi-tiberias-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第6節 | ✈️ | Ironi Tibe
- rias 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第6節 | ✈
+ ️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Barel Stadium\, Nof HaGalil
 END:VEVENT
@@ -127,8 +127,8 @@ UID:israelpremier-20261018-hapoel-be-er-sheva-hapoel-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第7節 | 🏟️ | Hapoel Je
- rusalem 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第7節 | 🏟
+ ️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:キックオフ: 19:15 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -146,8 +146,8 @@ UID:israelpremier-20261026-maccabi-haifa-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第8節 | ✈️ | Maccabi Ha
- ifa 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第8節 | ✈
+ ️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:キックオフ: 18:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -166,8 +166,8 @@ UID:israelpremier-20261101-maccabi-petah-tikva-hapoel-be-er-sheva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第9節 | ✈️ | Maccabi Pe
- tah Tikva 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第9節 | ✈
+ ️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: HaMoshava Stadium\, Petah Tikva
 END:VEVENT
@@ -185,8 +185,8 @@ UID:israelpremier-20261108-hapoel-be-er-sheva-hapoel-tel-aviv-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第10節 | 🏟️ | Hapoel T
- el Aviv 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第10節 | 
+ 🏟️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -204,8 +204,8 @@ UID:israelpremier-20261130-maccabi-netanya-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第11節 | ✈️ | Maccabi N
- etanya 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第11節 | ✈
+ ️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Miriam Stadium\, Netanya
 END:VEVENT
@@ -223,8 +223,8 @@ UID:israelpremier-20261203-hapoel-be-er-sheva-bnei-sakhnin-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第12節 | 🏟️ | Bnei Sak
- hnin 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第12節 | 
+ 🏟️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:キックオフ: 18:45 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -242,8 +242,8 @@ UID:israelpremier-20261206-beitar-jerusalem-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第13節 | ✈️ | Beitar Je
- rusalem 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第13節 | ✈
+ ️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Teddy Stadium\, Jerusalem
 END:VEVENT
@@ -261,8 +261,8 @@ UID:israelpremier-20261214-hapoel-haifa-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第14節 | ✈️ | Hapoel Ha
- ifa 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第14節 | ✈
+ ️ | Hapoel Haifa 🇮🇱
 DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Sammy Ofer Stadium\, Haifa
 END:VEVENT
@@ -280,8 +280,8 @@ UID:israelpremier-20261220-hapoel-be-er-sheva-hapoel-ramat-gan-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第15節 | 🏟️ | Hapoel R
- amat Gan 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第15節 | 
+ 🏟️ | Hapoel Ramat Gan 🇮🇱
 DESCRIPTION:キックオフ: 19:15 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -299,8 +299,8 @@ UID:israelpremier-20261230-maccabi-tel-aviv-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第16節 | ✈️ | Maccabi T
- el Aviv 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第16節 | ✈
+ ️ | Maccabi Tel Aviv 🇮🇱
 DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Bloomfield Stadium\, Tel Aviv
 END:VEVENT
@@ -319,8 +319,8 @@ UID:israelpremier-20270103-hapoel-be-er-sheva-hapoel-petah-tikva-dia@sportc
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第17節 | 🏟️ | Hapoel P
- etah Tikva 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第17節 | 
+ 🏟️ | Hapoel Petah Tikva 🇮🇱
 DESCRIPTION:キックオフ: 19:15 (Europe/Madrid) · イスラエル・プ
  レミアリーグ\nスタジアム: Turner Stadium\, Be'er Sheva
 END:VEVENT
@@ -339,8 +339,8 @@ UID:israelpremier-20270109-ironi-kiryat-shmona-hapoel-be-er-sheva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第18節 | ✈️ | Ironi Kir
- yat Shmona 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第18節 | ✈
+ ️ | Ironi Kiryat Shmona 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -358,8 +358,8 @@ UID:israelpremier-20270116-hapoel-be-er-sheva-ironi-tiberias-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第19節 | 🏟️ | Ironi Ti
- berias 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第19節 | 
+ 🏟️ | Ironi Tiberias 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -377,8 +377,8 @@ UID:israelpremier-20270123-hapoel-jerusalem-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第20節 | ✈️ | Hapoel Je
- rusalem 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第20節 | ✈
+ ️ | Hapoel Jerusalem 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -396,8 +396,8 @@ UID:israelpremier-20270130-hapoel-be-er-sheva-maccabi-haifa-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第21節 | 🏟️ | Maccabi 
- Haifa 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第21節 | 
+ 🏟️ | Maccabi Haifa 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -416,8 +416,8 @@ UID:israelpremier-20270206-hapoel-be-er-sheva-maccabi-petah-tikva-dia@sport
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第22節 | 🏟️ | Maccabi 
- Petah Tikva 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第22節 | 
+ 🏟️ | Maccabi Petah Tikva 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -435,8 +435,8 @@ UID:israelpremier-20270213-hapoel-tel-aviv-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第23節 | ✈️ | Hapoel Te
- l Aviv 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第23節 | ✈
+ ️ | Hapoel Tel Aviv 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -454,8 +454,8 @@ UID:israelpremier-20270220-hapoel-be-er-sheva-maccabi-netanya-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第24節 | 🏟️ | Maccabi 
- Netanya 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第24節 | 
+ 🏟️ | Maccabi Netanya 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -473,8 +473,8 @@ UID:israelpremier-20270227-bnei-sakhnin-hapoel-be-er-sheva-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第25節 | ✈️ | Bnei Sakh
- nin 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第25節 | ✈
+ ️ | Bnei Sakhnin 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT
@@ -492,8 +492,8 @@ UID:israelpremier-20270306-hapoel-be-er-sheva-beitar-jerusalem-dia@sportcal
 DTSTAMP:20261211T193858Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-SUMMARY:BE'ER SHEVA | プレミアリーグ | 第26節 | 🏟️ | Beitar J
- erusalem 🇮🇱
+SUMMARY:BE'ER SHEVA | ベラルーシプレミアリーグ | 第26節 | 
+ 🏟️ | Beitar Jerusalem 🇮🇱
 DESCRIPTION:開始時刻未確定 · イスラエル・プレミアリー
  グ
 END:VEVENT

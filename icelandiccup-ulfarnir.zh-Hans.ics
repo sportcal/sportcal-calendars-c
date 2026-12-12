@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Úlfarnir · 冰岛杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260310-ulfarnir-hamar-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260310
+DTEND;VALUE=DATE:20260311
+SUMMARY:ÚLFARNIR | 冰岛杯 | 预赛轮 | 🏟️ | Hamar 🇮🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 冰岛杯\n球场: Lambhagavö
+ llurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260310-ulfarnir-hamar@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260310T200000Z
+DTEND:20260310T214500Z
+SUMMARY:Úlfarnir 4-2 Hamar
+DESCRIPTION:冰岛杯
+LOCATION:Lambhagavöllurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260326-grotta-ulfarnir-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:ÚLFARNIR | 冰岛杯 | 64强赛 | ✈️ | Grótta 🇮🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 冰岛杯\n球场: Vivaldivöl
+ lurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260326-grotta-ulfarnir@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260326T190000Z
+DTEND:20260326T204500Z
+SUMMARY:Grótta 2-1 Úlfarnir
+DESCRIPTION:冰岛杯
+LOCATION:Vivaldivöllurinn
+END:VEVENT
+END:VCALENDAR

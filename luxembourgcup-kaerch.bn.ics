@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Käerch · লাক্সেমবার্গ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-norden-02-kaerch-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:KÄERCH | লাক্সেমবার্গ কাপ | প্
+ রথম রাউন্ড | ✈️ | Norden 02 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260906-norden-02-kaerch@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Norden 02 0-3 Käerch
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-kaerch-luxembourg-city-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:KÄERCH | লাক্সেমবার্গ কাপ | দ্
+ বিতীয় রাউন্ড | 🏟️ | Luxembourg City 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-kaerch-luxembourg-city@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Käerch 0-1 Luxembourg City
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+END:VCALENDAR

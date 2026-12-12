@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haverfordwest County · ถ้วย Wales
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261017-haverfordwest-county-cardiff-corinthians-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:HAVERFORDWEST | ถ้วย Wales | รอบที่สอง | 
+ 🏟️ | Cardiff Corinthians 🇬🇧
+DESCRIPTION:ถ้วย Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261017-haverfordwest-county-cardiff-corinthians@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Haverfordwest County 4-0 Cardiff Corinthians
+DESCRIPTION:ถ้วย Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-haverfordwest-county-ammanford-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:HAVERFORDWEST | ถ้วย Wales | รอบที่สาม | 
+ 🏟️ | Ammanford 🇬🇧
+DESCRIPTION:ถ้วย Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261114-haverfordwest-county-ammanford@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Haverfordwest County 3-1 Ammanford
+DESCRIPTION:ถ้วย Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:HAVERFORDWEST | ถ้วย Wales | รอบที่สี่ | 
+ 🏟️ | The New Saints 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · ถ้วย Wales
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-haverfordwest-county-the-new-saints@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Haverfordwest County - The New Saints · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย Wales
+END:VEVENT
+END:VCALENDAR

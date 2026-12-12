@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lucan United · ถ้วย ไอร์แลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260517-lucan-united-ucc-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+SUMMARY:LUCAN UNITED | ถ้วย ไอร์แลนด์ | รอบ
+ แรก | 🏟️ | UCC 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: Westmanstown Sports Centre\
+ , Westmanstown\, Dublin 15
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260517-lucan-united-ucc@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260517T130000Z
+DTEND:20260517T144500Z
+SUMMARY:Lucan United 5-2 UCC
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:Westmanstown Sports Centre\, Westmanstown\, Dublin 15
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-drogheda-united-lucan-united-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:LUCAN UNITED | ถ้วย ไอร์แลนด์ | รอบ
+ ที่สอง | ✈️ | Drogheda United 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: Sullivan & Lambe Park\, Dro
+ gheda\, County Louth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260717-drogheda-united-lucan-united@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260717T184500Z
+DTEND:20260717T203000Z
+SUMMARY:Drogheda United 4-0 Lucan United
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:Sullivan & Lambe Park\, Drogheda\, County Louth
+END:VEVENT
+END:VCALENDAR

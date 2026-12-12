@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartak · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260506-minskoye-more-spartak-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:SPARTAK | बेलारूस कप | दूसरा दौर 
+ - Minsk | ✈️ | Minskoye More 🇧🇾
+DESCRIPTION:किकऑफ़: 09:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Grugany Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260506-minskoye-more-spartak@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260506T070000Z
+DTEND:20260506T084500Z
+SUMMARY:Minskoye More 5-1 Spartak
+DESCRIPTION:बेलारूस कप
+LOCATION:Grugany Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Penybont · Wales कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20261018-afan-lido-penybont-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:PENYBONT | Wales कप | दूसरा दौर | ✈️ | Afan
+  Lido 🇬🇧
+DESCRIPTION:Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261018-afan-lido-penybont@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:Afan Lido 2-3 Penybont
+DESCRIPTION:Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-penybont-cardiff-draconians-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:PENYBONT | Wales कप | तीसरा दौर | 🏟️ | Car
+ diff Draconians 🇬🇧
+DESCRIPTION:Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261113-penybont-cardiff-draconians@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Penybont 6-0 Cardiff Draconians
+DESCRIPTION:Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:PENYBONT | Wales कप | चौथा दौर | 🏟️ | Holyhe
+ ad Hotspur 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20261212-penybont-holyhead-hotspur@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Penybont - Holyhead Hotspur · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · Wales कप
+END:VEVENT
+END:VCALENDAR

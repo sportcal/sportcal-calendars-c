@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JJK Jyväskylä · 芬兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260413-fc-vaajakoski-jjk-jyvaskyla-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:JJK JYVÄSKYLÄ | 芬兰杯 | 第3轮 - Grup 3 | ✈️ | FC Vaajak
+ oski 🇫🇮
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 芬兰杯\n球场: Viitaniemi 
+ TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260413-fc-vaajakoski-jjk-jyvaskyla@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260413T153000Z
+DTEND:20260413T171500Z
+SUMMARY:FC Vaajakoski 0-1 JJK Jyväskylä
+DESCRIPTION:芬兰杯
+LOCATION:Viitaniemi TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-pepo-jjk-jyvaskyla-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:JJK JYVÄSKYLÄ | 芬兰杯 | 第4轮 - Grup 3 | ✈️ | PEPO 🇫
+ 🇮
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 芬兰杯\n球场: Amis TN\, L
+ appeenranta
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260428-pepo-jjk-jyvaskyla@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260428T153000Z
+DTEND:20260428T171500Z
+SUMMARY:PEPO 2-1 JJK Jyväskylä
+DESCRIPTION:芬兰杯
+LOCATION:Amis TN\, Lappeenranta
+END:VEVENT
+END:VCALENDAR

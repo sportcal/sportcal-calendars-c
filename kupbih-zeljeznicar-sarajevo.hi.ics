@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Željezničar Sarajevo · बोस्निया और ह
+ र्ज़ेगोविना कप
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261027-sloboda-tuzla-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:ŽELJEZNIČAR | बोस्निया और हर्ज़े
+ गोविना कप | राउंड ऑफ़ 32 | ✈️ | Slobod
+ a Tuzla 🇧🇦
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Gradski stadion Tušanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261027-sloboda-tuzla-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261027T193000Z
+DTEND:20261027T211500Z
+SUMMARY:Sloboda Tuzla 0-1 Željezničar Sarajevo
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप
+LOCATION:Gradski stadion Tušanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ŽELJEZNIČAR | बोस्निया और हर्ज़े
+ गोविना कप | राउंड ऑफ़ 16 | ✈️ | Zrinjs
+ ki Mostar 🇧🇦
+DESCRIPTION:समय पुष्टि लंबित · बोस्न
+ िया और हर्ज़ेगोविना कप
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Zrinjski Mostar - Željezničar Sarajevo · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · बोस्निया और हर्ज़ेगोविना 
+ कप
+END:VEVENT
+END:VCALENDAR

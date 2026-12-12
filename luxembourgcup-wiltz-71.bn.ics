@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wiltz 71 · লাক্সেমবার্গ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:WILTZ 71 | লাক্সেমবার্গ কাপ | দ্
+ বিতীয় রাউন্ড | ✈️ | Sandweiler 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Sandweiler 2-6 Wiltz 71
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:WILTZ 71 | লাক্সেমবার্গ কাপ | রা
+ উন্ড অব 32 | ✈️ | Progrès Niederkorn 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:WILTZ 71 | লাক্সেমবার্গ কাপ | রা
+ উন্ড অব 16 | ✈️ | Mondorf-les-Bains 🇱🇺
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ল
+ াক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · লাক্সেমবার্গ কাপ
+END:VEVENT
+END:VCALENDAR

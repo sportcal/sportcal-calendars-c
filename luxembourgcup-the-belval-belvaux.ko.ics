@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Belval Belvaux · 룩셈부르크 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
+ l
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:THE BELVAL BELVAUX | 룩셈부르크 컵 | 두 번째 라운드 | 
+ ✈️ | Moutfort-Medingen 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
+ al
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:THE BELVAL BELVAUX | 룩셈부르크 컵 | 32강전 | 🏟️ | Etz
+ ella Ettelbruck 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
+DESCRIPTION:룩셈부르크 컵\nThe Belval Belvaux won 4–3 on penalties.
+  After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:THE BELVAL BELVAUX | 룩셈부르크 컵 | 16강전 | 🏟️ | Dif
+ ferdange 03 🇱🇺
+DESCRIPTION:시작 시간 미확정 · 룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
+DTSTAMP:20261212T025336Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Belval Belvaux - Differdange 03 · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · 룩셈부르크 컵
+END:VEVENT
+END:VCALENDAR

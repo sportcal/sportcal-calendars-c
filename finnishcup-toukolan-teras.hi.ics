@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Toukolan Teräs · फ़िनलैंड कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260308-mps-atletico-malmi-toukolan-teras-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:TOUKOLAN TERÄS | फ़िनलैंड कप | Group 2 (Capita
+ l region) | ✈️ | MPS/Atletico Malmi 🇫🇮
+DESCRIPTION:किकऑफ़: 13:15 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260308-mps-atletico-malmi-toukolan-teras@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260308T121500Z
+DTEND:20260308T140000Z
+SUMMARY:MPS/Atletico Malmi 0-0 Toukolan Teräs
+DESCRIPTION:फ़िनलैंड कप\nToukolan Teräs won 7–6 on p
+ enalties.
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-toukolan-teras-fc-kontu-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260321
+DTEND;VALUE=DATE:20260322
+SUMMARY:TOUKOLAN TERÄS | फ़िनलैंड कप | दौर 2 - G
+ rup 1 | 🏟️ | FC Kontu 🇫🇮
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260321-toukolan-teras-fc-kontu@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260321T150000Z
+DTEND:20260321T164500Z
+SUMMARY:Toukolan Teräs 4-1 FC Kontu
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260416-toukolan-teras-valtti-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:TOUKOLAN TERÄS | फ़िनलैंड कप | दौर 3 - G
+ rup 1 | 🏟️ | Valtti 🇫🇮
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Töölö PK 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260416-toukolan-teras-valtti@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260416T150000Z
+DTEND:20260416T164500Z
+SUMMARY:Toukolan Teräs 0-1 Valtti
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Töölö PK 1 TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

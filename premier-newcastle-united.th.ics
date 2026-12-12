@@ -3,7 +3,8 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Newcastle United · พรีเมียร์ลีก
+X-WR-CALNAME:Newcastle United · พรีเมียร์ลีก เ
+ บลารุส
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -11,10 +12,10 @@ UID:premier-hist-20260823-newcastle-united-liverpool-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด1 | 
- 🏟️ | Liverpool 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด1 | 🏟️ | Liverpool 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260823-newcastle-united-liverpool@sportcal
@@ -23,7 +24,7 @@ DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:Newcastle United 2-2 Liverpool
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -31,10 +32,10 @@ UID:premier-hist-20260829-tottenham-hotspur-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด2 | ✈
- ️ | Tottenham Hotspur 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด2 | ✈️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260829-tottenham-hotspur-newcastle-united@sportcal
@@ -43,7 +44,7 @@ DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Tottenham Hotspur 0-2 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -51,10 +52,10 @@ UID:premier-hist-20260905-newcastle-united-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด3 | 
- 🏟️ | AFC Bournemouth 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด3 | 🏟️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-newcastle-united-afc-bournemouth@sportcal
@@ -63,7 +64,7 @@ DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Newcastle United 2-2 AFC Bournemouth
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -71,10 +72,10 @@ UID:premier-hist-20260914-leeds-united-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด4 | ✈
- ️ | Leeds United 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด4 | ✈️ | Leeds United 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 4 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260914-leeds-united-newcastle-united@sportcal
@@ -83,7 +84,7 @@ DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Leeds United 4-1 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 4 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -91,10 +92,10 @@ UID:premier-hist-20260919-newcastle-united-hull-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด5 | 
- 🏟️ | Hull City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด5 | 🏟️ | Hull City 🇬🇧
 DESCRIPTION:ผลการแข่งขัน: 2 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-newcastle-united-hull-city@sportcal
@@ -103,7 +104,7 @@ DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Newcastle United 2-1 Hull City
 DESCRIPTION:ผลการแข่งขัน: 2 – 1 · พรีเ
- มียร์ลีก
+ มียร์ลีก เบลารุส
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -111,10 +112,11 @@ UID:premier-hist-20261012-coventry-city-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด6 | ✈
- ️ | Coventry City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด6 | ✈️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Coventry Building Society Arena
+ เมียร์ลีก เบลารุส\nสนาม: Coventry 
+ Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261012-coventry-city-newcastle-united@sportcal
@@ -123,7 +125,8 @@ DTSTART:20261012T190000Z
 DTEND:20261012T204500Z
 SUMMARY:Coventry City 4-1 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 4 – 1 · สนาม: 
- Coventry Building Society Arena · พรีเมียร์ลีก
+ Coventry Building Society Arena · พรีเมียร์ลีก 
+ เบลารุส
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -132,10 +135,11 @@ UID:premier-hist-20261017-newcastle-united-aston-villa-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด7 | 
- 🏟️ | Aston Villa 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด7 | 🏟️ | Aston Villa 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-newcastle-united-aston-villa@sportcal
@@ -144,7 +148,8 @@ DTSTART:20261017T163000Z
 DTEND:20261017T181500Z
 SUMMARY:Newcastle United 0-1 Aston Villa
 DESCRIPTION:ผลการแข่งขัน: 0 – 1 · สนาม: 
- St James' Park · พรีเมียร์ลีก
+ St James' Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -153,10 +158,11 @@ UID:premier-hist-20261025-crystal-palace-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด8 | ✈
- ️ | Crystal Palace 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด8 | ✈️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Selhurst Park
+ เมียร์ลีก เบลารุส\nสนาม: Selhurst 
+ Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-crystal-palace-newcastle-united@sportcal
@@ -165,7 +171,8 @@ DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Crystal Palace 0-2 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 0 – 2 · สนาม: 
- Selhurst Park · พรีเมียร์ลีก
+ Selhurst Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -174,10 +181,11 @@ UID:premier-hist-20261102-newcastle-united-everton-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด9 | 
- 🏟️ | Everton 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด9 | 🏟️ | Everton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261102-newcastle-united-everton@sportcal
@@ -186,7 +194,8 @@ DTSTART:20261102T200000Z
 DTEND:20261102T214500Z
 SUMMARY:Newcastle United 0-1 Everton
 DESCRIPTION:ผลการแข่งขัน: 0 – 1 · สนาม: 
- St James' Park · พรีเมียร์ลีก
+ St James' Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -195,10 +204,11 @@ UID:premier-hist-20261107-fulham-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด10 | 
- ✈️ | Fulham 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด10 | ✈️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Craven Cottage
+ เมียร์ลีก เบลารุส\nสนาม: Craven Co
+ ttage
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-fulham-newcastle-united@sportcal
@@ -207,7 +217,8 @@ DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Fulham 1-1 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 1 – 1 · สนาม: 
- Craven Cottage · พรีเมียร์ลีก
+ Craven Cottage · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:Craven Cottage
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -216,10 +227,11 @@ UID:premier-hist-20261121-newcastle-united-arsenal-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด11 | 
- 🏟️ | Arsenal 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด11 | 🏟️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-newcastle-united-arsenal@sportcal
@@ -228,7 +240,8 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Newcastle United 2-2 Arsenal
 DESCRIPTION:ผลการแข่งขัน: 2 – 2 · สนาม: 
- St James' Park · พรีเมียร์ลีก
+ St James' Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -238,10 +251,11 @@ UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united-dia@spor
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด12 | 
- ✈️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด12 | ✈️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Falmer Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Falmer St
+ adium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-brighton-hove-albion-fc-newcastle-united@sportcal
@@ -250,7 +264,8 @@ DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Brighton & Hove Albion FC 0-1 Newcastle United
 DESCRIPTION:ผลการแข่งขัน: 0 – 1 · สนาม: 
- Falmer Stadium · พรีเมียร์ลีก
+ Falmer Stadium · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -259,10 +274,11 @@ UID:premier-hist-20261202-newcastle-united-manchester-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด13 | 
- 🏟️ | Manchester United 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด13 | 🏟️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-newcastle-united-manchester-united@sportcal
@@ -271,7 +287,8 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Newcastle United 2-1 Manchester United
 DESCRIPTION:ผลการแข่งขัน: 2 – 1 · สนาม: 
- St James' Park · พรีเมียร์ลีก
+ St James' Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -280,10 +297,11 @@ UID:premier-hist-20261206-newcastle-united-sunderland-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด14 | 
- 🏟️ | Sunderland 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด14 | 🏟️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261206-newcastle-united-sunderland@sportcal
@@ -292,7 +310,8 @@ DTSTART:20261206T140000Z
 DTEND:20261206T154500Z
 SUMMARY:Newcastle United 0-1 Sunderland
 DESCRIPTION:ผลการแข่งขัน: 0 – 1 · สนาม: 
- St James' Park · พรีเมียร์ลีก
+ St James' Park · พรีเมียร์ลีก เบลารุ
+ ส
 LOCATION:St James' Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -301,10 +320,11 @@ UID:premier-20261212-ipswich-town-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด15 | 
- ✈️ | Ipswich Town 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด15 | ✈️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Portman Road
+ เมียร์ลีก เบลารุส\nสนาม: Portman R
+ oad
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-ipswich-town-newcastle-united@sportcal
@@ -312,7 +332,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Ipswich Town - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -320,10 +340,11 @@ UID:premier-20261219-brentford-fc-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด16 | 
- ✈️ | Brentford FC 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด16 | ✈️ | Brentford FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Gtech Community Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Gtech Com
+ munity Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brentford-fc-newcastle-united@sportcal
@@ -331,7 +352,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Brentford FC - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -339,10 +360,11 @@ UID:premier-20261226-newcastle-united-manchester-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด17 | 
- 🏟️ | Manchester City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด17 | 🏟️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-newcastle-united-manchester-city@sportcal
@@ -350,7 +372,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261226T200000Z
 DTEND:20261226T214500Z
 SUMMARY:Newcastle United - Manchester City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -358,10 +380,11 @@ UID:premier-20261230-newcastle-united-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด18 | 
- 🏟️ | Nottingham Forest 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด18 | 🏟️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-newcastle-united-nottingham-forest@sportcal
@@ -369,7 +392,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Newcastle United - Nottingham Forest
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -377,10 +400,11 @@ UID:premier-20270103-chelsea-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด19 | 
- ✈️ | Chelsea 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด19 | ✈️ | Chelsea 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stamford Bridge
+ เมียร์ลีก เบลารุส\nสนาม: Stamford 
+ Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270103-chelsea-newcastle-united@sportcal
@@ -388,7 +412,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270103T140000Z
 DTEND:20270103T154500Z
 SUMMARY:Chelsea - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
@@ -396,10 +420,11 @@ UID:premier-20270107-manchester-united-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด20 | 
- ✈️ | Manchester United 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด20 | ✈️ | Manchester United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Old Trafford
+ เมียร์ลีก เบลารุส\nสนาม: Old Traff
+ ord
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270107-manchester-united-newcastle-united@sportcal
@@ -407,7 +432,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270107T200000Z
 DTEND:20270107T214500Z
 SUMMARY:Manchester United - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -415,10 +440,11 @@ UID:premier-20270116-newcastle-united-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด21 | 
- 🏟️ | Fulham 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด21 | 🏟️ | Fulham 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-newcastle-united-fulham@sportcal
@@ -426,7 +452,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Newcastle United - Fulham
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -434,10 +460,11 @@ UID:premier-20270123-arsenal-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด22 | 
- ✈️ | Arsenal 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด22 | ✈️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Emirates Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Emirates 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-arsenal-newcastle-united@sportcal
@@ -445,7 +472,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Arsenal - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -453,10 +480,11 @@ UID:premier-20270130-newcastle-united-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด23 | 
- 🏟️ | Brighton & Hove Albion FC 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด23 | 🏟️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-newcastle-united-brighton-hove-albion-fc@sportcal
@@ -464,7 +492,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Newcastle United - Brighton & Hove Albion FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -472,10 +500,11 @@ UID:premier-20270206-everton-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด24 | 
- ✈️ | Everton 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด24 | ✈️ | Everton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Hill Dickinson Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Hill Dick
+ inson Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-everton-newcastle-united@sportcal
@@ -483,7 +512,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Everton - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Hill Dickinson Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -491,10 +520,11 @@ UID:premier-20270210-newcastle-united-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด25 | 
- 🏟️ | Chelsea 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด25 | 🏟️ | Chelsea 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-newcastle-united-chelsea@sportcal
@@ -502,7 +532,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Newcastle United - Chelsea
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -510,10 +540,11 @@ UID:premier-20270220-manchester-city-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด26 | 
- ✈️ | Manchester City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด26 | ✈️ | Manchester City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Etihad Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Etihad St
+ adium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-manchester-city-newcastle-united@sportcal
@@ -521,7 +552,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Manchester City - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -529,10 +560,11 @@ UID:premier-20270227-newcastle-united-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด27 | 
- 🏟️ | Brentford FC 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด27 | 🏟️ | Brentford FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-newcastle-united-brentford-fc@sportcal
@@ -540,7 +572,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Newcastle United - Brentford FC
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -548,10 +580,11 @@ UID:premier-20270303-nottingham-forest-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด28 | 
- ✈️ | Nottingham Forest 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด28 | ✈️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: City Ground
+ เมียร์ลีก เบลารุส\nสนาม: City Grou
+ nd
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-nottingham-forest-newcastle-united@sportcal
@@ -559,7 +592,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Nottingham Forest - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -567,10 +600,11 @@ UID:premier-20270313-afc-bournemouth-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด29 | 
- ✈️ | AFC Bournemouth 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด29 | ✈️ | AFC Bournemouth 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Vitality Stadium
+ เมียร์ลีก เบลารุส\nสนาม: Vitality 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-afc-bournemouth-newcastle-united@sportcal
@@ -578,7 +612,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:AFC Bournemouth - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -586,10 +620,11 @@ UID:premier-20270320-newcastle-united-leeds-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด30 | 
- 🏟️ | Leeds United 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด30 | 🏟️ | Leeds United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-newcastle-united-leeds-united@sportcal
@@ -597,7 +632,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Newcastle United - Leeds United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -605,10 +640,10 @@ UID:premier-20270410-liverpool-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด31 | 
- ✈️ | Liverpool 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด31 | ✈️ | Liverpool 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Anfield
+ เมียร์ลีก เบลารุส\nสนาม: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-liverpool-newcastle-united@sportcal
@@ -616,7 +651,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Liverpool - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
@@ -624,10 +659,11 @@ UID:premier-20270417-newcastle-united-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด32 | 
- 🏟️ | Tottenham Hotspur 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด32 | 🏟️ | Tottenham Hotspur 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-newcastle-united-tottenham-hotspur@sportcal
@@ -635,7 +671,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Newcastle United - Tottenham Hotspur
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -643,10 +679,11 @@ UID:premier-20270424-newcastle-united-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด33 | 
- 🏟️ | Ipswich Town 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด33 | 🏟️ | Ipswich Town 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town@sportcal
@@ -654,7 +691,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Newcastle United - Ipswich Town
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -662,10 +699,11 @@ UID:premier-20270501-sunderland-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด34 | 
- ✈️ | Sunderland 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด34 | ✈️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Stadium of Light
+ เมียร์ลีก เบลารุส\nสนาม: Stadium o
+ f Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-sunderland-newcastle-united@sportcal
@@ -673,7 +711,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Sunderland - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -681,10 +719,11 @@ UID:premier-20270508-newcastle-united-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด35 | 
- 🏟️ | Coventry City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด35 | 🏟️ | Coventry City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-newcastle-united-coventry-city@sportcal
@@ -692,7 +731,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Newcastle United - Coventry City
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -700,10 +739,11 @@ UID:premier-20270515-aston-villa-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด36 | 
- ✈️ | Aston Villa 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด36 | ✈️ | Aston Villa 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: Villa Park
+ เมียร์ลีก เบลารุส\nสนาม: Villa Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-aston-villa-newcastle-united@sportcal
@@ -711,7 +751,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Aston Villa - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:Villa Park
 END:VEVENT
 BEGIN:VEVENT
@@ -719,10 +759,11 @@ UID:premier-20270523-newcastle-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด37 | 
- 🏟️ | Crystal Palace 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด37 | 🏟️ | Crystal Palace 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: St James' Park
+ เมียร์ลีก เบลารุส\nสนาม: St James'
+  Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-newcastle-united-crystal-palace@sportcal
@@ -730,7 +771,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Newcastle United - Crystal Palace
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -738,10 +779,11 @@ UID:premier-20270530-hull-city-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:NEWCASTLE | พรีเมียร์ลีก | นัด38 | 
- ✈️ | Hull City 🇬🇧
+SUMMARY:NEWCASTLE | พรีเมียร์ลีก เบลารุ
+ ส | นัด38 | ✈️ | Hull City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · พรี
- เมียร์ลีก\nสนาม: MKM Stadium
+ เมียร์ลีก เบลารุส\nสนาม: MKM Stadi
+ um
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-hull-city-newcastle-united@sportcal
@@ -749,7 +791,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Hull City - Newcastle United
-DESCRIPTION:พรีเมียร์ลีก
+DESCRIPTION:พรีเมียร์ลีก เบลารุส
 LOCATION:MKM Stadium
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FK Iecava · লাটভিয়া কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260516-preilu-novada-bjss-fk-iecava-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:FK IECAVA | লাটভিয়া কাপ | রাউন্ড
+  অব 128 | ✈️ | Preiļu novada BJSS 🇱🇻
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · লাটভিয়
+ া কাপ\nস্টেডিয়াম: Preiļu novada BJSS stadion
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260516-preilu-novada-bjss-fk-iecava@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260516T130000Z
+DTEND:20260516T144500Z
+SUMMARY:Preiļu novada BJSS 0-2 FK Iecava
+DESCRIPTION:লাটভিয়া কাপ
+LOCATION:Preiļu novada BJSS stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260527-fk-iecava-jdfs-alberts-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:FK IECAVA | লাটভিয়া কাপ | রাউন্ড
+  অব 64 | 🏟️ | JDFS Alberts 🇱🇻
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · লাটভিয়
+ া কাপ\nস্টেডিয়াম: Iecavas stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260527-fk-iecava-jdfs-alberts@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260527T180000Z
+DTEND:20260527T194500Z
+SUMMARY:FK Iecava 0-5 JDFS Alberts
+DESCRIPTION:লাটভিয়া কাপ
+LOCATION:Iecavas stadions
+END:VEVENT
+END:VCALENDAR

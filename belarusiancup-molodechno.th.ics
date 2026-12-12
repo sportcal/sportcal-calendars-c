@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Molodechno · ถ้วย เบลารุส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20260527-urozhaynaya-molodechno-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:MOLODECHNO | ถ้วย เบลารุส | รอบที
+ ่สาม | ✈️ | Urozhaynaya 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 07:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส\nสนาม: FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260527-urozhaynaya-molodechno@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260527T050000Z
+DTEND:20260527T064500Z
+SUMMARY:Urozhaynaya 0-3 Molodechno
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:FC Minsk Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260617-molodechno-bate-borisov-dia@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART;VALUE=DATE:20260617
+DTEND;VALUE=DATE:20260618
+SUMMARY:MOLODECHNO | ถ้วย เบลารุส | รอบ 32 ท
+ ีม | 🏟️ | BATE Borisov 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 03:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส\nสนาม: City Stadium\, Maladzyechna
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20260617-molodechno-bate-borisov@sportcal
+DTSTAMP:20261212T025301Z
+DTSTART:20260617T010000Z
+DTEND:20260617T024500Z
+SUMMARY:Molodechno 1-4 BATE Borisov
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:City Stadium\, Maladzyechna
+END:VEVENT
+END:VCALENDAR

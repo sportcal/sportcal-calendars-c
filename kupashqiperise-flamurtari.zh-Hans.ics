@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flamurtari · 阿尔巴尼亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:FLAMURTARI | 阿尔巴尼亚杯 | 64强赛 | 🏟️ | Gramshi 🇦
+ 🇱
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 阿尔巴尼亚杯\n球场: Or
+ iku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261006-flamurtari-gramshi@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261006T113000Z
+DTEND:20261006T131500Z
+SUMMARY:Flamurtari 4-1 Gramshi
+DESCRIPTION:阿尔巴尼亚杯
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:FLAMURTARI | 阿尔巴尼亚杯 | 32强赛 | 🏟️ | Butrinti 
+ 🇦🇱
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 阿尔巴尼亚杯\n球场: Or
+ iku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-flamurtari-butrinti@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Flamurtari 6-1 Butrinti
+DESCRIPTION:阿尔巴尼亚杯
+LOCATION:Oriku Stadium\, Orikum
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FLAMURTARI | 阿尔巴尼亚杯 | 16强赛 | ✈️ | Vora 🇦🇱
+DESCRIPTION:开赛时间待确认 · 阿尔巴尼亚杯
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-vora-flamurtari@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vora - Flamurtari · TBD
+DESCRIPTION:待确认：开赛时间尚未正式公布。 · 阿尔巴尼
+ 亚杯
+LOCATION:Vora Stadium\, Vorë
+END:VEVENT
+END:VCALENDAR

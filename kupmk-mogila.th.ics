@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mogila · ถ้วย มาซิโดเนียเหน
+ ือ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20260924-mogila-arsimi-dia@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:MOGILA | ถ้วย มาซิโดเนียเหนือ
+  | รอบแรก | 🏟️ | Arsimi 🇲🇰
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย มาซิโดเนียเหนือ\nสนาม: Stadion D
+ imche Sarvanov "Mogilcheto"\, Mogila
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20260924-mogila-arsimi@sportcal
+DTSTAMP:20261212T025321Z
+DTSTART:20260924T140000Z
+DTEND:20260924T154500Z
+SUMMARY:Mogila 0-12 Arsimi
+DESCRIPTION:ถ้วย มาซิโดเนียเหนือ
+LOCATION:Stadion Dimche Sarvanov "Mogilcheto"\, Mogila
+END:VEVENT
+END:VCALENDAR

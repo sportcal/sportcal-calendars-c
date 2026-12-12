@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bangor Celtic · 爱尔兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260510-bangor-celtic-rivervalley-rangers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:BANGOR CELTIC | 爱尔兰杯 | 第一轮 | 🏟️ | Rivervalley Ra
+ ngers 🇮🇪
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 爱尔兰杯\n球场: Transpor
+ t Club\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260510-bangor-celtic-rivervalley-rangers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260510T100000Z
+DTEND:20260510T114500Z
+SUMMARY:Bangor Celtic 4-1 Rivervalley Rangers
+DESCRIPTION:爱尔兰杯
+LOCATION:Transport Club\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260718-bangor-celtic-college-corinthians-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SUMMARY:BANGOR CELTIC | 爱尔兰杯 | 第二轮 | 🏟️ | College Corint
+ hians 🇮🇪
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 爱尔兰杯\n球场: Blakes A
+ stro Pearse Park\, Crumlin\, Dublin 12
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260718-bangor-celtic-college-corinthians@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260718T130000Z
+DTEND:20260718T144500Z
+SUMMARY:Bangor Celtic 4-5 College Corinthians
+DESCRIPTION:爱尔兰杯
+LOCATION:Blakes Astro Pearse Park\, Crumlin\, Dublin 12
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rēzekne · Piala Latvia
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-kekava-auda-rezekne-dia@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART;VALUE=DATE:20260530
+DTEND;VALUE=DATE:20260531
+SUMMARY:RĒZEKNE | Piala Latvia | Babak 64 besar | ✈️ | FK Ķekava / Au
+ da 🇱🇻
+DESCRIPTION:Waktu mulai: 13:00 (Europe/Madrid) · Piala Latvia\nStadion: Au
+ das stadions
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20260530-fk-kekava-auda-rezekne@sportcal
+DTSTAMP:20261212T025224Z
+DTSTART:20260530T110000Z
+DTEND:20260530T124500Z
+SUMMARY:FK Ķekava / Auda 2-1 Rēzekne
+DESCRIPTION:Piala Latvia
+LOCATION:Audas stadions
+END:VEVENT
+END:VCALENDAR

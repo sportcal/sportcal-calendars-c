@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Şəki · 아제르바이잔 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20261007-qaradag-lokbatan-s-ki-dia@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:ŞƏKI | 아제르바이잔 컵 | 첫 번째 라운드 | ✈️ | Q
+ aradağ Lökbatan 🇦🇿
+DESCRIPTION:킥오프: 12:30 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20261007-qaradag-lokbatan-s-ki@sportcal
+DTSTAMP:20261212T025257Z
+DTSTART:20261007T103000Z
+DTEND:20261007T121500Z
+SUMMARY:Qaradağ Lökbatan 12-0 Şəki
+DESCRIPTION:아제르바이잔 컵
+LOCATION:Lökbatan Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

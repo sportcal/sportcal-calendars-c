@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Vaduz · लिचेंस्टीन कप
+X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:VADUZ | लिचेंस्टीन कप | क्वार्
+ टर फाइनल | ✈️ | FC Schaan II 🇱🇮
+DESCRIPTION:लिचेंस्टीन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20261103-fc-schaan-ii-fc-vaduz@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:FC Schaan II 0-20 FC Vaduz
+DESCRIPTION:लिचेंस्टीन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz-dia@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:VADUZ | लिचेंस्टीन कप | सेमीफा
+ इनल | ✈️ | FC Ruggell 🇱🇮
+DESCRIPTION:समय पुष्टि लंबित · लिचें
+ स्टीन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:liechtensteincup-20270406-fc-ruggell-fc-vaduz@sportcal
+DTSTAMP:20261212T025402Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:FC Ruggell - FC Vaduz · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · लिचेंस्टीन कप
+END:VEVENT
+END:VCALENDAR

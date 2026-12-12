@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fairview Rangers · আয়ারল্যান্ড ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20260516-fairview-rangers-tolka-rovers-dia@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:FAIRVIEW RANGERS | আয়ারল্যান্ড কাপ |
+  প্রথম রাউন্ড | 🏟️ | Tolka Rovers 🇮🇪
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Fairgreen\, Gar
+ ryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20260516-fairview-rangers-tolka-rovers@sportcal
+DTSTAMP:20261212T025212Z
+DTSTART:20260516T160000Z
+DTEND:20260516T174500Z
+SUMMARY:Fairview Rangers 0-3 Tolka Rovers
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Fairgreen\, Garryowen\, County Limerick
+END:VEVENT
+END:VCALENDAR

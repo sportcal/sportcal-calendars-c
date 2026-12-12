@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zhetysu · कज़ाखस्तान कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-karshiga-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:ZHETYSU | कज़ाखस्तान कप | पहला द
+ ौर | ✈️ | Karshiga 🇰🇿
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-karshiga-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T140000Z
+DTEND:20260408T154500Z
+SUMMARY:Karshiga 0-1 Zhetysu
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:ZHETYSU | कज़ाखस्तान कप | दूसरा 
+ दौर | ✈️ | Atyrau 🇰🇿
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-atyrau-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T110000Z
+DTEND:20260429T124500Z
+SUMMARY:Atyrau 0-2 Zhetysu
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Munaishy Stadium\, Atyrau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-ordabasy-zhetysu-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ZHETYSU | कज़ाखस्तान कप | क्वार
+ ्टर फाइनल | ✈️ | Ordabasy 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Kazhymukan Munaitpasov Stad
+ ium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-ordabasy-zhetysu@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260513T150000Z
+DTEND:20260513T164500Z
+SUMMARY:Ordabasy 1-0 Zhetysu
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+END:VCALENDAR

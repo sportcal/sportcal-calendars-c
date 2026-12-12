@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheriff Tiraspol · মলডোভা কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SHERIFF | মলডোভা কাপ | রাউন্ড অব 
+ 16 | 🏟️ | Congaz 🇲🇩
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20261028-sheriff-tiraspol-congaz@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20261028T140000Z
+DTEND:20261028T154500Z
+SUMMARY:Sheriff Tiraspol 11-0 Congaz
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Sheriff small Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:SHERIFF | মলডোভা কাপ | কোয়ার্ট
+ ার-ফাইনাল | 🏟️ | Milsami Orhei 🇲🇩
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ম
+ লডোভা কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270319-sheriff-tiraspol-milsami-orhei@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Sheriff Tiraspol - Milsami Orhei · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · মলডোভা কাপ
+LOCATION:Sheriff Arena\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SHERIFF | মলডোভা কাপ | কোয়ার্ট
+ ার-ফাইনাল | ✈️ | Milsami Orhei 🇲🇩
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ম
+ লডোভা কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20270414-milsami-orhei-sheriff-tiraspol@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Milsami Orhei - Sheriff Tiraspol · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · মলডোভা কাপ
+LOCATION:Orhei Stadium\, Orhei
+END:VEVENT
+END:VCALENDAR

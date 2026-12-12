@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MiPK · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260314-komeetat-piuku-mipk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260314
+DTEND;VALUE=DATE:20260315
+SUMMARY:MIPK | ถ้วย ฟินแลนด์ | Group 7 (Central Fin
+ land\, South Savo\, North Karelia) | ✈️ | Komeetat/Piuku 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Leppäveden LP Ylipainehalli\,
+  Leppävesi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260314-komeetat-piuku-mipk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260314T180000Z
+DTEND:20260314T194500Z
+SUMMARY:Komeetat/Piuku 0-2 MiPK
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Leppäveden LP Ylipainehalli\, Leppävesi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:MIPK | ถ้วย ฟินแลนด์ | รอบที่ 2
+  - Grup 5 | ✈️ | JPS 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 19:15 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Huhtahalli TN\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-jps-mipk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T181500Z
+DTEND:20260326T200000Z
+SUMMARY:JPS 2-1 MiPK
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Huhtahalli TN\, Jyväskylä
+END:VEVENT
+END:VCALENDAR

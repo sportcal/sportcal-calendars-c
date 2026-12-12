@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gargždų Pempininkai · ถ้วย ลิทัวเนี
+ ย
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-vilniaus-tera-gargzdu-pempininkai-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:GARGŽDŲ PEMPININKAI | ถ้วย ลิทัวเนีย | 
+ รอบแรก | ✈️ | Vilniaus Tera 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: BFA arena\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260411-vilniaus-tera-gargzdu-pempininkai@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260411T133000Z
+DTEND:20260411T151500Z
+SUMMARY:Vilniaus Tera 2-4 Gargždų Pempininkai
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:BFA arena\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-gargzdu-pempininkai-klaipedos-sirijus-dia@sportc
+ al
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260421
+DTEND;VALUE=DATE:20260422
+SUMMARY:GARGŽDŲ PEMPININKAI | ถ้วย ลิทัวเนีย | 
+ รอบ 32 ทีม | 🏟️ | Klaipėdos Sirijus 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Gargždų miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260421-gargzdu-pempininkai-klaipedos-sirijus@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260421T170000Z
+DTEND:20260421T184500Z
+SUMMARY:Gargždų Pempininkai 2-1 Klaipėdos Sirijus
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Gargždų miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-gargzdu-pempininkai-minija-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:GARGŽDŲ PEMPININKAI | ถ้วย ลิทัวเนีย | 
+ รอบ 16 ทีม | 🏟️ | Minija 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Gargždų miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-gargzdu-pempininkai-minija@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260519T170000Z
+DTEND:20260519T184500Z
+SUMMARY:Gargždų Pempininkai 1-4 Minija
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Gargždų miesto stadionas
+END:VEVENT
+END:VCALENDAR

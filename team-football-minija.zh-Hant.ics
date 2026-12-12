@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minija · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Lithuanian Cup\, Toplyga.
+X-SPORTCAL-COMBINED:lithuaniancup,toplyga
+BEGIN:VEVENT
+UID:lithuaniancup-20260412-vilniaus-gelezinis-vilkas-minija-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+SUMMARY:MINIJA | 立陶宛盃 | 第一輪 | ✈️ | Vilniaus Geležinis vi
+ lkas 🇱🇹
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 立陶宛盃\n球場: Gedimino
+  štabo bataliono stadionas\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260412-vilniaus-gelezinis-vilkas-minija@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260412T130000Z
+DTEND:20260412T144500Z
+SUMMARY:Vilniaus Geležinis vilkas 0-12 Minija
+DESCRIPTION:立陶宛盃
+LOCATION:Gedimino štabo bataliono stadionas\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-minija-suduva-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:MINIJA | 立陶宛盃 | 32強賽 | 🏟️ | Sūduva 🇱🇹
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 立陶宛盃\n球場: Kretingo
+ s miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260428-minija-suduva@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260428T150000Z
+DTEND:20260428T164500Z
+SUMMARY:Minija 2-2 Sūduva
+DESCRIPTION:立陶宛盃\nMinija won 5–4 on penalties.
+LOCATION:Kretingos miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-gargzdu-pempininkai-minija-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:MINIJA | 立陶宛盃 | 16強賽 | ✈️ | Gargždų Pempininkai 
+ 🇱🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 立陶宛盃\n球場: Gargžd
+ ų miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260519-gargzdu-pempininkai-minija@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260519T170000Z
+DTEND:20260519T184500Z
+SUMMARY:Gargždų Pempininkai 1-4 Minija
+DESCRIPTION:立陶宛盃
+LOCATION:Gargždų miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260623-minija-panevezys-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260623
+DTEND;VALUE=DATE:20260624
+SUMMARY:MINIJA | 立陶宛盃 | 八強賽 | 🏟️ | Panevėžys 🇱🇹
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 立陶宛盃\n球場: Kretingo
+ s miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260623-minija-panevezys@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260623T153000Z
+DTEND:20260623T171500Z
+SUMMARY:Minija 2-1 Panevėžys
+DESCRIPTION:立陶宛盃
+LOCATION:Kretingos miesto stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:MINIJA | 立陶宛盃 | 準決賽 | 🏟️ | Alytaus Dainava 🇱
+ 🇹
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 立陶宛盃\n球場: Kretingo
+ s šaulių stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20260901-minija-alytaus-dainava@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20260901T150000Z
+DTEND:20260901T164500Z
+SUMMARY:Minija 3-2 Alytaus Dainava
+DESCRIPTION:立陶宛盃
+LOCATION:Kretingos šaulių stadionas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20261011-minija-kauno-zalgiris-dia@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:MINIJA | 立陶宛盃 | 決賽 | 🏟️ | Kauno Žalgiris 🇱🇹
+DESCRIPTION:開賽: 13:15 (Europe/Madrid) · 立陶宛盃\n球場: Dariaus 
+ ir Girėno stadionas\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20261011-minija-kauno-zalgiris@sportcal
+DTSTAMP:20261212T025229Z
+DTSTART:20261011T111500Z
+DTEND:20261011T130000Z
+SUMMARY:Minija 0-3 Kauno Žalgiris
+DESCRIPTION:立陶宛盃
+LOCATION:Dariaus ir Girėno stadionas\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:toplyga-20261115-minija-fa-siauliai-dia@sportcal
+DTSTAMP:20261212T025228Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:MINIJA | Toplyga | 第37輪 | 🏟️ | FA Šiauliai 🇱🇹
+DESCRIPTION:Toplyga\n球場: Kretinga stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:toplyga-20261115-minija-fa-siauliai@sportcal
+DTSTAMP:20261212T025228Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Minija 0-2 FA Šiauliai
+DESCRIPTION:Toplyga
+LOCATION:Kretinga stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:toplyga-20261121-fa-siauliai-minija-dia@sportcal
+DTSTAMP:20261212T025228Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:MINIJA | Toplyga | 第37輪 | ✈️ | FA Šiauliai 🇱🇹
+DESCRIPTION:Toplyga\n球場: Savivaldybė Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:toplyga-20261121-fa-siauliai-minija@sportcal
+DTSTAMP:20261212T025228Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:FA Šiauliai 1-1 Minija
+DESCRIPTION:Toplyga
+LOCATION:Savivaldybė Stadium
+END:VEVENT
+END:VCALENDAR

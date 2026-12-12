@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lisburn Distillery · Northern Ireland কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260912-castlewellan-town-lisburn-distillery-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:LISBURN DISTILLERY | Northern Ireland কাপ | দ্বিত
+ ীয় রাউন্ড | ✈️ | Castlewellan Town 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260912-castlewellan-town-lisburn-distillery@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Castlewellan Town 1-2 Lisburn Distillery
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-mindwell-lisburn-distillery-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:LISBURN DISTILLERY | Northern Ireland কাপ | তৃতীয
+ ় রাউন্ড | ✈️ | Mindwell 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261024-mindwell-lisburn-distillery@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:Mindwell 2-3 Lisburn Distillery
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-ards-rangers-lisburn-distillery-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:LISBURN DISTILLERY | Northern Ireland কাপ | চতুর্
+ থ রাউন্ড | ✈️ | Ards Rangers 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20261121-ards-rangers-lisburn-distillery@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Ards Rangers 4-3 Lisburn Distillery
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+END:VCALENDAR

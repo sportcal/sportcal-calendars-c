@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stokkseyri · 冰岛杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260324-lettir-stokkseyri-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+SUMMARY:STOKKSEYRI | 冰岛杯 | 64强赛 | ✈️ | Léttir 🇮🇸
+DESCRIPTION:开赛: 20:15 (Europe/Madrid) · 冰岛杯\n球场: ÍR-völlur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260324-lettir-stokkseyri@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260324T191500Z
+DTEND:20260324T210000Z
+SUMMARY:Léttir 7-3 Stokkseyri
+DESCRIPTION:冰岛杯
+LOCATION:ÍR-völlur
+END:VEVENT
+END:VCALENDAR

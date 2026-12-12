@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slavija Sarajevo · 보스니아 헤르체고비나 컵
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:SLAVIJA SARAJEVO | 보스니아 헤르체고비나 컵 | 32강전 |
+  🏟️ | Čapljina 🇧🇦
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 보스니아 헤르체고
+ 비나 컵\n경기장: Gradski stadion Slavija\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-slavija-sarajevo-capljina@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Slavija Sarajevo 0-1 Čapljina
+DESCRIPTION:보스니아 헤르체고비나 컵
+LOCATION:Gradski stadion Slavija\, Istočno Sarajevo
+END:VEVENT
+END:VCALENDAR

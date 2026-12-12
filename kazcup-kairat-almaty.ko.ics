@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kairat Almaty · 카자흐스탄 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260408-jaiyq-kairat-almaty-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+SUMMARY:KAIRAT | 카자흐스탄 컵 | 첫 번째 라운드 | ✈️ | Jaiy
+ q 🇰🇿
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260408-jaiyq-kairat-almaty@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260408T090000Z
+DTEND:20260408T104500Z
+SUMMARY:Jaiyq 1-3 Kairat Almaty
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Petr Atoyan Stadium\, Oral
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-kaisar-kairat-almaty-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:KAIRAT | 카자흐스탄 컵 | 두 번째 라운드 | ✈️ | Kais
+ ar 🇰🇿
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260429-kaisar-kairat-almaty@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260429T150000Z
+DTEND:20260429T164500Z
+SUMMARY:Kaisar 2-1 Kairat Almaty
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+END:VCALENDAR

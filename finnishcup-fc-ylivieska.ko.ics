@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Ylivieska · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260316-ik-fc-ylivieska-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:FC YLIVIESKA | 핀란드 컵 | Group 9 (Ostrobothnia\, South Ostrob
+ othnia\, Central Ostrobothnia) | ✈️ | IK 🇫🇮
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 핀란드 컵\n경기장: I
+ lkka-Areena TN\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260316-ik-fc-ylivieska@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260316T183000Z
+DTEND:20260316T201500Z
+SUMMARY:IK 3-4 FC Ylivieska
+DESCRIPTION:핀란드 컵
+LOCATION:Ilkka-Areena TN\, Kuortane
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-bk-48-fc-ylivieska-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:FC YLIVIESKA | 핀란드 컵 | 2라운드 - Grup 6 | ✈️ | BK-48
+  🇫🇮
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · 핀란드 컵\n경기장: K
+ amratvallen TN\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-bk-48-fc-ylivieska@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T173000Z
+DTEND:20260326T191500Z
+SUMMARY:BK-48 0-4 FC Ylivieska
+DESCRIPTION:핀란드 컵
+LOCATION:Kamratvallen TN\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260416-fc-ylivieska-jbk-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:FC YLIVIESKA | 핀란드 컵 | 3라운드 - Grup 4 | 🏟️ | JBK 
+ 🇫🇮
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 핀란드 컵\n경기장: S
+ afari TN\, Ylivieska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260416-fc-ylivieska-jbk@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260416T150000Z
+DTEND:20260416T164500Z
+SUMMARY:FC Ylivieska 1-1 JBK
+DESCRIPTION:핀란드 컵\nFC Ylivieska won 4–3 on penalties.
+LOCATION:Safari TN\, Ylivieska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-fc-ylivieska-rops-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+SUMMARY:FC YLIVIESKA | 핀란드 컵 | 4라운드 - Grup 4 | 🏟️ | RoPS
+  🇫🇮
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 핀란드 컵\n경기장: S
+ afari TN\, Ylivieska
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260429-fc-ylivieska-rops@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260429T150000Z
+DTEND:20260429T164500Z
+SUMMARY:FC Ylivieska 0-1 RoPS
+DESCRIPTION:핀란드 컵
+LOCATION:Safari TN\, Ylivieska
+END:VEVENT
+END:VCALENDAR

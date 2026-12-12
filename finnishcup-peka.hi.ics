@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PeKa · फ़िनलैंड कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260308-peka-fc-lahti-69-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+SUMMARY:PEKA | फ़िनलैंड कप | Group 6 (Lahti\, Kymenlaak
+ so\, South Karelia) | 🏟️ | FC Lahti/69 🇫🇮
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Arto Tolsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260308-peka-fc-lahti-69@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260308T120000Z
+DTEND:20260308T134500Z
+SUMMARY:PeKa 2-1 FC Lahti/69
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Arto Tolsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-if-gnistan-m35-35-peka-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260326
+DTEND;VALUE=DATE:20260327
+SUMMARY:PEKA | फ़िनलैंड कप | दौर 2 - Grup 1 | ✈
+ ️ | IF Gnistan/M35 (+35) 🇫🇮
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Oulunkylä 1 TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260326-if-gnistan-m35-35-peka@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260326T180000Z
+DTEND:20260326T194500Z
+SUMMARY:IF Gnistan/M35 (+35) 5-0 PeKa
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Oulunkylä 1 TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

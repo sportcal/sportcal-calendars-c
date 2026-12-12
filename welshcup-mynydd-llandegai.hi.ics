@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mynydd Llandegai · Wales कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20260725-cefn-albion-mynydd-llandegai-dia@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:MYNYDD LLANDEGAI | Wales कप | पहला क्वालि
+ फ़ाइंग दौर | ✈️ | Cefn Albion 🇬🇧
+DESCRIPTION:समय पुष्टि लंबित · Wales कप
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20260725-cefn-albion-mynydd-llandegai@sportcal
+DTSTAMP:20261212T025340Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260726
+SUMMARY:Cefn Albion - Mynydd Llandegai · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · Wales कप
+END:VEVENT
+END:VCALENDAR

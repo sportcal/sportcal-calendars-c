@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Sääripotku · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260309-fc-saaripotku-fc-kiisto-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:FC SÄÄRIPOTKU | ফিনল্যান্ড কাপ | Group 
+ 9 (Ostrobothnia\, South Ostrobothnia\, Central Ostrobothnia) | 🏟️ | F
+ C Kiisto 🇫🇮
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kipparihall TN\, Kokk
+ ola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260309-fc-saaripotku-fc-kiisto@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260309T183000Z
+DTEND:20260309T201500Z
+SUMMARY:FC Sääripotku 0-5 FC Kiisto
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kipparihall TN\, Kokkola
+END:VEVENT
+END:VCALENDAR

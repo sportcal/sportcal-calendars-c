@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derry City · ซูเปอร์คัพ ไอร์แ
+ ลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:presidentscup-20260131-shamrock-rovers-derry-city-dia@sportcal
+DTSTAMP:20261212T025214Z
+DTSTART;VALUE=DATE:20260131
+DTEND;VALUE=DATE:20260201
+SUMMARY:DERRY CITY | ซูเปอร์คัพ ไอร์แลน
+ ด์ | รอบชิงชนะเลิศ | ✈️ | Shamrock Rover
+ s 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ ไอร์แลนด์\nสนาม: Tallaght 
+ Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20260131-shamrock-rovers-derry-city@sportcal
+DTSTAMP:20261212T025214Z
+DTSTART:20260131T170000Z
+DTEND:20260131T184500Z
+SUMMARY:Shamrock Rovers 0-1 Derry City
+DESCRIPTION:ซูเปอร์คัพ ไอร์แลนด์
+LOCATION:Tallaght Stadium
+END:VEVENT
+END:VCALENDAR

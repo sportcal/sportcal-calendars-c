@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ÅCF · フィンランドカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260315-fc-hik-acf-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+SUMMARY:ÅCF | フィンランドカップ | Group 3 (Turku\, Åland\, Rase
+ borg\, Salo) | ✈️ | FC HIK 🇫🇮
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · フィンランドカ
+ ップ\nスタジアム: Rukki 1 TN\, Hanko
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260315-fc-hik-acf@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260315T120000Z
+DTEND:20260315T134500Z
+SUMMARY:FC HIK 1-2 ÅCF
+DESCRIPTION:フィンランドカップ
+LOCATION:Rukki 1 TN\, Hanko
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-acf-masku-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:ÅCF | フィンランドカップ | ラウンド2 - Grup 2 | 🏟
+ ️ | Masku 🇫🇮
+DESCRIPTION:キックオフ: 19:15 (Europe/Madrid) · フィンランドカ
+ ップ\nスタジアム: Karvetti TN\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260327-acf-masku@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260327T181500Z
+DTEND:20260327T200000Z
+SUMMARY:ÅCF 0-4 Masku
+DESCRIPTION:フィンランドカップ
+LOCATION:Karvetti TN\, Naantali
+END:VEVENT
+END:VCALENDAR

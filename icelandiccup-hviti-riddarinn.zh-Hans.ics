@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hvíti riddarinn · 冰岛杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260317-kh-hviti-riddarinn-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260317
+DTEND;VALUE=DATE:20260318
+SUMMARY:HVÍTI RIDDARINN | 冰岛杯 | 预赛轮 | ✈️ | KH 🇮🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 冰岛杯\n球场: Valsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260317-kh-hviti-riddarinn@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260317T200000Z
+DTEND:20260317T214500Z
+SUMMARY:KH 1-2 Hvíti riddarinn
+DESCRIPTION:冰岛杯
+LOCATION:Valsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260330-njar-vik-hviti-riddarinn-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260330
+DTEND;VALUE=DATE:20260331
+SUMMARY:HVÍTI RIDDARINN | 冰岛杯 | 64强赛 | ✈️ | Njarðvík 🇮
+ 🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 冰岛杯\n球场: Nettóhöll
+ in - gervigras
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260330-njar-vik-hviti-riddarinn@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260330T190000Z
+DTEND:20260330T204500Z
+SUMMARY:Njarðvík 5-2 Hvíti riddarinn
+DESCRIPTION:冰岛杯
+LOCATION:Nettóhöllin - gervigras
+END:VEVENT
+END:VCALENDAR

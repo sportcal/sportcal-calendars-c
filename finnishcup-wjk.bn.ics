@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WJK · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20260318-wjk-zulimanit-dia@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:WJK | ফিনল্যান্ড কাপ | Group 8 (North Sav
+ o\, Kainuu) | 🏟️ | Zulimanit 🇫🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kisapuisto TN\, Varka
+ us
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20260318-wjk-zulimanit@sportcal
+DTSTAMP:20261212T025146Z
+DTSTART:20260318T163000Z
+DTEND:20260318T181500Z
+SUMMARY:WJK 0-1 Zulimanit
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kisapuisto TN\, Varkaus
+END:VEVENT
+END:VCALENDAR

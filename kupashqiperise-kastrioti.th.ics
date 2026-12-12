@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kastrioti · ถ้วย แอลเบเนีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-kastrioti-luzi-2008-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:KASTRIOTI | ถ้วย แอลเบเนีย | รอบ 64
+  ทีม | 🏟️ | Luzi 2008 🇦🇱
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · ถ้ว
+ ย แอลเบเนีย\nสนาม: Fusha e Sportit Ahmetaq\, A
+ hmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261007-kastrioti-luzi-2008@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261007T113000Z
+DTEND:20261007T131500Z
+SUMMARY:Kastrioti 3-1 Luzi 2008
+DESCRIPTION:ถ้วย แอลเบเนีย
+LOCATION:Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-kastrioti-eagle-fa-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:KASTRIOTI | ถ้วย แอลเบเนีย | รอบ 32
+  ทีม | 🏟️ | Eagle FA 🇦🇱
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย แอลเบเนีย\nสนาม: Fusha e Sportit Ahmetaq\, A
+ hmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20261118-kastrioti-eagle-fa@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART:20261118T120000Z
+DTEND:20261118T134500Z
+SUMMARY:Kastrioti 5-2 Eagle FA
+DESCRIPTION:ถ้วย แอลเบเนีย
+LOCATION:Fusha e Sportit Ahmetaq\, Ahmetaq
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-egnatia-kastrioti-dia@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:KASTRIOTI | ถ้วย แอลเบเนีย | รอบ 16
+  ทีม | ✈️ | Egnatia 🇦🇱
+DESCRIPTION:รอยืนยันเวลา · ถ้วย แอล
+ เบเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20270109-egnatia-kastrioti@sportcal
+DTSTAMP:20261212T025315Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Egnatia - Kastrioti · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ถ้
+ วย แอลเบเนีย
+LOCATION:Egnatia Arena\, Rrogozhinë
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Altai · カザフスタンカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20260409-jelaev-nan-altai-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260409
+DTEND;VALUE=DATE:20260410
+SUMMARY:ALTAI | カザフスタンカップ | 第1ラウンド | ✈️ | J
+ elaev Nan 🇰🇿
+DESCRIPTION:キックオフ: 11:00 (Europe/Madrid) · カザフスタンカ
+ ップ
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260409-jelaev-nan-altai@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260409T090000Z
+DTEND:20260409T104500Z
+SUMMARY:Jelaev Nan 0-2 Altai
+DESCRIPTION:カザフスタンカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-altai-ulytau-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:ALTAI | カザフスタンカップ | 第2ラウンド | 🏟️ | 
+ Ulytau 🇰🇿
+DESCRIPTION:キックオフ: 09:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Khan Tengri Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260430-altai-ulytau@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260430T070000Z
+DTEND:20260430T084500Z
+SUMMARY:Altai 4-3 Ulytau
+DESCRIPTION:カザフスタンカップ
+LOCATION:Khan Tengri Stadium\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-aktobe-altai-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260513
+DTEND;VALUE=DATE:20260514
+SUMMARY:ALTAI | カザフスタンカップ | 準々決勝 | ✈️ | Aktob
+ e 🇰🇿
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260513-aktobe-altai@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260513T140000Z
+DTEND:20260513T154500Z
+SUMMARY:Aktobe 1-1 Altai
+DESCRIPTION:カザフスタンカップ\nAltai won 4–3 on penalties.
+LOCATION:Central Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260715-ordabasy-altai-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:ALTAI | カザフスタンカップ | 準決勝 | ✈️ | Ordabasy
+  🇰🇿
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260715-ordabasy-altai@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260715T150000Z
+DTEND:20260715T164500Z
+SUMMARY:Ordabasy 3-1 Altai
+DESCRIPTION:カザフスタンカップ
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260819-altai-ordabasy-dia@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:ALTAI | カザフスタンカップ | 準決勝 | 🏟️ | Ordabas
+ y 🇰🇿
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Vostok Stadium\, Oskemen
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20260819-altai-ordabasy@sportcal
+DTSTAMP:20261212T025240Z
+DTSTART:20260819T130000Z
+DTEND:20260819T144500Z
+SUMMARY:Altai 1-2 Ordabasy
+DESCRIPTION:カザフスタンカップ
+LOCATION:Vostok Stadium\, Oskemen
+END:VEVENT
+END:VCALENDAR

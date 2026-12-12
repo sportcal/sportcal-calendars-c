@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Selfoss · আইসল্যান্ড কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ka-selfoss-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:SELFOSS | আইসল্যান্ড কাপ | রাউন
+ ্ড অব 64 | ✈️ | KÁ 🇮🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Knatthús Hauka
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260320-ka-selfoss@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260320T190000Z
+DTEND:20260320T204500Z
+SUMMARY:KÁ 0-3 Selfoss
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Knatthús Hauka
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260327-selfoss-augnablik-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260327
+DTEND;VALUE=DATE:20260328
+SUMMARY:SELFOSS | আইসল্যান্ড কাপ | রাউন
+ ্ড অব 64 | 🏟️ | Augnablik 🇮🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: JÁVERK-völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260327-selfoss-augnablik@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260327T190000Z
+DTEND:20260327T204500Z
+SUMMARY:Selfoss 7-1 Augnablik
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:JÁVERK-völlurinn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260405-stjarnan-selfoss-dia@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:SELFOSS | আইসল্যান্ড কাপ | রাউন
+ ্ড অব 32 | ✈️ | Stjarnan 🇮🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Miðgarður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20260405-stjarnan-selfoss@sportcal
+DTSTAMP:20261212T025218Z
+DTSTART:20260405T150000Z
+DTEND:20260405T164500Z
+SUMMARY:Stjarnan 2-1 Selfoss
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Miðgarður
+END:VEVENT
+END:VCALENDAR

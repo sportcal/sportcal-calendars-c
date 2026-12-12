@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Crystal Palace · Liga Perdana Inggeris
+X-WR-CALNAME:Crystal Palace · Liga Perdana Belarus
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
@@ -11,8 +11,8 @@ UID:premier-hist-20260822-everton-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-SUMMARY:PALACE | Liga Perdana Inggeris | HP1 | ✈️ | Everton 🇬🇧
-DESCRIPTION:Keputusan: 2 – 0 · Liga Perdana Inggeris
+SUMMARY:PALACE | Liga Perdana Belarus | HP1 | ✈️ | Everton 🇬🇧
+DESCRIPTION:Keputusan: 2 – 0 · Liga Perdana Belarus
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-everton-crystal-palace@sportcal
@@ -20,7 +20,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Everton 2-0 Crystal Palace
-DESCRIPTION:Keputusan: 2 – 0 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 2 – 0 · Liga Perdana Belarus
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -28,9 +28,9 @@ UID:premier-hist-20260828-crystal-palace-manchester-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
-SUMMARY:PALACE | Liga Perdana Inggeris | HP2 | 🏟️ | Manchester City 
+SUMMARY:PALACE | Liga Perdana Belarus | HP2 | 🏟️ | Manchester City 
  🇬🇧
-DESCRIPTION:Keputusan: 1 – 4 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 1 – 4 · Liga Perdana Belarus
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260828-crystal-palace-manchester-city@sportcal
@@ -38,7 +38,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Crystal Palace 1-4 Manchester City
-DESCRIPTION:Keputusan: 1 – 4 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 1 – 4 · Liga Perdana Belarus
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -46,8 +46,8 @@ UID:premier-hist-20260905-fulham-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-SUMMARY:PALACE | Liga Perdana Inggeris | HP3 | ✈️ | Fulham 🇬🇧
-DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Inggeris
+SUMMARY:PALACE | Liga Perdana Belarus | HP3 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Belarus
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260905-fulham-crystal-palace@sportcal
@@ -55,7 +55,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Fulham 2-3 Crystal Palace
-DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Belarus
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -63,9 +63,9 @@ UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-SUMMARY:PALACE | Liga Perdana Inggeris | HP4 | 🏟️ | Ipswich Town 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP4 | 🏟️ | Ipswich Town 🇬
  🇧
-DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Belarus
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town@sportcal
@@ -73,7 +73,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
-DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 2 – 3 · Liga Perdana Belarus
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -81,9 +81,9 @@ UID:premier-hist-20260920-leeds-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:PALACE | Liga Perdana Inggeris | HP5 | ✈️ | Leeds United 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP5 | ✈️ | Leeds United 🇬
  🇧
-DESCRIPTION:Keputusan: 0 – 0 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 0 – 0 · Liga Perdana Belarus
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-leeds-united-crystal-palace@sportcal
@@ -91,7 +91,7 @@ DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Leeds United 0-0 Crystal Palace
-DESCRIPTION:Keputusan: 0 – 0 · Liga Perdana Inggeris
+DESCRIPTION:Keputusan: 0 – 0 · Liga Perdana Belarus
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
@@ -99,10 +99,10 @@ UID:premier-hist-20261011-crystal-palace-nottingham-forest-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:PALACE | Liga Perdana Inggeris | HP6 | 🏟️ | Nottingham Forest 
+SUMMARY:PALACE | Liga Perdana Belarus | HP6 | 🏟️ | Nottingham Forest 
  🇬🇧
-DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261011-crystal-palace-nottingham-forest@sportcal
@@ -110,8 +110,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261011T130000Z
 DTEND:20261011T144500Z
 SUMMARY:Crystal Palace 3-1 Nottingham Forest
-DESCRIPTION:Keputusan: 3 – 1 · Stadium: Selhurst Park · Liga Perdana In
- ggeris
+DESCRIPTION:Keputusan: 3 – 1 · Stadium: Selhurst Park · Liga Perdana Be
+ larus
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -121,10 +121,10 @@ UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace-dia@sportc
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:PALACE | Liga Perdana Inggeris | HP7 | ✈️ | Brighton & Hove Alb
- ion FC 🇬🇧
-DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Falmer Stadium
+SUMMARY:PALACE | Liga Perdana Belarus | HP7 | ✈️ | Brighton & Hove Albi
+ on FC 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Falmer Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-brighton-hove-albion-fc-crystal-palace@sportcal
@@ -132,8 +132,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Brighton & Hove Albion FC 5-0 Crystal Palace
-DESCRIPTION:Keputusan: 5 – 0 · Stadium: Falmer Stadium · Liga Perdana I
- nggeris
+DESCRIPTION:Keputusan: 5 – 0 · Stadium: Falmer Stadium · Liga Perdana B
+ elarus
 LOCATION:Falmer Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -142,10 +142,10 @@ UID:premier-hist-20261025-crystal-palace-newcastle-united-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:PALACE | Liga Perdana Inggeris | HP8 | 🏟️ | Newcastle United 
+SUMMARY:PALACE | Liga Perdana Belarus | HP8 | 🏟️ | Newcastle United 
  🇬🇧
-DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-crystal-palace-newcastle-united@sportcal
@@ -153,8 +153,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Crystal Palace 0-2 Newcastle United
-DESCRIPTION:Keputusan: 0 – 2 · Stadium: Selhurst Park · Liga Perdana In
- ggeris
+DESCRIPTION:Keputusan: 0 – 2 · Stadium: Selhurst Park · Liga Perdana Be
+ larus
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -163,10 +163,10 @@ UID:premier-hist-20261031-tottenham-hotspur-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:PALACE | Liga Perdana Inggeris | HP9 | ✈️ | Tottenham Hotspur 
+SUMMARY:PALACE | Liga Perdana Belarus | HP9 | ✈️ | Tottenham Hotspur 
  🇬🇧
-DESCRIPTION:Sepak mula: 18:30 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Tottenham Hotspur Stadium
+DESCRIPTION:Sepak mula: 18:30 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Tottenham Hotspur Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-tottenham-hotspur-crystal-palace@sportcal
@@ -175,7 +175,7 @@ DTSTART:20261031T173000Z
 DTEND:20261031T191500Z
 SUMMARY:Tottenham Hotspur 2-0 Crystal Palace
 DESCRIPTION:Keputusan: 2 – 0 · Stadium: Tottenham Hotspur Stadium · Lig
- a Perdana Inggeris
+ a Perdana Belarus
 LOCATION:Tottenham Hotspur Stadium
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -184,10 +184,9 @@ UID:premier-hist-20261107-crystal-palace-liverpool-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-SUMMARY:PALACE | Liga Perdana Inggeris | HP10 | 🏟️ | Liverpool 🇬
- 🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP10 | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-crystal-palace-liverpool@sportcal
@@ -195,8 +194,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Crystal Palace 1-3 Liverpool
-DESCRIPTION:Keputusan: 1 – 3 · Stadium: Selhurst Park · Liga Perdana In
- ggeris
+DESCRIPTION:Keputusan: 1 – 3 · Stadium: Selhurst Park · Liga Perdana Be
+ larus
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -205,10 +204,10 @@ UID:premier-hist-20261121-coventry-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-SUMMARY:PALACE | Liga Perdana Inggeris | HP11 | ✈️ | Coventry City 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP11 | ✈️ | Coventry City 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Coventry Building Society Arena
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Coventry Building Society Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-coventry-city-crystal-palace@sportcal
@@ -217,7 +216,7 @@ DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Coventry City 3-2 Crystal Palace
 DESCRIPTION:Keputusan: 3 – 2 · Stadium: Coventry Building Society Arena 
- · Liga Perdana Inggeris
+ · Liga Perdana Belarus
 LOCATION:Coventry Building Society Arena
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -226,10 +225,9 @@ UID:premier-hist-20261128-crystal-palace-hull-city-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:PALACE | Liga Perdana Inggeris | HP12 | 🏟️ | Hull City 🇬
- 🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP12 | 🏟️ | Hull City 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-crystal-palace-hull-city@sportcal
@@ -237,8 +235,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Crystal Palace 2-3 Hull City
-DESCRIPTION:Keputusan: 2 – 3 · Stadium: Selhurst Park · Liga Perdana In
- ggeris
+DESCRIPTION:Keputusan: 2 – 3 · Stadium: Selhurst Park · Liga Perdana Be
+ larus
 LOCATION:Selhurst Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -247,9 +245,9 @@ UID:premier-hist-20261202-chelsea-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:PALACE | Liga Perdana Inggeris | HP13 | ✈️ | Chelsea 🇬🇧
-DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Stamford Bridge
+SUMMARY:PALACE | Liga Perdana Belarus | HP13 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Stamford Bridge
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-chelsea-crystal-palace@sportcal
@@ -258,7 +256,7 @@ DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Chelsea 2-1 Crystal Palace
 DESCRIPTION:Keputusan: 2 – 1 · Stadium: Stamford Bridge · Liga Perdana 
- Inggeris
+ Belarus
 LOCATION:Stamford Bridge
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -267,10 +265,10 @@ UID:premier-hist-20261205-aston-villa-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013136Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:PALACE | Liga Perdana Inggeris | HP14 | ✈️ | Aston Villa 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP14 | ✈️ | Aston Villa 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Villa Park
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Villa Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-aston-villa-crystal-palace@sportcal
@@ -278,8 +276,8 @@ DTSTAMP:20261212T013136Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Aston Villa 3-3 Crystal Palace
-DESCRIPTION:Keputusan: 3 – 3 · Stadium: Villa Park · Liga Perdana Ingge
- ris
+DESCRIPTION:Keputusan: 3 – 3 · Stadium: Villa Park · Liga Perdana Belar
+ us
 LOCATION:Villa Park
 X-SPORTCAL-ROUND:2026-27
 END:VEVENT
@@ -288,10 +286,10 @@ UID:premier-20261212-crystal-palace-manchester-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:PALACE | Liga Perdana Inggeris | HP15 | 🏟️ | Manchester United
-  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP15 | 🏟️ | Manchester United 
+ 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261212-crystal-palace-manchester-united@sportcal
@@ -299,7 +297,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Crystal Palace - Manchester United
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -307,10 +305,9 @@ UID:premier-20261219-sunderland-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:PALACE | Liga Perdana Inggeris | HP16 | ✈️ | Sunderland 🇬
- 🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Stadium of Light
+SUMMARY:PALACE | Liga Perdana Belarus | HP16 | ✈️ | Sunderland 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-sunderland-crystal-palace@sportcal
@@ -318,7 +315,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Sunderland - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Stadium of Light
 END:VEVENT
 BEGIN:VEVENT
@@ -326,9 +323,9 @@ UID:premier-20261227-crystal-palace-arsenal-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-SUMMARY:PALACE | Liga Perdana Inggeris | HP17 | 🏟️ | Arsenal 🇬🇧
-DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP17 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-crystal-palace-arsenal@sportcal
@@ -336,7 +333,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261227T190000Z
 DTEND:20261227T204500Z
 SUMMARY:Crystal Palace - Arsenal
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -344,10 +341,10 @@ UID:premier-20261230-crystal-palace-afc-bournemouth-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:PALACE | Liga Perdana Inggeris | HP18 | 🏟️ | AFC Bournemouth 
+SUMMARY:PALACE | Liga Perdana Belarus | HP18 | 🏟️ | AFC Bournemouth 
  🇬🇧
-DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-crystal-palace-afc-bournemouth@sportcal
@@ -355,7 +352,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Crystal Palace - AFC Bournemouth
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -363,10 +360,10 @@ UID:premier-20270102-brentford-fc-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:PALACE | Liga Perdana Inggeris | HP19 | ✈️ | Brentford FC 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP19 | ✈️ | Brentford FC 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Gtech Community Stadium
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brentford-fc-crystal-palace@sportcal
@@ -374,7 +371,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Brentford FC - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -382,9 +379,9 @@ UID:premier-20270106-crystal-palace-chelsea-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:PALACE | Liga Perdana Inggeris | HP20 | 🏟️ | Chelsea 🇬🇧
-DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP20 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-crystal-palace-chelsea@sportcal
@@ -392,7 +389,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Crystal Palace - Chelsea
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -400,9 +397,9 @@ UID:premier-20270116-liverpool-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:PALACE | Liga Perdana Inggeris | HP21 | ✈️ | Liverpool 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Anfield
+SUMMARY:PALACE | Liga Perdana Belarus | HP21 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Anfield
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-liverpool-crystal-palace@sportcal
@@ -410,7 +407,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Liverpool - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Anfield
 END:VEVENT
 BEGIN:VEVENT
@@ -418,10 +415,10 @@ UID:premier-20270123-crystal-palace-tottenham-hotspur-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:PALACE | Liga Perdana Inggeris | HP22 | 🏟️ | Tottenham Hotspur
-  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP22 | 🏟️ | Tottenham Hotspur 
+ 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-crystal-palace-tottenham-hotspur@sportcal
@@ -429,7 +426,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Crystal Palace - Tottenham Hotspur
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -437,9 +434,9 @@ UID:premier-20270130-hull-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:PALACE | Liga Perdana Inggeris | HP23 | ✈️ | Hull City 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: MKM Stadium
+SUMMARY:PALACE | Liga Perdana Belarus | HP23 | ✈️ | Hull City 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-hull-city-crystal-palace@sportcal
@@ -447,7 +444,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Hull City - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:MKM Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -455,10 +452,10 @@ UID:premier-20270206-crystal-palace-coventry-city-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:PALACE | Liga Perdana Inggeris | HP24 | 🏟️ | Coventry City 
- 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP24 | 🏟️ | Coventry City 🇬
+ 🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-crystal-palace-coventry-city@sportcal
@@ -466,7 +463,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270206T150000Z
 DTEND:20270206T164500Z
 SUMMARY:Crystal Palace - Coventry City
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -474,10 +471,10 @@ UID:premier-20270210-crystal-palace-brentford-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:PALACE | Liga Perdana Inggeris | HP25 | 🏟️ | Brentford FC 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP25 | 🏟️ | Brentford FC 🇬
  🇧
-DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-crystal-palace-brentford-fc@sportcal
@@ -485,7 +482,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270210T200000Z
 DTEND:20270210T214500Z
 SUMMARY:Crystal Palace - Brentford FC
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -493,10 +490,10 @@ UID:premier-20270220-afc-bournemouth-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:PALACE | Liga Perdana Inggeris | HP26 | ✈️ | AFC Bournemouth 
+SUMMARY:PALACE | Liga Perdana Belarus | HP26 | ✈️ | AFC Bournemouth 
  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Vitality Stadium
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-afc-bournemouth-crystal-palace@sportcal
@@ -504,7 +501,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:AFC Bournemouth - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Vitality Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -512,10 +509,10 @@ UID:premier-20270227-crystal-palace-sunderland-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
-SUMMARY:PALACE | Liga Perdana Inggeris | HP27 | 🏟️ | Sunderland 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP27 | 🏟️ | Sunderland 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-crystal-palace-sunderland@sportcal
@@ -523,7 +520,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270227T150000Z
 DTEND:20270227T164500Z
 SUMMARY:Crystal Palace - Sunderland
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -531,9 +528,9 @@ UID:premier-20270303-arsenal-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
-SUMMARY:PALACE | Liga Perdana Inggeris | HP28 | ✈️ | Arsenal 🇬🇧
-DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Emirates Stadium
+SUMMARY:PALACE | Liga Perdana Belarus | HP28 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-arsenal-crystal-palace@sportcal
@@ -541,7 +538,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270303T200000Z
 DTEND:20270303T214500Z
 SUMMARY:Arsenal - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Emirates Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -549,9 +546,9 @@ UID:premier-20270313-crystal-palace-fulham-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
-SUMMARY:PALACE | Liga Perdana Inggeris | HP29 | 🏟️ | Fulham 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP29 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-crystal-palace-fulham@sportcal
@@ -559,7 +556,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270313T150000Z
 DTEND:20270313T164500Z
 SUMMARY:Crystal Palace - Fulham
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -567,10 +564,10 @@ UID:premier-20270320-ipswich-town-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:PALACE | Liga Perdana Inggeris | HP30 | ✈️ | Ipswich Town 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP30 | ✈️ | Ipswich Town 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Portman Road
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Portman Road
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace@sportcal
@@ -578,7 +575,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Ipswich Town - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Portman Road
 END:VEVENT
 BEGIN:VEVENT
@@ -586,9 +583,9 @@ UID:premier-20270410-crystal-palace-everton-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
-SUMMARY:PALACE | Liga Perdana Inggeris | HP31 | 🏟️ | Everton 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP31 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-crystal-palace-everton@sportcal
@@ -596,7 +593,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270410T140000Z
 DTEND:20270410T154500Z
 SUMMARY:Crystal Palace - Everton
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -604,10 +601,10 @@ UID:premier-20270417-manchester-city-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-SUMMARY:PALACE | Liga Perdana Inggeris | HP32 | ✈️ | Manchester City 
+SUMMARY:PALACE | Liga Perdana Belarus | HP32 | ✈️ | Manchester City 
  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Etihad Stadium
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-manchester-city-crystal-palace@sportcal
@@ -615,7 +612,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270417T140000Z
 DTEND:20270417T154500Z
 SUMMARY:Manchester City - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Etihad Stadium
 END:VEVENT
 BEGIN:VEVENT
@@ -623,10 +620,10 @@ UID:premier-20270424-manchester-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:PALACE | Liga Perdana Inggeris | HP33 | ✈️ | Manchester United 
+SUMMARY:PALACE | Liga Perdana Belarus | HP33 | ✈️ | Manchester United 
  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Old Trafford
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Old Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace@sportcal
@@ -634,7 +631,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270424T140000Z
 DTEND:20270424T154500Z
 SUMMARY:Manchester United - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Old Trafford
 END:VEVENT
 BEGIN:VEVENT
@@ -642,10 +639,10 @@ UID:premier-20270501-crystal-palace-aston-villa-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
-SUMMARY:PALACE | Liga Perdana Inggeris | HP34 | 🏟️ | Aston Villa 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP34 | 🏟️ | Aston Villa 🇬
  🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-crystal-palace-aston-villa@sportcal
@@ -653,7 +650,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270501T140000Z
 DTEND:20270501T154500Z
 SUMMARY:Crystal Palace - Aston Villa
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -661,10 +658,10 @@ UID:premier-20270508-nottingham-forest-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
-SUMMARY:PALACE | Liga Perdana Inggeris | HP35 | ✈️ | Nottingham Forest 
+SUMMARY:PALACE | Liga Perdana Belarus | HP35 | ✈️ | Nottingham Forest 
  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: City Ground
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: City Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-nottingham-forest-crystal-palace@sportcal
@@ -672,7 +669,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270508T140000Z
 DTEND:20270508T154500Z
 SUMMARY:Nottingham Forest - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:City Ground
 END:VEVENT
 BEGIN:VEVENT
@@ -680,10 +677,10 @@ UID:premier-20270515-crystal-palace-brighton-hove-albion-fc-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-SUMMARY:PALACE | Liga Perdana Inggeris | HP36 | 🏟️ | Brighton & Hove A
- lbion FC 🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+SUMMARY:PALACE | Liga Perdana Belarus | HP36 | 🏟️ | Brighton & Hove Al
+ bion FC 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-crystal-palace-brighton-hove-albion-fc@sportcal
@@ -691,7 +688,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270515T140000Z
 DTEND:20270515T154500Z
 SUMMARY:Crystal Palace - Brighton & Hove Albion FC
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
@@ -699,10 +696,10 @@ UID:premier-20270523-newcastle-united-crystal-palace-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-SUMMARY:PALACE | Liga Perdana Inggeris | HP37 | ✈️ | Newcastle United 
+SUMMARY:PALACE | Liga Perdana Belarus | HP37 | ✈️ | Newcastle United 
  🇬🇧
-DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: St James' Park
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: St James' Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-newcastle-united-crystal-palace@sportcal
@@ -710,7 +707,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270523T140000Z
 DTEND:20270523T154500Z
 SUMMARY:Newcastle United - Crystal Palace
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:St James' Park
 END:VEVENT
 BEGIN:VEVENT
@@ -718,10 +715,10 @@ UID:premier-20270530-crystal-palace-leeds-united-dia@sportcal
 DTSTAMP:20261212T013100Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
-SUMMARY:PALACE | Liga Perdana Inggeris | HP38 | 🏟️ | Leeds United 🇬
+SUMMARY:PALACE | Liga Perdana Belarus | HP38 | 🏟️ | Leeds United 🇬
  🇧
-DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Liga Perdana Inggeris\nSta
- dium: Selhurst Park
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Liga Perdana Belarus\nStad
+ ium: Selhurst Park
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-crystal-palace-leeds-united@sportcal
@@ -729,7 +726,7 @@ DTSTAMP:20261212T013100Z
 DTSTART:20270530T150000Z
 DTEND:20270530T164500Z
 SUMMARY:Crystal Palace - Leeds United
-DESCRIPTION:Liga Perdana Inggeris
+DESCRIPTION:Liga Perdana Belarus
 LOCATION:Selhurst Park
 END:VEVENT
 END:VCALENDAR

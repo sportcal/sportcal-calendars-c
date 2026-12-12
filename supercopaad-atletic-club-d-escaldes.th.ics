@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlètic Club d'Escaldes · ซูเปอร์คัพ อ
+ ันดอร์รา
+X-WR-CALDESC:Data from Wikipedia (es.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:supercopaad-20260909-atletic-club-d-escaldes-inter-club-d-escaldes-dia@
+ sportcal
+DTSTAMP:20261212T025354Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:ATLÈTIC | ซูเปอร์คัพ อันดอร์ร
+ า | รอบชิงชนะเลิศ | 🏟️ | Inter Club d'Esc
+ aldes 🇦🇩
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ซูเ
+ ปอร์คัพ อันดอร์รา\nสนาม: Estadio d
+ e la FAF\, Encamp
+END:VEVENT
+BEGIN:VEVENT
+UID:supercopaad-20260909-atletic-club-d-escaldes-inter-club-d-escaldes@spor
+ tcal
+DTSTAMP:20261212T025354Z
+DTSTART:20260909T173000Z
+DTEND:20260909T191500Z
+SUMMARY:Atlètic Club d'Escaldes 0-2 Inter Club d'Escaldes
+DESCRIPTION:ซูเปอร์คัพ อันดอร์รา
+LOCATION:Estadio de la FAF\, Encamp
+END:VEVENT
+END:VCALENDAR

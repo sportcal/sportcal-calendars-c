@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Romanija Pale · 波斯尼亚和黑塞哥维那杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj-dia@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:ROMANIJA PALE | 波斯尼亚和黑塞哥维那杯 | 32强赛 | 🏟
+ ️ | Sloga Doboj 🇧🇦
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 波斯尼亚和黑塞哥维那
+ 杯\n球场: SRC Vlajko Petrović\, Pale
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20261028-romanija-pale-sloga-doboj@sportcal
+DTSTAMP:20261212T025311Z
+DTSTART:20261028T120000Z
+DTEND:20261028T134500Z
+SUMMARY:Romanija Pale 0-4 Sloga Doboj
+DESCRIPTION:波斯尼亚和黑塞哥维那杯
+LOCATION:SRC Vlajko Petrović\, Pale
+END:VEVENT
+END:VCALENDAR

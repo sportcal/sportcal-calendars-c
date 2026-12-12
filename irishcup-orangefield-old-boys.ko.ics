@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Orangefield Old Boys · Northern Ireland 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys-dia@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:ORANGEFIELD OLD BOYS | Northern Ireland 컵 | 첫 번째 라운드 
+ | ✈️ | Laurelvale 🇬🇧
+DESCRIPTION:시작 시간 미확정 · Northern Ireland 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20260808-laurelvale-orangefield-old-boys@sportcal
+DTSTAMP:20261212T025345Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:Laurelvale - Orangefield Old Boys · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · Northern Ireland 컵
+END:VEVENT
+END:VCALENDAR

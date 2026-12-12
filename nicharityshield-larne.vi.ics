@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Larne · Siêu cúp Vương quốc Anh
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:nicharityshield-20260703-larne-coleraine-dia@sportcal
+DTSTAMP:20261212T025348Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:LARNE | Siêu cúp Vương quốc Anh | Charity Shield | 🏟️ | 
+ Coleraine 🇬🇧
+DESCRIPTION:Siêu cúp Vương quốc Anh\nSân vận động: Inver Park\,
+  Larne
+END:VEVENT
+BEGIN:VEVENT
+UID:nicharityshield-20260703-larne-coleraine@sportcal
+DTSTAMP:20261212T025348Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:Larne 0-0 Coleraine
+DESCRIPTION:Siêu cúp Vương quốc Anh\nLarne won 3–2 on penalties.
+LOCATION:Inver Park\, Larne
+END:VEVENT
+END:VCALENDAR

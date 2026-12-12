@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartanii Sportul · 摩爾多瓦盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20260901-spartanii-sportul-univer-comrat-dia@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:SPARTANII SPORTUL | 摩爾多瓦盃 | 第三預賽輪 | 🏟️ | U
+ niver Comrat 🇲🇩
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · 摩爾多瓦盃\n球場: Real 
+ Succes\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20260901-spartanii-sportul-univer-comrat@sportcal
+DTSTAMP:20261212T025307Z
+DTSTART:20260901T133000Z
+DTEND:20260901T151500Z
+SUMMARY:Spartanii Sportul 0-3 Univer Comrat
+DESCRIPTION:摩爾多瓦盃
+LOCATION:Real Succes\, Chișinău
+END:VEVENT
+END:VCALENDAR
