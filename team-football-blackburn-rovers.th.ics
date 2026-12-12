@@ -28,39 +28,43 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260814-wolverhampton-wanderers-blackburn-rovers-dia@spor
  tcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด1 | ✈️
   | Wolverhampton Wanderers 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Molineux 
+ Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260814-wolverhampton-wanderers-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260814T190000Z
 DTEND:20260814T204500Z
 SUMMARY:Wolverhampton Wanderers 2-2 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Molineux Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-blackburn-rovers-middlesbrough-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด2 | 🏟
  ️ | Middlesbrough 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260822-blackburn-rovers-middlesbrough@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Blackburn Rovers 2-1 Middlesbrough
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-blackburn-rovers-sheffield-united-dia@sportcal
@@ -83,405 +87,447 @@ LOCATION:Ewood Park\, Blackburn
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-blackburn-rovers-queens-park-rangers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด3 | 🏟
  ️ | Queens Park Rangers 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260829-blackburn-rovers-queens-park-rangers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Blackburn Rovers 1-2 Queens Park Rangers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-lincoln-city-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด4 | ✈️
   | Lincoln City FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Sincil Ba
+ nk
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260901-lincoln-city-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260901T184500Z
 DTEND:20260901T203000Z
 SUMMARY:Lincoln City FC 0-0 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Sincil Bank
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-preston-north-end-fc-blackburn-rovers-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด5 | ✈️
   | Preston North End FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Deepdale
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260905-preston-north-end-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260905T113000Z
 DTEND:20260905T131500Z
 SUMMARY:Preston North End FC 2-1 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Deepdale
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260908-blackburn-rovers-sheffield-united-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด6 | 🏟
  ️ | Sheffield United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260908-blackburn-rovers-sheffield-united@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Blackburn Rovers 1-2 Sheffield United
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-blackburn-rovers-millwall-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด7 | 🏟
  ️ | Millwall FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260912-blackburn-rovers-millwall-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Blackburn Rovers 3-1 Millwall FC
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260919-portsmouth-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด8 | ✈️
   | Portsmouth FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Fratton P
+ ark
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20260919-portsmouth-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20260919T140000Z
 DTEND:20260919T154500Z
 SUMMARY:Portsmouth FC 2-2 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Fratton Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-blackburn-rovers-cardiff-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด9 | 🏟
  ️ | Cardiff City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261010-blackburn-rovers-cardiff-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Blackburn Rovers 2-1 Cardiff City
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261013-bristol-city-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด10 | ✈
  ️ | Bristol City FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ashton Ga
+ te
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261013-bristol-city-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261013T184500Z
 DTEND:20261013T203000Z
 SUMMARY:Bristol City FC 0-1 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ashton Gate
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-west-bromwich-albion-blackburn-rovers-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด11 | ✈
  ️ | West Bromwich Albion 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: The Hawth
+ orns
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261017-west-bromwich-albion-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:West Bromwich Albion 3-2 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:The Hawthorns
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-blackburn-rovers-wrexham-afc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด12 | 🏟
  ️ | Wrexham AFC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261024-blackburn-rovers-wrexham-afc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261024T140000Z
 DTEND:20261024T154500Z
 SUMMARY:Blackburn Rovers 2-0 Wrexham AFC
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-swansea-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด13 | ✈
  ️ | Swansea City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Swansea.c
+ om Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261031-swansea-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Swansea City 4-0 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Swansea.com Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-blackburn-rovers-stoke-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด14 | 🏟
  ️ | Stoke City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261103-blackburn-rovers-stoke-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261103T194500Z
 DTEND:20261103T213000Z
 SUMMARY:Blackburn Rovers 1-2 Stoke City
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-blackburn-rovers-west-ham-united-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด15 | 🏟
  ️ | West Ham United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261107-blackburn-rovers-west-ham-united@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Blackburn Rovers 2-1 West Ham United
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261122-burnley-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด16 | ✈
  ️ | Burnley FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Turf Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261122-burnley-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261122T120000Z
 DTEND:20261122T134500Z
 SUMMARY:Burnley FC 2-2 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Turf Moor
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261125-watford-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด17 | ✈
  ️ | Watford FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Vicarage 
+ Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261125-watford-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261125T194500Z
 DTEND:20261125T213000Z
 SUMMARY:Watford FC 0-1 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Vicarage Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-blackburn-rovers-charlton-athletic-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด18 | 🏟
  ️ | Charlton Athletic 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261128-blackburn-rovers-charlton-athletic@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261128T123000Z
 DTEND:20261128T141500Z
 SUMMARY:Blackburn Rovers 1-0 Charlton Athletic
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-bolton-wanderers-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด19 | ✈
  ️ | Bolton Wanderers FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Toughshee
+ t Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261205-bolton-wanderers-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261205T123000Z
 DTEND:20261205T141500Z
 SUMMARY:Bolton Wanderers FC 3-1 Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Toughsheet Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261208-blackburn-rovers-norwich-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด20 | 🏟
  ️ | Norwich City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261208-blackburn-rovers-norwich-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261208T194500Z
 DTEND:20261208T213000Z
 SUMMARY:Blackburn Rovers 2-2 Norwich City
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-blackburn-rovers-derby-county-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด21 | 🏟
  ️ | Derby County 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261212-blackburn-rovers-derby-county@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Blackburn Rovers - Derby County
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-southampton-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด22 | ✈
  ️ | Southampton 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: St Mary's
+  Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261219-southampton-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Southampton - Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:St Mary's Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-blackburn-rovers-birmingham-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด23 | 🏟
  ️ | Birmingham City 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Ewood Par
+ k
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261226-blackburn-rovers-birmingham-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Blackburn Rovers - Birmingham City
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-wrexham-afc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด24 | ✈
  ️ | Wrexham AFC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · อีเ
- อฟแอล แชมเปียนชิพ
+ อฟแอล แชมเปียนชิพ\nสนาม: Racecours
+ e Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20261229-wrexham-afc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART:20261229T180000Z
 DTEND:20261229T194500Z
 SUMMARY:Wrexham AFC - Blackburn Rovers
 DESCRIPTION:อีเอฟแอล แชมเปียนชิพ
+LOCATION:Racecourse Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-derby-county-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด25 | ✈
@@ -491,13 +537,14 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270101-derby-county-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Derby County - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Pride Park Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-blackburn-rovers-newcastle-united-dia@sportcal
@@ -522,7 +569,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-blackburn-rovers-west-bromwich-albion-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด26 | 🏟
@@ -532,17 +579,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270116-blackburn-rovers-west-bromwich-albion@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Blackburn Rovers - West Bromwich Albion · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-blackburn-rovers-swansea-city-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด27 | 🏟
@@ -552,17 +600,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270123-blackburn-rovers-swansea-city@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Blackburn Rovers - Swansea City · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-stoke-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด28 | ✈
@@ -572,17 +621,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270126-stoke-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Stoke City - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:bet365 Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-west-ham-united-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด29 | ✈
@@ -592,17 +642,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270130-west-ham-united-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:West Ham United - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:London Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-blackburn-rovers-burnley-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด30 | 🏟
@@ -612,17 +663,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270206-blackburn-rovers-burnley-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Blackburn Rovers - Burnley FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-millwall-fc-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด31 | ✈
@@ -632,17 +684,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270213-millwall-fc-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Millwall FC - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:The Den
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270216-blackburn-rovers-bristol-city-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด32 | 🏟
@@ -652,17 +705,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270216-blackburn-rovers-bristol-city-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Blackburn Rovers - Bristol City FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-blackburn-rovers-portsmouth-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด33 | 🏟
@@ -672,17 +726,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270220-blackburn-rovers-portsmouth-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Blackburn Rovers - Portsmouth FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-cardiff-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด34 | ✈
@@ -692,17 +747,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270227-cardiff-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Cardiff City - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Cardiff City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-middlesbrough-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด35 | ✈
@@ -712,18 +768,19 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270302-middlesbrough-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Middlesbrough - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Riverside Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-blackburn-rovers-wolverhampton-wanderers-dia@spor
  tcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด36 | 🏟
@@ -733,17 +790,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270306-blackburn-rovers-wolverhampton-wanderers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Blackburn Rovers - Wolverhampton Wanderers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-charlton-athletic-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด37 | ✈
@@ -753,17 +811,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270313-charlton-athletic-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Charlton Athletic - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:The Valley
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270317-blackburn-rovers-bolton-wanderers-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด38 | 🏟
@@ -773,17 +832,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270317-blackburn-rovers-bolton-wanderers-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:Blackburn Rovers - Bolton Wanderers FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-birmingham-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด39 | ✈
@@ -793,17 +853,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270320-birmingham-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Birmingham City - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:St Andrew's
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-blackburn-rovers-southampton-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด40 | 🏟
@@ -813,17 +874,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270403-blackburn-rovers-southampton@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Blackburn Rovers - Southampton · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270407-sheffield-united-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด41 | ✈
@@ -833,18 +895,19 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270407-sheffield-united-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:Sheffield United - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Bramall Lane
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-blackburn-rovers-preston-north-end-fc-dia@sportca
  l
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด42 | 🏟
@@ -854,17 +917,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270410-blackburn-rovers-preston-north-end-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Blackburn Rovers - Preston North End FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-queens-park-rangers-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด43 | ✈
@@ -874,17 +938,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270417-queens-park-rangers-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Queens Park Rangers - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Loftus Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270421-blackburn-rovers-lincoln-city-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด44 | 🏟
@@ -894,17 +959,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270421-blackburn-rovers-lincoln-city-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:Blackburn Rovers - Lincoln City FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-norwich-city-blackburn-rovers-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด45 | ✈
@@ -914,17 +980,18 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270424-norwich-city-blackburn-rovers@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Norwich City - Blackburn Rovers · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Carrow Road
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-blackburn-rovers-watford-fc-dia@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BLACKBURN | แชมเปียนชิพ | นัด46 | 🏟
@@ -934,12 +1001,13 @@ DESCRIPTION:รอยืนยันเวลา · อีเอฟแอ
 END:VEVENT
 BEGIN:VEVENT
 UID:championship-20270501-blackburn-rovers-watford-fc@sportcal
-DTSTAMP:20261211T181605Z
+DTSTAMP:20261212T013120Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Blackburn Rovers - Watford FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · อี
  เอฟแอล แชมเปียนชิพ
+LOCATION:Ewood Park
 END:VEVENT
 END:VCALENDAR

@@ -4,9 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Torreense · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Europa League\, Supertaça\, Taça de 
- Portugal.
-X-SPORTCAL-COMBINED:europa,supertaca,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Supe
+ rtaça\, Taça de Portugal.
+X-SPORTCAL-COMBINED:europa,ligaportugal2,supertaca,tacadeportugal
 BEGIN:VEVENT
 UID:supertaca-20260801-fc-porto-torreense-dia@sportcal
 DTSTAMP:20261211T184357Z
@@ -28,6 +28,121 @@ DESCRIPTION:ซูเปอร์ตาซา
 LOCATION:Estádio Cidade de Coimbra\, Coimbra
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20260809-farense-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด1 | 
+ ✈️ | Farense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio de São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260809-farense-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260809T100000Z
+DTEND:20260809T114500Z
+SUMMARY:Farense 2-1 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio de São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260815-torreense-penafiel-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด2 | 
+ 🏟️ | Penafiel 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260815-torreense-penafiel@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260815T100000Z
+DTEND:20260815T114500Z
+SUMMARY:Torreense 2-2 Penafiel
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด3 | 
+ ✈️ | Lusitânia de Lourosa 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio do Lusitânia de Lo
+ urosa FC
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260822-lusitania-de-lourosa-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260822T170000Z
+DTEND:20260822T184500Z
+SUMMARY:Lusitânia de Lourosa 2-2 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio do Lusitânia de Lourosa FC
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260829-torreense-vizela-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด4 | 
+ 🏟️ | Vizela 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260829-torreense-vizela@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260829T193000Z
+DTEND:20260829T211500Z
+SUMMARY:Torreense 0-3 Vizela
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260905-benfica-b-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด5 | 
+ ✈️ | Benfica B 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Benfica Campus
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260905-benfica-b-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260905T143000Z
+DTEND:20260905T161500Z
+SUMMARY:Benfica B 0-2 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Benfica Campus
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260911-torreense-leixoes-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด6 | 
+ 🏟️ | Leixões 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:45 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20260911-torreense-leixoes@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20260911T174500Z
+DTEND:20260911T193000Z
+SUMMARY:Torreense 0-0 Leixões
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20260917-lillestrom-torreense-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20260917
@@ -44,6 +159,25 @@ DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Lillestrom 1-2 Torreense
 DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261010-tondela-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด7 | 
+ ✈️ | Tondela 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio João Cardoso
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261010-tondela-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261010T100000Z
+DTEND:20261010T114500Z
+SUMMARY:Tondela 1-0 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-torreense-sunderland-dia@sportcal
@@ -82,6 +216,45 @@ SUMMARY:Ferencvarosi 4-1 Torreense
 DESCRIPTION:ยูฟ่า ยูโรปาลีก
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20261026-torreense-amarante-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด8 | 
+ 🏟️ | Amarante 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:45 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261026-torreense-amarante@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261026T204500Z
+DTEND:20261026T223000Z
+SUMMARY:Torreense 1-0 Amarante
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261031-portimonense-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด9 | 
+ ✈️ | Portimonense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Municipal de Portim
+ ão
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261031-portimonense-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261031T140000Z
+DTEND:20261031T154500Z
+SUMMARY:Portimonense 0-0 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Municipal de Portimão
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20261105
@@ -98,6 +271,25 @@ DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Torreense 3-2 FC Ararat-Armenia
 DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261109-torreense-uniao-de-leiria-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด10 |
+  🏟️ | União de Leiria 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261109-torreense-uniao-de-leiria@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261109T201500Z
+DTEND:20261109T220000Z
+SUMMARY:Torreense 2-3 União de Leiria
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
@@ -135,6 +327,44 @@ SUMMARY:Torreense 1-2 Celtic
 DESCRIPTION:ยูฟ่า ยูโรปาลีก
 END:VEVENT
 BEGIN:VEVENT
+UID:ligaportugal2-20261130-academica-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด12 |
+  ✈️ | Académica 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261130-academica-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261130T180000Z
+DTEND:20261130T194500Z
+SUMMARY:Académica 0-0 Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261206-torreense-sporting-b-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด13 |
+  🏟️ | Sporting B 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261206-torreense-sporting-b@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261206T180000Z
+DTEND:20261206T194500Z
+SUMMARY:Torreense 3-2 Sporting B
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20261210-real-sociedad-torreense-dia@sportcal
 DTSTAMP:20261211T175857Z
 DTSTART;VALUE=DATE:20261210
@@ -151,6 +381,104 @@ DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Real Sociedad 3-2 Torreense
 DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261214-felgueiras-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด14 |
+  ✈️ | Felgueiras 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:45 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Dr. Machado de Mato
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261214-felgueiras-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261214T184500Z
+DTEND:20261214T203000Z
+SUMMARY:Felgueiras - Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Dr. Machado de Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261220-torreense-feirense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด15 |
+  🏟️ | Feirense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261220-torreense-feirense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261220T180000Z
+DTEND:20261220T194500Z
+SUMMARY:Torreense - Feirense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Manuel Marques
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261227-chaves-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด16 |
+  ✈️ | Chaves 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ลีก
+ า โปรตุเกส 2\nสนาม: Estádio Municipal de Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20261227-chaves-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART:20261227T110000Z
+DTEND:20261227T124500Z
+SUMMARY:Chaves - Torreense
+DESCRIPTION:ลีกา โปรตุเกส 2
+LOCATION:Estádio Municipal de Chaves
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270103-porto-b-torreense-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด11 |
+  ✈️ | Porto B 🇵🇹
+DESCRIPTION:รอยืนยันเวลา · ลีกา โปร
+ ตุเกส 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270103-porto-b-torreense@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Porto B - Torreense · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ลี
+ กา โปรตุเกส 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270108-torreense-avs-dia@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:TORREENSE | ลีกา โปรตุเกส 2 | นัด17 |
+  🏟️ | AVS 🇵🇹
+DESCRIPTION:รอยืนยันเวลา · ลีกา โปร
+ ตุเกส 2
+END:VEVENT
+BEGIN:VEVENT
+UID:ligaportugal2-20270108-torreense-avs@sportcal
+DTSTAMP:20261211T233525Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Torreense - AVS · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · ลี
+ กา โปรตุเกส 2
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense-dia@sportcal
