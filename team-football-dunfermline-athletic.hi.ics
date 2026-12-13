@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Championship\, League Cup\, Scottish C
 X-SPORTCAL-COMBINED:scotchamp,scotleaguecup,scottishcup
 BEGIN:VEVENT
 UID:scotleaguecup-20260815-dunfermline-athletic-ross-county-dia@sportcal
-DTSTAMP:20261211T190047Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:DUNFERMLINE | लीग कप | दूसरा दौर | 🏟
@@ -20,7 +20,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20260815-dunfermline-athletic-ross-county@sportcal
-DTSTAMP:20261211T190047Z
+DTSTAMP:20261213T080439Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Dunfermline Athletic 1-2 Ross County
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-queen-of-the-south-dunfermline-athletic-dia@sportc
  al
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:DUNFERMLINE | स्कॉटिश कप | तीसरा दौ
@@ -40,7 +40,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-queen-of-the-south-dunfermline-athletic@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261213T080439Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Queen of the South 1-5 Dunfermline Athletic
@@ -49,26 +49,23 @@ LOCATION:Palmerston Park\, Dumfries
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-dunfermline-athletic-stenhousemuir-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Stenhousemuir 🇬🇧
-DESCRIPTION:समय पुष्टि लंबित · स्कॉट
- िश चैंपियनशिप
+DESCRIPTION:स्कॉटिश चैंपियनशिप
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261212-dunfermline-athletic-stenhousemuir@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:Dunfermline Athletic - Stenhousemuir · TBD
-DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
- का समय अभी आधिकारिक नहीं है।
-  · स्कॉटिश चैंपियनशिप
+SUMMARY:Dunfermline Athletic 6-0 Stenhousemuir
+DESCRIPTION:स्कॉटिश चैंपियनशिप
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261215-dunfermline-athletic-greenock-morton-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Greenock Morton 🇬🇧
@@ -77,7 +74,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261215-dunfermline-athletic-greenock-morton@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Dunfermline Athletic - Greenock Morton · TBD
@@ -87,7 +84,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-livingston-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Livingston 🇬🇧
@@ -96,7 +93,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261219-livingston-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Livingston - Dunfermline Athletic · TBD
@@ -106,7 +103,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261226-dunfermline-athletic-raith-rovers-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Raith Rovers 🇬🇧
@@ -115,7 +112,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20261226-dunfermline-athletic-raith-rovers@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Dunfermline Athletic - Raith Rovers · TBD
@@ -126,7 +123,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-inverness-caledonian-thistle-dunfermline-athletic-di
  a@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Inverness Caledonian Thistle 
@@ -137,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270102-inverness-caledonian-thistle-dunfermline-athletic@sp
  ortcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Inverness Caledonian Thistle - Dunfermline Athletic · TBD
@@ -147,7 +144,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-dunfermline-athletic-queen-s-park-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Queen's Park 🇬🇧
@@ -156,7 +153,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270109-dunfermline-athletic-queen-s-park@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Dunfermline Athletic - Queen's Park · TBD
@@ -166,7 +163,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-dunfermline-athletic-airdrieonians-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DUNFERMLINE | स्कॉटिश कप | चौथा दौर
@@ -176,7 +173,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्कॉटि
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-dunfermline-athletic-airdrieonians@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261213T080439Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Dunfermline Athletic - Airdrieonians
@@ -185,7 +182,7 @@ LOCATION:East End Park\, Dunfermline
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-arbroath-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Arbroath 🇬🇧
@@ -194,7 +191,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270123-arbroath-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Arbroath - Dunfermline Athletic · TBD
@@ -204,7 +201,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-dunfermline-athletic-ayr-united-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Ayr United 🇬🇧
@@ -213,7 +210,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270130-dunfermline-athletic-ayr-united@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Dunfermline Athletic - Ayr United · TBD
@@ -223,7 +220,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-greenock-morton-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Greenock Morton 🇬🇧
@@ -232,7 +229,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270213-greenock-morton-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Greenock Morton - Dunfermline Athletic · TBD
@@ -242,7 +239,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-dunfermline-athletic-partick-thistle-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Partick Thistle 🇬🇧
@@ -251,7 +248,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270220-dunfermline-athletic-partick-thistle@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Dunfermline Athletic - Partick Thistle · TBD
@@ -261,7 +258,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-stenhousemuir-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Stenhousemuir 🇬🇧
@@ -270,7 +267,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270227-stenhousemuir-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Stenhousemuir - Dunfermline Athletic · TBD
@@ -280,7 +277,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-dunfermline-athletic-livingston-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Livingston 🇬🇧
@@ -289,7 +286,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270306-dunfermline-athletic-livingston@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Dunfermline Athletic - Livingston · TBD
@@ -300,7 +297,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-dunfermline-athletic-inverness-caledonian-thistle-di
  a@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Inverness Caledonian Thistle
@@ -311,7 +308,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270313-dunfermline-athletic-inverness-caledonian-thistle@sp
  ortcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Dunfermline Athletic - Inverness Caledonian Thistle · TBD
@@ -321,7 +318,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-raith-rovers-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Raith Rovers 🇬🇧
@@ -330,7 +327,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270320-raith-rovers-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Raith Rovers - Dunfermline Athletic · TBD
@@ -340,7 +337,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-queen-s-park-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Queen's Park 🇬🇧
@@ -349,7 +346,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270327-queen-s-park-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Queen's Park - Dunfermline Athletic · TBD
@@ -359,7 +356,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-dunfermline-athletic-greenock-morton-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Greenock Morton 🇬🇧
@@ -368,7 +365,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270403-dunfermline-athletic-greenock-morton@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Dunfermline Athletic - Greenock Morton · TBD
@@ -378,7 +375,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-ayr-united-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Ayr United 🇬🇧
@@ -387,7 +384,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270410-ayr-united-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Ayr United - Dunfermline Athletic · TBD
@@ -397,7 +394,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-dunfermline-athletic-arbroath-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Arbroath 🇬🇧
@@ -406,7 +403,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270417-dunfermline-athletic-arbroath@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Dunfermline Athletic - Arbroath · TBD
@@ -416,7 +413,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-partick-thistle-dunfermline-athletic-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:DUNFERMLINE | Championship | ✈️ | Partick Thistle 🇬🇧
@@ -425,7 +422,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270424-partick-thistle-dunfermline-athletic@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Partick Thistle - Dunfermline Athletic · TBD
@@ -435,7 +432,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-dunfermline-athletic-stenhousemuir-dia@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:DUNFERMLINE | Championship | 🏟️ | Stenhousemuir 🇬🇧
@@ -444,7 +441,7 @@ DESCRIPTION:समय पुष्टि लंबित · स्कॉट
 END:VEVENT
 BEGIN:VEVENT
 UID:scotchamp-20270430-dunfermline-athletic-stenhousemuir@sportcal
-DTSTAMP:20261211T233529Z
+DTSTAMP:20261213T080439Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Dunfermline Athletic - Stenhousemuir · TBD
