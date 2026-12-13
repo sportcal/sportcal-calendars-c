@@ -4,158 +4,166 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:68 Aksaray Belediyespor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trwhite,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-somaspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-somaspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:68 AKSARAY | 2. Lig | นัด1 | ✈️ | Somaspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Nazım Yav
- uz Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด1 | ✈️ | Somas
+ por 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-somaspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-somaspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Somaspor 3-3 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-68-aksaray-belediyespor-kastamonuspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-68-aksaray-belediyespor-kastamonuspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:68 AKSARAY | 2. Lig | นัด2 | 🏟️ | Kastamonuspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด2 | 🏟️ | Kast
+ amonuspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-68-aksaray-belediyespor-kastamonuspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-68-aksaray-belediyespor-kastamonuspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:68 Aksaray Belediyespor 3-0 Kastamonuspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-68-aksaray-belediyespor-inegol-kafkasspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-68-aksaray-belediyespor-inegol-kafkasspor-dia@spor
+ tcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:68 AKSARAY | 2. Lig | นัด3 | 🏟️ | İnegöl Kafkasspor 
- 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด3 | 🏟️ | İne
+ göl Kafkasspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-68-aksaray-belediyespor-inegol-kafkasspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-68-aksaray-belediyespor-inegol-kafkasspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:68 Aksaray Belediyespor 1-1 İnegöl Kafkasspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-musspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-musspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:68 AKSARAY | 2. Lig | นัด4 | ✈️ | Muşspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Muş Şehi
- r Stadı
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด4 | ✈️ | Muşs
+ por 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-musspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-musspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Muşspor 3-2 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-68-aksaray-belediyespor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-68-aksaray-belediyespor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:68 AKSARAY | 2. Lig | นัด5 | 🏟️ | Ankaraspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด5 | 🏟️ | Anka
+ raspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-68-aksaray-belediyespor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-68-aksaray-belediyespor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:68 Aksaray Belediyespor 0-1 Ankaraspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-sebatspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-sebatspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:68 AKSARAY | 2. Lig | นัด6 | ✈️ | Sebatspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Yavuz Seli
- m Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด6 | ✈️ | Sebat
+ spor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-sebatspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-sebatspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sebatspor 1-1 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-68-aksaray-belediyespor-adana-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-68-aksaray-belediyespor-adana-demirspor-dia@sportc
+ al
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:68 AKSARAY | 2. Lig | นัด7 | 🏟️ | Adana Demirspor 🇹
- 🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด7 | 🏟️ | Adan
+ a Demirspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-68-aksaray-belediyespor-adana-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-68-aksaray-belediyespor-adana-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:68 Aksaray Belediyespor 2-0 Adana Demirspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-aliaga-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-aliaga-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:68 AKSARAY | 2. Lig | นัด8 | ✈️ | Aliağa 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Aliağa At
- atürk Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด8 | ✈️ | Alia
+ ğa 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-aliaga-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-aliaga-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Aliağa 2-1 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-eskisehir-anadolu-68-aksaray-belediyespor-dia@sport
  cal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:68 AKSARAY | เตอร์กิชคัพ | รอบที่
@@ -166,7 +174,7 @@ DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · เตอ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-eskisehir-anadolu-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T103000Z
 DTEND:20261028T121500Z
 SUMMARY:Eskişehir Anadolu 3-1 68 Aksaray Belediyespor
@@ -174,522 +182,545 @@ DESCRIPTION:เตอร์กิชคัพ
 LOCATION:Osmangazi Üniversitesi\, Eskisehir
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-68-aksaray-belediyespor-guzide-gebzespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-68-aksaray-belediyespor-guzide-gebzespor-dia@sport
+ cal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:68 AKSARAY | 2. Lig | นัด9 | 🏟️ | Güzide Gebzespor 🇹
- 🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด9 | 🏟️ | Güz
+ ide Gebzespor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-68-aksaray-belediyespor-guzide-gebzespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-68-aksaray-belediyespor-guzide-gebzespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:68 Aksaray Belediyespor 2-3 Güzide Gebzespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-corluspor-1947-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-corluspor-1947-68-aksaray-belediyespor-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:68 AKSARAY | 2. Lig | นัด10 | ✈️ | Çorluspor 1947 🇹
- 🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: General Ba
- sri Saran Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด10 | ✈️ | Çor
+ luspor 1947 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-corluspor-1947-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-corluspor-1947-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Çorluspor 1947 2-1 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-68-aksaray-belediyespor-hatayspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-68-aksaray-belediyespor-hatayspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:68 AKSARAY | 2. Lig | นัด11 | 🏟️ | Hatayspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด11 | 🏟️ | Hat
+ ayspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-68-aksaray-belediyespor-hatayspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-68-aksaray-belediyespor-hatayspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:68 Aksaray Belediyespor 4-1 Hatayspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-arnavutkoy-belediyespor-68-aksaray-belediyespor-dia@spo
- rtcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-arnavutkoy-belediyespor-68-aksaray-belediyespor-di
+ a@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:68 AKSARAY | 2. Lig | นัด12 | ✈️ | Arnavutköy Belediyesp
- or 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Bolluca
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด12 | ✈️ | Arna
+ vutköy Belediyespor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-arnavutkoy-belediyespor-68-aksaray-belediyespor@sportca
- l
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-arnavutkoy-belediyespor-68-aksaray-belediyespor@sp
+ ortcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Arnavutköy Belediyespor 2-3 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-68-aksaray-belediyespor-isparta-32-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-68-aksaray-belediyespor-isparta-32-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:68 AKSARAY | 2. Lig | นัด13 | 🏟️ | Isparta 32 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด13 | 🏟️ | Isp
+ arta 32 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-68-aksaray-belediyespor-isparta-32@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-68-aksaray-belediyespor-isparta-32@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:68 Aksaray Belediyespor 1-0 Isparta 32
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-elaz-gspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-elaz-gspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:68 AKSARAY | 2. Lig | นัด14 | ✈️ | Elazığspor 🇹🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Elazığ S
- tadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด14 | ✈️ | Elaz
+ ığspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-elaz-gspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-elaz-gspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Elazığspor 5-1 68 Aksaray Belediyespor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-68-aksaray-belediyespor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-68-aksaray-belediyespor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:68 AKSARAY | 2. Lig | นัด15 | 🏟️ | Şanlıurfaspor 🇹
- 🇷
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก\nสนาม: Dağılgan
-  Stadyumu
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด15 | 🏟️ | Şa
+ nlıurfaspor 🇹🇷
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup\nสนา
+ ม: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-68-aksaray-belediyespor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-68-aksaray-belediyespor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:68 Aksaray Belediyespor 0-2 Şanlıurfaspor
-DESCRIPTION:ทีเอฟเอฟ 2. ลีก
+DESCRIPTION:ทีเอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-erbaaspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-erbaaspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:68 AKSARAY | 2. Lig | นัด16 | ✈️ | Erbaaspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด16 | ✈️ | Erba
+ aspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-erbaaspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-erbaaspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Erbaaspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Erbaa İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-68-aksaray-belediyespor-menemen-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-68-aksaray-belediyespor-menemen-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:68 AKSARAY | 2. Lig | นัด17 | 🏟️ | Menemen 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด17 | 🏟️ | Men
+ emen 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-68-aksaray-belediyespor-menemen@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-68-aksaray-belediyespor-menemen@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:68 Aksaray Belediyespor - Menemen · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-68-aksaray-belediyespor-somaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-68-aksaray-belediyespor-somaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:68 AKSARAY | 2. Lig | นัด18 | 🏟️ | Somaspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด18 | 🏟️ | Som
+ aspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-68-aksaray-belediyespor-somaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-68-aksaray-belediyespor-somaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:68 Aksaray Belediyespor - Somaspor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kastamonuspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-kastamonuspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:68 AKSARAY | 2. Lig | นัด19 | ✈️ | Kastamonuspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด19 | ✈️ | Kast
+ amonuspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-kastamonuspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-kastamonuspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Kastamonuspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-inegol-kafkasspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-inegol-kafkasspor-68-aksaray-belediyespor-dia@spor
+ tcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:68 AKSARAY | 2. Lig | นัด20 | ✈️ | İnegöl Kafkasspor 
- 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด20 | ✈️ | İne
+ göl Kafkasspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-inegol-kafkasspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-inegol-kafkasspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:İnegöl Kafkasspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-68-aksaray-belediyespor-musspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-68-aksaray-belediyespor-musspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:68 AKSARAY | 2. Lig | นัด21 | 🏟️ | Muşspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด21 | 🏟️ | Mu
+ şspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-68-aksaray-belediyespor-musspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-68-aksaray-belediyespor-musspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:68 Aksaray Belediyespor - Muşspor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-ankaraspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-ankaraspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:68 AKSARAY | 2. Lig | นัด22 | ✈️ | Ankaraspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด22 | ✈️ | Anka
+ raspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-ankaraspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-ankaraspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Ankaraspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-68-aksaray-belediyespor-sebatspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-68-aksaray-belediyespor-sebatspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:68 AKSARAY | 2. Lig | นัด23 | 🏟️ | Sebatspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด23 | 🏟️ | Seb
+ atspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-68-aksaray-belediyespor-sebatspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-68-aksaray-belediyespor-sebatspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:68 Aksaray Belediyespor - Sebatspor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-adana-demirspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-adana-demirspor-68-aksaray-belediyespor-dia@sportc
+ al
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:68 AKSARAY | 2. Lig | นัด24 | ✈️ | Adana Demirspor 🇹
- 🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด24 | ✈️ | Adan
+ a Demirspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-adana-demirspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-adana-demirspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Adana Demirspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-68-aksaray-belediyespor-aliaga-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-68-aksaray-belediyespor-aliaga-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:68 AKSARAY | 2. Lig | นัด25 | 🏟️ | Aliağa 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด25 | 🏟️ | Ali
+ ağa 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-68-aksaray-belediyespor-aliaga@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-68-aksaray-belediyespor-aliaga@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:68 Aksaray Belediyespor - Aliağa · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-guzide-gebzespor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-guzide-gebzespor-68-aksaray-belediyespor-dia@sport
+ cal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:68 AKSARAY | 2. Lig | นัด26 | ✈️ | Güzide Gebzespor 🇹
- 🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด26 | ✈️ | Güz
+ ide Gebzespor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-guzide-gebzespor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-guzide-gebzespor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Güzide Gebzespor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Gebze Alaettin Kurt Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-68-aksaray-belediyespor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-68-aksaray-belediyespor-corluspor-1947-dia@sportca
+ l
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:68 AKSARAY | 2. Lig | นัด27 | 🏟️ | Çorluspor 1947 🇹
- 🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด27 | 🏟️ | Ço
+ rluspor 1947 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-68-aksaray-belediyespor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-68-aksaray-belediyespor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:68 Aksaray Belediyespor - Çorluspor 1947 · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-hatayspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-hatayspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:68 AKSARAY | 2. Lig | นัด28 | ✈️ | Hatayspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด28 | ✈️ | Hata
+ yspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-hatayspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-hatayspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Hatayspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-68-aksaray-belediyespor-arnavutkoy-belediyespor-dia@spo
- rtcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-68-aksaray-belediyespor-arnavutkoy-belediyespor-di
+ a@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:68 AKSARAY | 2. Lig | นัด29 | 🏟️ | Arnavutköy Belediyes
- por 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด29 | 🏟️ | Arn
+ avutköy Belediyespor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-68-aksaray-belediyespor-arnavutkoy-belediyespor@sportca
- l
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-68-aksaray-belediyespor-arnavutkoy-belediyespor@sp
+ ortcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:68 Aksaray Belediyespor - Arnavutköy Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-isparta-32-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-isparta-32-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:68 AKSARAY | 2. Lig | นัด30 | ✈️ | Isparta 32 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด30 | ✈️ | Ispa
+ rta 32 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-isparta-32-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-isparta-32-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Isparta 32 - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Isparta Atatürk Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-68-aksaray-belediyespor-elaz-gspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-68-aksaray-belediyespor-elaz-gspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:68 AKSARAY | 2. Lig | นัด31 | 🏟️ | Elazığspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด31 | 🏟️ | Ela
+ zığspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-68-aksaray-belediyespor-elaz-gspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-68-aksaray-belediyespor-elaz-gspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:68 Aksaray Belediyespor - Elazığspor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-sanl-urfaspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-sanl-urfaspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:68 AKSARAY | 2. Lig | นัด32 | ✈️ | Şanlıurfaspor 🇹
- 🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด32 | ✈️ | Şan
+ lıurfaspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-sanl-urfaspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-sanl-urfaspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Şanlıurfaspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-68-aksaray-belediyespor-erbaaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-68-aksaray-belediyespor-erbaaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:68 AKSARAY | 2. Lig | นัด33 | 🏟️ | Erbaaspor 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด33 | 🏟️ | Erb
+ aaspor 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-68-aksaray-belediyespor-erbaaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-68-aksaray-belediyespor-erbaaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:68 Aksaray Belediyespor - Erbaaspor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-menemen-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-menemen-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:68 AKSARAY | 2. Lig | นัด34 | ✈️ | Menemen 🇹🇷
+SUMMARY:68 AKSARAY | TFF 2. Lig · Beyaz Grup | นัด34 | ✈️ | Mene
+ men 🇹🇷
 DESCRIPTION:รอยืนยันเวลา · ทีเอฟเอ
- ฟ 2. ลีก
+ ฟ 2. ลีก · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-menemen-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-menemen-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Menemen - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ที
- เอฟเอฟ 2. ลีก
+ เอฟเอฟ 2. ลีก · Beyaz Grup
 LOCATION:Menemen İlçe Stadyumu
 END:VEVENT
 END:VCALENDAR

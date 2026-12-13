@@ -4,162 +4,163 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Şanlıurfaspor · Totes les competicions
-X-WR-CALDESC:Totes les competicions: 2. Lig\, Turkish Cup.
-X-SPORTCAL-COMBINED:lig2tr,turkishcup
+X-WR-CALDESC:Totes les competicions: TFF 2. Lig\, Turkish Cup.
+X-SPORTCAL-COMBINED:lig2trwhite,turkishcup
 BEGIN:VEVENT
-UID:lig2tr-20260906-sanl-urfaspor-ankaraspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-sanl-urfaspor-ankaraspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা1 | 🏟️ | Ankaraspor 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা1 | 🏟️
+  | Ankaraspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260906-sanl-urfaspor-ankaraspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260906-sanl-urfaspor-ankaraspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Şanlıurfaspor 1-0 Ankaraspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-sebatspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-sebatspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা2 | ✈️ | Sebatspor 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Yavuz Selim Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা2 | ✈️ 
+ | Sebatspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260913-sebatspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260913-sebatspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Sebatspor 3-3 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Yavuz Selim Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-sanl-urfaspor-adana-demirspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-sanl-urfaspor-adana-demirspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা3 | 🏟️ | Adana Demirspor
-  🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা3 | 🏟️
+  | Adana Demirspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260920-sanl-urfaspor-adana-demirspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260920-sanl-urfaspor-adana-demirspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Şanlıurfaspor 1-1 Adana Demirspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-aliaga-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-aliaga-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা4 | ✈️ | Aliağa 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Aliağa Atatürk Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা4 | ✈️ 
+ | Aliağa 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20260927-aliaga-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20260927-aliaga-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:Aliağa 2-1 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Aliağa Atatürk Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-sanl-urfaspor-guzide-gebzespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-sanl-urfaspor-guzide-gebzespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা5 | 🏟️ | Güzide Gebzesp
- or 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা5 | 🏟️
+  | Güzide Gebzespor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261004-sanl-urfaspor-guzide-gebzespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261004-sanl-urfaspor-guzide-gebzespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:Şanlıurfaspor 1-1 Güzide Gebzespor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-corluspor-1947-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-corluspor-1947-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা6 | ✈️ | Çorluspor 1947 
- 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : General Basri Saran Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা6 | ✈️ 
+ | Çorluspor 1947 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261011-corluspor-1947-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261011-corluspor-1947-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Çorluspor 1947 2-3 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:General Basri Saran Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-sanl-urfaspor-hatayspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-sanl-urfaspor-hatayspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা7 | 🏟️ | Hatayspor 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা7 | 🏟️
+  | Hatayspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261018-sanl-urfaspor-hatayspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261018-sanl-urfaspor-hatayspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Şanlıurfaspor 4-2 Hatayspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-arnavutkoy-belediyespor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-arnavutkoy-belediyespor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা8 | ✈️ | Arnavutköy Bele
- diyespor 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Bolluca
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা8 | ✈️ 
+ | Arnavutköy Belediyespor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Bolluca
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261025-arnavutkoy-belediyespor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261025-arnavutkoy-belediyespor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Arnavutköy Belediyespor 0-2 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Bolluca
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-sanl-urfaspor-golcukspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ŞANLIURFASPOR | তুর্কি কাপ | তৃতীয় 
@@ -169,7 +170,7 @@ DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-sanl-urfaspor-golcukspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Şanlıurfaspor 3-1 Gölcükspor
@@ -177,122 +178,122 @@ DESCRIPTION:তুর্কি কাপ
 LOCATION:11 Nisan\, Sanliurfa
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-sanl-urfaspor-isparta-32-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-sanl-urfaspor-isparta-32-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা9 | 🏟️ | Isparta 32 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা9 | 🏟️
+  | Isparta 32 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261101-sanl-urfaspor-isparta-32@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261101-sanl-urfaspor-isparta-32@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Şanlıurfaspor 4-0 Isparta 32
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-elaz-gspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-elaz-gspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা10 | ✈️ | Elazığspor 
- 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Elazığ Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা10 | ✈️
+  | Elazığspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261108-elaz-gspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261108-elaz-gspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Elazığspor 1-0 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Elazığ Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-kastamonuspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-kastamonuspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা11 | ✈️ | Kastamonuspor 
- 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Gazi Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা11 | ✈️
+  | Kastamonuspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261114-kastamonuspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261114-kastamonuspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:Kastamonuspor 1-6 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Gazi Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-sanl-urfaspor-erbaaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-sanl-urfaspor-erbaaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা12 | 🏟️ | Erbaaspor 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা12 | 🏟
+ ️ | Erbaaspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261118-sanl-urfaspor-erbaaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261118-sanl-urfaspor-erbaaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Şanlıurfaspor 2-1 Erbaaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-menemen-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-menemen-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা13 | ✈️ | Menemen 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Menemen İlçe Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা13 | ✈️
+  | Menemen 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Menemen İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261122-menemen-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261122-menemen-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Menemen 1-1 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Menemen İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-sanl-urfaspor-somaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-sanl-urfaspor-somaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা14 | 🏟️ | Somaspor 🇹
- 🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : 11 Nisan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা14 | 🏟
+ ️ | Somaspor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: 11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261129-sanl-urfaspor-somaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261129-sanl-urfaspor-somaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Şanlıurfaspor 3-2 Somaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-sanl-urfaspor-umraniyespor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:ŞANLIURFASPOR | তুর্কি কাপ | চতুর্থ 
@@ -302,7 +303,7 @@ DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · তুর্কি
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-sanl-urfaspor-umraniyespor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261213T164635Z
 DTSTART:20261201T103000Z
 DTEND:20261201T121500Z
 SUMMARY:Şanlıurfaspor 0-7 Ümraniyespor
@@ -310,421 +311,421 @@ DESCRIPTION:তুর্কি কাপ
 LOCATION:11 Nisan\, Sanliurfa
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-68-aksaray-belediyespor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-68-aksaray-belediyespor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা15 | ✈️ | 68 Aksaray Bele
- diyespor 🇹🇷
-DESCRIPTION:টিএফএফ 2. লিগ\nস্টেডিয়াম
- : Dağılgan Stadyumu
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা15 | ✈️
+  | 68 Aksaray Belediyespor 🇹🇷
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup\nস্টেড
+ িয়াম: Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261206-68-aksaray-belediyespor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261206-68-aksaray-belediyespor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:68 Aksaray Belediyespor 0-2 Şanlıurfaspor
-DESCRIPTION:টিএফএফ 2. লিগ
+DESCRIPTION:টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Dağılgan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-sanl-urfaspor-inegol-kafkasspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-sanl-urfaspor-inegol-kafkasspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা16 | 🏟️ | İnegöl Kafka
- sspor 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা16 | 🏟
+ ️ | İnegöl Kafkasspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261213-sanl-urfaspor-inegol-kafkasspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261213-sanl-urfaspor-inegol-kafkasspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Şanlıurfaspor - İnegöl Kafkasspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-musspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-musspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা17 | ✈️ | Muşspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা17 | ✈️
+  | Muşspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20261220-musspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20261220-musspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Muşspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Muş Şehir Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-ankaraspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-ankaraspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা18 | ✈️ | Ankaraspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা18 | ✈️
+  | Ankaraspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270117-ankaraspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270117-ankaraspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Ankaraspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Sincan 15 Temmuz Milli Birlik Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-sanl-urfaspor-sebatspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-sanl-urfaspor-sebatspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা19 | 🏟️ | Sebatspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা19 | 🏟
+ ️ | Sebatspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270124-sanl-urfaspor-sebatspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270124-sanl-urfaspor-sebatspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Şanlıurfaspor - Sebatspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-adana-demirspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-adana-demirspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা20 | ✈️ | Adana Demirspor
-  🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা20 | ✈️
+  | Adana Demirspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270131-adana-demirspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270131-adana-demirspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Adana Demirspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Yeni Adana Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-sanl-urfaspor-aliaga-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-sanl-urfaspor-aliaga-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা21 | 🏟️ | Aliağa 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা21 | 🏟
+ ️ | Aliağa 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270207-sanl-urfaspor-aliaga@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270207-sanl-urfaspor-aliaga@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Şanlıurfaspor - Aliağa · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-guzide-gebzespor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-guzide-gebzespor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা22 | ✈️ | Güzide Gebzesp
- or 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা22 | ✈️
+  | Güzide Gebzespor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270214-guzide-gebzespor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270214-guzide-gebzespor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Güzide Gebzespor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Gebze Alaettin Kurt Stadı
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-sanl-urfaspor-corluspor-1947-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-sanl-urfaspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা23 | 🏟️ | Çorluspor 194
- 7 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা23 | 🏟
+ ️ | Çorluspor 1947 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270220-sanl-urfaspor-corluspor-1947@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270220-sanl-urfaspor-corluspor-1947@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Şanlıurfaspor - Çorluspor 1947 · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-hatayspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-hatayspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা24 | ✈️ | Hatayspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা24 | ✈️
+  | Hatayspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270224-hatayspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270224-hatayspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Hatayspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Fuat Tosyalı Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-sanl-urfaspor-arnavutkoy-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-sanl-urfaspor-arnavutkoy-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা25 | 🏟️ | Arnavutköy Be
- lediyespor 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা25 | 🏟
+ ️ | Arnavutköy Belediyespor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270228-sanl-urfaspor-arnavutkoy-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270228-sanl-urfaspor-arnavutkoy-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Şanlıurfaspor - Arnavutköy Belediyespor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-isparta-32-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-isparta-32-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা26 | ✈️ | Isparta 32 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা26 | ✈️
+  | Isparta 32 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270307-isparta-32-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270307-isparta-32-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Isparta 32 - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Isparta Atatürk Şehir Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-sanl-urfaspor-elaz-gspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-sanl-urfaspor-elaz-gspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা27 | 🏟️ | Elazığspor 
- 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা27 | 🏟
+ ️ | Elazığspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270314-sanl-urfaspor-elaz-gspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270314-sanl-urfaspor-elaz-gspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Şanlıurfaspor - Elazığspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-sanl-urfaspor-kastamonuspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-sanl-urfaspor-kastamonuspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা28 | 🏟️ | Kastamonuspor 
- 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা28 | 🏟
+ ️ | Kastamonuspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270320-sanl-urfaspor-kastamonuspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270320-sanl-urfaspor-kastamonuspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Şanlıurfaspor - Kastamonuspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erbaaspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-erbaaspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা29 | ✈️ | Erbaaspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা29 | ✈️
+  | Erbaaspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270324-erbaaspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270324-erbaaspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Erbaaspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Erbaa İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-sanl-urfaspor-menemen-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-sanl-urfaspor-menemen-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা30 | 🏟️ | Menemen 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা30 | 🏟
+ ️ | Menemen 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270328-sanl-urfaspor-menemen@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270328-sanl-urfaspor-menemen@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:Şanlıurfaspor - Menemen · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-somaspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-somaspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা31 | ✈️ | Somaspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা31 | ✈️
+  | Somaspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270404-somaspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270404-somaspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Somaspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:Nazım Yavuz Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-sanl-urfaspor-68-aksaray-belediyespor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-sanl-urfaspor-68-aksaray-belediyespor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা32 | 🏟️ | 68 Aksaray Bel
- ediyespor 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা32 | 🏟
+ ️ | 68 Aksaray Belediyespor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270411-sanl-urfaspor-68-aksaray-belediyespor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270411-sanl-urfaspor-68-aksaray-belediyespor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Şanlıurfaspor - 68 Aksaray Belediyespor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-inegol-kafkasspor-sanl-urfaspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-inegol-kafkasspor-sanl-urfaspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা33 | ✈️ | İnegöl Kafkas
- spor 🇹🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা33 | ✈️
+  | İnegöl Kafkasspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270418-inegol-kafkasspor-sanl-urfaspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270418-inegol-kafkasspor-sanl-urfaspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:İnegöl Kafkasspor - Şanlıurfaspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:İnegöl İlçe Stadyumu
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-sanl-urfaspor-musspor-dia@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-sanl-urfaspor-musspor-dia@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:ŞANLIURFASPOR | 2. Lig | ম্যা34 | 🏟️ | Muşspor 🇹
- 🇷
+SUMMARY:ŞANLIURFASPOR | TFF 2. Lig · Beyaz Grup | ম্যা34 | 🏟
+ ️ | Muşspor 🇹🇷
 DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ট
- িএফএফ 2. লিগ
+ িএফএফ 2. লিগ · Beyaz Grup
 END:VEVENT
 BEGIN:VEVENT
-UID:lig2tr-20270424-sanl-urfaspor-musspor@sportcal
-DTSTAMP:20261212T011122Z
+UID:lig2trwhite-20270424-sanl-urfaspor-musspor@sportcal
+DTSTAMP:20261213T164635Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Şanlıurfaspor - Muşspor · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
- · টিএফএফ 2. লিগ
+ · টিএফএফ 2. লিগ · Beyaz Grup
 LOCATION:11 Nisan Stadyumu
 END:VEVENT
 END:VCALENDAR
