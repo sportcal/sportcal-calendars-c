@@ -8,56 +8,60 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AVENIR BEGGEN | लग्ज़मबर्ग कप | दूस
  रा दौर | ✈️ | Les Ardoisiers Perlé 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Les Ardoisiers Perlé 0-7 Avenir Beggen
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:AVENIR BEGGEN | लग्ज़मबर्ग कप | राउ
  ंड ऑफ़ 32 | 🏟️ | UNA Strassen 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Avenir Beggen 3-0 UNA Strassen
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AVENIR BEGGEN | लग्ज़मबर्ग कप | राउ
  ंड ऑफ़ 16 | 🏟️ | Union Titus Pétange 🇱🇺
-DESCRIPTION:समय पुष्टि लंबित · लग्ज़
- मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Avenir Beggen - Union Titus Pétange · TBD
-DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
- का समय अभी आधिकारिक नहीं है।
-  · लग्ज़मबर्ग कप
+SUMMARY:Avenir Beggen 1-3 Union Titus Pétange
+DESCRIPTION:लग्ज़मबर्ग कप\nअतिरिक्त
+  समय के बाद।
+LOCATION:Stade rue Henri Dunant\, Luxembourg
 END:VEVENT
 END:VCALENDAR

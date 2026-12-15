@@ -8,41 +8,44 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CAERNARFON | Wales कप | दूसरा दौर | ✈️ | Fl
  int Town United 🇬🇧
-DESCRIPTION:Wales कप
+DESCRIPTION:Wales कप\nस्टेडियम: Essity Stadium\, [[Flin
+ t
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Flint Town United 1-3 Caernarfon Town
 DESCRIPTION:Wales कप
+LOCATION:Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:CAERNARFON | Wales कप | तीसरा दौर | 🏟️ | H
  olywell Town 🇬🇧
-DESCRIPTION:Wales कप
+DESCRIPTION:Wales कप\nस्टेडियम: The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Caernarfon Town 4-0 Holywell Town
 DESCRIPTION:Wales कप
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CAERNARFON | Wales कप | चौथा दौर | 🏟️ | Camb
@@ -51,12 +54,13 @@ DESCRIPTION:समय पुष्टि लंबित · Wales कप
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Caernarfon Town - Cambrian United · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · Wales कप
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 END:VCALENDAR

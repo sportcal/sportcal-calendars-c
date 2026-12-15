@@ -8,36 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-blaenau-ffestiniog-amateur-rhos-united-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BLAENAU FFESTINIOG AMATEUR | Wales 컵 | 첫 번째 예선 라운
  드 | 🏟️ | Rhos United 🇬🇧
-DESCRIPTION:Wales 컵
+DESCRIPTION:Wales 컵\n경기장: Cae Clyd\, Blaenau Ffestiniog
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-blaenau-ffestiniog-amateur-rhos-united@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Blaenau Ffestiniog Amateur 1-1 Rhos United
 DESCRIPTION:Wales 컵\nBlaenau Ffestiniog Amateur won 6–5 on penalties.
+LOCATION:Cae Clyd\, Blaenau Ffestiniog
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llay-welfare-blaenau-ffestiniog-amateur-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BLAENAU FFESTINIOG AMATEUR | Wales 컵 | 두 번째 예선 라운
  드 | ✈️ | Llay Welfare 🇬🇧
-DESCRIPTION:Wales 컵
+DESCRIPTION:Wales 컵\n경기장: The Ring\, Llay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-llay-welfare-blaenau-ffestiniog-amateur@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Llay Welfare 3-2 Blaenau Ffestiniog Amateur
 DESCRIPTION:Wales 컵
+LOCATION:The Ring\, Llay
 END:VEVENT
 END:VCALENDAR

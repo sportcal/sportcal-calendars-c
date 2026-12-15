@@ -9,38 +9,42 @@ X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:liechtensteincup-20260809-usv-eschen-mauren-ii-fc-triesenberg-dia@sport
  cal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:FC TRIESENBERG | लिचेंस्टीन कप | पहल
  ा प्रारंभिक दौर | ✈️ | USV Eschen-Mauren II 
  🇱🇮
-DESCRIPTION:लिचेंस्टीन कप
+DESCRIPTION:लिचेंस्टीन कप\nस्टेडियम
+ : Sportpark Eschen-Mauren
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260809-usv-eschen-mauren-ii-fc-triesenberg@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:USV Eschen-Mauren II 1-4 FC Triesenberg
 DESCRIPTION:लिचेंस्टीन कप
+LOCATION:Sportpark Eschen-Mauren
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260909-fc-vaduz-ii-fc-triesenberg-dia@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:FC TRIESENBERG | लिचेंस्टीन कप | दूस
  रा प्रारंभिक दौर | ✈️ | FC Vaduz II 🇱
  🇮
-DESCRIPTION:लिचेंस्टीन कप
+DESCRIPTION:लिचेंस्टीन कप\nस्टेडियम
+ : Rheinpark StadionVaduz\, Liechtenstein
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20260909-fc-vaduz-ii-fc-triesenberg@sportcal
-DTSTAMP:20261212T025402Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:FC Vaduz II 3-0 FC Triesenberg
 DESCRIPTION:लिचेंस्टीन कप
+LOCATION:Rheinpark StadionVaduz\, Liechtenstein
 END:VEVENT
 END:VCALENDAR

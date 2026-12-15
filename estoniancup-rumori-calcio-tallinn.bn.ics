@@ -9,37 +9,41 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:RUMORI CALCIO TALLINN | এস্তোনিয়া কাপ | 
  রাউন্ড অব 64 | ✈️ | Kohvile 🇪🇪
-DESCRIPTION:এস্তোনিয়া কাপ
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Pärnu Rannastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Kohvile 1-4 Rumori Calcio Tallinn
 DESCRIPTION:এস্তোনিয়া কাপ\nঅতিরিক্
  ত সময়ের পর।
+LOCATION:Pärnu Rannastaadion
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260805-rumori-calcio-tallinn-tammeka-dia@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:RUMORI CALCIO TALLINN | এস্তোনিয়া কাপ | 
  রাউন্ড অব 32 | 🏟️ | Tammeka 🇪🇪
-DESCRIPTION:এস্তোনিয়া কাপ
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Kalevi Keskstaadion artificial turf
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260805-rumori-calcio-tallinn-tammeka@sportcal
-DTSTAMP:20261212T025235Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:Rumori Calcio Tallinn 0-1 Tammeka
 DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Kalevi Keskstaadion artificial turf
 END:VEVENT
 END:VCALENDAR

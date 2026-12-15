@@ -8,19 +8,21 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sv-waldhof-mannheim-fc-kaiserslautern-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
-SUMMARY:MANNHEIM | 德國盃 | 第1輪 | 🏟️ | FC Kaiserslautern 🇩
- 🇪
-DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 德國盃
+SUMMARY:MANNHEIM | 德國盃 | 第1輪 | 🏟️ | 1. FC Kaiserslautern 
+ 🇩🇪
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 德國盃\n球場: Carl-Benz-S
+ tadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260821-sv-waldhof-mannheim-fc-kaiserslautern@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260821T160000Z
 DTEND:20260821T174500Z
-SUMMARY:SV Waldhof Mannheim 0-1 FC Kaiserslautern
+SUMMARY:SV Waldhof Mannheim 0-1 1. FC Kaiserslautern
 DESCRIPTION:德國盃
+LOCATION:Carl-Benz-Stadion
 END:VEVENT
 END:VCALENDAR

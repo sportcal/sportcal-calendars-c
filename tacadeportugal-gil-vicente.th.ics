@@ -8,42 +8,46 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:GIL VICENTE | ตาซาเดโปรตุเกส | รอ
  บที่สาม | ✈️ | União de Santarém 🇵🇹
-DESCRIPTION:ตาซาเดโปรตุเกส
+DESCRIPTION:ตาซาเดโปรตุเกส\nสนาม: Campo
+  Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261014-uniao-de-santarem-gil-vicente@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:União de Santarém 2-3 Gil Vicente
 DESCRIPTION:ตาซาเดโปรตุเกส\nหลังต่
  อเวลาพิเศษ
+LOCATION:Campo Chã das Padeiras
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GIL VICENTE | ตาซาเดโปรตุเกส | รอ
  บที่สี่ | 🏟️ | Olhanense 🇵🇹
-DESCRIPTION:ตาซาเดโปรตุเกส
+DESCRIPTION:ตาซาเดโปรตุเกส\nสนาม: Está
+ dio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gil Vicente 3-1 Olhanense
 DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:GIL VICENTE | ตาซาเดโปรตุเกส | รอ
@@ -53,12 +57,13 @@ DESCRIPTION:รอยืนยันเวลา · ตาซาเดโ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-gil-vicente-sporting-braga@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Gil Vicente - Sporting Braga · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ตา
  ซาเดโปรตุเกส
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 END:VCALENDAR

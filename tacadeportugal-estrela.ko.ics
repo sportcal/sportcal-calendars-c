@@ -8,41 +8,44 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-fazendense-estrela-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ESTRELA | 타사 드 포르투갈 | 세 번째 라운드 | ✈️ |
   Fazendense 🇵🇹
-DESCRIPTION:타사 드 포르투갈
+DESCRIPTION:타사 드 포르투갈\n경기장: Estadio Dr. Jose Sousa Gome
+ s\, Fazendas de Almeirim|
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-fazendense-estrela@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Fazendense 1-2 Estrela
 DESCRIPTION:타사 드 포르투갈
+LOCATION:Estadio Dr. Jose Sousa Gomes\, Fazendas de Almeirim|
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-estrela-portimonense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ESTRELA | 타사 드 포르투갈 | 네 번째 라운드 | 🏟️ 
  | Portimonense 🇵🇹
-DESCRIPTION:타사 드 포르투갈
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio José Gomes
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-estrela-portimonense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Estrela 1-0 Portimonense
 DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio José Gomes
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261231-felgueiras-estrela-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ESTRELA | 타사 드 포르투갈 | 다섯 번째 라운드 | ✈
@@ -51,11 +54,12 @@ DESCRIPTION:시작 시간 미확정 · 타사 드 포르투갈
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261231-felgueiras-estrela@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Felgueiras - Estrela · TBD
 DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
  습니다. · 타사 드 포르투갈
+LOCATION:Estádio Dr. Machado de Matos
 END:VEVENT
 END:VCALENDAR

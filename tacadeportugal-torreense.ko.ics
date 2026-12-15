@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:TORREENSE | 타사 드 포르투갈 | 네 번째 라운드 | 🏟
  ️ | Benfica 🇵🇹
-DESCRIPTION:타사 드 포르투갈
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-torreense-benfica@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Torreense 1-3 Benfica
 DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Manuel Marques
 END:VEVENT
 END:VCALENDAR

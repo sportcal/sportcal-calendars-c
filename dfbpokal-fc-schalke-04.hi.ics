@@ -8,25 +8,26 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbpokal-20260824-hallescher-fc-fc-schalke-04-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260824
 DTEND;VALUE=DATE:20260825
 SUMMARY:SCHALKE | डीएफबी-पोकाल | दौर 1 | ✈️
   | Hallescher FC 🇩🇪
 DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · डीएफबी
- -पोकाल
+ -पोकाल\nस्टेडियम: Leuna-Chemie-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260824-hallescher-fc-fc-schalke-04@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260824T184500Z
 DTEND:20260824T203000Z
 SUMMARY:Hallescher FC 2-5 FC Schalke 04
 DESCRIPTION:डीएफबी-पोकाल
+LOCATION:Leuna-Chemie-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sg-dynamo-dresden-dfb-fc-schalke-04-dia@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:SCHALKE | डीएफबी-पोकाल | दौर 2 | ✈️
@@ -36,7 +37,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · डीएफबी
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sg-dynamo-dresden-dfb-fc-schalke-04@sportcal
-DTSTAMP:20261211T175856Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:SG Dynamo Dresden [DFB] 2-0 FC Schalke 04

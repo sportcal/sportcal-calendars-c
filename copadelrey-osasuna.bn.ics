@@ -3,64 +3,64 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Osasuna · কোপা দেল রে
+X-WR-CALNAME:CA Osasuna · কোপা দেল রে
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:copadelrey-20261029-atletico-calatayud-osasuna-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:OSASUNA | কোপা দেল রে | প্রথম রাউ
- ন্ড - Grup 2 | ✈️ | Atlético Calatayud 🇪🇸
+SUMMARY:CA OSASUNA | কোপা দেল রে | প্রথম রা
+ উন্ড - Grup 2 | ✈️ | Atlético Calatayud 🇪🇸
 DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কোপা দে
  ল রে\nস্টেডিয়াম: San Íñigo\, Calatayud
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261029-atletico-calatayud-osasuna@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T180000Z
 DTEND:20261029T194500Z
-SUMMARY:Atlético Calatayud 0-6 Osasuna
+SUMMARY:Atlético Calatayud 0-6 CA Osasuna
 DESCRIPTION:কোপা দেল রে
 LOCATION:San Íñigo\, Calatayud
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261203-amorebieta-osasuna-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:OSASUNA | কোপা দেল রে | দ্বিতীয় 
- রাউন্ড - Grup 1 | ✈️ | Amorebieta 🇪🇸
+SUMMARY:CA OSASUNA | কোপা দেল রে | দ্বিতীয
+ ় রাউন্ড - Grup 1 | ✈️ | Amorebieta 🇪🇸
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে
  ল রে\nস্টেডিয়াম: Urritxe\, Amorebieta-Etxano
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261203-amorebieta-osasuna@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T200000Z
 DTEND:20261203T214500Z
-SUMMARY:Amorebieta 0-3 Osasuna
+SUMMARY:Amorebieta 0-3 CA Osasuna
 DESCRIPTION:কোপা দেল রে
 LOCATION:Urritxe\, Amorebieta-Etxano
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261216-rayo-majadahonda-osasuna-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:OSASUNA | কোপা দেল রে | রাউন্ড অব
-  32 | ✈️ | Rayo Majadahonda 🇪🇸
+SUMMARY:CA OSASUNA | কোপা দেল রে | রাউন্ড অ
+ ব 32 | ✈️ | Rayo Majadahonda 🇪🇸
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে
  ল রে\nস্টেডিয়াম: Estadio Cerro del Espino\, Maj
  adahonda
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261216-rayo-majadahonda-osasuna@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261216T200000Z
 DTEND:20261216T214500Z
-SUMMARY:Rayo Majadahonda - Osasuna
+SUMMARY:Rayo Majadahonda - CA Osasuna
 DESCRIPTION:কোপা দেল রে
 LOCATION:Estadio Cerro del Espino\, Majadahonda
 END:VEVENT

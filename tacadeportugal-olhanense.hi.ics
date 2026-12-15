@@ -8,55 +8,61 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-olhanense-portel-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:OLHANENSE | तासा दे पुर्तगाल | दू
  सरा दौर | 🏟️ | Portel 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio José Arcanjo\, Olhão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-olhanense-portel@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Olhanense 1-0 Portel
 DESCRIPTION:तासा दे पुर्तगाल\nअतिरि
  क्त समय के बाद।
+LOCATION:Estádio José Arcanjo\, Olhão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-olhanense-oliveira-do-hospital-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:OLHANENSE | तासा दे पुर्तगाल | ती
  सरा दौर | 🏟️ | Oliveira do Hospital 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio José Arcanjo\, Olhão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-olhanense-oliveira-do-hospital@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Olhanense 1-1 Oliveira do Hospital
 DESCRIPTION:तासा दे पुर्तगाल\nOlhanense won 6
  –5 on penalties.
+LOCATION:Estádio José Arcanjo\, Olhão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:OLHANENSE | तासा दे पुर्तगाल | चौ
  था दौर | ✈️ | Gil Vicente 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio Cidade de Barcelos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-gil-vicente-olhanense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Gil Vicente 3-1 Olhanense
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Cidade de Barcelos
 END:VEVENT
 END:VCALENDAR

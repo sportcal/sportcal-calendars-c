@@ -3,23 +3,23 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Wierden · 荷蘭盃
+X-WR-CALNAME:Wierden · 荷蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260902-hoogeveen-4-wierden-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260902-4-hoogeveen-4-wierden-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:WIERDEN | 荷蘭盃 | 第一預賽輪 | ✈️ | Hoogeveen 🇳🇱
 DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Hoogeveen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260902-hoogeveen-4-wierden@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260902-4-hoogeveen-4-wierden@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
-SUMMARY:Hoogeveen 2-2 (4) Wierden
+SUMMARY:Hoogeveen 2-2 Wierden
 DESCRIPTION:荷蘭盃
 LOCATION:Hoogeveen
 END:VEVENT

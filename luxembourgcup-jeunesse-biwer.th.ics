@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-schouweiler-jeunesse-biwer-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:JEUNESSE BIWER | ถ้วย ลักเซมเบิร์ก 
@@ -18,7 +18,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-schouweiler-jeunesse-biwer@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Schouweiler 1-4 Jeunesse Biwer
@@ -27,19 +27,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-biwer-koeppchen-wormeldange-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:JEUNESSE BIWER | ถ้วย ลักเซมเบิร์ก 
  | รอบที่สอง | 🏟️ | Koeppchen Wormeldange 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Achille Hammerel
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-biwer-koeppchen-wormeldange@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Jeunesse Biwer 1-3 Koeppchen Wormeldange
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Achille Hammerel
 END:VEVENT
 END:VCALENDAR

@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-bangor-amateurs-albert-foundry-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ALBERT FOUNDRY | ถ้วย Northern Ireland | รอบแรก
   | ✈️ | Bangor Amateurs 🇬🇧
-DESCRIPTION:ถ้วย Northern Ireland
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: [[Ballyvarnet\, Cl
+ andeboye
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-bangor-amateurs-albert-foundry@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Bangor Amateurs 0-2 Albert Foundry
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:[[Ballyvarnet\, Clandeboye
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ALBERT FOUNDRY | ถ้วย Northern Ireland | รอบที่
@@ -34,7 +36,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:St Matthews 2-3 Albert Foundry
@@ -42,19 +44,21 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-albert-foundry-abbey-villa-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ALBERT FOUNDRY | ถ้วย Northern Ireland | รอบที่
  สาม | 🏟️ | Abbey Villa 🇬🇧
-DESCRIPTION:ถ้วย Northern Ireland
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Paisley Park Sport
+ splex\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-albert-foundry-abbey-villa@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Albert Foundry 0-3 Abbey Villa
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Paisley Park Sportsplex\, Belfast
 END:VEVENT
 END:VCALENDAR

@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-rhos-aelwyd-saltney-town-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:SALTNEY TOWN | Wales 컵 | 첫 번째 예선 라운드 | ✈️ | R
  hos Aelwyd 🇬🇧
-DESCRIPTION:Wales 컵
+DESCRIPTION:Wales 컵\n경기장: Ponciau Park\, Ponciau
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-rhos-aelwyd-saltney-town@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Rhos Aelwyd 1-0 Saltney Town
 DESCRIPTION:Wales 컵
+LOCATION:Ponciau Park\, Ponciau
 END:VEVENT
 END:VCALENDAR

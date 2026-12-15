@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Utrecht · เคเอ็นวีบี เบเกอ
+X-WR-CALNAME:FC Utrecht · เคเอ็นวีบี เบเกอ
  ร์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261029-kozakken-boys-1-utrecht-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-3-kozakken-boys-1-utrecht-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:UTRECHT | เคเอ็นวีบี เบเกอร์ | 
@@ -19,17 +19,17 @@ DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · เคเ
  aaier\, Werkendam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261029-kozakken-boys-1-utrecht@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261029-3-kozakken-boys-1-utrecht@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T174500Z
 DTEND:20261029T193000Z
-SUMMARY:Kozakken Boys 0-1 (1) Utrecht
+SUMMARY:Kozakken Boys 0-1 FC Utrecht
 DESCRIPTION:เคเอ็นวีบี เบเกอร์
 LOCATION:Sportpark de Zwaaier\, Werkendam
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261203-emmen-1-utrecht-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261203-2-emmen-1-utrecht-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:UTRECHT | เคเอ็นวีบี เบเกอร์ | 
@@ -39,17 +39,17 @@ DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · เคเ
  k\, Emmen
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261203-emmen-1-utrecht@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261203-2-emmen-1-utrecht@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261203T174500Z
 DTEND:20261203T193000Z
-SUMMARY:Emmen 2-5 (1) Utrecht
+SUMMARY:Emmen 2-5 FC Utrecht
 DESCRIPTION:เคเอ็นวีบี เบเกอร์
 LOCATION:De Oude Meerdijk\, Emmen
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20270114-hoek-3-az-1-utrecht-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:UTRECHT | เคเอ็นวีบี เบเกอร์ | 
@@ -59,10 +59,10 @@ DESCRIPTION:รอยืนยันเวลา · เคเอ็นว
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20270114-hoek-3-az-1-utrecht@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Hoek (3) / AZ - (1) Utrecht · TBD
+SUMMARY:Hoek (3) / AZ - FC Utrecht · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · เค
  เอ็นวีบี เบเกอร์

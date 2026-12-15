@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SANDWEILER | 룩셈부르크 컵 | 첫 번째 라운드 | ✈️ | 
  Colmarberg 🇱🇺
-DESCRIPTION:룩셈부르크 컵
+DESCRIPTION:룩셈부르크 컵\n경기장: Stade Josy Barthel\, Luxembourg
+  City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-colmarberg-sandweiler@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Colmarberg 0-4 Sandweiler
 DESCRIPTION:룩셈부르크 컵
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SANDWEILER | 룩셈부르크 컵 | 두 번째 라운드 | 🏟️ |
   Wiltz 71 🇱🇺
-DESCRIPTION:룩셈부르크 컵
+DESCRIPTION:룩셈부르크 컵\n경기장: Stade Norbert Hübsch\, Sandwei
+ ler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:룩셈부르크 컵
+LOCATION:Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 END:VCALENDAR

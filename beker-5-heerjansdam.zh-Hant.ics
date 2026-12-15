@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(5) Heerjansdam · 荷蘭盃
+X-WR-CALNAME:Heerjansdam · 荷蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:beker-20260902-groene-ster-5-heerjansdam-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:HEERJANSDAM | 荷蘭盃 | 第一預賽輪 | ✈️ | Groene Ster 
@@ -18,10 +18,10 @@ DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Heerlerheid
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260902-groene-ster-5-heerjansdam@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
-SUMMARY:Groene Ster 2-1 (5) Heerjansdam
+SUMMARY:Groene Ster 2-1 Heerjansdam
 DESCRIPTION:荷蘭盃
 LOCATION:Heerlerheide
 END:VEVENT

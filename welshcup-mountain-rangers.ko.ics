@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-caerwys-mountain-rangers-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MOUNTAIN RANGERS | Wales 컵 | 첫 번째 예선 라운드 | ✈️
@@ -17,7 +17,7 @@ DESCRIPTION:Wales 컵
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-caerwys-mountain-rangers@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Caerwys 1-1 Mountain Rangers
@@ -25,19 +25,21 @@ DESCRIPTION:Wales 컵\nMountain Rangers won 3–2 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260821-menai-bridge-tigers-mountain-rangers-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:MOUNTAIN RANGERS | Wales 컵 | 두 번째 예선 라운드 | ✈️
   | Menai Bridge Tigers 🇬🇧
-DESCRIPTION:Wales 컵
+DESCRIPTION:Wales 컵\n경기장: Treborth Playing Fields\, Bangor Universi
+ ty|
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260821-menai-bridge-tigers-mountain-rangers@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:Menai Bridge Tigers 6-1 Mountain Rangers
 DESCRIPTION:Wales 컵
+LOCATION:Treborth Playing Fields\, Bangor University|
 END:VEVENT
 END:VCALENDAR

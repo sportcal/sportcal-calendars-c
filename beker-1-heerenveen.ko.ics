@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Heerenveen · KNVB 베이커
+X-WR-CALNAME:sc Heerenveen · KNVB 베이커
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HEERENVEEN | KNVB 베이커 | 첫 번째 라운드 | ✈️ | Excel
@@ -17,12 +17,50 @@ DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · KNVB 베이커\n경기장:
  Sportpark Dijkpolder\, Maassluis
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
-SUMMARY:Excelsior Maassluis 0-2 (1) Heerenveen
+SUMMARY:Excelsior Maassluis 0-2 sc Heerenveen
 DESCRIPTION:KNVB 베이커
 LOCATION:Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:HEERENVEEN | KNVB 베이커 | 두 번째 라운드 | 🏟️ | De T
+ reffers 🇳🇱
+DESCRIPTION:킥오프: 18:45 (Europe/Madrid) · KNVB 베이커\n경기장: 
+ Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T174500Z
+DTEND:20261202T193000Z
+SUMMARY:sc Heerenveen 3-0 De Treffers
+DESCRIPTION:KNVB 베이커
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HEERENVEEN | KNVB 베이커 | 16강전 | 🏟️ | Excelsior '31 / 
+ (1) NEC 🇳🇱
+DESCRIPTION:시작 시간 미확정 · KNVB 베이커
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:sc Heerenveen - Excelsior '31 / (1) NEC · TBD
+DESCRIPTION:미확정: 시작 시간은 아직 공식 발표되지 않았
+ 습니다. · KNVB 베이커
+LOCATION:Abe Lenstra Stadion
 END:VEVENT
 END:VCALENDAR

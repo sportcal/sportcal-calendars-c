@@ -8,58 +8,64 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-sacavenense-farense-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:FARENSE | तासा दे पुर्तगाल | दूस
  रा दौर | ✈️ | Sacavenense 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio do Sport Grupo Sacavenense
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-sacavenense-farense@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sacavenense 0-1 Farense
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio do Sport Grupo Sacavenense
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-farense-marco-09-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:FARENSE | तासा दे पुर्तगाल | तीस
  रा दौर | 🏟️ | Marco 09 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-farense-marco-09@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Farense 3-0 Marco 09
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-farense-fatima-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:FARENSE | तासा दे पुर्तगाल | चौथ
  ा दौर | 🏟️ | Fátima 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-farense-fatima@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Farense 1-0 Fátima
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:FARENSE | तासा दे पुर्तगाल | पाँ
@@ -69,12 +75,13 @@ DESCRIPTION:समय पुष्टि लंबित · तासा
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Farense - Académica · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · तासा दे पुर्तगाल
+LOCATION:Estádio de São Luís
 END:VEVENT
 END:VCALENDAR

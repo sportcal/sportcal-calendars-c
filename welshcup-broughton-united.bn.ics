@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-penycae-broughton-united-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BROUGHTON UNITED | Wales কাপ | প্রথম বাছা
  ই পর্ব | ✈️ | Penycae 🇬🇧
-DESCRIPTION:Wales কাপ
+DESCRIPTION:Wales কাপ\nস্টেডিয়াম: The Riverside 
+ Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-penycae-broughton-united@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Penycae 4-2 Broughton United
 DESCRIPTION:Wales কাপ
+LOCATION:The Riverside Arena
 END:VEVENT
 END:VCALENDAR

@@ -3,27 +3,26 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(6) RKVV Zwaluw VFC · কেএনভিবি বেকা
- র
+X-WR-CALNAME:RKVV Zwaluw VFC · কেএনভিবি বেকার
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260902-purmersteijn-6-rkvv-zwaluw-vfc-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260902-4-purmersteijn-6-rkvv-zwaluw-vfc-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
-SUMMARY:ZWALUW VFC | কেএনভিবি বেকার | প্র
- থম প্রাথমিক পর্ব | ✈️ | Purmersteijn 🇳
- 🇱
+SUMMARY:RKVV ZWALUW VFC | কেএনভিবি বেকার | প্
+ রথম প্রাথমিক পর্ব | ✈️ | Purmersteijn 
+ 🇳🇱
 DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
  ি বেকার\nস্টেডিয়াম: Purmerend
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260902-purmersteijn-6-rkvv-zwaluw-vfc@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260902-4-purmersteijn-6-rkvv-zwaluw-vfc@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
-SUMMARY:Purmersteijn 4-3 (6) RKVV Zwaluw VFC
+SUMMARY:Purmersteijn 4-3 RKVV Zwaluw VFC
 DESCRIPTION:কেএনভিবি বেকার
 LOCATION:Purmerend
 END:VEVENT

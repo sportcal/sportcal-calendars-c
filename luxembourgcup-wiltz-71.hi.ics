@@ -8,56 +8,60 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | लग्ज़मबर्ग कप | दूसरा 
  दौर | ✈️ | Sandweiler 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | लग्ज़मबर्ग कप | राउंड 
  ऑफ़ 32 | ✈️ | Progrès Niederkorn 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | लग्ज़मबर्ग कप | राउंड 
  ऑफ़ 16 | ✈️ | Mondorf-les-Bains 🇱🇺
-DESCRIPTION:समय पुष्टि लंबित · लग्ज़
- मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
-DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
- का समय अभी आधिकारिक नहीं है।
-  · लग्ज़मबर्ग कप
+SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71
+DESCRIPTION:लग्ज़मबर्ग कप\nअतिरिक्त
+  समय के बाद।
+LOCATION:Stade John Grün
 END:VEVENT
 END:VCALENDAR

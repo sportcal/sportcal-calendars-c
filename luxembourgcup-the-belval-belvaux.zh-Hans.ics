@@ -9,55 +9,58 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:THE BELVAL BELVAUX | 卢森堡杯 | 第二轮 | ✈️ | Moutfort-M
  edingen 🇱🇺
-DESCRIPTION:卢森堡杯
+DESCRIPTION:卢森堡杯\n球场: Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-moutfort-medingen-the-belval-belvaux@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Moutfort-Medingen 1-4 The Belval Belvaux
 DESCRIPTION:卢森堡杯
+LOCATION:Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck-dia@sportc
  al
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:THE BELVAL BELVAUX | 卢森堡杯 | 32强赛 | 🏟️ | Etzella Et
  telbruck 🇱🇺
-DESCRIPTION:卢森堡杯
+DESCRIPTION:卢森堡杯\n球场: Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-the-belval-belvaux-etzella-ettelbruck@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:The Belval Belvaux 4-4 Etzella Ettelbruck
 DESCRIPTION:卢森堡杯\nThe Belval Belvaux won 4–3 on penalties. After 
  extra time.
+LOCATION:Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:THE BELVAL BELVAUX | 卢森堡杯 | 16强赛 | 🏟️ | Differdang
  e 03 🇱🇺
-DESCRIPTION:开赛时间待确认 · 卢森堡杯
+DESCRIPTION:卢森堡杯\n球场: Stade FC The Belval
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-the-belval-belvaux-differdange-03@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:The Belval Belvaux - Differdange 03 · TBD
-DESCRIPTION:待确认：开赛时间尚未正式公布。 · 卢森堡杯
+SUMMARY:The Belval Belvaux 2-7 Differdange 03
+DESCRIPTION:卢森堡杯
+LOCATION:Stade FC The Belval
 END:VEVENT
 END:VCALENDAR

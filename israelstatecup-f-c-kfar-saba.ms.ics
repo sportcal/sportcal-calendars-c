@@ -8,36 +8,38 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:israelstatecup-20261013-f-c-arad-f-c-kfar-saba-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:FC KFAR SABA | State Cup | Pusingan keenam | ✈️ | F.C. Arad 
  🇮🇱
-DESCRIPTION:Piala Negara Israel
+DESCRIPTION:Piala Negara Israel\nStadium: Municipal Stadium\, [[Arad
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261013-f-c-arad-f-c-kfar-saba@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:F.C. Arad 0-3 F.C. Kfar Saba
 DESCRIPTION:Piala Negara Israel
+LOCATION:Municipal Stadium\, [[Arad
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261028-f-c-kfar-saba-f-c-kiryat-yam-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FC KFAR SABA | State Cup | Pusingan ketujuh | 🏟️ | F.C. Kiryat
   Yam 🇮🇱
-DESCRIPTION:Piala Negara Israel
+DESCRIPTION:Piala Negara Israel\nStadium: Levita Stadium\, Kfar Saba
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261028-f-c-kfar-saba-f-c-kiryat-yam@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:F.C. Kfar Saba 0-2 F.C. Kiryat Yam
 DESCRIPTION:Piala Negara Israel\nSelepas masa tambahan.
+LOCATION:Levita Stadium\, Kfar Saba
 END:VEVENT
 END:VCALENDAR

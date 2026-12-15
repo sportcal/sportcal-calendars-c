@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kopstal-33-progres-niederkorn-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:PROGRÈS | लग्ज़मबर्ग कप | दूसरा 
  दौर | ✈️ | Kopstal 33 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kopstal-33-progres-niederkorn@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Kopstal 33 0-7 Progrès Niederkorn
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:PROGRÈS | लग्ज़मबर्ग कप | राउंड 
  ऑफ़ 32 | 🏟️ | Wiltz 71 🇱🇺
-DESCRIPTION:लग्ज़मबर्ग कप
+DESCRIPTION:लग्ज़मबर्ग कप\nस्टेडियम
+ : Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
 DESCRIPTION:लग्ज़मबर्ग कप
+LOCATION:Stade Jos Haupert\, Niederkorn
 END:VEVENT
 END:VCALENDAR

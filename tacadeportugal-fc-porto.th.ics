@@ -8,25 +8,27 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20261120-fc-porto-paredes-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:PORTO | ตาซาเดโปรตุเกส | รอบท
  ี่สี่ | 🏟️ | Paredes 🇵🇹
-DESCRIPTION:ตาซาเดโปรตุเกส
+DESCRIPTION:ตาซาเดโปรตุเกส\nสนาม: Está
+ dio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261120-fc-porto-paredes@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:FC Porto 1-1 Paredes
 DESCRIPTION:ตาซาเดโปรตุเกส\nFC Porto won 3–1 
  on penalties.
+LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-uniao-de-leiria-fc-porto-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:PORTO | ตาซาเดโปรตุเกส | รอบท
@@ -36,12 +38,13 @@ DESCRIPTION:รอยืนยันเวลา · ตาซาเดโ
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261217-uniao-de-leiria-fc-porto@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:União de Leiria - FC Porto · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ตา
  ซาเดโปรตุเกส
+LOCATION:Estádio Dr. Magalhães Pessoa
 END:VEVENT
 END:VCALENDAR

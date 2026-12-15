@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:futsalcl-20270208-futsal-minerva-barca-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:BARÇA | ฟุตซอล แชมเปียนส์ลีก
@@ -20,17 +20,18 @@ DESCRIPTION:รอยืนยันเวลา · UEFA Futsal Champions L
 END:VEVENT
 BEGIN:VEVENT
 UID:futsalcl-20270208-futsal-minerva-barca@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:Futsal Minerva - Barça · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · UEFA Fu
  tsal Champions League
+LOCATION:Bluebox Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:futsalcl-20270219-barca-futsal-minerva-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:BARÇA | ฟุตซอล แชมเปียนส์ลีก
@@ -41,12 +42,13 @@ DESCRIPTION:รอยืนยันเวลา · UEFA Futsal Champions L
 END:VEVENT
 BEGIN:VEVENT
 UID:futsalcl-20270219-barca-futsal-minerva@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Barça - Futsal Minerva · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · UEFA Fu
  tsal Champions League
+LOCATION:Velòdrom de la Bonanova
 END:VEVENT
 END:VCALENDAR

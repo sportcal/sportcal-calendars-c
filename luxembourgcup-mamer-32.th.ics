@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-red-star-merl-belair-mamer-32-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:MAMER 32 | ถ้วย ลักเซมเบิร์ก | ร
  อบที่สอง | ✈️ | Red Star Merl-Belair 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Prince Jean
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-red-star-merl-belair-mamer-32@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Red Star Merl-Belair 0-4 Mamer 32
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Prince Jean
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-mamer-32-mondorf-les-bains-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:MAMER 32 | ถ้วย ลักเซมเบิร์ก | ร
  อบ 32 ทีม | 🏟️ | Mondorf-les-Bains 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Francois Trausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-mamer-32-mondorf-les-bains@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Mamer 32 1-3 Mondorf-les-Bains
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Francois Trausch
 END:VEVENT
 END:VCALENDAR

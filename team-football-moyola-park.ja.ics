@@ -8,43 +8,45 @@ X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
 X-SPORTCAL-COMBINED:irishcup,nileaguecup
 BEGIN:VEVENT
 UID:nileaguecup-20261020-dundela-moyola-park-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:MOYOLA PARK | Northern Irelandカップ | 第1ラウンド | ✈️
   | Dundela 🇬🇧
 DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · Northern Irelandカ
- ップ
+ ップ\nスタジアム: Wilgar Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-dundela-moyola-park@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Dundela 1-4 Moyola Park
 DESCRIPTION:Northern Irelandカップ
+LOCATION:Wilgar Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-moyola-park-ballymena-united-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:MOYOLA PARK | Northern Irelandカップ | ラウンド16 | 🏟️ 
  | Ballymena United 🇬🇧
 DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · Northern Irelandカ
- ップ
+ ップ\nスタジアム: Mill Meadow
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-moyola-park-ballymena-united@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Moyola Park 0-3 Ballymena United
 DESCRIPTION:Northern Irelandカップ
+LOCATION:Mill Meadow
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-moyola-park-comber-recreation-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:MOYOLA PARK | Northern Irelandカップ | 第6ラウンド | 🏟
@@ -53,11 +55,12 @@ DESCRIPTION:開始時刻未確定 · Northern Irelandカップ
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-moyola-park-comber-recreation@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Moyola Park - Comber Recreation · TBD
 DESCRIPTION:未確定：開始時刻はまだ公式発表されていませ
  ん。 · Northern Irelandカップ
+LOCATION:Mill Meadow
 END:VEVENT
 END:VCALENDAR

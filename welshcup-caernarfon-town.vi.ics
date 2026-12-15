@@ -8,41 +8,43 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:CAERNARFON | Cúp Wales | Vòng thứ hai | ✈️ | Flint Town Uni
  ted 🇬🇧
-DESCRIPTION:Cúp Wales
+DESCRIPTION:Cúp Wales\nSân vận động: Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261017-flint-town-united-caernarfon-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Flint Town United 1-3 Caernarfon Town
 DESCRIPTION:Cúp Wales
+LOCATION:Essity Stadium\, [[Flint
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:CAERNARFON | Cúp Wales | Vòng thứ ba | 🏟️ | Holywell Town 
  🇬🇧
-DESCRIPTION:Cúp Wales
+DESCRIPTION:Cúp Wales\nSân vận động: The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-caernarfon-town-holywell-town@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Caernarfon Town 4-0 Holywell Town
 DESCRIPTION:Cúp Wales
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:CAERNARFON | Cúp Wales | Vòng thứ tư | 🏟️ | Cambrian Unit
@@ -51,11 +53,12 @@ DESCRIPTION:Chờ xác nhận giờ · Cúp Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-caernarfon-town-cambrian-united@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Caernarfon Town - Cambrian United · TBD
 DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · C
  úp Wales
+LOCATION:The Oval\, Caernarfon
 END:VEVENT
 END:VCALENDAR

@@ -8,54 +8,56 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:WILTZ 71 | Piala Luksemburg | Babak kedua | ✈️ | Sandweiler 
  🇱🇺
-DESCRIPTION:Piala Luksemburg
+DESCRIPTION:Piala Luksemburg\nStadion: Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-sandweiler-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Sandweiler 2-6 Wiltz 71
 DESCRIPTION:Piala Luksemburg
+LOCATION:Stade Norbert Hübsch\, Sandweiler
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WILTZ 71 | Piala Luksemburg | Babak 32 besar | ✈️ | Progrès Ni
  ederkorn 🇱🇺
-DESCRIPTION:Piala Luksemburg
+DESCRIPTION:Piala Luksemburg\nStadion: Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-progres-niederkorn-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Progrès Niederkorn 4-5 Wiltz 71
 DESCRIPTION:Piala Luksemburg
+LOCATION:Stade Jos Haupert\, Niederkorn
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:WILTZ 71 | Piala Luksemburg | Babak 16 besar | ✈️ | Mondorf-les
  -Bains 🇱🇺
-DESCRIPTION:Waktu belum terkonfirmasi · Piala Luksemburg
+DESCRIPTION:Piala Luksemburg\nStadion: Stade John Grün
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondorf-les-bains-wiltz-71@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Mondorf-les-Bains - Wiltz 71 · TBD
-DESCRIPTION:Belum terkonfirmasi: waktu mulai belum resmi. · Piala Luksembu
- rg
+SUMMARY:Mondorf-les-Bains 4-3 Wiltz 71
+DESCRIPTION:Piala Luksemburg\nSetelah perpanjangan waktu.
+LOCATION:Stade John Grün
 END:VEVENT
 END:VCALENDAR

@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-adc-correlha-limianos-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ADC CORRELHÃ | 타사 드 포르투갈 | 첫 번째 라운드 | 
  🏟️ | Limianos 🇵🇹
-DESCRIPTION:타사 드 포르투갈
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-adc-correlha-limianos@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ADC Correlhã 1-4 Limianos
 DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Manuel Marques
 END:VEVENT
 END:VCALENDAR

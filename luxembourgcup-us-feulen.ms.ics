@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260919-boevange-attert-us-feulen-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:US FEULEN | Piala Luxembourg | Pusingan kedua | ✈️ | Boevange-A
@@ -17,7 +17,7 @@ DESCRIPTION:Piala Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260919-boevange-attert-us-feulen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Boevange-Attert 1-3 US Feulen
@@ -25,37 +25,38 @@ DESCRIPTION:Piala Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-lorentzweiler-us-feulen-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:US FEULEN | Piala Luxembourg | Pusingan 32 | ✈️ | Lorentzweiler
   🇱🇺
-DESCRIPTION:Piala Luxembourg
+DESCRIPTION:Piala Luxembourg\nStadium: Terrain Rue de Hunsdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-lorentzweiler-us-feulen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Lorentzweiler 1-4 US Feulen
 DESCRIPTION:Piala Luxembourg
+LOCATION:Terrain Rue de Hunsdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-jeunesse-canach-us-feulen-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:US FEULEN | Piala Luxembourg | Pusingan 16 | ✈️ | Jeunesse Cana
  ch 🇱🇺
-DESCRIPTION:Masa belum disahkan · Piala Luxembourg
+DESCRIPTION:Piala Luxembourg\nStadium: Stade Rue de Lenningen\, Canach
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-jeunesse-canach-us-feulen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Jeunesse Canach - US Feulen · TBD
-DESCRIPTION:Belum disahkan: masa sepak mula belum rasmi. · Piala Luxembour
- g
+SUMMARY:Jeunesse Canach 2-1 US Feulen
+DESCRIPTION:Piala Luxembourg\nSelepas masa tambahan.
+LOCATION:Stade Rue de Lenningen\, Canach
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:kupbih-20261027-laktasi-zrinjski-mostar-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ZRINJSKI | ถ้วย บอสเนียและเฮอร
@@ -21,7 +21,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261027-laktasi-zrinjski-mostar@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T170000Z
 DTEND:20261027T184500Z
 SUMMARY:Laktaši 1-3 Zrinjski Mostar
@@ -31,7 +31,7 @@ LOCATION:Gradski stadion Laktaši
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ZRINJSKI | ถ้วย บอสเนียและเฮอร
@@ -42,7 +42,7 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zrinjski-mostar-zeljeznicar-sarajevo@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Zrinjski Mostar - Željezničar Sarajevo · TBD
@@ -50,5 +50,6 @@ DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ถ้
  วย บอสเนียและเฮอร์เซโกวีน
  า
+LOCATION:HŠK 'Zrinjski'
 END:VEVENT
 END:VCALENDAR

@@ -8,37 +8,41 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alisontia-steinsel-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:HOSTERT | ถ้วย ลักเซมเบิร์ก | ร
  อบที่สอง | ✈️ | Alisontia Steinsel 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Henri Bausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alisontia-steinsel-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alisontia Steinsel 1-1 Hostert
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nHostert won 
  2–1 on penalties. After extra time.
+LOCATION:Stade Henri Bausch
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:HOSTERT | ถ้วย ลักเซมเบิร์ก | ร
  อบ 32 ทีม | ✈️ | Sporting Bertrange 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade de Luxembourg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-sporting-bertrange-hostert@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Sporting Bertrange 3-2 Hostert
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade de Luxembourg
 END:VEVENT
 END:VCALENDAR

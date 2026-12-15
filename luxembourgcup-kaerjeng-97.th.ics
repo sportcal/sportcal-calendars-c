@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KÄERJENG 97 | ถ้วย ลักเซมเบิร์ก | 
@@ -18,7 +18,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-syra-mensdorf-kaerjeng-97@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Syra Mensdorf 1-9 Käerjeng 97
@@ -26,39 +26,40 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:KÄERJENG 97 | ถ้วย ลักเซมเบิร์ก | 
  รอบ 32 ทีม | ✈️ | Victoria Rosport 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : VictoriArena\, Rosport
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-victoria-rosport-kaerjeng-97@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Victoria Rosport 1-3 Käerjeng 97
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:VictoriArena\, Rosport
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondercange-kaerjeng-97-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:KÄERJENG 97 | ถ้วย ลักเซมเบิร์ก | 
  รอบ 16 ทีม | ✈️ | Mondercange 🇱🇺
-DESCRIPTION:รอยืนยันเวลา · ถ้วย ลัก
- เซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Communal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-mondercange-kaerjeng-97@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Mondercange - Käerjeng 97 · TBD
-DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
- มแข่งยังไม่เป็นทางการ · ถ้
- วย ลักเซมเบิร์ก
+SUMMARY:Mondercange 3-1 Käerjeng 97
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Communal
 END:VEVENT
 END:VCALENDAR

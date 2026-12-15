@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:youthleague-20260910-manchester-united-sabah-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:UNITED | যুব লিগ | ম্যা1 | 🏟️ | Sabah 🇦
@@ -19,7 +19,7 @@ DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20260910-manchester-united-sabah@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260910T130000Z
 DTEND:20260910T144500Z
 SUMMARY:Manchester United 5-0 Sabah
@@ -28,7 +28,7 @@ LOCATION:Leigh Sports Village\, Leigh
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-atletico-madrid-manchester-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:UNITED | যুব লিগ | ম্যা2 | ✈️ | Atlético d
@@ -39,7 +39,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261013-atletico-madrid-manchester-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261013T140000Z
 DTEND:20261013T154500Z
 SUMMARY:Atlético de Madrid 3-0 Manchester United
@@ -48,7 +48,7 @@ LOCATION:Centro Deportivo Wanda Alcalá de Henares\, Alcalá de Henares
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-como-manchester-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:UNITED | যুব লিগ | ম্যা3 | ✈️ | Como 🇮
@@ -59,7 +59,7 @@ DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261021-como-manchester-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261021T110000Z
 DTEND:20261021T124500Z
 SUMMARY:Como 2-1 Manchester United
@@ -67,27 +67,28 @@ DESCRIPTION:উয়েফা যুব লিগ
 LOCATION:Campo Sportivo Comunale "Angelo Volonte"\, Rovello Porro
 END:VEVENT
 BEGIN:VEVENT
-UID:youthleague-20261103-manchester-united-roma-dia@sportcal
-DTSTAMP:20261212T074903Z
+UID:youthleague-20261103-manchester-united-as-roma-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
-SUMMARY:UNITED | যুব লিগ | ম্যা4 | 🏟️ | Roma
+SUMMARY:UNITED | যুব লিগ | ম্যা4 | 🏟️ | AS Roma 
+ 🇮🇹
 DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · উয়েফা 
  যুব লিগ\nস্টেডিয়াম: Leigh Sports Village\
  , Leigh
 END:VEVENT
 BEGIN:VEVENT
-UID:youthleague-20261103-manchester-united-roma@sportcal
-DTSTAMP:20261212T074903Z
+UID:youthleague-20261103-manchester-united-as-roma@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261103T130000Z
 DTEND:20261103T144500Z
-SUMMARY:Manchester United 1-1 Roma
+SUMMARY:Manchester United 1-1 AS Roma
 DESCRIPTION:উয়েফা যুব লিগ
 LOCATION:Leigh Sports Village\, Leigh
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-sporting-cp-manchester-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:UNITED | যুব লিগ | ম্যা5 | ✈️ | Sporting CP
@@ -98,7 +99,7 @@ DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261125-sporting-cp-manchester-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261125T140000Z
 DTEND:20261125T154500Z
 SUMMARY:Sporting CP 2-2 Manchester United
@@ -107,7 +108,7 @@ LOCATION:Academia Cristiano Ronaldo\, Alcochete
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-manchester-united-rb-leipzig-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:UNITED | যুব লিগ | ম্যা6 | 🏟️ | RB Leipzig
@@ -118,7 +119,7 @@ DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:youthleague-20261208-manchester-united-rb-leipzig@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261208T140000Z
 DTEND:20261208T154500Z
 SUMMARY:Manchester United 3-1 RB Leipzig

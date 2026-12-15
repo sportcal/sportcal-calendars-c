@@ -8,19 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-red-star-merl-belair-green-boys-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:GREEN BOYS | 룩셈부르크 컵 | 첫 번째 라운드 | ✈️ | 
  Red Star Merl-Belair 🇱🇺
-DESCRIPTION:룩셈부르크 컵
+DESCRIPTION:룩셈부르크 컵\n경기장: Stade Prince Jean
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-red-star-merl-belair-green-boys@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Red Star Merl-Belair 3-1 Green Boys
 DESCRIPTION:룩셈부르크 컵
+LOCATION:Stade Prince Jean
 END:VEVENT
 END:VCALENDAR

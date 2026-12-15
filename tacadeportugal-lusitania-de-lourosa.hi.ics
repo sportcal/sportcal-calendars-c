@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-madalena-lusitania-de-lourosa-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LOUROSA | तासा दे पुर्तगाल | दूस
@@ -18,7 +18,7 @@ DESCRIPTION:तासा दे पुर्तगाल
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-madalena-lusitania-de-lourosa@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Madalena 1-3 Lusitânia de Lourosa
@@ -26,43 +26,47 @@ DESCRIPTION:तासा दे पुर्तगाल
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-lusitania-de-lourosa-limianos-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LOUROSA | तासा दे पुर्तगाल | तीस
  रा दौर | 🏟️ | Limianos 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio do Lusitânia de Lourosa FC
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-lusitania-de-lourosa-limianos@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Lusitânia de Lourosa 2-1 Limianos
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio do Lusitânia de Lourosa FC
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-vitoria-de-sernache-lusitania-de-lourosa-dia@sp
  ortcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LOUROSA | तासा दे पुर्तगाल | चौथ
  ा दौर | ✈️ | Vitória de Sernache 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio Municipal D. Nuno Álvares Pereira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-vitoria-de-sernache-lusitania-de-lourosa@sportc
  al
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Vitória de Sernache 0-1 Lusitânia de Lourosa
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal D. Nuno Álvares Pereira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LOUROSA | तासा दे पुर्तगाल | पाँ
@@ -72,12 +76,13 @@ DESCRIPTION:समय पुष्टि लंबित · तासा
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261216-maritimo-lusitania-de-lourosa@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Maritimo - Lusitânia de Lourosa · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · तासा दे पुर्तगाल
+LOCATION:Estádio do Marítimo
 END:VEVENT
 END:VCALENDAR

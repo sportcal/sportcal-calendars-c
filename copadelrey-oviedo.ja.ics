@@ -3,25 +3,25 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Oviedo · コパ・デル・レイ
+X-WR-CALNAME:Real Oviedo · コパ・デル・レイ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:copadelrey-20261029-numancia-oviedo-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
-SUMMARY:OVIEDO | コパ・デル・レイ | 第1ラウンド - Grup 1 | ✈
- ️ | Numancia 🇪🇸
+SUMMARY:REAL OVIEDO | コパ・デル・レイ | 第1ラウンド - Grup 1 
+ | ✈️ | Numancia 🇪🇸
 DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コパ・デル・レ
  イ\nスタジアム: Los Pajaritos\, Soria
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261029-numancia-oviedo@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261029T170000Z
 DTEND:20261029T184500Z
-SUMMARY:Numancia 3-3 Oviedo
+SUMMARY:Numancia 3-3 Real Oviedo
 DESCRIPTION:コパ・デル・レイ
 LOCATION:Los Pajaritos\, Soria
 END:VEVENT

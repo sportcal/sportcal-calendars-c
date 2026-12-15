@@ -7,20 +7,21 @@ X-WR-CALNAME:FC Carl Zeiss Jena · 德国杯
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb-dia@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-SUMMARY:JENA | 德国杯 | 第1轮 | 🏟️ | SV Darmstadt 98 [DFB] 🇩
- 🇪
-DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯
+SUMMARY:JENA | 德国杯 | 第1轮 | 🏟️ | SV Darmstadt 98 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Ernst-Abbe-
+ Sportfeld
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T133000Z
 DTEND:20260823T151500Z
-SUMMARY:FC Carl Zeiss Jena 1-2 SV Darmstadt 98 [DFB]
+SUMMARY:FC Carl Zeiss Jena 1-2 SV Darmstadt 98
 DESCRIPTION:德国杯
+LOCATION:Ernst-Abbe-Sportfeld
 END:VEVENT
 END:VCALENDAR

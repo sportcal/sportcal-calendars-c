@@ -8,54 +8,60 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-guarda-fc-chaves-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:CHAVES | तासा दे पुर्तगाल | दूस
  रा दौर | ✈️ | Guarda FC 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Doosan Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-guarda-fc-chaves@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Guarda FC 2-3 Chaves
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Doosan Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261016-chaves-marialvas-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:CHAVES | तासा दे पुर्तगाल | तीस
  रा दौर | 🏟️ | Marialvas 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261016-chaves-marialvas@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Chaves 2-1 Marialvas
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:CHAVES | तासा दे पुर्तगाल | चौथ
  ा दौर | ✈️ | Maritimo 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio do Marítimo
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261121-maritimo-chaves@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Maritimo 0-0 Chaves
 DESCRIPTION:तासा दे पुर्तगाल\nMaritimo won 3–
  2 on penalties.
+LOCATION:Estádio do Marítimo
 END:VEVENT
 END:VCALENDAR

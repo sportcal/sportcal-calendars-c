@@ -9,54 +9,57 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:BERDENIA BERBOURG | 盧森堡盃 | 第二輪 | ✈️ | Alliance Ä
  ischdall 🇱🇺
-DESCRIPTION:盧森堡盃
+DESCRIPTION:盧森堡盃\n球場: Stade Koericherberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alliance Äischdall 0-7 Berdenia Berbourg
 DESCRIPTION:盧森堡盃
+LOCATION:Stade Koericherberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BERDENIA BERBOURG | 盧森堡盃 | 32強賽 | 🏟️ | Jeunesse Es
  ch 🇱🇺
-DESCRIPTION:盧森堡盃
+DESCRIPTION:盧森堡盃\n球場: Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Berdenia Berbourg 3-3 Jeunesse Esch
 DESCRIPTION:盧森堡盃\nBerdenia Berbourg won 4–3 on penalties. After e
  xtra time.
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:BERDENIA BERBOURG | 盧森堡盃 | 16強賽 | 🏟️ | Racing Unio
  n 🇱🇺
-DESCRIPTION:開賽時間待確認 · 盧森堡盃
+DESCRIPTION:盧森堡盃\n球場: Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berdenia Berbourg - Racing Union · TBD
-DESCRIPTION:待確認：開賽時間尚未正式公布。 · 盧森堡盃
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Berdenia Berbourg 1-6 Racing Union
+DESCRIPTION:盧森堡盃
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 END:VCALENDAR

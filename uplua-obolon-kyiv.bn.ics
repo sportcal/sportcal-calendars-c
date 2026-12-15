@@ -9,45 +9,47 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:uplua-20260802-epitsentr-kamianets-podilskyi-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:OBOLON | ইউপিএল | ম্যা1 | ✈️ | Epitsentr Ka
  mianets-Podilskyi 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Tonkocheyev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260802-epitsentr-kamianets-podilskyi-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Epitsentr Kamianets-Podilskyi 3-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Tonkocheyev Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260808-bukovyna-chernivtsi-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:OBOLON | ইউপিএল | ম্যা2 | ✈️ | Bukovyna Che
  rnivtsi 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Bukovyna
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260808-bukovyna-chernivtsi-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Bukovyna Chernivtsi 0-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Bukovyna
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kudrivka-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:OBOLON | ইউপিএল | ম্যা3 | ✈️ | Kudrivka 
@@ -57,7 +59,7 @@ DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kudrivka-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Kudrivka 0-0 Obolon Kyiv
@@ -66,254 +68,270 @@ DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260828-kolos-kovalivka-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:OBOLON | ইউপিএল | ম্যা4 | ✈️ | Kolos Kovali
  vka 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Kolos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260828-kolos-kovalivka-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:Kolos Kovalivka 0-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Kolos
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kharkiv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:OBOLON | ইউপিএল | ম্যা5 | ✈️ | Kharkiv 🇺
  🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: OSC Metalist (pre-war)Arena Liv
+ yi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kharkiv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Kharkiv 5-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260912-lnz-cherkasy-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OBOLON | ইউপিএল | ম্যা6 | ✈️ | LNZ Cherkasy
   🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Cherkasy Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260912-lnz-cherkasy-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LNZ Cherkasy 3-1 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Cherkasy Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-chornomorets-odesa-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:OBOLON | ইউপিএল | ম্যা7 | ✈️ | Chornomorets
   Odesa 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-chornomorets-odesa-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Chornomorets Odesa 1-1 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261016-obolon-kyiv-veres-rivne-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:OBOLON | ইউপিএল | ম্যা9 | 🏟️ | Veres Rivne
   🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261016-obolon-kyiv-veres-rivne@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:Obolon Kyiv 2-0 Veres Rivne
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:OBOLON | ইউপিএল | ম্যা10 | ✈️ | Polissya Zh
  ytomyr 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Tsentralnyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Polissya Zhytomyr 3-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Tsentralnyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261030-shakhtar-donetsk-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:OBOLON | ইউপিএল | ম্যা11 | ✈️ | Shakhtar Do
  netsk 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Arena Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261030-shakhtar-donetsk-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261030
 DTEND;VALUE=DATE:20261031
 SUMMARY:Shakhtar Donetsk 2-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Arena Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-obolon-kyiv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:OBOLON | ইউপিএল | ম্যা12 | 🏟️ | Livyi Bere
  h Kyiv 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-obolon-kyiv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Obolon Kyiv 1-1 Livyi Bereh Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261122-dynamo-kyiv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:OBOLON | ইউপিএল | ম্যা13 | ✈️ | Dynamo Kyiv
   🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Olimpiyskiy National Sports Com
+ plex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261122-dynamo-kyiv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Dynamo Kyiv 4-2 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Olimpiyskiy National Sports Complex
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261128-obolon-kyiv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:OBOLON | ইউপিএল | ম্যা14 | 🏟️ | Zorya Luha
  nsk 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261128-obolon-kyiv-zorya-luhansk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Obolon Kyiv 0-0 Zorya Luhansk
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:OBOLON | ইউপিএল | ম্যা15 | ✈️ | Karpaty Lvi
  v 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Karpaty Lviv 1-0 Obolon Kyiv
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-obolon-kyiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:OBOLON | ইউপিএল | ম্যা8 | 🏟️ | Kryvbas Kry
  vyi Rih 🇺🇦
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
- লিগ
+ লিগ\nস্টেডিয়াম: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-obolon-kyiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Obolon Kyiv 2-0 Kryvbas Kryvyi Rih
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-obolon-kyiv-epitsentr-kamianets-podilskyi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:OBOLON | ইউপিএল | ম্যা16 | 🏟️ | Epitsentr 
  Kamianets-Podilskyi 🇺🇦
 DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · ইউক্রেন
- ীয় প্রিমিয়ার লিগ
+ ীয় প্রিমিয়ার লিগ\nস্টেডিয
+ ়াম: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-obolon-kyiv-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261214T110000Z
 DTEND:20261214T124500Z
-SUMMARY:Obolon Kyiv - Epitsentr Kamianets-Podilskyi
+SUMMARY:Obolon Kyiv 3-1 Epitsentr Kamianets-Podilskyi
 DESCRIPTION:ইউক্রেনীয় প্রিমিয়ার 
  লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-obolon-kyiv-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:OBOLON | ইউপিএল | ম্যা17 | 🏟️ | Bukovyna C
@@ -323,17 +341,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-obolon-kyiv-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Obolon Kyiv - Bukovyna Chernivtsi · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-obolon-kyiv-kudrivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:OBOLON | ইউপিএল | ম্যা18 | 🏟️ | Kudrivka 
@@ -343,17 +362,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-obolon-kyiv-kudrivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Obolon Kyiv - Kudrivka · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-obolon-kyiv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:OBOLON | ইউপিএল | ম্যা19 | 🏟️ | Kolos Kova
@@ -363,17 +383,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-obolon-kyiv-kolos-kovalivka@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Obolon Kyiv - Kolos Kovalivka · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-obolon-kyiv-kharkiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:OBOLON | ইউপিএল | ম্যা20 | 🏟️ | Kharkiv 
@@ -383,17 +404,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-obolon-kyiv-kharkiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Obolon Kyiv - Kharkiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-obolon-kyiv-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:OBOLON | ইউপিএল | ম্যা21 | 🏟️ | LNZ Cherka
@@ -403,17 +425,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-obolon-kyiv-lnz-cherkasy@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Obolon Kyiv - LNZ Cherkasy · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-obolon-kyiv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:OBOLON | ইউপিএল | ম্যা22 | 🏟️ | Chornomore
@@ -423,17 +446,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-obolon-kyiv-chornomorets-odesa@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Obolon Kyiv - Chornomorets Odesa · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-kryvbas-kryvyi-rih-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:OBOLON | ইউপিএল | ম্যা23 | ✈️ | Kryvbas Kry
@@ -443,17 +467,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-kryvbas-kryvyi-rih-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Kryvbas Kryvyi Rih - Obolon Kyiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Hirnyk Stadium\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-veres-rivne-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:OBOLON | ইউপিএল | ম্যা24 | ✈️ | Veres Rivne
@@ -463,17 +488,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-veres-rivne-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Veres Rivne - Obolon Kyiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Avanhard Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:OBOLON | ইউপিএল | ম্যা25 | 🏟️ | Polissya Z
@@ -483,17 +509,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Obolon Kyiv - Polissya Zhytomyr · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-obolon-kyiv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:OBOLON | ইউপিএল | ম্যা26 | 🏟️ | Shakhtar D
@@ -503,17 +530,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-obolon-kyiv-shakhtar-donetsk@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Obolon Kyiv - Shakhtar Donetsk · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-livyi-bereh-kyiv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:OBOLON | ইউপিএল | ম্যা27 | ✈️ | Livyi Bereh
@@ -523,17 +551,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-livyi-bereh-kyiv-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Livyi Bereh Kyiv - Obolon Kyiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Arena Livyi Bereh
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-obolon-kyiv-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:OBOLON | ইউপিএল | ম্যা28 | 🏟️ | Dynamo Kyi
@@ -543,17 +572,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-obolon-kyiv-dynamo-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Obolon Kyiv - Dynamo Kyiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-zorya-luhansk-obolon-kyiv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:OBOLON | ইউপিএল | ম্যা29 | ✈️ | Zorya Luhan
@@ -563,17 +593,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-zorya-luhansk-obolon-kyiv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Zorya Luhansk - Obolon Kyiv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Dynamo imeni Lobanovskoho
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:OBOLON | ইউপিএল | ম্যা30 | 🏟️ | Karpaty Lv
@@ -583,12 +614,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ই
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261211T195151Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Obolon Kyiv - Karpaty Lviv · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · ইউক্রেনীয় প্রিমিয়ার লিগ
+LOCATION:Obolon Arena
 END:VEVENT
 END:VCALENDAR

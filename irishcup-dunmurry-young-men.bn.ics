@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-rosario-yc-dunmurry-young-men-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:DUNMURRY YOUNG MEN | Northern Ireland কাপ | দ্বিত
  ীয় রাউন্ড | ✈️ | Rosario YC 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Uli
+ dia Playing Fields\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-rosario-yc-dunmurry-young-men@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Rosario YC 2-1 Dunmurry Young Men
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Ulidia Playing Fields\, Belfast
 END:VEVENT
 END:VCALENDAR

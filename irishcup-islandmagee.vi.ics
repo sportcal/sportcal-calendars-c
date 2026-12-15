@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-suffolk-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ISLANDMAGEE | Cúp Northern Ireland | Vòng thứ nhất | ✈️ |
@@ -17,7 +17,7 @@ DESCRIPTION:Cúp Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-suffolk-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Suffolk 1-5 Islandmagee
@@ -25,36 +25,40 @@ DESCRIPTION:Cúp Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ISLANDMAGEE | Cúp Northern Ireland | Vòng thứ hai | ✈️ | Ki
  llymoon Rangers 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: Mid Ulster Sports Ar
+ ena\, Cookstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killymoon Rangers 1-8 Islandmagee
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:Mid Ulster Sports Arena\, Cookstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballymacash-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ISLANDMAGEE | Cúp Northern Ireland | Vòng thứ ba | ✈️ | Bal
  lymacash Rangers 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: The Bluebell Stadium
+  Lisburn\, County Antrim
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballymacash-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballymacash Rangers 6-4 Islandmagee
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:The Bluebell Stadium Lisburn\, County Antrim
 END:VEVENT
 END:VCALENDAR

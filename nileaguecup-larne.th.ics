@@ -8,38 +8,40 @@ X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LARNE | ถ้วย Northern Ireland | รอบ 16 ทีม | 
  ✈️ | Glentoran 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
- ย Northern Ireland
+ ย Northern Ireland\nสนาม: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-glentoran-larne@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Glentoran 2-3 Larne
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:LARNE | ถ้วย Northern Ireland | รอบก่อนรอ
  งชนะเลิศ | 🏟️ | Limavady United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
- ย Northern Ireland
+ ย Northern Ireland\nสนาม: Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261216-larne-limavady-united@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261216T194500Z
 DTEND:20261216T213000Z
 SUMMARY:Larne - Limavady United
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Inver Park\, Larne
 END:VEVENT
 END:VCALENDAR

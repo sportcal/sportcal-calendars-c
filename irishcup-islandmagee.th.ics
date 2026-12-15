@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-suffolk-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ISLANDMAGEE | ถ้วย Northern Ireland | รอบแรก | 
@@ -17,7 +17,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-suffolk-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Suffolk 1-5 Islandmagee
@@ -25,36 +25,40 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ISLANDMAGEE | ถ้วย Northern Ireland | รอบที่ส
  อง | ✈️ | Killymoon Rangers 🇬🇧
-DESCRIPTION:ถ้วย Northern Ireland
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Mid Ulster Sports 
+ Arena\, Cookstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killymoon-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killymoon Rangers 1-8 Islandmagee
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Mid Ulster Sports Arena\, Cookstown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballymacash-rangers-islandmagee-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ISLANDMAGEE | ถ้วย Northern Ireland | รอบที่ส
  าม | ✈️ | Ballymacash Rangers 🇬🇧
-DESCRIPTION:ถ้วย Northern Ireland
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: The Bluebell Stadi
+ um Lisburn\, County Antrim
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballymacash-rangers-islandmagee@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballymacash Rangers 6-4 Islandmagee
 DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:The Bluebell Stadium Lisburn\, County Antrim
 END:VEVENT
 END:VCALENDAR

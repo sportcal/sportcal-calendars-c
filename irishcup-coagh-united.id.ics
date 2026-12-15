@@ -8,53 +8,58 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:COAGH UNITED | Piala Northern Ireland | Babak kedua | ✈️ | Newb
  uildings United 🇬🇧
-DESCRIPTION:Piala Northern Ireland
+DESCRIPTION:Piala Northern Ireland\nStadion: 4 Duncastle Road\, Newbuilding
+ s
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-newbuildings-united-coagh-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Newbuildings United 1-2 Coagh United
 DESCRIPTION:Piala Northern Ireland
+LOCATION:4 Duncastle Road\, Newbuildings
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:COAGH UNITED | Piala Northern Ireland | Babak ketiga | 🏟️ | Si
  rocco Works 🇬🇧
-DESCRIPTION:Piala Northern Ireland
+DESCRIPTION:Piala Northern Ireland\nStadion: Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-coagh-united-sirocco-works@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Coagh United 2-1 Sirocco Works
 DESCRIPTION:Piala Northern Ireland
+LOCATION:Hagan Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:COAGH UNITED | Piala Northern Ireland | Babak keempat | ✈️ | Sh
  ankill United 🇬🇧
-DESCRIPTION:Piala Northern Ireland
+DESCRIPTION:Piala Northern Ireland\nStadion: Hammer Playing Fields\, Belfas
+ t
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-shankill-united-coagh-united@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Shankill United 1-0 Coagh United
 DESCRIPTION:Piala Northern Ireland
+LOCATION:Hammer Playing Fields\, Belfast
 END:VEVENT
 END:VCALENDAR

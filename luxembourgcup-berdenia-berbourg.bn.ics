@@ -10,58 +10,61 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg-dia@sportca
  l
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:BERDENIA BERBOURG | লাক্সেমবার্গ কাপ 
  | দ্বিতীয় রাউন্ড | ✈️ | Alliance Äischda
  ll 🇱🇺
-DESCRIPTION:লাক্সেমবার্গ কাপ
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Koericherberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-alliance-aischdall-berdenia-berbourg@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alliance Äischdall 0-7 Berdenia Berbourg
 DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Koericherberg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch-dia@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:BERDENIA BERBOURG | লাক্সেমবার্গ কাপ 
  | রাউন্ড অব 32 | 🏟️ | Jeunesse Esch 🇱🇺
-DESCRIPTION:লাক্সেমবার্গ কাপ
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-berdenia-berbourg-jeunesse-esch@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Berdenia Berbourg 3-3 Jeunesse Esch
 DESCRIPTION:লাক্সেমবার্গ কাপ\nBerdenia Berbou
  rg won 4–3 on penalties. After extra time.
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union-dia@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
 SUMMARY:BERDENIA BERBOURG | লাক্সেমবার্গ কাপ 
  | রাউন্ড অব 16 | 🏟️ | Racing Union 🇱🇺
-DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ল
- াক্সেমবার্গ কাপ
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 BEGIN:VEVENT
-UID:luxembourgcup-20261213-berdenia-berbourg-racing-union@sportcal
-DTSTAMP:20261212T025336Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Berdenia Berbourg - Racing Union · TBD
-DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
- র সময় এখনো আনুষ্ঠানিক নয়। 
- · লাক্সেমবার্গ কাপ
+UID:luxembourgcup-20261212-berdenia-berbourg-racing-union@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Berdenia Berbourg 1-6 Racing Union
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Josy Barthel\, Luxembourg City
 END:VEVENT
 END:VCALENDAR

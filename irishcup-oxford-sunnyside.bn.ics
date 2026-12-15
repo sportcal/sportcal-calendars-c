@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260912-shamrock-oxford-sunnyside-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:OXFORD SUNNYSIDE | Northern Ireland কাপ | দ্বিতী
@@ -17,7 +17,7 @@ DESCRIPTION:Northern Ireland কাপ
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-shamrock-oxford-sunnyside@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Shamrock 2-5 Oxford Sunnyside
@@ -25,58 +25,64 @@ DESCRIPTION:Northern Ireland কাপ
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-rosario-yc-oxford-sunnyside-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:OXFORD SUNNYSIDE | Northern Ireland কাপ | তৃতীয় 
  রাউন্ড | ✈️ | Rosario YC 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Uli
+ dia Playing Fields\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-rosario-yc-oxford-sunnyside@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Rosario YC 0-2 Oxford Sunnyside
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Ulidia Playing Fields\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-oxford-sunnyside-maiden-city-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:OXFORD SUNNYSIDE | Northern Ireland কাপ | চতুর্থ 
  রাউন্ড | 🏟️ | Maiden City 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Kno
+ ckramer Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-oxford-sunnyside-maiden-city@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Oxford Sunnyside 4-1 Maiden City
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Knockramer Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-oxford-sunnyside-aquinas-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:OXFORD SUNNYSIDE | Northern Ireland কাপ | পঞ্চম র
  াউন্ড | 🏟️ | Aquinas 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Kno
+ ckramer Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261205-oxford-sunnyside-aquinas@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Oxford Sunnyside 4-1 Aquinas
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Knockramer Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-warrenpoint-town-oxford-sunnyside-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:OXFORD SUNNYSIDE | Northern Ireland কাপ | ষষ্ঠ রা
@@ -86,12 +92,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Nor
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-warrenpoint-town-oxford-sunnyside@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Warrenpoint Town - Oxford Sunnyside · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Northern Ireland কাপ
+LOCATION:Milltown\, Warrenpoint
 END:VEVENT
 END:VCALENDAR

@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Irish Cup\, NI League Cup.
 X-SPORTCAL-COMBINED:irishcup,nileaguecup
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall-dia@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:INSTITUTE | ถ้วย Northern Ireland | รอบแรก | 
@@ -18,7 +18,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261020-institute-loughgall@sportcal
-DTSTAMP:20261212T025346Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Institute 0-3 Loughgall
@@ -26,7 +26,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-ballinamallard-united-institute-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:INSTITUTE | ถ้วย Northern Ireland | รอบที่ห
@@ -36,12 +36,13 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย Northern I
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-ballinamallard-united-institute@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Ballinamallard United - Institute · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · ถ้
  วย Northern Ireland
+LOCATION:Ferney Park\, Ballinamallard
 END:VEVENT
 END:VCALENDAR

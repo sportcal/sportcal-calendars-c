@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-tullycarnet-maiden-city-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:MAIDEN CITY | Northern Ireland কাপ | প্রথম রা
  উন্ড | ✈️ | Tullycarnet 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Bil
+ ly Neill Centre [[Dundonald\, County Down|Dundonald]]
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-tullycarnet-maiden-city@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Tullycarnet 0-5 Maiden City
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Billy Neill Centre [[Dundonald\, County Down|Dundonald]]
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-maiden-city-st-mary-s-youth-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:MAIDEN CITY | Northern Ireland কাপ | দ্বিতীয়
@@ -34,7 +36,7 @@ DESCRIPTION:Northern Ireland কাপ
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-maiden-city-st-mary-s-youth@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Maiden City 3-1 St Mary's Youth
@@ -42,36 +44,40 @@ DESCRIPTION:Northern Ireland কাপ
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-mossley-maiden-city-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:MAIDEN CITY | Northern Ireland কাপ | তৃতীয় র
  াউন্ড | ✈️ | Mossley 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: See
+ l Park\, Mossley
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261031-mossley-maiden-city@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Mossley 1-4 Maiden City
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Seel Park\, Mossley
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-oxford-sunnyside-maiden-city-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:MAIDEN CITY | Northern Ireland কাপ | চতুর্থ র
  াউন্ড | ✈️ | Oxford Sunnyside 🇬🇧
-DESCRIPTION:Northern Ireland কাপ
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Kno
+ ckramer Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-oxford-sunnyside-maiden-city@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Oxford Sunnyside 4-1 Maiden City
 DESCRIPTION:Northern Ireland কাপ
+LOCATION:Knockramer Park
 END:VEVENT
 END:VCALENDAR

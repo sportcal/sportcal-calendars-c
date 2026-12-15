@@ -7,21 +7,22 @@ X-WR-CALNAME:FC Carl Zeiss Jena · डीएफबी-पोकाल
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
-UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb-dia@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:JENA | डीएफबी-पोकाल | दौर 1 | 🏟️ |
-  SV Darmstadt 98 [DFB] 🇩🇪
+  SV Darmstadt 98 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · डीएफबी
- -पोकाल
+ -पोकाल\nस्टेडियम: Ernst-Abbe-Sportfeld
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98-dfb@sportcal
-DTSTAMP:20261211T175856Z
+UID:dfbpokal-20260823-fc-carl-zeiss-jena-sv-darmstadt-98@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260823T133000Z
 DTEND:20260823T151500Z
-SUMMARY:FC Carl Zeiss Jena 1-2 SV Darmstadt 98 [DFB]
+SUMMARY:FC Carl Zeiss Jena 1-2 SV Darmstadt 98
 DESCRIPTION:डीएफबी-पोकाल
+LOCATION:Ernst-Abbe-Sportfeld
 END:VEVENT
 END:VCALENDAR

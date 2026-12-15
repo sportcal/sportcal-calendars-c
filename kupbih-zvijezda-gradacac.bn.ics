@@ -9,7 +9,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:kupbih-20261028-zvijezda-gradacac-velez-mostar-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:ZVIJEZDA GRADAČAC | বসনিয়া ও হার্জে
@@ -21,7 +21,7 @@ DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বসনিয়া
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261028-zvijezda-gradacac-velez-mostar@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Zvijezda Gradačac 2-1 Velež Mostar
@@ -31,7 +31,7 @@ LOCATION:Gradski stadion Srebrenik
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zvijezda-gradacac-celik-zenica-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ZVIJEZDA GRADAČAC | বসনিয়া ও হার্জে
@@ -42,7 +42,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-zvijezda-gradacac-celik-zenica@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Zvijezda Gradačac - Čelik Zenica · TBD
@@ -50,5 +50,6 @@ DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · বসনিয়া ও হার্জেগোভিনা কা
  প
+LOCATION:Gradski stadion Srebrenik
 END:VEVENT
 END:VCALENDAR

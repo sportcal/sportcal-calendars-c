@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-sanjoanense-pacos-de-brandao-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:PAÇOS BRANDÃO | 葡萄牙杯 | 第一轮 | ✈️ | Sanjoanense 
  🇵🇹
-DESCRIPTION:葡萄牙杯
+DESCRIPTION:葡萄牙杯\n球场: Estádio Conde Dias Garcia\, São João d
+ a Madeira
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-sanjoanense-pacos-de-brandao@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Sanjoanense 3-0 Paços de Brandão
 DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Conde Dias Garcia\, São João da Madeira
 END:VEVENT
 END:VCALENDAR

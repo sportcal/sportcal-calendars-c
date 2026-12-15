@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Lincoln City · 리그컵
+X-WR-CALNAME:Lincoln City FC · 리그컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:leaguecup-20260808-derby-county-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LINCOLN | 리그컵 | 첫 번째 라운드 - 북부 지역 | ✈️
@@ -18,16 +18,16 @@ DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 리그컵\n경기장: Pride
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-derby-county-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
-SUMMARY:Derby County 1-2 Lincoln City
+SUMMARY:Derby County 1-2 Lincoln City FC
 DESCRIPTION:리그컵
 LOCATION:Pride Park Stadium\, Derby
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-blackpool-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:LINCOLN | 리그컵 | 두 번째 라운드 - 북부 지역 | ✈️
@@ -37,29 +37,29 @@ DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 리그컵\n경기장: Bloom
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260825-blackpool-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260825T184500Z
 DTEND:20260825T203000Z
-SUMMARY:Blackpool 1-4 Lincoln City
+SUMMARY:Blackpool 1-4 Lincoln City FC
 DESCRIPTION:리그컵
 LOCATION:Bloomfield Road\, Blackpool
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-bournemouth-lincoln-city-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
-SUMMARY:LINCOLN | 리그컵 | 세 번째 라운드 | ✈️ | Bournemouth 
- 🇬🇧
+SUMMARY:LINCOLN | 리그컵 | 세 번째 라운드 | ✈️ | AFC Bournemou
+ th 🇬🇧
 DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 리그컵\n경기장: Dean 
  Court\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-bournemouth-lincoln-city@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
-SUMMARY:Bournemouth 4-0 Lincoln City
+SUMMARY:AFC Bournemouth 4-0 Lincoln City FC
 DESCRIPTION:리그컵
 LOCATION:Dean Court\, Bournemouth
 END:VEVENT

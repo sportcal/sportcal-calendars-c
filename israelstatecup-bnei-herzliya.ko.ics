@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:israelstatecup-20261012-bnei-herzliya-maccabi-yavne-dia@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:BNEI HERZLIYA | State Cup | 여섯 번째 라운드 | 🏟️ | Mac
  cabi Yavne 🇮🇱
-DESCRIPTION:이스라엘 스테이트컵
+DESCRIPTION:이스라엘 스테이트컵\n경기장: Hayovel Arena\, Herzli
+ ya
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261012-bnei-herzliya-maccabi-yavne@sportcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:Bnei Herzliya 0-1 Maccabi Yavne
 DESCRIPTION:이스라엘 스테이트컵\n연장전 끝에.
+LOCATION:Hayovel Arena\, Herzliya
 END:VEVENT
 END:VCALENDAR

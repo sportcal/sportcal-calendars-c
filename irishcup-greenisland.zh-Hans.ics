@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:GREENISLAND | Northern Ireland杯 | 第一轮 | 🏟️ | Wakehurst
@@ -17,62 +17,66 @@ DESCRIPTION:开赛时间待确认 · Northern Ireland杯
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-greenisland-wakehurst@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Greenisland - Wakehurst · TBD
 DESCRIPTION:待确认：开赛时间尚未正式公布。 · Northern Irela
  nd杯
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GREENISLAND | Northern Ireland杯 | 第二轮 | ✈️ | Knockbreda
   🇬🇧
-DESCRIPTION:Northern Ireland杯
+DESCRIPTION:Northern Ireland杯\n球场: Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-knockbreda-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Knockbreda 0-2 Greenisland
 DESCRIPTION:Northern Ireland杯
+LOCATION:Breda Park
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GREENISLAND | Northern Ireland杯 | 第三轮 | ✈️ | Ballyclare
   Comrades 🇬🇧
-DESCRIPTION:Northern Ireland杯
+DESCRIPTION:Northern Ireland杯\n球场: Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-ballyclare-comrades-greenisland@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Ballyclare Comrades 1-2 Greenisland
 DESCRIPTION:Northern Ireland杯
+LOCATION:Dixon Park\, Ballyclare
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GREENISLAND | Northern Ireland杯 | 第四轮 | 🏟️ | St James'
   Swifts 🇬🇧
-DESCRIPTION:Northern Ireland杯
+DESCRIPTION:Northern Ireland杯\n球场: Glenkeen Avenue\, Greenisland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-greenisland-st-james-swifts@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Greenisland 2-3 St James' Swifts
 DESCRIPTION:Northern Ireland杯
+LOCATION:Glenkeen Avenue\, Greenisland
 END:VEVENT
 END:VCALENDAR

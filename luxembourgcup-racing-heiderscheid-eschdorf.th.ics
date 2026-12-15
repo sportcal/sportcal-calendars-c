@@ -10,19 +10,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-racing-heiderscheid-eschdorf-schengen-dia@sportc
  al
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:RACING HEIDERSCHEID-ESCHDORF | ถ้วย ลักเซมเ
  บิร์ก | รอบแรก | 🏟️ | Schengen 🇱🇺
-DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Terrain Woiwer\, Differdingen
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-racing-heiderscheid-eschdorf-schengen@sportcal
-DTSTAMP:20261212T025336Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Racing Heiderscheid-Eschdorf 1-4 Schengen
 DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Terrain Woiwer\, Differdingen
 END:VEVENT
 END:VCALENDAR

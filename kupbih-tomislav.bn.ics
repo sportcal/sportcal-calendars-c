@@ -9,7 +9,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
 UID:kupbih-20261027-tomislav-sarajevo-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:TOMISLAV | বসনিয়া ও হার্জেগোভি
@@ -21,7 +21,7 @@ DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বসনিয়া
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261027-tomislav-sarajevo@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261027T120000Z
 DTEND:20261027T134500Z
 SUMMARY:Tomislav 1-1 Sarajevo
@@ -31,7 +31,7 @@ LOCATION:Gradski stadion Tomislavgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-tomislav-travnik-dia@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:TOMISLAV | বসনিয়া ও হার্জেগোভি
@@ -42,7 +42,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-tomislav-travnik@sportcal
-DTSTAMP:20261212T025311Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Tomislav - Travnik · TBD
@@ -50,5 +50,6 @@ DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · বসনিয়া ও হার্জেগোভিনা কা
  প
+LOCATION:Gradski stadion Tomislavgrad
 END:VEVENT
 END:VCALENDAR

@@ -8,669 +8,725 @@ X-WR-CALDESC:Totes les competicions: 2. Bundesliga\, DFB-Pokal.
 X-SPORTCAL-COMBINED:bundesliga2,dfbpokal
 BEGIN:VEVENT
 UID:bundesliga2-20260808-sv-darmstadt-98-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা1 | ✈️
   | SV Darmstadt 98 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Stadion am Böllenfalltor
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260808-sv-darmstadt-98-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260808T110000Z
 DTEND:20260808T124500Z
 SUMMARY:SV Darmstadt 98 2-2 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Stadion am Böllenfalltor
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260814-holstein-kiel-fc-st-pauli-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা2 | 🏟
  ️ | FC St. Pauli 🇩🇪
 DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260814-holstein-kiel-fc-st-pauli@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260814T163000Z
 DTEND:20260814T181500Z
 SUMMARY:Holstein Kiel 2-2 FC St. Pauli
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-tsv-1860-munchen-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KIEL | ডিএফবি-পোকাল | রাউন্ড 1 | 
  ✈️ | TSV 1860 München 🇩🇪
 DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ডিএফবি-
- পোকাল
+ পোকাল\nস্টেডিয়াম: Städtisches Stadion an d
+ er Grünwalder Straße
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-tsv-1860-munchen-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:TSV 1860 München 0-2 Holstein Kiel
 DESCRIPTION:ডিএফবি-পোকাল
+LOCATION:Städtisches Stadion an der Grünwalder Straße
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260830-1-fc-magdeburg-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা3 | ✈️
   | 1.FC Magdeburg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Avnet Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260830-1-fc-magdeburg-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260830T113000Z
 DTEND:20260830T131500Z
 SUMMARY:1.FC Magdeburg 2-0 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Avnet Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260905-holstein-kiel-fc-nurnberg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা4 | 🏟
- ️ | FC Nürnberg 🇩🇪
+ ️ | 1. FC Nürnberg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260905-holstein-kiel-fc-nurnberg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260905T110000Z
 DTEND:20260905T124500Z
-SUMMARY:Holstein Kiel 2-2 FC Nürnberg
+SUMMARY:Holstein Kiel 2-2 1. FC Nürnberg
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260913-1-fc-heidenheim-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা5 | ✈️
   | 1.FC Heidenheim 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Voith-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260913-1-fc-heidenheim-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260913T113000Z
 DTEND:20260913T131500Z
 SUMMARY:1.FC Heidenheim 1-0 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Voith-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260919-holstein-kiel-vfl-osnabruck-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা6 | 🏟
  ️ | VfL Osnabrück 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20260919-holstein-kiel-vfl-osnabruck@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260919T110000Z
 DTEND:20260919T124500Z
 SUMMARY:Holstein Kiel 1-1 VfL Osnabrück
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261009-eintracht-braunschweig-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা7 | ✈️
   | Eintracht Braunschweig 🇩🇪
 DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Eintracht-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261009-eintracht-braunschweig-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261009T163000Z
 DTEND:20261009T181500Z
 SUMMARY:Eintracht Braunschweig 1-0 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Eintracht-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261016-holstein-kiel-hertha-bsc-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা8 | 🏟
  ️ | Hertha BSC 🇩🇪
 DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261016-holstein-kiel-hertha-bsc@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261016T163000Z
 DTEND:20261016T181500Z
 SUMMARY:Holstein Kiel 0-0 Hertha BSC
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261025-holstein-kiel-sg-dynamo-dresden-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা9 | 🏟
  ️ | SG Dynamo Dresden 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261025-holstein-kiel-sg-dynamo-dresden@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261025T123000Z
 DTEND:20261025T141500Z
 SUMMARY:Holstein Kiel 3-0 SG Dynamo Dresden
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-holstein-kiel-tsg-hoffenheim-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KIEL | ডিএফবি-পোকাল | রাউন্ড 2 | 
- 🏟️ | TSG Hoffenheim 🇩🇪
+ 🏟️ | 1899 Hoffenheim 🇩🇪
 DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · ডিএফবি-
- পোকাল
+ পোকাল\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-holstein-kiel-tsg-hoffenheim@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
-SUMMARY:Holstein Kiel 1-1 TSG Hoffenheim
+SUMMARY:Holstein Kiel 1-1 1899 Hoffenheim
 DESCRIPTION:ডিএফবি-পোকাল\nHolstein Kiel won 4–3 on 
  penalties.
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261101-spvgg-greuther-furth-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা10 | ✈
  ️ | SpVgg Greuther Fürth 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Trolli Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261101-spvgg-greuther-furth-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261101T123000Z
 DTEND:20261101T141500Z
 SUMMARY:SpVgg Greuther Fürth 1-0 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Trolli Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261107-holstein-kiel-arminia-bielefeld-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা11 | 🏟
  ️ | Arminia Bielefeld 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261107-holstein-kiel-arminia-bielefeld@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261107T120000Z
 DTEND:20261107T134500Z
 SUMMARY:Holstein Kiel 1-2 Arminia Bielefeld
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261121-vfl-wolfsburg-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা12 | ✈
  ️ | VFL Wolfsburg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Volkswagen Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261121-vfl-wolfsburg-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261121T120000Z
 DTEND:20261121T134500Z
 SUMMARY:VFL Wolfsburg 3-0 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Volkswagen Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261128-holstein-kiel-fc-kaiserslautern-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা13 | 🏟
- ️ | FC Kaiserslautern 🇩🇪
+ ️ | 1. FC Kaiserslautern 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261128-holstein-kiel-fc-kaiserslautern@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261128T120000Z
 DTEND:20261128T134500Z
-SUMMARY:Holstein Kiel 3-0 FC Kaiserslautern
+SUMMARY:Holstein Kiel 3-0 1. FC Kaiserslautern
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261201-holstein-kiel-1-fc-koln-dfb-dia@sportcal
-DTSTAMP:20261213T080439Z
+UID:dfbpokal-20261201-holstein-kiel-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:KIEL | ডিএফবি-পোকাল | রাউন্ড অ
- ব 16 | 🏟️ | 1.FC Köln [DFB] 🇩🇪
+ ব 16 | 🏟️ | 1.FC Köln 🇩🇪
 DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ডিএফবি-
- পোকাল
+ পোকাল\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
-UID:dfbpokal-20261201-holstein-kiel-1-fc-koln-dfb@sportcal
-DTSTAMP:20261213T080439Z
+UID:dfbpokal-20261201-holstein-kiel-1-fc-koln@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261201T170000Z
 DTEND:20261201T184500Z
-SUMMARY:Holstein Kiel 5-2 1.FC Köln [DFB]
+SUMMARY:Holstein Kiel 5-2 1.FC Köln
 DESCRIPTION:ডিএফবি-পোকাল
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261205-karlsruher-sc-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা14 | ✈
  ️ | Karlsruher SC 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Wildparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261205-karlsruher-sc-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261205T120000Z
 DTEND:20261205T134500Z
 SUMMARY:Karlsruher SC 0-1 Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Wildparkstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261212-holstein-kiel-hannover-96-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা15 | 🏟
  ️ | Hannover 96 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261212-holstein-kiel-hannover-96@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261212T120000Z
 DTEND:20261212T134500Z
 SUMMARY:Holstein Kiel 4-0 Hannover 96
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261218-energie-cottbus-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা16 | ✈
  ️ | Energie Cottbus 🇩🇪
 DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: LEAG Energie Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20261218-energie-cottbus-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261218T173000Z
 DTEND:20261218T191500Z
 SUMMARY:Energie Cottbus - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:LEAG Energie Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270116-holstein-kiel-vfl-bochum-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা17 | 🏟
  ️ | VFL Bochum 🇩🇪
 DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270116-holstein-kiel-vfl-bochum@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270116T120000Z
 DTEND:20270116T134500Z
 SUMMARY:Holstein Kiel - VFL Bochum
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270124-holstein-kiel-sv-darmstadt-98-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা18 | 🏟
  ️ | SV Darmstadt 98 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270124-holstein-kiel-sv-darmstadt-98@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270124T123000Z
 DTEND:20270124T141500Z
 SUMMARY:Holstein Kiel - SV Darmstadt 98
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270131-fc-st-pauli-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা19 | ✈
  ️ | FC St. Pauli 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Millerntor-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270131-fc-st-pauli-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270131T123000Z
 DTEND:20270131T141500Z
 SUMMARY:FC St. Pauli - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Millerntor-Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-holstein-kiel-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:KIEL | ডিএফবি-পোকাল | কোয়ার্
+ টার-ফাইনাল | 🏟️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · ডিএফবি-
+ পোকাল\nস্টেডিয়াম: Holstein-Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20270202-holstein-kiel-vfb-stuttgart@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20270202T143000Z
+DTEND:20270202T161500Z
+SUMMARY:Holstein Kiel - VfB Stuttgart
+DESCRIPTION:ডিএফবি-পোকাল
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270207-holstein-kiel-1-fc-magdeburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা20 | 🏟
  ️ | 1.FC Magdeburg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270207-holstein-kiel-1-fc-magdeburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270207T123000Z
 DTEND:20270207T141500Z
 SUMMARY:Holstein Kiel - 1.FC Magdeburg
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270214-fc-nurnberg-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা21 | ✈
- ️ | FC Nürnberg 🇩🇪
+ ️ | 1. FC Nürnberg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
  লিগা 2
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270214-fc-nurnberg-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270214T123000Z
 DTEND:20270214T141500Z
-SUMMARY:FC Nürnberg - Holstein Kiel
+SUMMARY:1. FC Nürnberg - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270221-holstein-kiel-1-fc-heidenheim-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা22 | 🏟
  ️ | 1.FC Heidenheim 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270221-holstein-kiel-1-fc-heidenheim@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270221T123000Z
 DTEND:20270221T141500Z
 SUMMARY:Holstein Kiel - 1.FC Heidenheim
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270228-vfl-osnabruck-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা23 | ✈
  ️ | VfL Osnabrück 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Stadion an der Bremer Brü
+ cke
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270228-vfl-osnabruck-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270228T123000Z
 DTEND:20270228T141500Z
 SUMMARY:VfL Osnabrück - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Stadion an der Bremer Brücke
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270303-holstein-kiel-eintracht-braunschweig-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা24 | 🏟
  ️ | Eintracht Braunschweig 🇩🇪
 DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270303-holstein-kiel-eintracht-braunschweig@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270303T173000Z
 DTEND:20270303T191500Z
 SUMMARY:Holstein Kiel - Eintracht Braunschweig
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270307-hertha-bsc-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা25 | ✈
  ️ | Hertha BSC 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Berlin Olympic Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270307-hertha-bsc-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270307T123000Z
 DTEND:20270307T141500Z
 SUMMARY:Hertha BSC - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Berlin Olympic Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270314-sg-dynamo-dresden-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা26 | ✈
  ️ | SG Dynamo Dresden 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270314-sg-dynamo-dresden-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270314T123000Z
 DTEND:20270314T141500Z
 SUMMARY:SG Dynamo Dresden - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Rudolf-Harbig-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270321-holstein-kiel-spvgg-greuther-furth-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা27 | 🏟
  ️ | SpVgg Greuther Fürth 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270321-holstein-kiel-spvgg-greuther-furth@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270321T123000Z
 DTEND:20270321T141500Z
 SUMMARY:Holstein Kiel - SpVgg Greuther Fürth
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270404-arminia-bielefeld-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা28 | ✈
  ️ | Arminia Bielefeld 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Bielefelder Alm
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270404-arminia-bielefeld-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270404T113000Z
 DTEND:20270404T131500Z
 SUMMARY:Arminia Bielefeld - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Bielefelder Alm
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270411-holstein-kiel-vfl-wolfsburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা29 | 🏟
  ️ | VFL Wolfsburg 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270411-holstein-kiel-vfl-wolfsburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270411T113000Z
 DTEND:20270411T131500Z
 SUMMARY:Holstein Kiel - VFL Wolfsburg
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270418-fc-kaiserslautern-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা30 | ✈
- ️ | FC Kaiserslautern 🇩🇪
+ ️ | 1. FC Kaiserslautern 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
  লিগা 2
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270418-fc-kaiserslautern-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270418T113000Z
 DTEND:20270418T131500Z
-SUMMARY:FC Kaiserslautern - Holstein Kiel
+SUMMARY:1. FC Kaiserslautern - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270425-holstein-kiel-karlsruher-sc-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা31 | 🏟
  ️ | Karlsruher SC 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270425-holstein-kiel-karlsruher-sc@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270425T113000Z
 DTEND:20270425T131500Z
 SUMMARY:Holstein Kiel - Karlsruher SC
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270509-hannover-96-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা32 | ✈
  ️ | Hannover 96 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Heinz-von-Heiden-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270509-hannover-96-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270509T113000Z
 DTEND:20270509T131500Z
 SUMMARY:Hannover 96 - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Heinz-von-Heiden-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270516-holstein-kiel-energie-cottbus-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা33 | 🏟
  ️ | Energie Cottbus 🇩🇪
 DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270516-holstein-kiel-energie-cottbus@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270516T113000Z
 DTEND:20270516T131500Z
 SUMMARY:Holstein Kiel - Energie Cottbus
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Holstein-Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270523-vfl-bochum-holstein-kiel-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:KIEL | বুন্দেসলিগা 2 | ম্যা34 | ✈
  ️ | VFL Bochum 🇩🇪
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
- লিগা 2
+ লিগা 2\nস্টেডিয়াম: Ruhrstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga2-20270523-vfl-bochum-holstein-kiel@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270523T133000Z
 DTEND:20270523T151500Z
 SUMMARY:VFL Bochum - Holstein Kiel
 DESCRIPTION:বুন্দেসলিগা 2
+LOCATION:Ruhrstadion
 END:VEVENT
 END:VCALENDAR

@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Wrexham · Totes les competicions
+X-WR-CALNAME:Wrexham AFC · Totes les competicions
 X-WR-CALDESC:Totes les competicions: FA Cup\, League Cup.
 X-SPORTCAL-COMBINED:facup,leaguecup
 BEGIN:VEVENT
 UID:leaguecup-20260807-middlesbrough-wrexham-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:WREXHAM | लीग कप | पहला दौर - उत्त
@@ -18,29 +18,29 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · लीग कप\n
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260807-middlesbrough-wrexham@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260807T190000Z
 DTEND:20260807T204500Z
-SUMMARY:Middlesbrough 1-0 Wrexham
+SUMMARY:Middlesbrough 1-0 Wrexham AFC
 DESCRIPTION:लीग कप
 LOCATION:Riverside Stadium\, Middlesbrough
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-wrexham-watford-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:WREXHAM | एफए कप | तीसरा दौर | 🏟️ | 
- Watford 🇬🇧
+ Watford FC 🇬🇧
 DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
  स्टेडियम: Racecourse Ground\, Wrexham
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270109-wrexham-watford@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20270109T150000Z
 DTEND:20270109T164500Z
-SUMMARY:Wrexham - Watford
+SUMMARY:Wrexham AFC - Watford FC
 DESCRIPTION:एफए कप
 LOCATION:Racecourse Ground\, Wrexham
 END:VEVENT

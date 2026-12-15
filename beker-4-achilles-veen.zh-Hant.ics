@@ -3,12 +3,30 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(4) Achilles Veen · 荷蘭盃
+X-WR-CALNAME:Achilles Veen · 荷蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20260922-kloetinge-4-achilles-veen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260901-4-achilles-veen-4-poortugaal-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:ACHILLES VEEN | 荷蘭盃 | 第一預賽輪 | 🏟️ | Poortugaal 
+ 🇳🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Veen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260901-4-achilles-veen-4-poortugaal@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20260901T180000Z
+DTEND:20260901T194500Z
+SUMMARY:Achilles Veen 4-2 Poortugaal
+DESCRIPTION:荷蘭盃
+LOCATION:Veen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20260922-3-kloetinge-4-achilles-veen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:ACHILLES VEEN | 荷蘭盃 | 第二預賽輪 | ✈️ | Kloetinge 
@@ -16,11 +34,11 @@ SUMMARY:ACHILLES VEEN | 荷蘭盃 | 第二預賽輪 | ✈️ | Kloetinge
 DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 荷蘭盃\n球場: Kloetinge
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20260922-kloetinge-4-achilles-veen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20260922-3-kloetinge-4-achilles-veen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
-SUMMARY:Kloetinge 8-0 (4) Achilles Veen
+SUMMARY:Kloetinge 8-0 Achilles Veen
 DESCRIPTION:荷蘭盃
 LOCATION:Kloetinge
 END:VEVENT

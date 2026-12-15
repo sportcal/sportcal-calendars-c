@@ -3,12 +3,32 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(3) Quick Boys · केएनवीबी बेकर
+X-WR-CALNAME:Quick Boys · केएनवीबी बेकर
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20261028-3-quick-boys-4-eemdijk-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:QUICK BOYS | केएनवीबी बेकर | पहला 
+ दौर | 🏟️ | Eemdijk 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Nieuw Zuid\, Katw
+ ijk aan Zee
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261028-3-quick-boys-4-eemdijk@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261028T190000Z
+DTEND:20261028T204500Z
+SUMMARY:Quick Boys 4-0 Eemdijk
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Nieuw Zuid\, Katwijk aan Zee
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20261202-eindhoven-3-quick-boys-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:QUICK BOYS | केएनवीबी बेकर | दूसर
@@ -19,10 +39,10 @@ DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261202-eindhoven-3-quick-boys@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261215T012532Z
 DTSTART:20261202T190000Z
 DTEND:20261202T204500Z
-SUMMARY:Eindhoven 2-0 (3) Quick Boys
+SUMMARY:Eindhoven 2-0 Quick Boys
 DESCRIPTION:केएनवीबी बेकर
 LOCATION:Jan Louwers Stadion\, Eindhoven
 END:VEVENT

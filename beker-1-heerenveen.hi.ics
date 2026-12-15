@@ -3,12 +3,12 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:(1) Heerenveen · केएनवीबी बेकर
+X-WR-CALNAME:sc Heerenveen · केएनवीबी बेकर
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen-dia@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen-dia@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:HEERENVEEN | केएनवीबी बेकर | पहला 
@@ -18,12 +18,53 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · केएनवी
  sluis
 END:VEVENT
 BEGIN:VEVENT
-UID:beker-20261028-excelsior-maassluis-1-heerenveen@sportcal
-DTSTAMP:20261211T112021Z
+UID:beker-20261028-4-excelsior-maassluis-1-heerenveen@sportcal
+DTSTAMP:20261215T012532Z
 DTSTART:20261028T200000Z
 DTEND:20261028T214500Z
-SUMMARY:Excelsior Maassluis 0-2 (1) Heerenveen
+SUMMARY:Excelsior Maassluis 0-2 sc Heerenveen
 DESCRIPTION:केएनवीबी बेकर
 LOCATION:Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:HEERENVEEN | केएनवीबी बेकर | दूसर
+ ा दौर | 🏟️ | De Treffers 🇳🇱
+DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Abe Lenstra Stadion\, Heere
+ nveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20261202-1-heerenveen-3-de-treffers@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART:20261202T174500Z
+DTEND:20261202T193000Z
+SUMMARY:sc Heerenveen 3-0 De Treffers
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Abe Lenstra Stadion\, Heerenveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec-dia@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:HEERENVEEN | केएनवीबी बेकर | राउं
+ ड ऑफ़ 16 | 🏟️ | Excelsior '31 / (1) NEC 🇳🇱
+DESCRIPTION:समय पुष्टि लंबित · केएनव
+ ीबी बेकर
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-1-heerenveen-excelsior-31-1-nec@sportcal
+DTSTAMP:20261215T012532Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:sc Heerenveen - Excelsior '31 / (1) NEC · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · केएनवीबी बेकर
+LOCATION:Abe Lenstra Stadion
 END:VEVENT
 END:VCALENDAR

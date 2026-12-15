@@ -9,20 +9,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:israelstatecup-20261012-f-c-tira-maccabi-sektzia-ma-alot-tarshiha-dia@s
  portcal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:MA'ALOT | State Cup | 여섯 번째 라운드 | ✈️ | F.C. Tira 
  🇮🇱
-DESCRIPTION:이스라엘 스테이트컵
+DESCRIPTION:이스라엘 스테이트컵\n경기장: Tira Ground\, [[Tira
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261012-f-c-tira-maccabi-sektzia-ma-alot-tarshiha@sport
  cal
-DTSTAMP:20261211T233538Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:F.C. Tira 3-2 Maccabi Sektzia Ma'alot-Tarshiha
 DESCRIPTION:이스라엘 스테이트컵
+LOCATION:Tira Ground\, [[Tira
 END:VEVENT
 END:VCALENDAR

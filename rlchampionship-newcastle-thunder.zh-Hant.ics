@@ -9,24 +9,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
 BEGIN:VEVENT
 UID:rlchampionship-20260118-midlands-hurricanes-newcastle-thunder-dia@sport
  cal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260118
 DTEND;VALUE=DATE:20260119
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第1輪 | ✈️ | Midlands Hurricanes
   🇬🇧
-DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 英冠\n球場: Butts Park Are
+ na
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260118-midlands-hurricanes-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260118T140000Z
 DTEND:20260118T154500Z
 SUMMARY:Midlands Hurricanes - Newcastle Thunder
 DESCRIPTION:英冠
+LOCATION:Butts Park Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260201-whitehaven-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第2輪 | ✈️ | Whitehaven 🇬🇧
@@ -35,7 +37,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Recreation Gro
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260201-whitehaven-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260201T150000Z
 DTEND:20260201T164500Z
 SUMMARY:Whitehaven - Newcastle Thunder
@@ -44,43 +46,47 @@ LOCATION:Recreation Ground
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260215-newcastle-thunder-dewsbury-rams-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260215
 DTEND;VALUE=DATE:20260216
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第3輪 | 🏟️ | Dewsbury Rams 🇬
  🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260215-newcastle-thunder-dewsbury-rams@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260215T150000Z
 DTEND:20260215T164500Z
 SUMMARY:Newcastle Thunder - Dewsbury Rams
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260222-newcastle-thunder-north-wales-crusaders-dia@spo
  rtcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260222
 DTEND;VALUE=DATE:20260223
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第4輪 | 🏟️ | North Wales Crusad
  ers 🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260222-newcastle-thunder-north-wales-crusaders@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260222T150000Z
 DTEND:20260222T164500Z
 SUMMARY:Newcastle Thunder - North Wales Crusaders
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260308-swinton-lions-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260308
 DTEND;VALUE=DATE:20260309
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第5輪 | ✈️ | Swinton Lions 🇬
@@ -89,7 +95,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Heywood Road
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260308-swinton-lions-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260308T150000Z
 DTEND:20260308T164500Z
 SUMMARY:Swinton Lions - Newcastle Thunder
@@ -98,41 +104,45 @@ LOCATION:Heywood Road
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260322-newcastle-thunder-keighley-cougars-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第6輪 | 🏟️ | Keighley Cougars 
  🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260322-newcastle-thunder-keighley-cougars@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260322T150000Z
 DTEND:20260322T164500Z
 SUMMARY:Newcastle Thunder - Keighley Cougars
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260329-newcastle-thunder-workington-town-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260329
 DTEND;VALUE=DATE:20260330
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第7輪 | 🏟️ | Workington Town 
  🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260329-newcastle-thunder-workington-town@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260329T140000Z
 DTEND:20260329T154500Z
 SUMMARY:Newcastle Thunder - Workington Town
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260403-goole-vikings-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260403
 DTEND;VALUE=DATE:20260404
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第8輪 | ✈️ | Goole Vikings 🇬
@@ -142,7 +152,7 @@ DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 英冠\n球場: Victoria Pleas
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260403-goole-vikings-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260403T160000Z
 DTEND:20260403T174500Z
 SUMMARY:Goole Vikings - Newcastle Thunder
@@ -151,7 +161,7 @@ LOCATION:Victoria Pleasure Grounds
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260412-hunslet-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260412
 DTEND;VALUE=DATE:20260413
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第9輪 | ✈️ | Hunslet 🇬🇧
@@ -160,7 +170,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: South Leeds St
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260412-hunslet-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260412T140000Z
 DTEND:20260412T154500Z
 SUMMARY:Hunslet - Newcastle Thunder
@@ -169,41 +179,45 @@ LOCATION:South Leeds Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260425-newcastle-thunder-barrow-raiders-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260425
 DTEND;VALUE=DATE:20260426
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第10輪 | 🏟️ | Barrow Raiders 
  🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260425-newcastle-thunder-barrow-raiders@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260425T150000Z
 DTEND:20260425T164500Z
 SUMMARY:Newcastle Thunder - Barrow Raiders
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260502-newcastle-thunder-batley-bulldogs-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260502
 DTEND;VALUE=DATE:20260503
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第11輪 | 🏟️ | Batley Bulldogs 
  🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260502-newcastle-thunder-batley-bulldogs@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260502T150000Z
 DTEND:20260502T164500Z
 SUMMARY:Newcastle Thunder - Batley Bulldogs
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260509-rochdale-hornets-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20260510
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第12輪 | ✈️ | Rochdale Hornets 
@@ -213,7 +227,7 @@ DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 英冠\n球場: Spotland Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260509-rochdale-hornets-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260509T120000Z
 DTEND:20260509T134500Z
 SUMMARY:Rochdale Hornets - Newcastle Thunder
@@ -222,40 +236,44 @@ LOCATION:Spotland Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260522-newcastle-thunder-goole-vikings-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第13輪 | 🏟️ | Goole Vikings 
  🇬🇧
-DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260522-newcastle-thunder-goole-vikings@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260522T183000Z
 DTEND:20260522T201500Z
 SUMMARY:Newcastle Thunder - Goole Vikings
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260606-newcastle-thunder-hunslet-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260607
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第14輪 | 🏟️ | Hunslet 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260606-newcastle-thunder-hunslet@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260606T150000Z
 DTEND:20260606T164500Z
 SUMMARY:Newcastle Thunder - Hunslet
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260614-keighley-cougars-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260615
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第15輪 | ✈️ | Keighley Cougars 
@@ -264,7 +282,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Cougar Park
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260614-keighley-cougars-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260614T140000Z
 DTEND:20260614T154500Z
 SUMMARY:Keighley Cougars - Newcastle Thunder
@@ -273,41 +291,45 @@ LOCATION:Cougar Park
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260621-newcastle-thunder-rochdale-hornets-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第15輪 | 🏟️ | Rochdale Hornets 
  🇬🇧
-DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260621-newcastle-thunder-rochdale-hornets@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260621T140000Z
 DTEND:20260621T154500Z
 SUMMARY:Newcastle Thunder - Rochdale Hornets
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260627-newcastle-thunder-whitehaven-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第17輪 | 🏟️ | Whitehaven 🇬
  🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260627-newcastle-thunder-whitehaven@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260627T150000Z
 DTEND:20260627T164500Z
 SUMMARY:Newcastle Thunder - Whitehaven
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260711-barrow-raiders-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260711
 DTEND;VALUE=DATE:20260712
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第18輪 | ✈️ | Barrow Raiders 
@@ -316,7 +338,7 @@ DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 英冠\n球場: Craven Park
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260711-barrow-raiders-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260711T170000Z
 DTEND:20260711T184500Z
 SUMMARY:Barrow Raiders - Newcastle Thunder
@@ -326,7 +348,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260719-north-wales-crusaders-newcastle-thunder-dia@spo
  rtcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260719
 DTEND;VALUE=DATE:20260720
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第18輪 | ✈️ | North Wales Crusad
@@ -336,7 +358,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260719-north-wales-crusaders-newcastle-thunder@sportca
  l
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260719T140000Z
 DTEND:20260719T154500Z
 SUMMARY:North Wales Crusaders - Newcastle Thunder
@@ -345,24 +367,26 @@ LOCATION:Eirias Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260725-newcastle-thunder-swinton-lions-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第19輪 | 🏟️ | Swinton Lions 
  🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260725-newcastle-thunder-swinton-lions@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260725T150000Z
 DTEND:20260725T164500Z
 SUMMARY:Newcastle Thunder - Swinton Lions
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260802-workington-town-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第20輪 | ✈️ | Workington Town 
@@ -371,7 +395,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Derwent Park
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260802-workington-town-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260802T140000Z
 DTEND:20260802T154500Z
 SUMMARY:Workington Town - Newcastle Thunder
@@ -380,7 +404,7 @@ LOCATION:Derwent Park
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260809-batley-bulldogs-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第21輪 | ✈️ | Batley Bulldogs 
@@ -389,7 +413,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Mount Pleasant
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260809-batley-bulldogs-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260809T140000Z
 DTEND:20260809T154500Z
 SUMMARY:Batley Bulldogs - Newcastle Thunder
@@ -399,24 +423,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260822-newcastle-thunder-midlands-hurricanes-dia@sport
  cal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第23輪 | 🏟️ | Midlands Hurrican
  es 🇬🇧
-DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260822-newcastle-thunder-midlands-hurricanes@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260822T150000Z
 DTEND:20260822T164500Z
 SUMMARY:Newcastle Thunder - Midlands Hurricanes
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260829-dewsbury-rams-newcastle-thunder-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第24輪 | ✈️ | Dewsbury Rams 🇬
@@ -425,7 +451,7 @@ DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 英冠\n球場: Crown Flatt
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260829-dewsbury-rams-newcastle-thunder@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Dewsbury Rams - Newcastle Thunder
@@ -434,36 +460,40 @@ LOCATION:Crown Flatt
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260912-newcastle-thunder-widnes-vikings-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第25輪 | 🏟️ | Widnes Vikings 
  🇬🇧
-DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260912-newcastle-thunder-widnes-vikings@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Newcastle Thunder - Widnes Vikings
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260926-newcastle-thunder-doncaster-dia@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:NEWCASTLE THUNDER | 英冠 | 第25輪 | 🏟️ | Doncaster 🇬
  🇧
-DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 英冠
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 英冠\n球場: Gateshead Inte
+ rnational Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:rlchampionship-20260926-newcastle-thunder-doncaster@sportcal
-DTSTAMP:20261211T074903Z
+DTSTAMP:20261215T012532Z
 DTSTART:20260926T160000Z
 DTEND:20260926T174500Z
 SUMMARY:Newcastle Thunder - Doncaster
 DESCRIPTION:英冠
+LOCATION:Gateshead International Stadium
 END:VEVENT
 END:VCALENDAR
