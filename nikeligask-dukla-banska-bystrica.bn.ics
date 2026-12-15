@@ -10,7 +10,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
 BEGIN:VEVENT
 UID:nikeligask-20260726-dukla-banska-bystrica-sk-slovan-bratislava-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:DUKLA | নিকে লিগা | ম্যা1 | 🏟️ | SK Sl
@@ -21,7 +21,7 @@ DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260726-dukla-banska-bystrica-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260726T170000Z
 DTEND:20260726T184500Z
 SUMMARY:Dukla Banská Bystrica 0-4 SK Slovan Bratislava
@@ -31,46 +31,47 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:DUKLA | নিকে লিগা | ম্যা2 | ✈️ | DAC Du
  najská Streda 🇸🇰
 DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভাক
-  নিকে লিগা\nস্টেডিয়াম: MOL Aréna
+  নিকে লিগা\nস্টেডিয়াম: MOL Aréna\, D
+ unajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260802-dac-dunajska-streda-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260802T150000Z
 DTEND:20260802T164500Z
 SUMMARY:DAC Dunajská Streda 2-0 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:MOL Aréna
+LOCATION:MOL Aréna\, Dunajská Streda
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260808-spartak-trnava-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:DUKLA | নিকে লিগা | ম্যা3 | ✈️ | Sparta
  k Trnava 🇸🇰
 DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Štadión Anto
- na Malatinského
+ na Malatinského\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260808-spartak-trnava-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260808T183000Z
 DTEND:20260808T201500Z
 SUMMARY:Spartak Trnava 3-0 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Štadión Antona Malatinského
+LOCATION:Štadión Antona Malatinského\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260815-dukla-banska-bystrica-zilina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:DUKLA | নিকে লিগা | ম্যা4 | 🏟️ | Žili
@@ -81,7 +82,7 @@ DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260815-dukla-banska-bystrica-zilina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260815T160000Z
 DTEND:20260815T174500Z
 SUMMARY:Dukla Banská Bystrica 3-4 Žilina
@@ -90,27 +91,27 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-ruzomberok-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:DUKLA | নিকে লিগা | ম্যা5 | ✈️ | Ružom
  berok 🇸🇰
 DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Štadión pod 
- Čebraťom
+ Čebraťom\, Ružomberok
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260822-ruzomberok-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T160000Z
 DTEND:20260822T174500Z
 SUMMARY:Ružomberok 0-1 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Štadión pod Čebraťom
+LOCATION:Štadión pod Čebraťom\, Ružomberok
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260829-dukla-banska-bystrica-komarno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:DUKLA | নিকে লিগা | ম্যা6 | 🏟️ | Komá
@@ -121,7 +122,7 @@ DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260829-dukla-banska-bystrica-komarno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260829T183000Z
 DTEND:20260829T201500Z
 SUMMARY:Dukla Banská Bystrica 2-2 Komárno
@@ -130,27 +131,27 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260906-kosice-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:DUKLA | নিকে লিগা | ম্যা7 | ✈️ | Košic
  e 🇸🇰
 DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Košická futb
- alová aréna
+ alová aréna\, Košice
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260906-kosice-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T150000Z
 DTEND:20260906T164500Z
 SUMMARY:Košice 3-0 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Košická futbalová aréna
+LOCATION:Košická futbalová aréna\, Košice
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260912-dukla-banska-bystrica-skalica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:DUKLA | নিকে লিগা | ম্যা8 | 🏟️ | Skali
@@ -161,7 +162,7 @@ DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260912-dukla-banska-bystrica-skalica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T160000Z
 DTEND:20260912T174500Z
 SUMMARY:Dukla Banská Bystrica 3-2 Skalica
@@ -171,47 +172,47 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260919-zemplin-michalovce-dukla-banska-bystrica-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:DUKLA | নিকে লিগা | ম্যা9 | ✈️ | Zempl
  ín Michalovce 🇸🇰
 DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Zemplin Stadiu
- m
+ m\, Michalovce
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20260919-zemplin-michalovce-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260919T160000Z
 DTEND:20260919T174500Z
 SUMMARY:Zemplín Michalovce 1-0 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Zemplin Stadium
+LOCATION:Zemplin Stadium\, Michalovce
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-trencin-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:DUKLA | নিকে লিগা | ম্যা10 | ✈️ | Tren
  čín 🇸🇰
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Štadión Siho
- ť
+ ť\, Trenčín
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261010-trencin-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T133000Z
 DTEND:20261010T151500Z
 SUMMARY:Trenčín 0-1 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Štadión Sihoť
+LOCATION:Štadión Sihoť\, Trenčín
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261018-dukla-banska-bystrica-podbrezova-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:DUKLA | নিকে লিগা | ম্যা11 | 🏟️ | Podb
@@ -222,7 +223,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261018-dukla-banska-bystrica-podbrezova@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T133000Z
 DTEND:20261018T151500Z
 SUMMARY:Dukla Banská Bystrica 1-0 Podbrezová
@@ -232,27 +233,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-sk-slovan-bratislava-dukla-banska-bystrica-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:DUKLA | নিকে লিগা | ম্যা12 | ✈️ | SK Sl
  ovan Bratislava 🇸🇰
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
-  নিকে লিগা\nস্টেডিয়াম: Tehelné pole
+  নিকে লিগা\nস্টেডিয়াম: Tehelné pole\
+ , Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261024-sk-slovan-bratislava-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261024T133000Z
 DTEND:20261024T151500Z
 SUMMARY:SK Slovan Bratislava 2-2 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Tehelné pole
+LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:DUKLA | নিকে লিগা | ম্যা13 | 🏟️ | DAC 
@@ -263,7 +265,7 @@ DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261101-dukla-banska-bystrica-dac-dunajska-streda@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T170000Z
 DTEND:20261101T184500Z
 SUMMARY:Dukla Banská Bystrica 0-2 DAC Dunajská Streda
@@ -272,7 +274,7 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-dukla-banska-bystrica-spartak-trnava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:DUKLA | নিকে লিগা | ম্যা14 | 🏟️ | Spar
@@ -283,7 +285,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261107-dukla-banska-bystrica-spartak-trnava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261107T143000Z
 DTEND:20261107T161500Z
 SUMMARY:Dukla Banská Bystrica 1-2 Spartak Trnava
@@ -292,27 +294,27 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261121-zilina-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:DUKLA | নিকে লিগা | ম্যা15 | ✈️ | Žili
  na 🇸🇰
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Štadión pod 
- Dubňom
+ Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261121-zilina-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Žilina 2-0 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Štadión pod Dubňom
+LOCATION:Štadión pod Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-dukla-banska-bystrica-ruzomberok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:DUKLA | নিকে লিগা | ম্যা16 | 🏟️ | Ruž
@@ -323,7 +325,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261128-dukla-banska-bystrica-ruzomberok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261128T143000Z
 DTEND:20261128T161500Z
 SUMMARY:Dukla Banská Bystrica 1-0 Ružomberok
@@ -332,27 +334,27 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261205-komarno-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:DUKLA | নিকে লিগা | ম্যা17 | ✈️ | Komá
  rno 🇸🇰
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্লোভাক
   নিকে লিগা\nস্টেডিয়াম: Mestská špor
- tová hala Komárno
+ tová hala Komárno\, Komárno
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20261205-komarno-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Komárno 1-1 Dukla Banská Bystrica
 DESCRIPTION:স্লোভাক নিকে লিগা
-LOCATION:Mestská športová hala Komárno
+LOCATION:Mestská športová hala Komárno\, Komárno
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-skalica-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:DUKLA | নিকে লিগা | ম্যা19 | ✈️ | Skali
@@ -362,19 +364,19 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270206-skalica-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Skalica - Dukla Banská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · স্লোভাক নিকে লিগা
-LOCATION:Mestský štadión Skalica
+LOCATION:Mestský štadión Skalica\, Skalica
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-dukla-banska-bystrica-zemplin-michalovce-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:DUKLA | নিকে লিগা | ম্যা20 | 🏟️ | Zemp
@@ -384,7 +386,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270213-dukla-banska-bystrica-zemplin-michalovce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Dukla Banská Bystrica - Zemplín Michalovce · TBD
@@ -395,7 +397,7 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-dukla-banska-bystrica-trencin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:DUKLA | নিকে লিগা | ম্যা21 | 🏟️ | Tren
@@ -405,7 +407,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270220-dukla-banska-bystrica-trencin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Dukla Banská Bystrica - Trenčín · TBD
@@ -416,7 +418,7 @@ LOCATION:Štadión SNP Štiavničky
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-podbrezova-dukla-banska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:DUKLA | নিকে লিগা | ম্যা22 | ✈️ | Podbr
@@ -426,13 +428,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · স
 END:VEVENT
 BEGIN:VEVENT
 UID:nikeligask-20270227-podbrezova-dukla-banska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Podbrezová - Dukla Banská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · স্লোভাক নিকে লিগা
-LOCATION:ZELPO Aréna
+LOCATION:ZELPO Aréna\, Podbrezová
 END:VEVENT
 END:VCALENDAR

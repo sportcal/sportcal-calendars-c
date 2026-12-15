@@ -8,7 +8,7 @@ X-WR-CALDESC:Fixtures from OpenFootball (CC0)\; results from Wikipedia (en.
  wikipedia.org)\, licensed under CC BY-SA 4.0
 BEGIN:VEVENT
 UID:czechfirst-20260726-hradec-kralove-fk-pardubice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै1 | 🏟️
@@ -18,7 +18,7 @@ DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260726-hradec-kralove-fk-pardubice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260726T180000Z
 DTEND:20260726T194500Z
 SUMMARY:Hradec Králové 2-1 FK Pardubice
@@ -27,26 +27,26 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260802-bohemians-1905-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै2 | ✈️ 
  | Bohemians 1905 🇨🇿
 DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Ďolíček
+ ्स्ट लीग\nस्टेडियम: Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260802-bohemians-1905-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260802T153000Z
 DTEND:20260802T171500Z
 SUMMARY:Bohemians 1905 0-0 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Ďolíček
+LOCATION:Ďolíček\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-hradec-kralove-banik-ostrava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै3 | 🏟️
@@ -56,7 +56,7 @@ DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260809-hradec-kralove-banik-ostrava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260809T150000Z
 DTEND:20260809T164500Z
 SUMMARY:Hradec Králové 2-1 Baník Ostrava
@@ -65,26 +65,26 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-slovan-liberec-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै6 | ✈️ 
  | Slovan Liberec 🇨🇿
 DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Stadion u Nisy
+ ्स्ट लीग\nस्टेडियम: Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260830-slovan-liberec-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T130000Z
 DTEND:20260830T144500Z
 SUMMARY:Slovan Liberec 2-0 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Stadion u Nisy
+LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-zbrojovka-brno-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै4 | ✈️ 
@@ -94,7 +94,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260902-zbrojovka-brno-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260902T160000Z
 DTEND:20260902T174500Z
 SUMMARY:Zbrojovka Brno 1-0 Hradec Králové
@@ -103,7 +103,7 @@ LOCATION:ShipEx Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-hradec-kralove-sparta-praha-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै7 | 🏟️
@@ -113,7 +113,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260906-hradec-kralove-sparta-praha@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T160000Z
 DTEND:20260906T174500Z
 SUMMARY:Hradec Králové 2-1 Sparta Praha
@@ -122,7 +122,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-hradec-kralove-viktoria-plzen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै5 | 🏟️
@@ -132,7 +132,7 @@ DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260909-hradec-kralove-viktoria-plzen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260909T170000Z
 DTEND:20260909T184500Z
 SUMMARY:Hradec Králové 0-0 Viktoria Plzeň
@@ -141,26 +141,26 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260913-fc-fastav-zlin-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै8 | ✈️ 
  | FC Fastav Zlín 🇨🇿
 DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Letná Stadion
+ ्स्ट लीग\nस्टेडियम: Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260913-fc-fastav-zlin-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260913T130000Z
 DTEND:20260913T144500Z
 SUMMARY:FC Fastav Zlín 1-2 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Letná Stadion
+LOCATION:Letná Stadion\, Zlín
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260920-hradec-kralove-fk-teplice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै9 | 🏟️
@@ -170,7 +170,7 @@ DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20260920-hradec-kralove-fk-teplice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T110000Z
 DTEND:20260920T124500Z
 SUMMARY:Hradec Králové 0-2 FK Teplice
@@ -179,7 +179,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-hradec-kralove-artis-brno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै10 | 🏟
@@ -189,7 +189,7 @@ DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261010-hradec-kralove-artis-brno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T130000Z
 DTEND:20261010T144500Z
 SUMMARY:Hradec Králové 2-4 Artis Brno
@@ -198,26 +198,27 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261017-slavia-praha-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै11 | ✈️
   | Slavia Praha 🇨🇿
 DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Fortuna Arena
+ ्स्ट लीग\nस्टेडियम: Fortuna Arena\, Vršovic
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261017-slavia-praha-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261017T130000Z
 DTEND:20261017T144500Z
 SUMMARY:Slavia Praha 0-0 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Fortuna Arena
+LOCATION:Fortuna Arena\, Vršovice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261025-hradec-kralove-fk-jablonec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै12 | 🏟
@@ -227,7 +228,7 @@ DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261025-hradec-kralove-fk-jablonec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261025T120000Z
 DTEND:20261025T134500Z
 SUMMARY:Hradec Králové 1-2 FK Jablonec
@@ -236,26 +237,27 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261101-fk-mlada-boleslav-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै13 | ✈️
   | FK Mladá Boleslav 🇨🇿
 DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Městský stadion
+ ्स्ट लीग\nस्टेडियम: Městský stadion\, Mlad
+ á Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261101-fk-mlada-boleslav-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261101T120000Z
 DTEND:20261101T134500Z
 SUMMARY:FK Mladá Boleslav 3-1 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Městský stadion
+LOCATION:Městský stadion\, Mladá Boleslav II
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-hradec-kralove-sigma-olomouc-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै14 | 🏟
@@ -265,7 +267,7 @@ DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261107-hradec-kralove-sigma-olomouc@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261107T140000Z
 DTEND:20261107T154500Z
 SUMMARY:Hradec Králové 5-0 Sigma Olomouc
@@ -274,27 +276,28 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-1-fc-slovacko-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै15 | ✈️
   | 1.FC Slovácko 🇨🇿
 DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · चेक फर
  ्स्ट लीग\nस्टेडियम: Městský fotbalový sta
- dion Miroslava Valenty
+ dion Miroslava Valenty\, Uherské Hradiště
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261122-1-fc-slovacko-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T140000Z
 DTEND:20261122T154500Z
 SUMMARY:1.FC Slovácko 4-2 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Městský fotbalový stadion Miroslava Valenty
+LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
+ ě
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261128-hradec-kralove-bohemians-1905-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै16 | 🏟
@@ -304,7 +307,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261128-hradec-kralove-bohemians-1905@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261128T170000Z
 DTEND:20261128T184500Z
 SUMMARY:Hradec Králové 1-2 Bohemians 1905
@@ -313,26 +316,27 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261206-banik-ostrava-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै17 | ✈️
   | Baník Ostrava 🇨🇿
 DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · चेक फर
- ्स्ट लीग\nस्टेडियम: Městský stadion
+ ्स्ट लीग\nस्टेडियम: Městský stadion\, Ostr
+ ava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261206-banik-ostrava-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261206T170000Z
 DTEND:20261206T184500Z
 SUMMARY:Baník Ostrava 0-1 Hradec Králové
 DESCRIPTION:चेक फर्स्ट लीग
-LOCATION:Městský stadion
+LOCATION:Městský stadion\, Ostrava
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-hradec-kralove-zbrojovka-brno-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै18 | 🏟
@@ -342,7 +346,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · चेक फर
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20261212-hradec-kralove-zbrojovka-brno@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261212T170000Z
 DTEND:20261212T184500Z
 SUMMARY:Hradec Králové 1-2 Zbrojovka Brno
@@ -351,7 +355,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-viktoria-plzen-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै19 | ✈️
@@ -361,18 +365,18 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270130-viktoria-plzen-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Viktoria Plzeň - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Doosan Arena
+LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-hradec-kralove-slovan-liberec-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै20 | 🏟
@@ -382,7 +386,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270206-hradec-kralove-slovan-liberec@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Hradec Králové - Slovan Liberec · TBD
@@ -393,7 +397,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-sparta-praha-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै21 | ✈️
@@ -403,18 +407,18 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270213-sparta-praha-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sparta Praha - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Letná Stadium
+LOCATION:Letná Stadium\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-hradec-kralove-fc-fastav-zlin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै22 | 🏟
@@ -424,7 +428,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270220-hradec-kralove-fc-fastav-zlin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Hradec Králové - FC Fastav Zlín · TBD
@@ -435,7 +439,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-fk-teplice-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै23 | ✈️
@@ -445,18 +449,18 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270227-fk-teplice-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FK Teplice - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Na Stínadlech
+LOCATION:Na Stínadlech\, Teplice
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-artis-brno-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै24 | ✈️
@@ -466,7 +470,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270306-artis-brno-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Artis Brno - Hradec Králové · TBD
@@ -477,7 +481,7 @@ LOCATION:Městský fotbalový stadion Srbská
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-hradec-kralove-slavia-praha-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै25 | 🏟
@@ -487,7 +491,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270313-hradec-kralove-slavia-praha@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Hradec Králové - Slavia Praha · TBD
@@ -498,7 +502,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-fk-jablonec-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै26 | ✈️
@@ -508,18 +512,18 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270320-fk-jablonec-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:FK Jablonec - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Chance Arena
+LOCATION:Chance Arena\, Jablonec nad Nisou
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-hradec-kralove-fk-mlada-boleslav-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै27 | 🏟
@@ -529,7 +533,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270403-hradec-kralove-fk-mlada-boleslav@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Hradec Králové - FK Mladá Boleslav · TBD
@@ -540,7 +544,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-sigma-olomouc-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै28 | ✈️
@@ -550,18 +554,18 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270410-sigma-olomouc-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sigma Olomouc - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Andrův stadion
+LOCATION:Andrův stadion\, Olomouc
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-hradec-kralove-1-fc-slovacko-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै29 | 🏟
@@ -571,7 +575,7 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270417-hradec-kralove-1-fc-slovacko@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Hradec Králové - 1.FC Slovácko · TBD
@@ -582,7 +586,7 @@ LOCATION:Malšovická aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-fk-pardubice-hradec-kralove-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:HRADEC | चेक फर्स्ट लीग | मै30 | ✈️
@@ -592,13 +596,13 @@ DESCRIPTION:समय पुष्टि लंबित · चेक फ
 END:VEVENT
 BEGIN:VEVENT
 UID:czechfirst-20270424-fk-pardubice-hradec-kralove@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:FK Pardubice - Hradec Králové · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · चेक फर्स्ट लीग
-LOCATION:Pod Vinicí
+LOCATION:Pod Vinicí\, Pardubice
 END:VEVENT
 END:VCALENDAR

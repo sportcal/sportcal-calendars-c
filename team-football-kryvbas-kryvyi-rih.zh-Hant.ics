@@ -8,58 +8,60 @@ X-WR-CALDESC:Totes les competicions: Ukrainian Cup\, UPL.
 X-SPORTCAL-COMBINED:ukrainiancup,uplua
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:KRYVBAS | UPL | 第1輪 | 🏟️ | Karpaty Lviv 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kryvbas Kryvyi Rih 1-4 Karpaty Lviv
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-zorya-luhansk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:KRYVBAS | UPL | 第2輪 | ✈️ | Zorya Luhansk 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Dynamo imeni Lobanovskoho
+DESCRIPTION:烏克蘭超級聯賽\n球場: Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260809-zorya-luhansk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Zorya Luhansk 1-3 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Dynamo imeni Lobanovskoho
+LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kryvbas-kryvyi-rih-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KRYVBAS | UPL | 第3輪 | 🏟️ | Livyi Bereh Kyiv 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-kryvbas-kryvyi-rih-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Kryvbas Kryvyi Rih 1-1 Livyi Bereh Kyiv
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-fc-rokyta-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KRYVBAS | 烏克蘭盃 | 64強賽 | ✈️ | FC Rokyta 🇺🇦
@@ -68,7 +70,7 @@ DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 烏克蘭盃\n球場: Rokyta\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-fc-rokyta-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260822T100000Z
 DTEND:20260822T114500Z
 SUMMARY:FC Rokyta 0-3 Kryvbas Kryvyi Rih
@@ -77,7 +79,7 @@ LOCATION:Rokyta\, Rokyta\, Poltava Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260830-chornomorets-odesa-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:KRYVBAS | UPL | 第4輪 | ✈️ | Chornomorets Odesa 🇺🇦
@@ -85,7 +87,7 @@ DESCRIPTION:烏克蘭超級聯賽\n球場: Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260830-chornomorets-odesa-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Chornomorets Odesa 1-0 Kryvbas Kryvyi Rih
@@ -94,24 +96,25 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kryvbas-kryvyi-rih-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KRYVBAS | UPL | 第5輪 | 🏟️ | Kolos Kovalivka 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-kryvbas-kryvyi-rih-kolos-kovalivka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Kryvbas Kryvyi Rih 2-2 Kolos Kovalivka
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260908-olympiya-savyntsi-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:KRYVBAS | 烏克蘭盃 | 32強賽 | ✈️ | Olympiya Savyntsi 🇺
@@ -121,7 +124,7 @@ DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 烏克蘭盃\n球場: Start\,
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260908-olympiya-savyntsi-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260908T100000Z
 DTEND:20260908T114500Z
 SUMMARY:Olympiya Savyntsi 0-2 Kryvbas Kryvyi Rih
@@ -130,58 +133,59 @@ LOCATION:Start\, Myrhorod\, Poltava Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:KRYVBAS | UPL | 第7輪 | ✈️ | Polissya Zhytomyr 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Tsentralnyi
+DESCRIPTION:烏克蘭超級聯賽\n球場: Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Polissya Zhytomyr 1-0 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Tsentralnyi
+LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-kryvbas-kryvyi-rih-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KRYVBAS | UPL | 第9輪 | 🏟️ | LNZ Cherkasy 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-kryvbas-kryvyi-rih-lnz-cherkasy@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Kryvbas Kryvyi Rih 0-3 LNZ Cherkasy
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-bukovyna-chernivtsi-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KRYVBAS | UPL | 第10輪 | ✈️ | Bukovyna Chernivtsi 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Bukovyna
+DESCRIPTION:烏克蘭超級聯賽\n球場: Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-bukovyna-chernivtsi-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Bukovyna Chernivtsi 0-0 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Bukovyna
+LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:KRYVBAS | 烏克蘭盃 | 16強賽 | ✈️ | Zorya Luhansk 🇺🇦
@@ -190,7 +194,7 @@ DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 烏克蘭盃\n球場: Dynamo i
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-zorya-luhansk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261029T110000Z
 DTEND:20261029T124500Z
 SUMMARY:Zorya Luhansk 1-1 Kryvbas Kryvyi Rih
@@ -199,95 +203,99 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-kryvbas-kryvyi-rih-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:KRYVBAS | UPL | 第11輪 | 🏟️ | Dynamo Kyiv 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-kryvbas-kryvyi-rih-dynamo-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Kryvbas Kryvyi Rih 0-2 Dynamo Kyiv
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261107-epitsentr-kamianets-podilskyi-kryvbas-kryvyi-rih-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:KRYVBAS | UPL | 第12輪 | ✈️ | Epitsentr Kamianets-Podilskyi 
  🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Tonkocheyev Stadium
+DESCRIPTION:烏克蘭超級聯賽\n球場: Tonkocheyev Stadium\, Kamianets-
+ Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261107-epitsentr-kamianets-podilskyi-kryvbas-kryvyi-rih@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Epitsentr Kamianets-Podilskyi 1-1 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Tonkocheyev Stadium
+LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261125-kryvbas-kryvyi-rih-kharkiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:KRYVBAS | UPL | 第6輪 | 🏟️ | Kharkiv 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261125-kryvbas-kryvyi-rih-kharkiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Kryvbas Kryvyi Rih 0-2 Kharkiv
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-kryvbas-kryvyi-rih-veres-rivne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KRYVBAS | UPL | 第14輪 | 🏟️ | Veres Rivne 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih
+DESCRIPTION:烏克蘭超級聯賽\n球場: Hirnyk Stadium\, Kryvyi Rih\, Kr
+ yvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-kryvbas-kryvyi-rih-veres-rivne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Kryvbas Kryvyi Rih 2-0 Veres Rivne
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261204-shakhtar-donetsk-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:KRYVBAS | UPL | 第15輪 | ✈️ | Shakhtar Donetsk 🇺🇦
-DESCRIPTION:烏克蘭超級聯賽\n球場: Arena Lviv
+DESCRIPTION:烏克蘭超級聯賽\n球場: Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261204-shakhtar-donetsk-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Shakhtar Donetsk 0-0 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Arena Lviv
+LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-obolon-kyiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:KRYVBAS | UPL | 第8輪 | ✈️ | Obolon Kyiv 🇺🇦
@@ -295,7 +303,7 @@ DESCRIPTION:烏克蘭超級聯賽\n球場: Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-obolon-kyiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Obolon Kyiv 2-0 Kryvbas Kryvyi Rih
@@ -304,25 +312,25 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:KRYVBAS | UPL | 第16輪 | ✈️ | Karpaty Lviv 🇺🇦
 DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 烏克蘭超級聯賽\n球場:
-  Ukraina
+  Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261214T160000Z
 DTEND:20261214T174500Z
 SUMMARY:Karpaty Lviv 2-2 Kryvbas Kryvyi Rih
 DESCRIPTION:烏克蘭超級聯賽
-LOCATION:Ukraina
+LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kryvbas-kryvyi-rih-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KRYVBAS | UPL | 第17輪 | 🏟️ | Zorya Luhansk 🇺🇦
@@ -330,17 +338,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kryvbas-kryvyi-rih-zorya-luhansk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kryvbas Kryvyi Rih - Zorya Luhansk · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-livyi-bereh-kyiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KRYVBAS | UPL | 第18輪 | ✈️ | Livyi Bereh Kyiv 🇺🇦
@@ -348,17 +356,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-livyi-bereh-kyiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Livyi Bereh Kyiv - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Arena Livyi Bereh
+LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-kryvbas-kryvyi-rih-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KRYVBAS | UPL | 第19輪 | 🏟️ | Chornomorets Odesa 🇺🇦
@@ -366,17 +374,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-kryvbas-kryvyi-rih-chornomorets-odesa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Kryvbas Kryvyi Rih - Chornomorets Odesa · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kolos-kovalivka-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KRYVBAS | UPL | 第20輪 | ✈️ | Kolos Kovalivka 🇺🇦
@@ -384,17 +392,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kolos-kovalivka-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Kolos Kovalivka - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Kolos
+LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-kharkiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KRYVBAS | UPL | 第21輪 | ✈️ | Kharkiv 🇺🇦
@@ -402,7 +410,7 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-kharkiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Kharkiv - Kryvbas Kryvyi Rih · TBD
@@ -412,7 +420,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KRYVBAS | UPL | 第22輪 | 🏟️ | Polissya Zhytomyr 🇺🇦
@@ -420,17 +428,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Kryvbas Kryvyi Rih - Polissya Zhytomyr · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-kryvbas-kryvyi-rih-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KRYVBAS | UPL | 第23輪 | 🏟️ | Obolon Kyiv 🇺🇦
@@ -438,17 +446,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-kryvbas-kryvyi-rih-obolon-kyiv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Kryvbas Kryvyi Rih - Obolon Kyiv · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-lnz-cherkasy-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KRYVBAS | UPL | 第24輪 | ✈️ | LNZ Cherkasy 🇺🇦
@@ -456,17 +464,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-lnz-cherkasy-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:LNZ Cherkasy - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Cherkasy Arena
+LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-kryvbas-kryvyi-rih-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KRYVBAS | UPL | 第25輪 | 🏟️ | Bukovyna Chernivtsi 🇺🇦
@@ -474,17 +482,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-kryvbas-kryvyi-rih-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Kryvbas Kryvyi Rih - Bukovyna Chernivtsi · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-dynamo-kyiv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KRYVBAS | UPL | 第26輪 | ✈️ | Dynamo Kyiv 🇺🇦
@@ -492,18 +500,18 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-dynamo-kyiv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Dynamo Kyiv - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Olimpiyskiy National Sports Complex
+LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-kryvbas-kryvyi-rih-epitsentr-kamianets-podilskyi-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KRYVBAS | UPL | 第27輪 | 🏟️ | Epitsentr Kamianets-Podilskyi 
@@ -513,17 +521,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-kryvbas-kryvyi-rih-epitsentr-kamianets-podilskyi@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Kryvbas Kryvyi Rih - Epitsentr Kamianets-Podilskyi · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-kudrivka-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KRYVBAS | UPL | 第28輪 | ✈️ | Kudrivka 🇺🇦
@@ -531,7 +539,7 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-kudrivka-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Kudrivka - Kryvbas Kryvyi Rih · TBD
@@ -540,7 +548,7 @@ DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-veres-rivne-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:KRYVBAS | UPL | 第29輪 | ✈️ | Veres Rivne 🇺🇦
@@ -548,17 +556,17 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-veres-rivne-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Veres Rivne - Kryvbas Kryvyi Rih · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Avanhard Stadium
+LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kryvbas-kryvyi-rih-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:KRYVBAS | UPL | 第30輪 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -566,12 +574,12 @@ DESCRIPTION:開賽時間待確認 · 烏克蘭超級聯賽
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-kryvbas-kryvyi-rih-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Kryvbas Kryvyi Rih - Shakhtar Donetsk · TBD
 DESCRIPTION:待確認：開賽時間尚未正式公布。 · 烏克蘭超
  級聯賽
-LOCATION:Hirnyk Stadium\, Kryvyi Rih
+LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 END:VCALENDAR

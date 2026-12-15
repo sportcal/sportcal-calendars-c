@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Pre
 X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,premierleagueam
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:NOAH | আর্মেনিয়া সুপার কাপ | 
@@ -20,7 +20,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আর্মেনি
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260312T150000Z
 DTEND:20260312T164500Z
 SUMMARY:Noah 1-1 FC Ararat-Armenia
@@ -30,27 +30,28 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা1 | 🏟️ | Syunik 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260802-noah-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Noah 3-0 Syunik
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -60,7 +61,7 @@ DESCRIPTION:আর্মেনিয়া প্রিমিয়ার
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260809-shirak-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:Shirak 3-4 Noah
@@ -70,27 +71,28 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা3 | 🏟️ | Alashkert 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260817-noah-alashkert@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Noah 1-0 Alashkert
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -101,7 +103,7 @@ DESCRIPTION:আর্মেনিয়া প্রিমিয়ার
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:BKMA Yerevan 0-1 Noah
@@ -111,148 +113,152 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা5 | 🏟️ | Ararat Yerevan 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260830-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Noah 4-0 Ararat Yerevan
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা6 | 🏟️ | Gandzasar 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260904-noah-gandzasar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Noah 3-2 Gandzasar
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা7 | ✈️ | Urartu 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Urartu Stadium
+ লিগ\nস্টেডিয়াম: Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260912-urartu-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Urartu 0-3 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা8 | 🏟️ | Van 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260918-noah-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Noah 2-0 Van
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা9 | ✈️ | Sardarapat 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Academy Stadium
+ লিগ\nস্টেডিয়াম: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261011-sardarapat-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Sardarapat 1-5 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা10 | 🏟️ | Pyunik 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-noah-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Noah 1-1 Pyunik
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা11 | ✈️ | FC Ararat-Armenia 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ\nস্টেডিয়াম: Football Academy Stadium (Yerev
- an)
+ an)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Football Academy Stadium (Yerevan)
+LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:NOAH | আর্মেনিয়া কাপ | রাউন্
@@ -263,7 +269,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আর্মেনি
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-noah-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261029T150000Z
 DTEND:20261029T164500Z
 SUMMARY:Noah 4-3 Syunik
@@ -272,107 +278,109 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা12 | ✈️ | Syunik 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Gandzasar Stadium
+ লিগ\nস্টেডিয়াম: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-syunik-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Syunik 1-3 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Gandzasar Stadium
+LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা13 | 🏟️ | Shirak 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261107-noah-shirak@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Noah 1-0 Shirak
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা14 | ✈️ | Alashkert 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Academy Stadium
+ লিগ\nস্টেডিয়াম: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261122-alashkert-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Alashkert 0-1 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা15 | 🏟️ | BKMA Yerevan 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium
+ লিগ\nস্টেডিয়াম: Vahagn Tumasyan Stadium\, Abovy
+ an
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261128-noah-bkma-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Noah 4-0 BKMA Yerevan
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
  গ | ম্যা16 | ✈️ | Ararat Yerevan 🇦🇲
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
- লিগ\nস্টেডিয়াম: Republican Stadium
+ লিগ\nস্টেডিয়াম: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261206-ararat-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Ararat Yerevan 0-2 Noah
 DESCRIPTION:আর্মেনিয়া প্রিমিয়ার 
  লিগ
-LOCATION:Republican Stadium
+LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -382,18 +390,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-noah-urartu@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Noah - Urartu · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -403,18 +411,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-van-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Van - Noah · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:City Stadium
+LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -424,18 +432,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-noah-sardarapat@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Noah - Sardarapat · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -445,18 +453,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-pyunik-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Pyunik - Noah · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Freedom Arena
+LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -466,18 +474,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -487,18 +495,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-noah-syunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Noah - Syunik · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -508,7 +516,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-shirak-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Shirak - Noah · TBD
@@ -519,7 +527,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -529,18 +537,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-noah-alashkert@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Noah - Alashkert · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -550,7 +558,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-bkma-yerevan-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:BKMA Yerevan - Noah · TBD
@@ -561,7 +569,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -571,18 +579,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-noah-ararat-yerevan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Noah - Ararat Yerevan · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -592,18 +600,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-noah-gandzasar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Noah - Gandzasar · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -613,18 +621,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-urartu-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:Urartu - Noah · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Urartu Stadium
+LOCATION:Urartu Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -634,18 +642,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-noah-van@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Noah - Van · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -655,18 +663,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-sardarapat-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:Sardarapat - Noah · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Academy Stadium
+LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -676,18 +684,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-noah-pyunik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Noah - Pyunik · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Vahagn Tumasyan Stadium
+LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:NOAH | বেলারুশ প্রিমিয়ার লি
@@ -697,13 +705,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · আ
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · আর্মেনিয়া প্রিমিয়ার লিগ
-LOCATION:Football Academy Stadium (Yerevan)
+LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 END:VCALENDAR

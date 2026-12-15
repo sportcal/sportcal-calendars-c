@@ -8,27 +8,27 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা1 | 🏟️ | R
  B Salzburg 🇦🇹
 DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Stadion Geor
- gi Asparuhov
+ gi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260917T164500Z
 DTEND:20260917T183000Z
 SUMMARY:PFC Levski Sofia 0-1 RB Salzburg
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Stadion Georgi Asparuhov
+LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা2 | ✈️ | N.
@@ -39,7 +39,7 @@ DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:N.E.C. 1-1 PFC Levski Sofia
@@ -48,46 +48,47 @@ LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা3 | ✈️ | FC
   Viktoria Plzen 🇨🇿
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Doosan Arena
+ \, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:FC Viktoria Plzen 1-2 PFC Levski Sofia
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Doosan Arena
+LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা4 | 🏟️ | J
  agiellonia Białystok 🇵🇱
 DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Stadion Geor
- gi Asparuhov
+ gi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:PFC Levski Sofia 1-0 Jagiellonia Białystok
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Stadion Georgi Asparuhov
+LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা5 | ✈️ | Ol
@@ -98,7 +99,7 @@ DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Olympique Marseille 1-0 PFC Levski Sofia
@@ -107,62 +108,62 @@ LOCATION:CEPAC Vélodrome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা6 | 🏟️ | L
  illestrom 🇳🇴
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Stadion Geor
- gi Asparuhov
+ gi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:PFC Levski Sofia 3-3 Lillestrom
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Stadion Georgi Asparuhov
+LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা7 | 🏟️ | A
  C Milan 🇮🇹
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Stadion Geor
- gi Asparuhov
+ gi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:PFC Levski Sofia - AC Milan
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Stadion Georgi Asparuhov
+LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LEVSKI | ইউরোপা লিগ | ম্যা8 | ✈️ | Su
  nderland 🇬🇧
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Stadium of L
- ight
+ ight\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Sunderland - PFC Levski Sofia
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Stadium of Light
+LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Ekstraklasa\, Europa League\, Polish S
 X-SPORTCAL-COMBINED:ekstraklasa,europa,polishsupercup,pucharpolski
 BEGIN:VEVENT
 UID:polishsupercup-20260716-lech-poznan-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:LECH | পোলিশ সুপার কাপ | ফাইনা
@@ -20,7 +20,7 @@ DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · পোলিশ স
 END:VEVENT
 BEGIN:VEVENT
 UID:polishsupercup-20260716-lech-poznan-gornik-zabrze@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260716T170000Z
 DTEND:20260716T184500Z
 SUMMARY:Lech Poznań 3-1 Górnik Zabrze
@@ -29,277 +29,287 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা1 |
   🏟️ | Cracovia 🇵🇱
 DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260725-lech-poznan-cracovia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Lech Poznań 0-0 Cracovia
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা2 |
   ✈️ | Wieczysta Kraków 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Henryk Reyman Munic
- ipal Stadium
+ ipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260801-wieczysta-krakow-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260801T153000Z
 DTEND:20260801T171500Z
 SUMMARY:Wieczysta Kraków 1-2 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Henryk Reyman Municipal Stadium
+LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-lech-poznan-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা3 |
   🏟️ | Piast Gliwice 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260809-lech-poznan-piast-gliwice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260809T153000Z
 DTEND:20260809T171500Z
 SUMMARY:Lech Poznań 3-0 Piast Gliwice
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-widzew-odz-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা6 |
   ✈️ | Widzew Łódź 🇵🇱
 DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Widzew Łódź Stad
- ium
+ ium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-widzew-odz-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260830T181500Z
 DTEND:20260830T200000Z
 SUMMARY:Widzew Łódź 2-3 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Widzew Łódź Stadium
+LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা5 |
   🏟️ | Jagiellonia Białystok 🇵🇱
 DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260903-lech-poznan-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260903T183000Z
 DTEND:20260903T201500Z
 SUMMARY:Lech Poznań 2-1 Jagiellonia Białystok
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা7 |
   🏟️ | Raków Częstochowa 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260906-lech-poznan-rakow-czestochowa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260906T153000Z
 DTEND:20260906T171500Z
 SUMMARY:Lech Poznań 1-0 Raków Częstochowa
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা8 |
   ✈️ | Górnik Zabrze 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Arena Zabrze
+ াক্লাসা\nস্টেডিয়াম: Arena Zabrze\, Zabr
+ ze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-gornik-zabrze-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T153000Z
 DTEND:20260912T171500Z
 SUMMARY:Górnik Zabrze 2-1 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Arena Zabrze
+LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা1 | ✈️ | Crys
  tal Palace 🇬🇧
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Selhurst Par
- k
+ k\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-crystal-palace-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Crystal Palace 4-0 Lech Poznań
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Selhurst Park
+LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-lech-poznan-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা9 |
   🏟️ | Radomiak Radom 🇵🇱
 DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260920-lech-poznan-radomiak-radom@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260920T181500Z
 DTEND:20260920T200000Z
 SUMMARY:Lech Poznań 5-1 Radomiak Radom
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা10 
  | ✈️ | Śląsk Wrocław 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Tarczyński Arena W
- rocław
+ rocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261010-slask-wroc-aw-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261010T153000Z
 DTEND:20261010T171500Z
 SUMMARY:Śląsk Wrocław 1-4 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Tarczyński Arena Wrocław
+LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা2 | 🏟️ | Bay
  er Leverkusen 🇩🇪
 DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Enea Stadion
+ \, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Lech Poznań 0-4 Bayer Leverkusen
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-lech-poznan-korona-kielce-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা11 
  | 🏟️ | Korona Kielce 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261018-lech-poznan-korona-kielce@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Lech Poznań 6-1 Korona Kielce
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lech-poznan-sunderland-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা3 | 🏟️ | Sun
  derland 🇬🇧
 DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Enea Stadion
+ \, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-lech-poznan-sunderland@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:Lech Poznań 1-1 Sunderland
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা12 
  | ✈️ | Legia Warsaw 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Polish Army Stadium
+ \, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261025-legia-warsaw-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261025T163000Z
 DTEND:20261025T181500Z
 SUMMARY:Legia Warsaw 1-2 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Polish Army Stadium
+LOCATION:Polish Army Stadium\, Śródmieście
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LECH | পোলিশ কাপ | রাউন্ড অব 32 | 
@@ -309,7 +319,7 @@ DESCRIPTION:কিকঅফ: 12:30 (Europe/Madrid) · পোলিশ ক
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261028T113000Z
 DTEND:20261028T131500Z
 SUMMARY:Siarka Tarnobrzeg 1-0 Lech Poznań
@@ -318,182 +328,187 @@ LOCATION:Stadion Miejski\, Tarnobrzeg
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা13 
  | 🏟️ | Wisła Kraków 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-lech-poznan-wis-a-krakow@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261031T163000Z
 DTEND:20261031T181500Z
 SUMMARY:Lech Poznań 3-1 Wisła Kraków
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-benfica-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা4 | ✈️ | Benf
  ica 🇵🇹
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Estádio da 
- Luz
+ Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-benfica-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Benfica 3-1 Lech Poznań
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Estádio da Luz
+LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা14 
  | 🏟️ | Zagłębie Lubin 🇵🇱
 DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-lech-poznan-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261108T191500Z
 DTEND:20261108T210000Z
 SUMMARY:Lech Poznań 2-2 Zagłębie Lubin
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা15 
  | ✈️ | GKS Katowice 🇵🇱
 DESCRIPTION:কিকঅফ: 14:45 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Stadion GKS Katowic
- e
+ e\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261122T134500Z
 DTEND:20261122T153000Z
 SUMMARY:GKS Katowice 0-1 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Stadion GKS Katowice
+LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-union-saint-gilloise-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা5 | ✈️ | Unio
  n Saint-Gilloise 🇧🇪
 DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Joseph Marie
- n Stadium
+ n Stadium\, Forest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-union-saint-gilloise-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Union Saint-Gilloise 2-2 Lech Poznań
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Joseph Marien Stadium
+LOCATION:Joseph Marien Stadium\, Forest
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা16 
  | 🏟️ | Pogoń Szczecin 🇵🇱
 DESCRIPTION:কিকঅফ: 14:45 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261129-lech-poznan-pogon-szczecin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261129T134500Z
 DTEND:20261129T153000Z
 SUMMARY:Lech Poznań 0-3 Pogoń Szczecin
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা17 
  | ✈️ | Motor Lublin 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Arena Lublin
+ াক্লাসা\nস্টেডিয়াম: Arena Lublin\, Lubl
+ in
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-motor-lublin-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261205T163000Z
 DTEND:20261205T181500Z
 SUMMARY:Motor Lublin 2-2 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Arena Lublin
+LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা6 | 🏟️ | Fer
  encvarosi 🇭🇺
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Enea Stadion
+ \, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-lech-poznan-ferencvarosi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Lech Poznań 2-1 Ferencvarosi
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা18 
  | ✈️ | Cracovia 🇵🇱
 DESCRIPTION:কিকঅফ: 14:45 (Europe/Madrid) · এক্সট্র
  াক্লাসা\nস্টেডিয়াম: Marshal Józef Pił
- sudski Stadium
+ sudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-cracovia-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261213T134500Z
 DTEND:20261213T153000Z
 SUMMARY:Cracovia 1-4 Lech Poznań
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Marshal Józef Piłsudski Stadium
+LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা4 |
@@ -503,76 +518,78 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261217-wis-a-p-ock-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Wisła Płock - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Kazimierz Górski Stadium
+LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা7 | 🏟️ | Tor
  reense 🇵🇹
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Enea Stadion
+ \, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-lech-poznan-torreense@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Lech Poznań - Torreense
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ofi-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LECH | ইউরোপা লিগ | ম্যা8 | ✈️ | OFI 
  🇬🇷
 DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
  ইউরোপা লিগ\nস্টেডিয়াম: Pankritio St
- adium
+ adium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ofi-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:OFI - Lech Poznań
 DESCRIPTION:উয়েফা ইউরোপা লিগ
-LOCATION:Pankritio Stadium
+LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা19 
  | 🏟️ | Wieczysta Kraków 🇵🇱
 DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এক্সট্র
- াক্লাসা\nস্টেডিয়াম: Enea Stadion
+ াক্লাসা\nস্টেডিয়াম: Enea Stadion\, Pozn
+ ań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270131-lech-poznan-wieczysta-krakow@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270131T163000Z
 DTEND:20270131T181500Z
 SUMMARY:Lech Poznań - Wieczysta Kraków
 DESCRIPTION:এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-piast-gliwice-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা20 
@@ -582,18 +599,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-piast-gliwice-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Piast Gliwice - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Stadion Miejski im. Piotra Wieczorka
+LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা21 
@@ -603,18 +620,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-lech-poznan-wis-a-p-ock@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Lech Poznań - Wisła Płock · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা22 
@@ -624,18 +641,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-jagiellonia-bia-ystok-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Jagiellonia Białystok - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Białystok City Stadium
+LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-lech-poznan-widzew-odz-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা23 
@@ -645,18 +662,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-lech-poznan-widzew-odz@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Lech Poznań - Widzew Łódź · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা24 
@@ -666,18 +683,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-rakow-czestochowa-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Raków Częstochowa - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Stadion Miejski
+LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা25 
@@ -687,18 +704,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-lech-poznan-gornik-zabrze@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Lech Poznań - Górnik Zabrze · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-radomiak-radom-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা26 
@@ -708,18 +725,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-radomiak-radom-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Radomiak Radom - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)
+LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা27 
@@ -729,18 +746,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-lech-poznan-slask-wroc-aw@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Lech Poznań - Śląsk Wrocław · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-korona-kielce-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা28 
@@ -750,18 +767,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-korona-kielce-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Korona Kielce - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Kielce City Stadium
+LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা29 
@@ -771,18 +788,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-lech-poznan-legia-warsaw@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Lech Poznań - Legia Warsaw · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা30 
@@ -792,18 +809,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-wis-a-krakow-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Wisła Kraków - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Henryk Reyman Municipal Stadium
+LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা31 
@@ -813,18 +830,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-zag-ebie-lubin-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Zagłębie Lubin - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Stadion Zagłębia Lubin
+LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা32 
@@ -834,18 +851,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Lech Poznań - GKS Katowice · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা33 
@@ -855,18 +872,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-pogon-szczecin-lech-poznan@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Pogoń Szczecin - Lech Poznań · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Stadion Florian Kryger
+LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:LECH | এক্সট্রাক্লাসা | ম্যা34 
@@ -876,13 +893,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · এ
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-lech-poznan-motor-lublin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Lech Poznań - Motor Lublin · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · এক্সট্রাক্লাসা
-LOCATION:Enea Stadion
+LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 END:VCALENDAR

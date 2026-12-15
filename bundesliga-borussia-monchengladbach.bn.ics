@@ -8,26 +8,26 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0\; fixtures from OpenFootball (CC0)
 BEGIN:VEVENT
 UID:bundesliga-20260829-rb-leipzig-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা1 | ✈
  ️ | RB Leipzig 🇩🇪
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: Red Bull Arena
+ লিগা\nস্টেডিয়াম: Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-rb-leipzig-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260829T133000Z
 DTEND:20260829T151500Z
 SUMMARY:RB Leipzig 3-0 Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:Red Bull Arena
+LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-borussia-monchengladbach-sv-elversberg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা2 | 🏟
@@ -37,7 +37,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-borussia-monchengladbach-sv-elversberg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:Borussia Mönchengladbach 3-4 SV Elversberg
@@ -46,26 +46,27 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-sc-freiburg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা3 | ✈
  ️ | SC Freiburg 🇩🇪
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: Europa-Park Stadion
+ লিগা\nস্টেডিয়াম: Europa-Park Stadion\, Freibu
+ rg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-sc-freiburg-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260912T133000Z
 DTEND:20260912T151500Z
 SUMMARY:SC Freiburg 5-0 Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:Europa-Park Stadion
+LOCATION:Europa-Park Stadion\, Freiburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-borussia-monchengladbach-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা4 | 🏟
@@ -75,7 +76,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260919-borussia-monchengladbach-fsv-mainz-05@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260919T133000Z
 DTEND:20260919T151500Z
 SUMMARY:Borussia Mönchengladbach 3-4 FSV Mainz 05
@@ -84,27 +85,28 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261011-1-fc-koln-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা5 | ✈
  ️ | 1.FC Köln 🇩🇪
 DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: RheinEnergieStadion
+ লিগা\nস্টেডিয়াম: RheinEnergieStadion\, Cologn
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261011-1-fc-koln-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261011T133000Z
 DTEND:20261011T151500Z
 SUMMARY:1.FC Köln 2-1 Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:RheinEnergieStadion
+LOCATION:RheinEnergieStadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা6 | 🏟
@@ -114,7 +116,7 @@ DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-borussia-monchengladbach-1899-hoffenheim@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261018T153000Z
 DTEND:20261018T171500Z
 SUMMARY:Borussia Mönchengladbach 1-2 1899 Hoffenheim
@@ -123,27 +125,27 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261023-vfb-stuttgart-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা7 | ✈
  ️ | VfB Stuttgart 🇩🇪
 DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: MHPArena
+ লিগা\nস্টেডিয়াম: MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261023-vfb-stuttgart-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261023T183000Z
 DTEND:20261023T201500Z
 SUMMARY:VfB Stuttgart 2-3 Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:MHPArena
+LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-borussia-monchengladbach-sc-paderborn-07-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা8 | 🏟
@@ -153,7 +155,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-borussia-monchengladbach-sc-paderborn-07@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Borussia Mönchengladbach 0-0 SC Paderborn 07
@@ -162,7 +164,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261106-hamburger-sv-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা9 | ✈
@@ -172,7 +174,7 @@ DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261106-hamburger-sv-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261106T193000Z
 DTEND:20261106T211500Z
 SUMMARY:Hamburger SV 3-1 Borussia Mönchengladbach
@@ -182,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা10 | 
@@ -192,7 +194,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-borussia-monchengladbach-borussia-dortmund@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Borussia Mönchengladbach 0-1 Borussia Dortmund
@@ -201,27 +203,27 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261127-werder-bremen-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা11 | ✈
  ️ | Werder Bremen 🇩🇪
 DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: Weserstadion
+ লিগা\nস্টেডিয়াম: Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261127-werder-bremen-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261127T193000Z
 DTEND:20261127T211500Z
 SUMMARY:Werder Bremen 3-3 Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:Weserstadion
+LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach-dia@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা12 | ✈
@@ -231,7 +233,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Bayer Leverkusen 3-1 Borussia Mönchengladbach
@@ -241,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-monchengladbach-eintracht-frankfurt-dia@sp
  ortcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা13 | 
@@ -252,7 +254,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-borussia-monchengladbach-eintracht-frankfurt@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261212T173000Z
 DTEND:20261212T191500Z
 SUMMARY:Borussia Mönchengladbach 2-2 Eintracht Frankfurt
@@ -261,27 +263,28 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-fc-schalke-04-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা14 | ✈
  ️ | FC Schalke 04 🇩🇪
 DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: Veltins-Arena
+ লিগা\nস্টেডিয়াম: Veltins-Arena\, Gelsenkirche
+ n
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-fc-schalke-04-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261220T183000Z
 DTEND:20261220T201500Z
 SUMMARY:FC Schalke 04 - Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:Veltins-Arena
+LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen-dia@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা15 | 
@@ -291,7 +294,7 @@ DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-borussia-monchengladbach-bayern-munchen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270109T173000Z
 DTEND:20270109T191500Z
 SUMMARY:Borussia Mönchengladbach - Bayern München
@@ -300,27 +303,27 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fc-augsburg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা16 | ✈
  ️ | FC Augsburg 🇩🇪
 DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বুন্দেস
- লিগা\nস্টেডিয়াম: WWK Arena
+ লিগা\nস্টেডিয়াম: WWK Arena\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-fc-augsburg-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270112T193000Z
 DTEND:20270112T211500Z
 SUMMARY:FC Augsburg - Borussia Mönchengladbach
 DESCRIPTION:বুন্দেসলিগা
-LOCATION:WWK Arena
+LOCATION:WWK Arena\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-monchengladbach-1-fc-union-berlin-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা17 | 
@@ -330,7 +333,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-borussia-monchengladbach-1-fc-union-berlin@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270116T143000Z
 DTEND:20270116T161500Z
 SUMMARY:Borussia Mönchengladbach - 1. FC Union Berlin
@@ -339,7 +342,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-borussia-monchengladbach-rb-leipzig-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা18 | 
@@ -349,7 +352,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-borussia-monchengladbach-rb-leipzig@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270123T143000Z
 DTEND:20270123T161500Z
 SUMMARY:Borussia Mönchengladbach - RB Leipzig
@@ -358,7 +361,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-sv-elversberg-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা19 | ✈
@@ -368,7 +371,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-sv-elversberg-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:SV Elversberg - Borussia Mönchengladbach · TBD
@@ -379,7 +382,7 @@ LOCATION:Waldstadion an der Kaiserlinde
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-borussia-monchengladbach-sc-freiburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা20 | 
@@ -389,7 +392,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-borussia-monchengladbach-sc-freiburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Borussia Mönchengladbach - SC Freiburg · TBD
@@ -400,7 +403,7 @@ LOCATION:Borussia-Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-fsv-mainz-05-borussia-monchengladbach-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা21 | ✈
@@ -410,18 +413,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-fsv-mainz-05-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:FSV Mainz 05 - Borussia Mönchengladbach · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · বুন্দেসলিগা
-LOCATION:MEWA Arena
+LOCATION:MEWA Arena\, Mainz
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-borussia-monchengladbach-1-fc-koln-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা22 | 
@@ -431,7 +434,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-borussia-monchengladbach-1-fc-koln@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Borussia Mönchengladbach - 1.FC Köln · TBD
@@ -443,7 +446,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা23 | ✈
@@ -453,7 +456,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-1899-hoffenheim-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:1899 Hoffenheim - Borussia Mönchengladbach · TBD
@@ -464,7 +467,7 @@ LOCATION:PreZero Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-borussia-monchengladbach-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা24 | 
@@ -474,7 +477,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-borussia-monchengladbach-vfb-stuttgart@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Borussia Mönchengladbach - VfB Stuttgart · TBD
@@ -486,7 +489,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-sc-paderborn-07-borussia-monchengladbach-dia@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা25 | ✈
@@ -496,7 +499,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-sc-paderborn-07-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SC Paderborn 07 - Borussia Mönchengladbach · TBD
@@ -507,7 +510,7 @@ LOCATION:Home Deluxe Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-borussia-monchengladbach-hamburger-sv-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা26 | 
@@ -517,7 +520,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-borussia-monchengladbach-hamburger-sv@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Borussia Mönchengladbach - Hamburger SV · TBD
@@ -529,7 +532,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা27 | ✈
@@ -539,18 +542,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-borussia-dortmund-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Borussia Dortmund - Borussia Mönchengladbach · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · বুন্দেসলিগা
-LOCATION:Signal Iduna Park
+LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-borussia-monchengladbach-werder-bremen-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা28 | 
@@ -560,7 +563,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-borussia-monchengladbach-werder-bremen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Borussia Mönchengladbach - Werder Bremen · TBD
@@ -572,7 +575,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen-dia@sport
  cal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা29 | 
@@ -582,7 +585,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Borussia Mönchengladbach - Bayer Leverkusen · TBD
@@ -594,7 +597,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-eintracht-frankfurt-borussia-monchengladbach-dia@sp
  ortcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা30 | ✈
@@ -605,7 +608,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-eintracht-frankfurt-borussia-monchengladbach@sportc
  al
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Eintracht Frankfurt - Borussia Mönchengladbach · TBD
@@ -616,7 +619,7 @@ LOCATION:Deutsche Bank Park
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-monchengladbach-fc-schalke-04-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা31 | 
@@ -626,7 +629,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-borussia-monchengladbach-fc-schalke-04@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Borussia Mönchengladbach - FC Schalke 04 · TBD
@@ -638,7 +641,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach-dia@sportca
  l
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা32 | ✈
@@ -648,18 +651,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayern-munchen-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bayern München - Borussia Mönchengladbach · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · বুন্দেসলিগা
-LOCATION:Allianz Arena
+LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-monchengladbach-fc-augsburg-dia@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা33 | 
@@ -669,7 +672,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ব
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-borussia-monchengladbach-fc-augsburg@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Borussia Mönchengladbach - FC Augsburg · TBD
@@ -681,7 +684,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-1-fc-union-berlin-borussia-monchengladbach-dia@spor
  tcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:GLADBACH | বুন্দেসলিগা | ম্যা34 | ✈
@@ -692,7 +695,7 @@ DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · বুন্দেস
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-1-fc-union-berlin-borussia-monchengladbach@sportcal
-DTSTAMP:20261213T080439Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:1. FC Union Berlin - Borussia Mönchengladbach

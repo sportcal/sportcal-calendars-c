@@ -9,7 +9,7 @@ X-WR-CALDESC:Totes les competicions: Champions\, FA Cup\, League Cup\, Prem
 X-SPORTCAL-COMBINED:champions,facup,leaguecup,premier,snapdragoncup
 BEGIN:VEVENT
 UID:snapdragoncup-20260801-manchester-united-atletico-madrid-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:UNITED | สแนปดรากอนคัพ | รอบชิ
@@ -20,7 +20,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · สแน
 END:VEVENT
 BEGIN:VEVENT
 UID:snapdragoncup-20260801-manchester-united-atletico-madrid@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260801T140000Z
 DTEND:20260801T154500Z
 SUMMARY:Manchester United 2-1 Atlético de Madrid
@@ -29,7 +29,7 @@ LOCATION:Nationalarenan\, Stockholm\, Sweden
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -39,7 +39,7 @@ DESCRIPTION:ผลการแข่งขัน: 2 – 0 · พรีเ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-hull-city-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Hull City 2-0 Manchester United
@@ -49,7 +49,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -59,7 +59,7 @@ DESCRIPTION:ผลการแข่งขัน: 5 – 2 · พรีเ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Manchester United 5-2 Ipswich Town
@@ -69,7 +69,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -79,7 +79,7 @@ DESCRIPTION:ผลการแข่งขัน: 2 – 2 · พรีเ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260906-everton-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Everton 2-2 Manchester United
@@ -89,26 +89,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-manchester-united-sabah-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260910
 DTEND;VALUE=DATE:20260911
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด1 | 
  🏟️ | Sabah 🇦🇿
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Old Trafford
+ \, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260910-manchester-united-sabah@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260910T190000Z
 DTEND:20260910T204500Z
 SUMMARY:Manchester United 4-0 Sabah
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -118,7 +119,7 @@ DESCRIPTION:ผลการแข่งขัน: 0 – 1 · พรีเ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260913-manchester-united-manchester-city@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Manchester United 0-1 Manchester City
@@ -128,7 +129,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260916-manchester-united-brighton-hove-albion-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:UNITED | ลีกคัพ | รอบที่สาม | 🏟️
@@ -138,7 +139,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260916-manchester-united-brighton-hove-albion@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Manchester United 2-3 Brighton & Hove Albion FC
@@ -147,7 +148,7 @@ LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -157,7 +158,7 @@ DESCRIPTION:ผลการแข่งขัน: 1 – 1 · พรีเ
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260920-fulham-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Fulham 1-1 Manchester United
@@ -167,7 +168,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -178,7 +179,7 @@ DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-manchester-united-tottenham-hotspur@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261010T163000Z
 DTEND:20261010T181500Z
 SUMMARY:Manchester United 1-1 Tottenham Hotspur
@@ -189,27 +190,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-atletico-madrid-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด2 | ✈
  ️ | Atlético de Madrid 🇪🇸
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Riyadh Air M
- etropolitano
+ etropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261013-atletico-madrid-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261013T190000Z
 DTEND:20261013T204500Z
 SUMMARY:Atlético de Madrid 2-0 Manchester United
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Riyadh Air Metropolitano
+LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -220,7 +221,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261018-leeds-united-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261018T130000Z
 DTEND:20261018T144500Z
 SUMMARY:Leeds United 1-1 Manchester United
@@ -231,27 +232,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-como-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261021
 DTEND;VALUE=DATE:20261022
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด3 | ✈
  ️ | Como 🇮🇹
 DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Stadio Giuse
- ppe Sinigaglia
+ ppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261021-como-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261021T164500Z
 DTEND:20261021T183000Z
 SUMMARY:Como 4-1 Manchester United
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Stadio Giuseppe Sinigaglia
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-manchester-united-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -262,7 +263,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261025-manchester-united-afc-bournemouth@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261025T140000Z
 DTEND:20261025T154500Z
 SUMMARY:Manchester United 0-3 AFC Bournemouth
@@ -273,7 +274,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-chelsea-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -284,7 +285,7 @@ DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-chelsea-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261031T123000Z
 DTEND:20261031T141500Z
 SUMMARY:Chelsea 2-0 Manchester United
@@ -296,26 +297,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-manchester-united-as-roma-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด4 | 
  🏟️ | AS Roma 🇮🇹
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Old Trafford
+ \, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-manchester-united-as-roma@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:Manchester United 3-2 AS Roma
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-manchester-united-aston-villa-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -326,7 +328,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-manchester-united-aston-villa@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Manchester United 4-4 Aston Villa
@@ -337,7 +339,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -347,7 +349,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-liverpool-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Liverpool 4-0 Manchester United
@@ -358,7 +360,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-sporting-portugal-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด5 | ✈
@@ -369,7 +371,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261125-sporting-portugal-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261125T200000Z
 DTEND:20261125T214500Z
 SUMMARY:Sporting Portugal 2-2 Manchester United
@@ -378,7 +380,7 @@ LOCATION:Estádio José Alvalade
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -389,7 +391,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-manchester-united-brentford-fc@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Manchester United 0-4 Brentford FC
@@ -400,7 +402,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-newcastle-united-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -411,7 +413,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-newcastle-united-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Newcastle United 2-1 Manchester United
@@ -423,7 +425,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -434,7 +436,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-manchester-united-coventry-city@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Manchester United 3-1 Coventry City
@@ -445,26 +447,27 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-manchester-united-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด6 | 
  🏟️ | RB Leipzig 🇩🇪
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Old Trafford
+ \, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261208-manchester-united-rb-leipzig@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261208T200000Z
 DTEND:20261208T214500Z
 SUMMARY:Manchester United 1-1 RB Leipzig
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-crystal-palace-manchester-united-dia@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -475,7 +478,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · พรี
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261213-crystal-palace-manchester-united@sportcal
-DTSTAMP:20261215T012756Z
+DTSTAMP:20261215T105614Z
 DTSTART:20261213T190000Z
 DTEND:20261213T204500Z
 SUMMARY:Crystal Palace 2-1 Manchester United
@@ -487,107 +490,107 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
   | นัด16 | ✈️ | Arsenal 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · พรี
  เมียร์ลีก เบลารุส\nสนาม: Emirates 
- Stadium
+ Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-arsenal-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261220T163000Z
 DTEND:20261220T181500Z
 SUMMARY:Arsenal - Manchester United
 DESCRIPTION:พรีเมียร์ลีก เบลารุส
-LOCATION:Emirates Stadium
+LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
   | นัด17 | 🏟️ | Nottingham Forest 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · พรี
  เมียร์ลีก เบลารุส\nสนาม: Old Traff
- ord
+ ord\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261227-manchester-united-nottingham-forest@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261227T163000Z
 DTEND:20261227T181500Z
 SUMMARY:Manchester United - Nottingham Forest
 DESCRIPTION:พรีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
   | นัด18 | 🏟️ | Sunderland 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · พรี
  เมียร์ลีก เบลารุส\nสนาม: Old Traff
- ord
+ ord\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-manchester-united-sunderland@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261230T193000Z
 DTEND:20261230T211500Z
 SUMMARY:Manchester United - Sunderland
 DESCRIPTION:พรีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
   | นัด19 | ✈️ | Brighton & Hove Albion FC 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · พรี
  เมียร์ลีก เบลารุส\nสนาม: American 
- Express Stadium
+ Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-brighton-hove-albion-fc-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270102T123000Z
 DTEND:20270102T141500Z
 SUMMARY:Brighton & Hove Albion FC - Manchester United
 DESCRIPTION:พรีเมียร์ลีก เบลารุส
-LOCATION:American Express Stadium
+LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270107-manchester-united-newcastle-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
   | นัด20 | 🏟️ | Newcastle United 🇬🇧
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · พรี
  เมียร์ลีก เบลารุส\nสนาม: Old Traff
- ord
+ ord\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270107-manchester-united-newcastle-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270107T200000Z
 DTEND:20270107T214500Z
 SUMMARY:Manchester United - Newcastle United
 DESCRIPTION:พรีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270110-chelsea-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:UNITED | เอฟเอคัพ | รอบที่สาม | 
@@ -597,7 +600,7 @@ DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · เอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20270110-chelsea-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270110T163000Z
 DTEND:20270110T181500Z
 SUMMARY:Chelsea - Manchester United
@@ -606,7 +609,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-aston-villa-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -616,37 +619,38 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-aston-villa-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Aston Villa - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Villa Park
+LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-manchester-united-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด7 | 
  🏟️ | Bayern München 🇩🇪
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Old Trafford
+ \, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270120-manchester-united-bayern-munchen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270120T200000Z
 DTEND:20270120T214500Z
 SUMMARY:Manchester United - Bayern München
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -656,38 +660,38 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-manchester-united-liverpool@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Manchester United - Liverpool · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-villarreal-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:UNITED | แชมเปียนส์ลีก | นัด8 | ✈
  ️ | Villarreal 🇪🇸
 DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
  ่า แชมเปียนส์ลีก\nสนาม: Estadio de l
- a Cerámica
+ a Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-villarreal-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:Villarreal - Manchester United
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
-LOCATION:Estadio de la Cerámica
+LOCATION:Estadio de la Cerámica\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -697,7 +701,7 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-brentford-fc-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Brentford FC - Manchester United · TBD
@@ -708,7 +712,7 @@ LOCATION:Gtech Community Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-manchester-united-chelsea-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -718,18 +722,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-manchester-united-chelsea@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Manchester United - Chelsea · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -739,18 +743,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-manchester-united-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Manchester United - Brighton & Hove Albion FC · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -760,18 +764,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-nottingham-forest-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Nottingham Forest - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:City Ground
+LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -781,18 +785,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-manchester-united-arsenal@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Manchester United - Arsenal · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -802,18 +806,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-sunderland-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Sunderland - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Stadium of Light
+LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -823,18 +827,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-manchester-united-everton@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Manchester United - Everton · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -844,18 +848,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-manchester-city-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Manchester City - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Etihad Stadium
+LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -865,18 +869,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-manchester-united-hull-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Manchester United - Hull City · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -886,18 +890,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-manchester-united-crystal-palace@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Manchester United - Crystal Palace · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -907,18 +911,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Ipswich Town - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Portman Road
+LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -928,18 +932,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-coventry-city-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Coventry City - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Coventry Building Society Arena
+LOCATION:Coventry Building Society Arena\, Coventry
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-afc-bournemouth-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -949,18 +953,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-afc-bournemouth-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:AFC Bournemouth - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Vitality Stadium
+LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -970,18 +974,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-manchester-united-leeds-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Manchester United - Leeds United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -991,18 +995,18 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-tottenham-hotspur-manchester-united@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Tottenham Hotspur - Manchester United · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Tottenham Hotspur Stadium
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:UNITED | พรีเมียร์ลีก เบลารุส
@@ -1012,13 +1016,13 @@ DESCRIPTION:รอยืนยันเวลา · พรีเมีย
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-manchester-united-fulham@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Manchester United - Fulham · TBD
 DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
  มแข่งยังไม่เป็นทางการ · พร
  ีเมียร์ลีก เบลารุส
-LOCATION:Old Trafford
+LOCATION:Old Trafford\, Trafford
 END:VEVENT
 END:VCALENDAR

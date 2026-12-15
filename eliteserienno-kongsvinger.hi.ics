@@ -9,7 +9,7 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:eliteserienno-20261217-kongsvinger-kristiansund-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:KONGSVINGER | एलीटसेरियन | मै31 | 🏟️ |
@@ -20,7 +20,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261217-kongsvinger-kristiansund@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261217T170000Z
 DTEND:20261217T184500Z
 SUMMARY:Kongsvinger - Kristiansund
@@ -29,22 +29,22 @@ LOCATION:Gjemselund 1 kunstgress 11er
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261221-kristiansund-kongsvinger-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:KONGSVINGER | एलीटसेरियन | मै31 | ✈️ | 
  Kristiansund 🇳🇴
 DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
  जियन एलीटसेरियन\nस्टेडियम: Kri
- stiansund Stadion
+ stiansund Stadion\, Kristiansund
 END:VEVENT
 BEGIN:VEVENT
 UID:eliteserienno-20261221-kristiansund-kongsvinger@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T105234Z
 DTSTART:20261221T170000Z
 DTEND:20261221T184500Z
 SUMMARY:Kristiansund - Kongsvinger
 DESCRIPTION:नॉर्वेजियन एलीटसेरियन
-LOCATION:Kristiansund Stadion
+LOCATION:Kristiansund Stadion\, Kristiansund
 END:VEVENT
 END:VCALENDAR
