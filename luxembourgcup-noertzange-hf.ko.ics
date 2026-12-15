@@ -8,21 +8,20 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260902-union-kayl-tetange-noertzange-hf-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:NOERTZANGE HF | 룩셈부르크 컵 | 예비 라운드 | ✈️ | U
  nion Kayl-Tétange 🇱🇺
-DESCRIPTION:룩셈부르크 컵\n경기장: Stade Victor Marchal\, Tétange
- Stade Emile Muller
+DESCRIPTION:룩셈부르크 컵\n경기장: Stade Victor Marchal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260902-union-kayl-tetange-noertzange-hf@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:Union Kayl-Tétange 9-0 Noertzange HF
 DESCRIPTION:룩셈부르크 컵
-LOCATION:Stade Victor Marchal\, TétangeStade Emile Muller
+LOCATION:Stade Victor Marchal
 END:VEVENT
 END:VCALENDAR

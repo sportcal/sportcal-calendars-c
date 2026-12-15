@@ -8,26 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (de.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:BALZERS | लिचेंस्टीन कप | क्वार
  ्टर फाइनल | ✈️ | FC Vaduz II 🇱🇮
 DESCRIPTION:लिचेंस्टीन कप\nस्टेडियम
- : Rheinpark StadionVaduz\, Liechtenstein
+ : Rheinpark StadionVaduz
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20261028-fc-vaduz-ii-fc-balzers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:FC Vaduz II 2-3 FC Balzers
 DESCRIPTION:लिचेंस्टीन कप
-LOCATION:Rheinpark StadionVaduz\, Liechtenstein
+LOCATION:Rheinpark StadionVaduz
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:BALZERS | लिचेंस्टीन कप | सेमीफ
@@ -37,13 +37,13 @@ DESCRIPTION:समय पुष्टि लंबित · लिचें
 END:VEVENT
 BEGIN:VEVENT
 UID:liechtensteincup-20270407-fc-balzers-usv-eschen-mauren@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T025830Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:FC Balzers - USV Eschen-Mauren · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · लिचेंस्टीन कप
-LOCATION:Sportplatz Rheinau\, Balzers
+LOCATION:Sportplatz Rheinau
 END:VEVENT
 END:VCALENDAR

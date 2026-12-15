@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PSV Eindhoven / Vitesse · 荷蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20270114-eindhoven-psv-eindhoven-vitesse-dia@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:PSV EINDHOVEN / VITESSE | 荷蘭盃 | 16強賽 | ✈️ | Eindhoven
+  🇳🇱
+DESCRIPTION:開賽時間待確認 · 荷蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-eindhoven-psv-eindhoven-vitesse@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Eindhoven - PSV Eindhoven / Vitesse · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 荷蘭盃
+LOCATION:Jan Louwers Stadion
+END:VEVENT
+END:VCALENDAR

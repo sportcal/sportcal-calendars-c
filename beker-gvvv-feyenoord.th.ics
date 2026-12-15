@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GVVV / Feyenoord · เคเอ็นวีบี เบเ
+ กอร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20270114-ajax-gvvv-feyenoord-dia@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GVVV / FEYENOORD | เคเอ็นวีบี เบเกอ
+ ร์ | รอบ 16 ทีม | ✈️ | Ajax 🇳🇱
+DESCRIPTION:รอยืนยันเวลา · เคเอ็นว
+ ีบี เบเกอร์
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-ajax-gvvv-feyenoord@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ajax - GVVV / Feyenoord · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เค
+ เอ็นวีบี เบเกอร์
+LOCATION:Johan Cruyff Arena
+END:VEVENT
+END:VCALENDAR

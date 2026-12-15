@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GVVV / Feyenoord · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20270114-ajax-gvvv-feyenoord-dia@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:GVVV / FEYENOORD | केएनवीबी बेकर | रा
+ उंड ऑफ़ 16 | ✈️ | Ajax 🇳🇱
+DESCRIPTION:समय पुष्टि लंबित · केएनव
+ ीबी बेकर
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20270114-ajax-gvvv-feyenoord@sportcal
+DTSTAMP:20261215T025830Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Ajax - GVVV / Feyenoord · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · केएनवीबी बेकर
+LOCATION:Johan Cruyff Arena
+END:VEVENT
+END:VCALENDAR
