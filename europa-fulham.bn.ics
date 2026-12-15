@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fulham · ইউরোপা লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20110915-fulham-fc-twente-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা1 | 🏟️ | F
+ C Twente 🇳🇱
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Craven Cotta
+ ge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-fulham-fc-twente@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T190500Z
+DTEND:20110915T205000Z
+SUMMARY:Fulham 1-1 FC Twente
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Craven Cottage\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-odense-fulham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা2 | ✈️ | Od
+ ense
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: TRE-FOR Park
+ \, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-odense-fulham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T170000Z
+DTEND:20110929T184500Z
+SUMMARY:Odense 0-2 Fulham
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:TRE-FOR Park\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-wis-a-krakow-fulham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা3 | ✈️ | Wi
+ sła Kraków
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadion im. 
+ Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-wis-a-krakow-fulham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T170000Z
+DTEND:20111020T184500Z
+SUMMARY:Wisła Kraków 1-0 Fulham
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-fulham-wis-a-krakow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা4 | 🏟️ | W
+ isła Kraków
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Craven Cotta
+ ge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-fulham-wis-a-krakow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T200500Z
+DTEND:20111103T215000Z
+SUMMARY:Fulham 4-1 Wisła Kraków
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Craven Cottage\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-fc-twente-fulham-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111201
+DTEND;VALUE=DATE:20111202
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা5 | ✈️ | FC
+  Twente 🇳🇱
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: De Grolsch V
+ este\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111201-fc-twente-fulham@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111201T180000Z
+DTEND:20111201T194500Z
+SUMMARY:FC Twente 1-0 Fulham
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-fulham-odense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:FULHAM | ইউরোপা লিগ | ম্যা6 | 🏟️ | O
+ dense
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Craven Cotta
+ ge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111214-fulham-odense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111214T200500Z
+DTEND:20111214T215000Z
+SUMMARY:Fulham 2-2 Odense
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Craven Cottage\, London
+END:VEVENT
+END:VCALENDAR

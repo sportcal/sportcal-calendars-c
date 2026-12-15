@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Recreativo Huelva · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20231101-tudelano-recreativo-huelva-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:RECREATIVO HUELVA | โกปา เดล เรย์ | รอบ
+ แรก | ✈️ | Tudelano 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-tudelano-recreativo-huelva@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T170000Z
+DTEND:20231101T184500Z
+SUMMARY:Tudelano 1-0 Recreativo Huelva
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ciudad de Tudela\, Tudela
+END:VEVENT
+END:VCALENDAR

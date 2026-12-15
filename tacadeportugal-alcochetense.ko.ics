@@ -7,8 +7,46 @@ X-WR-CALNAME:Alcochetense · 타사 드 포르투갈
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20190915-velense-alcochetense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190915
+DTEND;VALUE=DATE:20190916
+SUMMARY:ALCOCHETENSE | 타사 드 포르투갈 | 첫 번째 라운드 | ✈
+ ️ | Velense 🇵🇹
+DESCRIPTION:타사 드 포르투갈\n경기장: Campo Municipal das Velas\,
+  Velas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190915-velense-alcochetense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190915
+DTEND;VALUE=DATE:20190916
+SUMMARY:Velense 0-5 Alcochetense
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Campo Municipal das Velas\, Velas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-alcochetense-leixoes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:ALCOCHETENSE | 타사 드 포르투갈 | 두 번째 라운드 | 
+ 🏟️ | Leixões 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio António Almeida Correia (Foni)\, Alcochete
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-alcochetense-leixoes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Alcochetense 0-4 Leixões
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio António Almeida Correia (Foni)\, Alcochete
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260906-alcochetense-fayal-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:ALCOCHETENSE | 타사 드 포르투갈 | 첫 번째 라운드 | 
@@ -18,7 +56,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio António Almeida C
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260906-alcochetense-fayal@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Alcochetense 8-0 Fayal
@@ -27,7 +65,7 @@ LOCATION:Estádio António Almeida Correia Alcochete
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-alcochetense-futebol-benfica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ALCOCHETENSE | 타사 드 포르투갈 | 두 번째 라운드 | 
@@ -37,7 +75,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio António Almeida C
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-alcochetense-futebol-benfica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alcochetense 2-0 Futebol Benfica
@@ -46,7 +84,7 @@ LOCATION:Estádio António Almeida Correia Alcochete
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-alcochetense-maritimo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ALCOCHETENSE | 타사 드 포르투갈 | 세 번째 라운드 | 
@@ -56,7 +94,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio António Almeida C
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261018-alcochetense-maritimo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Alcochetense 1-2 Maritimo

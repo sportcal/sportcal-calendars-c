@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gonfreville · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151121-gonfreville-boulogne-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151121
+DTEND;VALUE=DATE:20151122
+SUMMARY:GONFREVILLE | 法国杯 | 第7轮 | 🏟️ | Boulogne 🇫🇷
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade Mauri
+ ce Baquet\, Gonfreville-l'Orcher
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151121-gonfreville-boulogne@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151121T170000Z
+DTEND:20151121T184500Z
+SUMMARY:Gonfreville 0-6 Boulogne
+DESCRIPTION:法国杯
+LOCATION:Stade Maurice Baquet\, Gonfreville-l'Orcher
+END:VEVENT
+END:VCALENDAR

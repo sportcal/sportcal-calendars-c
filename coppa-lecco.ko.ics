@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lecco · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20150802-casertana-lecco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:LECCO | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Caser
+ tana 🇮🇹
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Alberto Pinto\, Caserta
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-casertana-lecco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T160000Z
+DTEND:20150802T174500Z
+SUMMARY:Casertana 1-0 Lecco
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Alberto Pinto\, Caserta
+END:VEVENT
+END:VCALENDAR

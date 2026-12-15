@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Legia Warszawa · 歐冠
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-20160914-legia-warszawa-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160914
+DTEND;VALUE=DATE:20160915
+SUMMARY:LEGIA | 歐冠 | 第1輪 | 🏟️ | Borussia Dortmund 🇩🇪
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160914-legia-warszawa-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160914T184500Z
+DTEND:20160914T203000Z
+SUMMARY:Legia Warszawa 0-6 Borussia Dortmund
+DESCRIPTION:歐洲冠軍聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160927-sporting-portugal-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160927
+DTEND;VALUE=DATE:20160928
+SUMMARY:LEGIA | 歐冠 | 第2輪 | ✈️ | Sporting Portugal 🇵🇹
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽\n球場: Es
+ tádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20160927-sporting-portugal-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160927T184500Z
+DTEND:20160927T203000Z
+SUMMARY:Sporting Portugal 2-0 Legia Warszawa
+DESCRIPTION:歐洲冠軍聯賽
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161018-real-madrid-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161018
+DTEND;VALUE=DATE:20161019
+SUMMARY:LEGIA | 歐冠 | 第3輪 | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽\n球場: Sa
+ ntiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161018-real-madrid-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161018T184500Z
+DTEND:20161018T203000Z
+SUMMARY:Real Madrid 5-1 Legia Warszawa
+DESCRIPTION:歐洲冠軍聯賽
+LOCATION:Santiago Bernabéu\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161102-legia-warszawa-real-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161102
+DTEND;VALUE=DATE:20161103
+SUMMARY:LEGIA | 歐冠 | 第4輪 | 🏟️ | Real Madrid 🇪🇸
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161102-legia-warszawa-real-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161102T194500Z
+DTEND:20161102T213000Z
+SUMMARY:Legia Warszawa 3-3 Real Madrid
+DESCRIPTION:歐洲冠軍聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161122-borussia-dortmund-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161122
+DTEND;VALUE=DATE:20161123
+SUMMARY:LEGIA | 歐冠 | 第5輪 | ✈️ | Borussia Dortmund 🇩🇪
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽\n球場: Si
+ gnal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161122-borussia-dortmund-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161122T194500Z
+DTEND:20161122T213000Z
+SUMMARY:Borussia Dortmund 8-4 Legia Warszawa
+DESCRIPTION:歐洲冠軍聯賽
+LOCATION:Signal Iduna Park\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161207-legia-warszawa-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161207
+DTEND;VALUE=DATE:20161208
+SUMMARY:LEGIA | 歐冠 | 第6輪 | 🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 歐洲冠軍聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20161207-legia-warszawa-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161207T194500Z
+DTEND:20161207T213000Z
+SUMMARY:Legia Warszawa 1-0 Sporting Portugal
+DESCRIPTION:歐洲冠軍聯賽
+END:VEVENT
+END:VCALENDAR

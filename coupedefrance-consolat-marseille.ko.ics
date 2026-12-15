@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Consolat Marseille · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-consolat-marseille-evian-thonon-gaillard-dia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:CONSOLAT MARSEILLE | 쿠프 드 프랑스 | 7라운드 | 🏟️ | 
+ Évian Thonon Gaillard 🇫🇷
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade de la Martine\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-consolat-marseille-evian-thonon-gaillard@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T143000Z
+DTEND:20151114T161500Z
+SUMMARY:Consolat Marseille 0-1 Évian Thonon Gaillard
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade de la Martine\, Marseille
+END:VEVENT
+END:VCALENDAR

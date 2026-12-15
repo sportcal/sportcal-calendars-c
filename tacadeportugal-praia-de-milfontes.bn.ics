@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Praia de Milfontes · তাসা দে পোর্তু
+ গাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-praia-de-milfontes-valenciano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:PRAIA DE MILFONTES | তাসা দে পোর্তুগা
+ ল | দ্বিতীয় রাউন্ড | 🏟️ | Valenciano 
+ 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Foz do 
+ Mira\, Vila Nova de Milfontes
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-praia-de-milfontes-valenciano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Praia de Milfontes 2-5 Valenciano
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo Foz do Mira\, Vila Nova de Milfontes
+END:VEVENT
+END:VCALENDAR

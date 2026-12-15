@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Textil Escudo · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:TEXTIL ESCUDO | कोपा डेल रे | प्रारं
+ भिक दौर - पहला लेग | 🏟️ | Negreira 🇪🇸
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Juan María Parés Serra\, Cabez
+ ón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T160000Z
+DTEND:20250927T174500Z
+SUMMARY:Textil Escudo 2-1 Negreira
+DESCRIPTION:कोपा डेल रे
+LOCATION:Juan María Parés Serra\, Cabezón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:TEXTIL ESCUDO | कोपा डेल रे | प्रारं
+ भिक दौर - दूसरा लेग | ✈️ | Negreira 🇪
+ 🇸
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Jesús García Calvo\, Negreira
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T153000Z
+DTEND:20251004T171500Z
+SUMMARY:Negreira 4-0 Textil Escudo
+DESCRIPTION:कोपा डेल रे
+LOCATION:Jesús García Calvo\, Negreira
+END:VEVENT
+END:VCALENDAR

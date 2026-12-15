@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alberite · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-puerto-de-vega-alberite-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:ALBERITE | কোপা দেল রে | প্রাথমিক
+  পর্ব - প্রথম লেগ | ✈️ | Puerto de Vega 🇪
+ 🇸
+DESCRIPTION:কিকঅফ: 17:15 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: El Campón\, Puerto de Vega
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-puerto-de-vega-alberite@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T151500Z
+DTEND:20250927T170000Z
+SUMMARY:Puerto de Vega 4-0 Alberite
+DESCRIPTION:কোপা দেল রে
+LOCATION:El Campón\, Puerto de Vega
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-alberite-puerto-de-vega-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:ALBERITE | কোপা দেল রে | প্রাথমিক
+  পর্ব - দ্বিতীয় লেগ | 🏟️ | Puerto de V
+ ega 🇪🇸
+DESCRIPTION:কিকঅফ: 16:45 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Marino Sáenz\, Alberite
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-alberite-puerto-de-vega@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T144500Z
+DTEND:20251004T163000Z
+SUMMARY:Alberite 1-1 Puerto de Vega
+DESCRIPTION:কোপা দেল রে
+LOCATION:Marino Sáenz\, Alberite
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dorchester Town · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20121104-dorchester-town-plymouth-argyle-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121104
+DTEND;VALUE=DATE:20121105
+SUMMARY:DORCHESTER TOWN | এফএ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: The Avenue Stadium\, Dorchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121104-dorchester-town-plymouth-argyle@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121104T163000Z
+DTEND:20121104T181500Z
+SUMMARY:Dorchester Town 1-0 Plymouth Argyle
+DESCRIPTION:এফএ কাপ
+LOCATION:The Avenue Stadium\, Dorchester
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121201-luton-town-dorchester-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:DORCHESTER TOWN | এফএ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Luton Town 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Kenilworth Road\, Luton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121201-luton-town-dorchester-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121201T150000Z
+DTEND:20121201T164500Z
+SUMMARY:Luton Town 2-1 Dorchester Town
+DESCRIPTION:এফএ কাপ
+LOCATION:Kenilworth Road\, Luton
+END:VEVENT
+END:VCALENDAR

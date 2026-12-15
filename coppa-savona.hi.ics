@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Savona · कोप्पा इटालिया
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20130804-perugia-savona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:SAVONA | कोप्पा इटालिया | पहला 
+ दौर | ✈️ | Perugia 🇮🇹
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · कोप्पा
+  इटालिया\nस्टेडियम: Stadio Renato Curi\, Per
+ ugia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-perugia-savona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T173000Z
+DTEND:20130804T191500Z
+SUMMARY:Perugia 0-1 Savona
+DESCRIPTION:कोप्पा इटालिया
+LOCATION:Stadio Renato Curi\, Perugia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-cittadella-savona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130811
+DTEND;VALUE=DATE:20130812
+SUMMARY:SAVONA | कोप्पा इटालिया | दूसरा
+  दौर | ✈️ | Cittadella 🇮🇹
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कोप्पा
+  इटालिया\nस्टेडियम: Stadio Pier Cesare Tombo
+ lato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-cittadella-savona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130811T183000Z
+DTEND:20130811T201500Z
+SUMMARY:Cittadella 1-0 Savona
+DESCRIPTION:कोप्पा इटालिया
+LOCATION:Stadio Pier Cesare Tombolato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-savona-terracina-calcio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:SAVONA | कोप्पा इटालिया | पहला 
+ दौर | 🏟️ | Terracina Calcio 🇮🇹
+DESCRIPTION:कोप्पा इटालिया\nस्टेडिय
+ म: Stadio Valerio Bacigalupo\, Savona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-savona-terracina-calcio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Savona 6-0 Terracina Calcio
+DESCRIPTION:कोप्पा इटालिया
+LOCATION:Stadio Valerio Bacigalupo\, Savona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-bari-savona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:SAVONA | कोप्पा इटालिया | दूसरा
+  दौर | ✈️ | Bari 🇮🇹
+DESCRIPTION:कोप्पा इटालिया\nस्टेडिय
+ म: Stadio San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-bari-savona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:Bari 2-1 Savona
+DESCRIPTION:कोप्पा इटालिया
+LOCATION:Stadio San Nicola\, Bari
+END:VEVENT
+END:VCALENDAR

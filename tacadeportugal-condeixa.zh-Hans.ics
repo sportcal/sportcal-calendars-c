@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Condeixa · 葡萄牙杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-condeixa-macao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第一轮 | 🏟️ | Mação 🇵🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙杯\n球场: Municipa
+ l de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-condeixa-macao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Condeixa 3-2 Mação
+DESCRIPTION:葡萄牙杯
+LOCATION:Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-condeixa-pacos-de-ferreira-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第二轮 | 🏟️ | Paços de Ferreira 
+ 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Municipa
+ l de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-condeixa-pacos-de-ferreira@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Condeixa 1-3 Paços de Ferreira
+DESCRIPTION:葡萄牙杯
+LOCATION:Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-condeixa-oliveira-do-hospital-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第一轮 | 🏟️ | Oliveira do Hospita
+ l 🇵🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-condeixa-oliveira-do-hospital@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Condeixa 0-0 Oliveira do Hospital
+DESCRIPTION:葡萄牙杯\nCondeixa won 5–4 on penalties.
+LOCATION:Estádio Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-condeixa-lusitania-dos-acores-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第二轮 | 🏟️ | Lusitânia dos Aço
+ res 🇵🇹
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-condeixa-lusitania-dos-acores@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T100000Z
+DTEND:20190929T114500Z
+SUMMARY:Condeixa 0-0 Lusitânia dos Açores
+DESCRIPTION:葡萄牙杯\nCondeixa won 5–4 on penalties.
+LOCATION:Estádio Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-condeixa-rio-ave-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第三轮 | 🏟️ | Rio Ave 🇵🇹
+DESCRIPTION:开赛: 12:15 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-condeixa-rio-ave@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191019T101500Z
+DTEND:20191019T120000Z
+SUMMARY:Condeixa 0-1 Rio Ave
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-anadia-condeixa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第一轮 | ✈️ | Anadia 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Engº Sílvio Henriques Cerveira\, Anadia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-anadia-condeixa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Anadia 2-0 Condeixa
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Engº Sílvio Henriques Cerveira\, Anadia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-condeixa-esperanca-de-lagos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第二轮 | 🏟️ | Esperança de Lagos
+  🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-condeixa-esperanca-de-lagos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Condeixa 4-3 Esperança de Lagos
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-condeixa-gil-vicente-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211017
+DTEND;VALUE=DATE:20211018
+SUMMARY:CONDEIXA | 葡萄牙杯 | 第三轮 | 🏟️ | Gil Vicente 🇵
+ 🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211017-condeixa-gil-vicente@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211017T140000Z
+DTEND:20211017T154500Z
+SUMMARY:Condeixa 0-5 Gil Vicente
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Municipal de Condeixa-a-Nova\, Condeixa-a-Nova
+END:VEVENT
+END:VCALENDAR

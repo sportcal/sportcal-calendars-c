@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gelbison · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20200923-novara-gelbison-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:GELBISON | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Novara 🇮🇹
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Silvio Pi
+ ola\, Novara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-novara-gelbison@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200923T143000Z
+DTEND:20200923T161500Z
+SUMMARY:Novara 3-1 Gelbison
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Silvio Piola\, Novara
+END:VEVENT
+END:VCALENDAR

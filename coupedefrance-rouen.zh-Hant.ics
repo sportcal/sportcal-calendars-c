@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rouen · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:ROUEN | 法國盃 | 64強賽 - B組 | 🏟️ | Lille 🇫🇷
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 法國盃\n球場: Stade Rober
+ t Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T200000Z
+DTEND:20241220T214500Z
+SUMMARY:Rouen 0-1 Lille
+DESCRIPTION:法國盃
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+END:VCALENDAR

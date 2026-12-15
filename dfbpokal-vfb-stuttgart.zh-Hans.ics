@@ -7,8 +7,1024 @@ X-WR-CALNAME:VfB Stuttgart · 德国杯
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:dfbpokal-20100814-sv-babelsberg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100814
+DTEND;VALUE=DATE:20100815
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | SV Babelsberg 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Karl-Liebkn
+ echt-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20100814-sv-babelsberg-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100814T133000Z
+DTEND:20100814T151500Z
+SUMMARY:SV Babelsberg 1-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20101027-chemnitzer-fc-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | Chemnitzer FC 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Stadion an 
+ der Gellertstraße\, Chemnitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20101027-chemnitzer-fc-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101027T183000Z
+DTEND:20101027T201500Z
+SUMMARY:Chemnitzer FC 1-3 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Stadion an der Gellertstraße\, Chemnitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20101222-vfb-stuttgart-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101222
+DTEND;VALUE=DATE:20101223
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20101222-vfb-stuttgart-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101222T193000Z
+DTEND:20101222T211500Z
+SUMMARY:VfB Stuttgart 3-6 Bayern Munich
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110729-wehen-wiesbaden-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110729
+DTEND;VALUE=DATE:20110730
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Wehen Wiesbaden 🇩
+ 🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: BRITA-Arena
+ \, Wiesbaden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110729-wehen-wiesbaden-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110729T183000Z
+DTEND:20110729T201500Z
+SUMMARY:Wehen Wiesbaden 1-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:BRITA-Arena\, Wiesbaden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111026-vfb-stuttgart-fsv-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | FSV Frankfurt 🇩
+ 🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111026-vfb-stuttgart-fsv-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111026T183000Z
+DTEND:20111026T201500Z
+SUMMARY:VfB Stuttgart 3-0 FSV Frankfurt
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111221-vfb-stuttgart-hamburger-sv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111221
+DTEND;VALUE=DATE:20111222
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | Hamburger SV 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20111221-vfb-stuttgart-hamburger-sv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111221T193000Z
+DTEND:20111221T211500Z
+SUMMARY:VfB Stuttgart 2-1 Hamburger SV
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120208-vfb-stuttgart-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120208
+DTEND;VALUE=DATE:20120209
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | 🏟️ | Bayern Munic
+ h 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120208-vfb-stuttgart-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120208T193000Z
+DTEND:20120208T211500Z
+SUMMARY:VfB Stuttgart 0-2 Bayern Munich
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120818-sv-falkensee-finkenkrug-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | SV Falkensee-Finkenkru
+ g 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Karl-Liebkn
+ echt-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20120818-sv-falkensee-finkenkrug-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120818T133000Z
+DTEND:20120818T151500Z
+SUMMARY:SV Falkensee-Finkenkrug 0-5 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Karl-Liebknecht-Stadion\, Potsdam
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121031-vfb-stuttgart-fc-st-pauli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | FC St. Pauli 🇩🇪
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121031-vfb-stuttgart-fc-st-pauli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121031T180000Z
+DTEND:20121031T194500Z
+SUMMARY:VfB Stuttgart 3-0 FC St. Pauli
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121219-vfb-stuttgart-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121219
+DTEND;VALUE=DATE:20121220
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | 1. FC Köln 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20121219-vfb-stuttgart-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121219T193000Z
+DTEND:20121219T211500Z
+SUMMARY:VfB Stuttgart 2-1 1. FC Köln
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130227-vfb-stuttgart-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130227
+DTEND;VALUE=DATE:20130228
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | 🏟️ | VfL Bochum 
+ 🇩🇪
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130227-vfb-stuttgart-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130227T180000Z
+DTEND:20130227T194500Z
+SUMMARY:VfB Stuttgart 2-0 VfL Bochum
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130417-vfb-stuttgart-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:STUTTGART | 德国杯 | 半决赛 | 🏟️ | SC Freiburg 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130417-vfb-stuttgart-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130417T183000Z
+DTEND:20130417T201500Z
+SUMMARY:VfB Stuttgart 2-1 SC Freiburg
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130601-bayern-munich-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130601
+DTEND;VALUE=DATE:20130602
+SUMMARY:STUTTGART | 德国杯 | 决赛 | ✈️ | Bayern Munich 🇩🇪
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 德国杯\n球场: Olympiastad
+ ion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130601-bayern-munich-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130601T180000Z
+DTEND:20130601T194500Z
+SUMMARY:Bayern Munich 3-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130804-bfc-dynamo-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | BFC Dynamo 🇩🇪
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 德国杯\n球场: Friedrich-L
+ udwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130804-bfc-dynamo-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T140000Z
+DTEND:20130804T154500Z
+SUMMARY:BFC Dynamo 0-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130925-sc-freiburg-dfb-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | SC Freiburg 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mage Solar 
+ Stadion\, Freiburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130925-sc-freiburg-dfb-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130925T183000Z
+DTEND:20130925T201500Z
+SUMMARY:SC Freiburg 2-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Mage Solar Stadion\, Freiburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-vfl-bochum-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | VfL Bochum 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Ruhrstadion
+ \, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-vfl-bochum-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140816T133000Z
+DTEND:20140816T151500Z
+SUMMARY:VfL Bochum 2-0 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150808-holstein-kiel-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150808
+DTEND;VALUE=DATE:20150809
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Holstein Kiel 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Holstein-St
+ adion\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150808-holstein-kiel-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150808T183000Z
+DTEND:20150808T201500Z
+SUMMARY:Holstein Kiel 1-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Holstein-Stadion\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151028-carl-zeiss-jena-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | Carl Zeiss Jena 🇩
+ 🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Ernst-Abbe-
+ Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151028-carl-zeiss-jena-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151028T193000Z
+DTEND:20151028T211500Z
+SUMMARY:Carl Zeiss Jena 0-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151216-vfb-stuttgart-eintracht-braunschweig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | Eintracht Braunschweig
+  🇩🇪
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20151216-vfb-stuttgart-eintracht-braunschweig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151216T180000Z
+DTEND:20151216T194500Z
+SUMMARY:VfB Stuttgart 3-2 Eintracht Braunschweig
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160209-vfb-stuttgart-borussia-dortmund-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160209
+DTEND;VALUE=DATE:20160210
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | 🏟️ | Borussia Dor
+ tmund 🇩🇪
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160209-vfb-stuttgart-borussia-dortmund-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160209T193000Z
+DTEND:20160209T211500Z
+SUMMARY:VfB Stuttgart 1-3 Borussia Dortmund
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160820-fc-08-homburg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160820
+DTEND;VALUE=DATE:20160821
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | FC 08 Homburg 🇩🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Waldstadion
+  Homburg\, Homburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160820-fc-08-homburg-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160820T163000Z
+DTEND:20160820T181500Z
+SUMMARY:FC 08 Homburg 0-3 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Waldstadion Homburg\, Homburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20161025-borussia-monchengladbach-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | Borussia Mönchengladb
+ ach 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: BORUSSIA-PA
+ RK\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20161025-borussia-monchengladbach-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161025T184500Z
+DTEND:20161025T203000Z
+SUMMARY:Borussia Mönchengladbach 2-0 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:BORUSSIA-PARK\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170813-energie-cottbus-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Energie Cottbus 🇩
+ 🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Stadion der
+  Freundschaft\, Cottbus
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170813-energie-cottbus-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170813T163000Z
+DTEND:20170813T181500Z
+SUMMARY:Energie Cottbus 2-2 VfB Stuttgart
+DESCRIPTION:德国杯\nVfB Stuttgart won 4–3 on penalties.
+LOCATION:Stadion der Freundschaft\, Cottbus
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171025-fc-kaiserslautern-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | 1. FC Kaiserslautern 
+ 🇩🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Fritz-Walte
+ r-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171025-fc-kaiserslautern-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171025T163000Z
+DTEND:20171025T181500Z
+SUMMARY:1. FC Kaiserslautern 1-3 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171219-mainz-05-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171219
+DTEND;VALUE=DATE:20171220
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | ✈️ | Mainz 05 🇩🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Opel Arena\
+ , Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20171219-mainz-05-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171219T173000Z
+DTEND:20171219T191500Z
+SUMMARY:Mainz 05 3-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Opel Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180818-hansa-rostock-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180818
+DTEND;VALUE=DATE:20180819
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Hansa Rostock 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Ostseestadi
+ on\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20180818-hansa-rostock-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180818T184500Z
+DTEND:20180818T203000Z
+SUMMARY:Hansa Rostock 2-0 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190812-hansa-rostock-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190812
+DTEND;VALUE=DATE:20190813
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Hansa Rostock 🇩🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Ostseestadi
+ on\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190812-hansa-rostock-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190812T163000Z
+DTEND:20190812T181500Z
+SUMMARY:Hansa Rostock 0-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20191029-hamburger-sv-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | Hamburger SV 🇩🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: Volksparkst
+ adion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20191029-hamburger-sv-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191029T173000Z
+DTEND:20191029T191500Z
+SUMMARY:Hamburger SV 1-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200205-bayer-leverkusen-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200205
+DTEND;VALUE=DATE:20200206
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | ✈️ | Bayer Leverkusen 🇩
+ 🇪
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 德国杯\n球场: BayArena\, 
+ Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200205-bayer-leverkusen-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200205T173000Z
+DTEND:20200205T191500Z
+SUMMARY:Bayer Leverkusen 2-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200913-hansa-rostock-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200913
+DTEND;VALUE=DATE:20200914
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Hansa Rostock 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Ostseestadi
+ on\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20200913-hansa-rostock-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200913T133000Z
+DTEND:20200913T151500Z
+SUMMARY:Hansa Rostock 0-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Ostseestadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-vfb-stuttgart-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | SC Freiburg 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20201223-vfb-stuttgart-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T194500Z
+DTEND:20201223T213000Z
+SUMMARY:VfB Stuttgart 1-0 SC Freiburg
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-vfb-stuttgart-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210203
+DTEND;VALUE=DATE:20210204
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | Borussia Mönchengladb
+ ach 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210203-vfb-stuttgart-borussia-monchengladbach@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210203T194500Z
+DTEND:20210203T213000Z
+SUMMARY:VfB Stuttgart 1-2 Borussia Mönchengladbach
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210807-bfc-dynamo-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210807
+DTEND;VALUE=DATE:20210808
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | BFC Dynamo 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Stadion im 
+ Sportforum\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210807-bfc-dynamo-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210807T133000Z
+DTEND:20210807T151500Z
+SUMMARY:BFC Dynamo 0-6 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Stadion im Sportforum\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-vfb-stuttgart-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | 1. FC Köln 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20211027-vfb-stuttgart-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211027T184500Z
+DTEND:20211027T203000Z
+SUMMARY:VfB Stuttgart 0-2 1. FC Köln
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220729-dynamo-dresden-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220729
+DTEND;VALUE=DATE:20220730
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Dynamo Dresden 🇩
+ 🇪
+DESCRIPTION:开赛: 18:01 (Europe/Madrid) · 德国杯\n球场: Rudolf-Harb
+ ig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220729-dynamo-dresden-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220729T160100Z
+DTEND:20220729T174600Z
+SUMMARY:Dynamo Dresden 0-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221019-vfb-stuttgart-arminia-bielefeld-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | Arminia Bielefeld 
+ 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20221019-vfb-stuttgart-arminia-bielefeld@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221019T184500Z
+DTEND:20221019T203000Z
+SUMMARY:VfB Stuttgart 6-0 Arminia Bielefeld
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230131-sc-paderborn-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230131
+DTEND;VALUE=DATE:20230201
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | ✈️ | SC Paderborn 🇩🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Home Deluxe
+  Arena\, Paderborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230131-sc-paderborn-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230131T170000Z
+DTEND:20230131T184500Z
+SUMMARY:SC Paderborn 1-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Home Deluxe Arena\, Paderborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230405-1-fc-nurnberg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230405
+DTEND;VALUE=DATE:20230406
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | ✈️ | 1. FC Nürnbe
+ rg 🇩🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Max-Morlock
+ -Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230405-1-fc-nurnberg-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230405T160000Z
+DTEND:20230405T174500Z
+SUMMARY:1. FC Nürnberg 0-1 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Max-Morlock-Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230503-vfb-stuttgart-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:STUTTGART | 德国杯 | 半决赛 | 🏟️ | Eintracht Frankfurt 
+ 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Mercedes-Be
+ nz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230503-vfb-stuttgart-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230503T184500Z
+DTEND:20230503T203000Z
+SUMMARY:VfB Stuttgart 2-3 Eintracht Frankfurt
+DESCRIPTION:德国杯
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-tsg-balingen-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | TSG Balingen 🇩🇪
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 德国杯\n球场: Stadion an 
+ der Kreuzeiche\, Reutlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-tsg-balingen-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230812T110000Z
+DTEND:20230812T124500Z
+SUMMARY:TSG Balingen 0-4 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Stadion an der Kreuzeiche\, Reutlingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20231031-vfb-stuttgart-union-berlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | Union Berlin 🇩🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20231031-vfb-stuttgart-union-berlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231031T170000Z
+DTEND:20231031T184500Z
+SUMMARY:VfB Stuttgart 1-0 Union Berlin
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20231206-vfb-stuttgart-borussia-dortmund-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | Borussia Dortmund 🇩
+ 🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20231206-vfb-stuttgart-borussia-dortmund-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231206T194500Z
+DTEND:20231206T213000Z
+SUMMARY:VfB Stuttgart 2-0 Borussia Dortmund
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240206-bayer-leverkusen-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240206
+DTEND;VALUE=DATE:20240207
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | ✈️ | Bayer Leverku
+ sen 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: BayArena\, 
+ Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240206-bayer-leverkusen-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240206T194500Z
+DTEND:20240206T213000Z
+SUMMARY:Bayer Leverkusen 3-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240827-preu-en-munster-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240827
+DTEND;VALUE=DATE:20240828
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Preußen Münster 🇩
+ 🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Preußensta
+ dion\, Münster
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240827-preu-en-munster-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240827T184500Z
+DTEND:20240827T203000Z
+SUMMARY:Preußen Münster 0-5 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Preußenstadion\, Münster
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241029-vfb-stuttgart-fc-kaiserslautern-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | 🏟️ | 1. FC Kaiserslautern 
+ 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241029-vfb-stuttgart-fc-kaiserslautern@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T194500Z
+DTEND:20241029T213000Z
+SUMMARY:VfB Stuttgart 2-1 1. FC Kaiserslautern
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241203-jahn-regensburg-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | ✈️ | Jahn Regensburg 🇩
+ 🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Jahnstadion
+  Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20241203-jahn-regensburg-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241203T170000Z
+DTEND:20241203T184500Z
+SUMMARY:Jahn Regensburg 0-3 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Jahnstadion Regensburg\, Regensburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250204-vfb-stuttgart-fc-augsburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250204
+DTEND;VALUE=DATE:20250205
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | 🏟️ | FC Augsburg 
+ 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250204-vfb-stuttgart-fc-augsburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250204T194500Z
+DTEND:20250204T213000Z
+SUMMARY:VfB Stuttgart 1-0 FC Augsburg
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250402-vfb-stuttgart-leipzig-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:STUTTGART | 德国杯 | 半决赛 | 🏟️ | RB Leipzig 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250402-vfb-stuttgart-leipzig-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250402T184500Z
+DTEND:20250402T203000Z
+SUMMARY:VfB Stuttgart 3-1 RB Leipzig
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250524-arminia-bielefeld-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:STUTTGART | 德国杯 | 决赛 | ✈️ | Arminia Bielefeld 🇩
+ 🇪
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 德国杯\n球场: Olympiastad
+ ion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250524-arminia-bielefeld-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250524T180000Z
+DTEND:20250524T194500Z
+SUMMARY:Arminia Bielefeld 2-4 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250826-eintracht-braunschweig-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:STUTTGART | 德国杯 | 第一轮 | ✈️ | Eintracht Braunschweig
+  🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Eintracht-S
+ tadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250826-eintracht-braunschweig-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250826T184500Z
+DTEND:20250826T203000Z
+SUMMARY:Eintracht Braunschweig 4-4 VfB Stuttgart
+DESCRIPTION:德国杯\nVfB Stuttgart won 8–7 on penalties.
+LOCATION:Eintracht-Stadion\, Braunschweig
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251029-mainz-05-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:STUTTGART | 德国杯 | 第二轮 | ✈️ | Mainz 05 🇩🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Mewa Arena\
+ , Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251029-mainz-05-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251029T170000Z
+DTEND:20251029T184500Z
+SUMMARY:Mainz 05 0-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Mewa Arena\, Mainz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251203-vfl-bochum-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:STUTTGART | 德国杯 | 16强赛 | ✈️ | VfL Bochum 🇩🇪
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Vonovia Ruh
+ rstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20251203-vfl-bochum-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251203T170000Z
+DTEND:20251203T184500Z
+SUMMARY:VfL Bochum 0-2 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Vonovia Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260204-holstein-kiel-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | ✈️ | Holstein Kiel
+  🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Holstein-St
+ adion\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260204-holstein-kiel-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260204T194500Z
+DTEND:20260204T213000Z
+SUMMARY:Holstein Kiel 0-3 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Holstein-Stadion\, Kiel
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260423-vfb-stuttgart-sc-freiburg-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260423
+DTEND;VALUE=DATE:20260424
+SUMMARY:STUTTGART | 德国杯 | 半决赛 | 🏟️ | SC Freiburg 🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: MHPArena\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260423-vfb-stuttgart-sc-freiburg-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260423T184500Z
+DTEND:20260423T203000Z
+SUMMARY:VfB Stuttgart 2-1 SC Freiburg
+DESCRIPTION:德国杯
+LOCATION:MHPArena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260523-bayern-munich-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:STUTTGART | 德国杯 | 决赛 | ✈️ | Bayern Munich 🇩🇪
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 德国杯\n球场: Olympiastad
+ ion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20260523-bayern-munich-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20260523T180000Z
+DTEND:20260523T194500Z
+SUMMARY:Bayern Munich 3-0 VfB Stuttgart
+DESCRIPTION:德国杯
+LOCATION:Olympiastadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
 UID:dfbpokal-20260821-hansa-rostock-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:STUTTGART | 德国杯 | 第1轮 | ✈️ | Hansa Rostock 🇩🇪
@@ -17,7 +1033,7 @@ DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Ostseestadi
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260821-hansa-rostock-vfb-stuttgart@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260821T184500Z
 DTEND:20260821T203000Z
 SUMMARY:Hansa Rostock 0-4 VfB Stuttgart
@@ -26,7 +1042,7 @@ LOCATION:Ostseestadion
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sc-paderborn-07-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:STUTTGART | 德国杯 | 第2轮 | ✈️ | SC Paderborn 07 🇩🇪
@@ -35,7 +1051,7 @@ DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: Home Deluxe
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-sc-paderborn-07-vfb-stuttgart@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261028T170000Z
 DTEND:20261028T184500Z
 SUMMARY:SC Paderborn 07 0-1 VfB Stuttgart
@@ -44,7 +1060,7 @@ LOCATION:Home Deluxe Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261201-vfb-stuttgart-sg-dynamo-dresden-dfb-dia@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:STUTTGART | 德国杯 | 16强赛 | 🏟️ | SG Dynamo Dresden 🇩
@@ -53,7 +1069,7 @@ DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 德国杯\n球场: MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261201-vfb-stuttgart-sg-dynamo-dresden-dfb@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261201T170000Z
 DTEND:20261201T184500Z
 SUMMARY:VfB Stuttgart 2-1 SG Dynamo Dresden
@@ -62,7 +1078,7 @@ LOCATION:MHPArena
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20270202-holstein-kiel-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:STUTTGART | 德国杯 | 四分之一决赛 | ✈️ | Holstein Kiel
@@ -72,7 +1088,7 @@ DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Holstein-St
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20270202-holstein-kiel-vfb-stuttgart@sportcal
-DTSTAMP:20261215T041938Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270202T143000Z
 DTEND:20270202T161500Z
 SUMMARY:Holstein Kiel - VfB Stuttgart

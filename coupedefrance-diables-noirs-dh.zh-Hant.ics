@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diables Noirs (DH) · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171111-so-romorantin-diables-noirs-dh-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:DIABLES NOIRS (DH) | 法國盃 | 第7輪 - Ties involving overseas 
+ teams | ✈️ | SO Romorantin 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Jules
+  Ladoumègue\, Romorantin-Lanthenay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-so-romorantin-diables-noirs-dh@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T170000Z
+DTEND:20171111T184500Z
+SUMMARY:SO Romorantin 10-1 Diables Noirs (DH)
+DESCRIPTION:法國盃
+LOCATION:Stade Jules Ladoumègue\, Romorantin-Lanthenay
+END:VEVENT
+END:VCALENDAR

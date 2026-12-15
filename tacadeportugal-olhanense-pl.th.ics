@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olhanense (PL) · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20121020-olhanense-pl-1-de-dezembro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:OLHANENSE (PL) | ตาซาเดโปรตุเกส | ร
+ อบที่สาม | 🏟️ | 1º de Dezembro 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio do Algarve\, Far
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121020-olhanense-pl-1-de-dezembro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121020T150000Z
+DTEND:20121020T164500Z
+SUMMARY:Olhanense (PL) 3-0 1º de Dezembro
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio do Algarve\, Faro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121118-pacos-de-ferreira-pl-olhanense-pl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121118
+DTEND;VALUE=DATE:20121119
+SUMMARY:OLHANENSE (PL) | ตาซาเดโปรตุเกส | ร
+ อบที่สี่ | ✈️ | Paços de Ferreira (PL) 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio da Mata Real\, P
+ aços de Ferreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121118-pacos-de-ferreira-pl-olhanense-pl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121118T150000Z
+DTEND:20121118T164500Z
+SUMMARY:Paços de Ferreira (PL) 2-1 Olhanense (PL)
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio da Mata Real\, Paços de Ferreira
+END:VEVENT
+END:VCALENDAR

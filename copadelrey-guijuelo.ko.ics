@@ -7,8 +7,293 @@ X-WR-CALNAME:Guijuelo · 코파 델 레이
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20140910-guijuelo-l-hospitalet-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140910
+DTEND;VALUE=DATE:20140911
+SUMMARY:GUIJUELO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | L'H
+ ospitalet 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-guijuelo-l-hospitalet@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140910T190000Z
+DTEND:20140910T204500Z
+SUMMARY:Guijuelo 0-1 L'Hospitalet
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-guijuelo-pontevedra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150902
+DTEND;VALUE=DATE:20150903
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Pon
+ tevedra 🇪🇸
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-guijuelo-pontevedra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150902T183000Z
+DTEND:20150902T201500Z
+SUMMARY:Guijuelo 1-0 Pontevedra
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-lleida-esportiu-guijuelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:GUIJUELO | 코파 델 레이 | 두 번째 라운드 | ✈️ | Llei
+ da Esportiu 🇪🇸
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-lleida-esportiu-guijuelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T183000Z
+DTEND:20150909T201500Z
+SUMMARY:Lleida Esportiu 2-0 Guijuelo
+DESCRIPTION:코파 델 레이
+LOCATION:Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-boiro-guijuelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | ✈️ | Boir
+ o 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Barraña\, Boiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-boiro-guijuelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T180000Z
+DTEND:20160831T194500Z
+SUMMARY:Boiro 1-3 Guijuelo
+DESCRIPTION:코파 델 레이
+LOCATION:Barraña\, Boiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-guijuelo-sestao-river-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160907
+DTEND;VALUE=DATE:20160908
+SUMMARY:GUIJUELO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | Ses
+ tao River 🇪🇸
+DESCRIPTION:킥오프: 20:15 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-guijuelo-sestao-river@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160907T181500Z
+DTEND:20160907T200000Z
+SUMMARY:Guijuelo 1-0 Sestao River
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161012-atletico-cirbonero-guijuelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:GUIJUELO | 코파 델 레이 | 세 번째 라운드 | ✈️ | Atl
+ ético Cirbonero 🇪🇸
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: San Juan\, Cintruénigo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161012-atletico-cirbonero-guijuelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161012T150000Z
+DTEND:20161012T164500Z
+SUMMARY:Atlético Cirbonero 1-2 Guijuelo
+DESCRIPTION:코파 델 레이
+LOCATION:San Juan\, Cintruénigo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161130-guijuelo-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:GUIJUELO | 코파 델 레이 | 32강전 - 1차전 | 🏟️ | Atlé
+ tico de Madrid 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: El Helmántico\, Villares de la Reina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161130-guijuelo-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161130T200000Z
+DTEND:20161130T214500Z
+SUMMARY:Guijuelo 0-6 Atlético de Madrid
+DESCRIPTION:코파 델 레이
+LOCATION:El Helmántico\, Villares de la Reina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161220-atletico-madrid-guijuelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161220
+DTEND;VALUE=DATE:20161221
+SUMMARY:GUIJUELO | 코파 델 레이 | 32강전 - 2차전 | ✈️ | Atlét
+ ico de Madrid 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161220-atletico-madrid-guijuelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161220T200000Z
+DTEND:20161220T214500Z
+SUMMARY:Atlético de Madrid 4-1 Guijuelo
+DESCRIPTION:코파 델 레이
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-marbella-guijuelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | ✈️ | Marb
+ ella 🇪🇸
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Marbella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-marbella-guijuelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T183000Z
+DTEND:20191217T201500Z
+SUMMARY:Marbella 2-1 Guijuelo
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Marbella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201216-guijuelo-mallorca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | RCD
+  Mallorca 🇪🇸
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Luis Ramos\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201216-guijuelo-mallorca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201216T183000Z
+DTEND:20201216T201500Z
+SUMMARY:Guijuelo 0-1 RCD Mallorca
+DESCRIPTION:코파 델 레이
+LOCATION:Luis Ramos\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211202-guijuelo-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Ray
+ o Vallecano 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211202-guijuelo-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211202T180000Z
+DTEND:20211202T194500Z
+SUMMARY:Guijuelo 1-1 Rayo Vallecano
+DESCRIPTION:코파 델 레이\nRayo Vallecano won 4–3 on penalties.
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221112-guijuelo-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Dep
+ ortivo La Coruña 🇪🇸
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221112-guijuelo-deportivo-la-coruna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221112T160000Z
+DTEND:20221112T174500Z
+SUMMARY:Guijuelo 2-0 Deportivo La Coruña
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221220-guijuelo-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:GUIJUELO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | Vil
+ larreal 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221220-guijuelo-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221220T200000Z
+DTEND:20221220T214500Z
+SUMMARY:Guijuelo 1-2 Villarreal
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-guijuelo-sporting-gijon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Spo
+ rting de Gijón 🇪🇸
+DESCRIPTION:킥오프: 17:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-guijuelo-sporting-gijon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T163000Z
+DTEND:20231101T181500Z
+SUMMARY:Guijuelo 0-3 Sporting de Gijón
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-guijuelo-ourense-cf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Our
+ ense CF 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-guijuelo-ourense-cf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T190000Z
+DTEND:20241029T204500Z
+SUMMARY:Guijuelo 1-2 Ourense CF
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio Municipal\, Guijuelo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261029-guijuelo-sporting-gijon-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:GUIJUELO | 코파 델 레이 | 첫 번째 라운드 - Grup 1 | 🏟
@@ -18,7 +303,7 @@ DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261029-guijuelo-sporting-gijon@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261029T190000Z
 DTEND:20261029T204500Z
 SUMMARY:Guijuelo 1-3 Sporting de Gijón

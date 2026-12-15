@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ruffiac Malestroit Foot · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241116-ruffiac-malestroit-foot-fc-lorient-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:RUFFIAC MALESTROIT FOOT | 쿠프 드 프랑스 | 7라운드 - Group
+  7D | 🏟️ | FC Lorient 🇫🇷
+DESCRIPTION:쿠프 드 프랑스
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-ruffiac-malestroit-foot-fc-lorient@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:Ruffiac Malestroit Foot 0-2 FC Lorient
+DESCRIPTION:쿠프 드 프랑스
+END:VEVENT
+END:VCALENDAR

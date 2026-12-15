@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Logroñés · コパ・デル・レイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20101027-logrones-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:LOGROÑÉS | コパ・デル・レイ | ラウンド32 - 第1戦 | 
+ 🏟️ | Valencia 🇪🇸
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20101027-logrones-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101027T180000Z
+DTEND:20101027T194500Z
+SUMMARY:Logroñés 0-3 Valencia
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20101111-valencia-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101111
+DTEND;VALUE=DATE:20101112
+SUMMARY:LOGROÑÉS | コパ・デル・レイ | ラウンド32 - 第2戦 | 
+ ✈️ | Valencia 🇪🇸
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Estadio Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20101111-valencia-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101111T200000Z
+DTEND:20101111T214500Z
+SUMMARY:Valencia 4-1 Logroñés
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Estadio Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110831-palencia-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:LOGROÑÉS | コパ・デル・レイ | 第1ラウンド | ✈️ |
+  Palencia 🇪🇸
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Nueva Balastera\, Palencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110831-palencia-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110831T183000Z
+DTEND:20110831T201500Z
+SUMMARY:Palencia 1-3 Logroñés
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Nueva Balastera\, Palencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110907-noja-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:LOGROÑÉS | コパ・デル・レイ | 第2ラウンド | ✈️ |
+  Noja 🇪🇸
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: La Caseta\, Noja (Cantabria)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110907-noja-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110907T160000Z
+DTEND:20110907T174500Z
+SUMMARY:Noja 0-2 Logroñés
+DESCRIPTION:コパ・デル・レイ
+LOCATION:La Caseta\, Noja (Cantabria)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20111012-mirandes-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111012
+DTEND;VALUE=DATE:20111013
+SUMMARY:LOGROÑÉS | コパ・デル・レイ | 第3ラウンド | ✈️ |
+  CD Mirandés 🇪🇸
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Anduva\, Miranda de Ebro (Burgos)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20111012-mirandes-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111012T160000Z
+DTEND:20111012T174500Z
+SUMMARY:CD Mirandés 3-1 Logroñés
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Anduva\, Miranda de Ebro (Burgos)
+END:VEVENT
+END:VCALENDAR

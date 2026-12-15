@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Campanario · コパ・デル・レイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-campanario-yuncos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:CAMPANARIO | コパ・デル・レイ | 予備ラウンド - 第1
+ 戦 | 🏟️ | Yuncos 🇪🇸
+DESCRIPTION:キックオフ: 18:45 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Municipal\, Campanario
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-campanario-yuncos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T164500Z
+DTEND:20250927T183000Z
+SUMMARY:Campanario 0-0 Yuncos
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Municipal\, Campanario
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-yuncos-campanario-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:CAMPANARIO | コパ・デル・レイ | 予備ラウンド - 第2
+ 戦 | ✈️ | Yuncos 🇪🇸
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Complejo Deportivo Villa de Yuncos\, Yuncos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-yuncos-campanario@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T160000Z
+DTEND:20251004T174500Z
+SUMMARY:Yuncos 2-0 Campanario
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Complejo Deportivo Villa de Yuncos\, Yuncos
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Épila · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20201111-cardassar-epila-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:ÉPILA | โกปา เดล เรย์ | รอบเบื
+ ้องต้น | ✈️ | Cardassar 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Es Moleter\, Sant Llorenç des C
+ ardassar
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201111-cardassar-epila@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201111T180000Z
+DTEND:20201111T194500Z
+SUMMARY:Cardassar 0-0 Épila
+DESCRIPTION:โกปา เดล เรย์\nCardassar won 4–3 on pen
+ alties.
+LOCATION:Es Moleter\, Sant Llorenç des Cardassar
+END:VEVENT
+END:VCALENDAR

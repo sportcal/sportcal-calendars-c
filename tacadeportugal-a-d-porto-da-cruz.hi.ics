@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:A.D. Porto da Cruz · तासा दे पुर्तग
+ ाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20200926-a-d-porto-da-cruz-camacha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200926
+DTEND;VALUE=DATE:20200927
+SUMMARY:A.D. PORTO DA CRUZ | तासा दे पुर्तगाल |
+  पहला दौर | 🏟️ | Camacha 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo Adelino Rodr
+ igues\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200926-a-d-porto-da-cruz-camacha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200926T140000Z
+DTEND:20200926T154500Z
+SUMMARY:A.D. Porto da Cruz 1-4 Camacha
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo Adelino Rodrigues\, Funchal
+END:VEVENT
+END:VCALENDAR

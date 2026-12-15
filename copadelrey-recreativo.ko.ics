@@ -7,8 +7,255 @@ X-WR-CALNAME:Recreativo · 코파 델 레이
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20100901-ponferradina-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100901
+DTEND;VALUE=DATE:20100902
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | ✈️ | SD
+  Ponferradina 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio El Toralín\, Ponferrada
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20100901-ponferradina-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100901T190000Z
+DTEND:20100901T204500Z
+SUMMARY:SD Ponferradina 1-0 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio El Toralín\, Ponferrada
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110907-recreativo-elche-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | E
+ lche CF 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110907-recreativo-elche@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110907T180000Z
+DTEND:20110907T194500Z
+SUMMARY:Recreativo 0-2 Elche CF
+DESCRIPTION:코파 델 레이
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120911-mirandes-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120911
+DTEND;VALUE=DATE:20120912
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | ✈️ | CD
+  Mirandés 🇪🇸
+DESCRIPTION:킥오프: 21:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Anduva\, Miranda de Ebro (Burgos)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120911-mirandes-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120911T193000Z
+DTEND:20120911T211500Z
+SUMMARY:CD Mirandés 2-0 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:Anduva\, Miranda de Ebro (Burgos)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-recreativo-sporting-gijon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130911
+DTEND;VALUE=DATE:20130912
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | S
+ porting de Gijón 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-recreativo-sporting-gijon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130911T190000Z
+DTEND:20130911T204500Z
+SUMMARY:Recreativo 3-2 Sporting de Gijón
+DESCRIPTION:코파 델 레이
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131207-recreativo-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131207
+DTEND;VALUE=DATE:20131208
+SUMMARY:RECREATIVO | 코파 델 레이 | 32강전 - 1차전 | 🏟️ | Lev
+ ante 🇪🇸
+DESCRIPTION:킥오프: 22:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131207-recreativo-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131207T210000Z
+DTEND:20131207T224500Z
+SUMMARY:Recreativo 1-0 Levante
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131217-levante-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131217
+DTEND;VALUE=DATE:20131218
+SUMMARY:RECREATIVO | 코파 델 레이 | 32강전 - 2차전 | ✈️ | Leva
+ nte 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131217-levante-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131217T190000Z
+DTEND:20131217T204500Z
+SUMMARY:Levante 4-0 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-recreativo-ponferradina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140910
+DTEND;VALUE=DATE:20140911
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | S
+ D Ponferradina 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-recreativo-ponferradina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140910T190000Z
+DTEND:20140910T204500Z
+SUMMARY:Recreativo 2-1 SD Ponferradina
+DESCRIPTION:코파 델 레이
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141014-albacete-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141014
+DTEND;VALUE=DATE:20141015
+SUMMARY:RECREATIVO | 코파 델 레이 | 세 번째 라운드 | ✈️ | Al
+ bacete 🇪🇸
+DESCRIPTION:킥오프: 22:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio Carlos Belmonte\, Albacete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141014-albacete-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141014T200000Z
+DTEND:20141014T214500Z
+SUMMARY:Albacete 2-1 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio Carlos Belmonte\, Albacete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-linense-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150902
+DTEND;VALUE=DATE:20150903
+SUMMARY:RECREATIVO | 코파 델 레이 | 첫 번째 라운드 | ✈️ | Li
+ nense 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, La Linea de la Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-linense-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150902T190000Z
+DTEND:20150902T204500Z
+SUMMARY:Linense 1-0 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, La Linea de la Concepción
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-hercules-recreativo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:RECREATIVO | 코파 델 레이 | 첫 번째 라운드 | ✈️ | H
+ ércules 🇪🇸
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-hercules-recreativo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T194500Z
+DTEND:20191217T213000Z
+SUMMARY:Hércules 0-1 Recreativo
+DESCRIPTION:코파 델 레이
+LOCATION:José Rico Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200111-recreativo-fuenlabrada-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200111
+DTEND;VALUE=DATE:20200112
+SUMMARY:RECREATIVO | 코파 델 레이 | 두 번째 라운드 | 🏟️ | F
+ uenlabrada 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200111-recreativo-fuenlabrada@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200111T180000Z
+DTEND:20200111T194500Z
+SUMMARY:Recreativo 0-0 Fuenlabrada
+DESCRIPTION:코파 델 레이\nRecreativo won 5–4 on penalties.
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200121-recreativo-osasuna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200121
+DTEND;VALUE=DATE:20200122
+SUMMARY:RECREATIVO | 코파 델 레이 | 32강전 | 🏟️ | CA Osasuna 
+ 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200121-recreativo-osasuna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200121T180000Z
+DTEND:20200121T194500Z
+SUMMARY:Recreativo 2-3 CA Osasuna
+DESCRIPTION:코파 델 레이
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-recreativo-burgos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:RECREATIVO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | B
+ urgos 🇪🇸
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-recreativo-burgos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T110000Z
+DTEND:20221113T124500Z
+SUMMARY:Recreativo 0-0 Burgos
+DESCRIPTION:코파 델 레이\nBurgos won 4–3 on penalties.
+LOCATION:Nuevo Colombino\, Huelva
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261027-recreativo-rayo-vallecano-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:RECREATIVO | 코파 델 레이 | 첫 번째 라운드 - Grup 4 | 
@@ -18,7 +265,7 @@ DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-recreativo-rayo-vallecano@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T200000Z
 DTEND:20261027T214500Z
 SUMMARY:Recreativo 2-3 Rayo Vallecano

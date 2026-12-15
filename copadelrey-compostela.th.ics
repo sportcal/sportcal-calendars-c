@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Compostela · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20150902-tudelano-compostela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150902
+DTEND;VALUE=DATE:20150903
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Tudelano 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-tudelano-compostela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150902T153000Z
+DTEND:20150902T171500Z
+SUMMARY:Tudelano 3-2 Compostela
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-mensajero-compostela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180905
+DTEND;VALUE=DATE:20180906
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Mensajero 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Silvestre Carrillo\, Santa Cruz 
+ de La Palma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-mensajero-compostela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180905T163000Z
+DTEND:20180905T181500Z
+SUMMARY:Mensajero 0-3 Compostela
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Silvestre Carrillo\, Santa Cruz de La Palma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180912-lleida-esportiu-compostela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบที
+ ่สอง | ✈️ | Lleida Esportiu 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180912-lleida-esportiu-compostela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180912T180000Z
+DTEND:20180912T194500Z
+SUMMARY:Lleida Esportiu 1-0 Compostela
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-ibiza-compostela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Ibiza 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Can Misses\, Ibiza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-ibiza-compostela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201217T180000Z
+DTEND:20201217T194500Z
+SUMMARY:Ibiza 2-1 Compostela
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Can Misses\, Ibiza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-compostela-tenerife-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Tenerife 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: San Lázaro\, Santiago de Compos
+ tela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-compostela-tenerife@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Compostela 0-1 Tenerife
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:San Lázaro\, Santiago de Compostela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-compostela-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:COMPOSTELA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: San Lázaro\, Santiago de Compos
+ tela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-compostela-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T180000Z
+DTEND:20241029T194500Z
+SUMMARY:Compostela 0-1 Deportivo Alavés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:San Lázaro\, Santiago de Compostela
+END:VEVENT
+END:VCALENDAR

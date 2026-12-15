@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Houilles AC · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241116-houilles-ac-us-boulogne-cote-d-opale-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:HOUILLES AC | 法国杯 | 第7轮 - Group 7C | 🏟️ | US Boulogn
+ e Côte d'Opale 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade Mauri
+ ce Baquet\, Houilles
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-houilles-ac-us-boulogne-cote-d-opale@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241116T130000Z
+DTEND:20241116T144500Z
+SUMMARY:Houilles AC 0-3 US Boulogne Côte d'Opale
+DESCRIPTION:法国杯
+LOCATION:Stade Maurice Baquet\, Houilles
+END:VEVENT
+END:VCALENDAR

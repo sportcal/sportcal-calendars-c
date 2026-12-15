@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bath City · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20111112-dagenham-redbridge-bath-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111112
+DTEND;VALUE=DATE:20111113
+SUMMARY:BATH CITY | FA컵 | 첫 번째 라운드 | ✈️ | Dagenham & Redb
+ ridge 🇬🇧
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · FA컵\n경기장: Victoria 
+ Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111112-dagenham-redbridge-bath-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111112T150000Z
+DTEND:20111112T164500Z
+SUMMARY:Dagenham & Redbridge 1-1 Bath City
+DESCRIPTION:FA컵
+LOCATION:Victoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111123-bath-city-dagenham-redbridge-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:BATH CITY | FA컵 | 첫 번째 라운드 | 🏟️ | Dagenham & Red
+ bridge 🇬🇧
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · FA컵\n경기장: Twerton P
+ ark\, Bath
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111123-bath-city-dagenham-redbridge@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111123T194500Z
+DTEND:20111123T213000Z
+SUMMARY:Bath City 1-3 Dagenham & Redbridge
+DESCRIPTION:FA컵
+LOCATION:Twerton Park\, Bath
+END:VEVENT
+END:VCALENDAR

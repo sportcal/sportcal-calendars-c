@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokomotiva Zagreb · यूथ लीग
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20250212-lokomotiva-zagreb-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:LOKOMOTIVA ZAGREB | यूथ लीग | राउंड ऑफ़
+  32 | 🏟️ | Sturm Graz
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूईएफए
+  यूथ लीग\nस्टेडियम: Sport Centre Rudes\, Zagre
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250212-lokomotiva-zagreb-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250212T110000Z
+DTEND:20250212T124500Z
+SUMMARY:Lokomotiva Zagreb 1-1 Sturm Graz
+DESCRIPTION:यूईएफए यूथ लीग\nSturm Graz won 5–3 on
+  penalties.
+LOCATION:Sport Centre Rudes\, Zagreb
+END:VEVENT
+END:VCALENDAR

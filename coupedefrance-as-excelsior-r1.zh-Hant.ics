@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Excelsior (R1) · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171111-feignies-aulnoye-fc-as-excelsior-r1-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:AS EXCELSIOR (R1) | 法國盃 | 第7輪 - Ties involving overseas t
+ eams | ✈️ | Feignies Aulnoye FC 🇫🇷
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 法國盃\n球場: Complexe Sp
+ ortif Didier Eloy\, Feignies
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-feignies-aulnoye-fc-as-excelsior-r1@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T160000Z
+DTEND:20171111T174500Z
+SUMMARY:Feignies Aulnoye FC 1-3 AS Excelsior (R1)
+DESCRIPTION:法國盃
+LOCATION:Complexe Sportif Didier Eloy\, Feignies
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171203-as-excelsior-r1-le-mans-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:AS EXCELSIOR (R1) | 法國盃 | 第8輪 - Overseas draw | 🏟️ |
+  Le Mans FC 🇫🇷
+DESCRIPTION:開賽: 12:15 (Europe/Madrid) · 法國盃\n球場: Stade Paul 
+ Julius Bénard\, Saint-Paul\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171203-as-excelsior-r1-le-mans-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171203T111500Z
+DTEND:20171203T130000Z
+SUMMARY:AS Excelsior (R1) 2-3 Le Mans FC
+DESCRIPTION:法國盃
+LOCATION:Stade Paul Julius Bénard\, Saint-Paul\, Réunion
+END:VEVENT
+END:VCALENDAR

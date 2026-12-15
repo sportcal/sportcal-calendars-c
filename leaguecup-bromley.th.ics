@@ -7,8 +7,65 @@ X-WR-CALNAME:Bromley · ลีกคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20240813-bromley-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:BROMLEY | ลีกคัพ | รอบแรก - โซนใต
+ ้ | 🏟️ | AFC Wimbledon 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-bromley-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T184500Z
+DTEND:20240813T203000Z
+SUMMARY:Bromley 1-2 AFC Wimbledon
+DESCRIPTION:ลีกคัพ
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-bromley-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:BROMLEY | ลีกคัพ | รอบแรก - โซนใต
+ ้ | 🏟️ | Ipswich Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-bromley-ipswich-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T190000Z
+DTEND:20250812T204500Z
+SUMMARY:Bromley 1-1 Ipswich Town
+DESCRIPTION:ลีกคัพ\nBromley won 5–4 on penalties.
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-bromley-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BROMLEY | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | 🏟️ | Wycombe Wanderers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-bromley-wycombe-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250826T184500Z
+DTEND:20250826T203000Z
+SUMMARY:Bromley 1-1 Wycombe Wanderers
+DESCRIPTION:ลีกคัพ\nWycombe Wanderers won 5–4 on penalties.
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-bromley-reading-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BROMLEY | ลีกคัพ | รอบแรก - โซนใต
@@ -18,7 +75,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-bromley-reading@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Bromley 1-1 Reading

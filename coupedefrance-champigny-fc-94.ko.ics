@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Champigny FC 94 · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-champigny-fc-94-cs-sedan-ardennes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:CHAMPIGNY FC 94 | 쿠프 드 프랑스 | 7라운드 | 🏟️ | CS 
+ Sedan Ardennes 🇫🇷
+DESCRIPTION:쿠프 드 프랑스
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-champigny-fc-94-cs-sedan-ardennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:Champigny FC 94 2-2 CS Sedan Ardennes
+DESCRIPTION:쿠프 드 프랑스\nCS Sedan Ardennes won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-ac-pouzauges-reaumur-champigny-fc-94-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:CHAMPIGNY FC 94 | 쿠프 드 프랑스 | 7라운드 - G조 | ✈️
+  | AC Pouzauges-Réaumur 🇫🇷
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Jacques Chartier\, Pouzauges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-ac-pouzauges-reaumur-champigny-fc-94@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T183000Z
+DTEND:20161112T201500Z
+SUMMARY:AC Pouzauges-Réaumur 4-1 Champigny FC 94
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Jacques Chartier\, Pouzauges
+END:VEVENT
+END:VCALENDAR

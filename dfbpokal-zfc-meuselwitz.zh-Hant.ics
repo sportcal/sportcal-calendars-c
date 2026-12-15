@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ZFC Meuselwitz · 德國盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20100815-zfc-meuselwitz-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100815
+DTEND;VALUE=DATE:20100816
+SUMMARY:ZFC MEUSELWITZ | 德國盃 | 第一輪 | 🏟️ | 1. FC Köln 🇩
+ 🇪
+DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 德國盃\n球場: Bluechip-Ar
+ ena\, Meuselwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20100815-zfc-meuselwitz-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100815T123000Z
+DTEND:20100815T141500Z
+SUMMARY:ZFC Meuselwitz 0-2 1. FC Köln
+DESCRIPTION:德國盃
+LOCATION:Bluechip-Arena\, Meuselwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110731-zfc-meuselwitz-hertha-bsc-dfb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110731
+DTEND;VALUE=DATE:20110801
+SUMMARY:ZFC MEUSELWITZ | 德國盃 | 第一輪 | 🏟️ | Hertha BSC 🇩
+ 🇪
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 德國盃\n球場: bluechip-Ar
+ ena\, Meuselwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20110731-zfc-meuselwitz-hertha-bsc-dfb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110731T140000Z
+DTEND:20110731T154500Z
+SUMMARY:ZFC Meuselwitz 0-4 Hertha BSC
+DESCRIPTION:德國盃
+LOCATION:bluechip-Arena\, Meuselwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-zfc-meuselwitz-karlsruher-sc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:ZFC MEUSELWITZ | 德國盃 | 第一輪 | 🏟️ | Karlsruher SC 
+ 🇩🇪
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · 德國盃\n球場: bluechip-Ar
+ ena\, Meuselwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-zfc-meuselwitz-karlsruher-sc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250817T133000Z
+DTEND:20250817T151500Z
+SUMMARY:ZFC Meuselwitz 0-5 Karlsruher SC
+DESCRIPTION:德國盃
+LOCATION:bluechip-Arena\, Meuselwitz
+END:VEVENT
+END:VCALENDAR

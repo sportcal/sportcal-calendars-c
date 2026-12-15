@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Textil Escudo · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:TEXTIL ESCUDO | 国王杯 | 预赛轮 - 首回合 | 🏟️ | Negre
+ ira 🇪🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 国王杯\n球场: Juan María
+  Parés Serra\, Cabezón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T160000Z
+DTEND:20250927T174500Z
+SUMMARY:Textil Escudo 2-1 Negreira
+DESCRIPTION:国王杯
+LOCATION:Juan María Parés Serra\, Cabezón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:TEXTIL ESCUDO | 国王杯 | 预赛轮 - 次回合 | ✈️ | Negrei
+ ra 🇪🇸
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · 国王杯\n球场: Jesús Garc
+ ía Calvo\, Negreira
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T153000Z
+DTEND:20251004T171500Z
+SUMMARY:Negreira 4-0 Textil Escudo
+DESCRIPTION:国王杯
+LOCATION:Jesús García Calvo\, Negreira
+END:VEVENT
+END:VCALENDAR

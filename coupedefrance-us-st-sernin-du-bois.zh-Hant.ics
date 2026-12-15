@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US St Sernin-du-Bois · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-us-st-sernin-du-bois-auxerre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:US ST SERNIN-DU-BOIS | 法國盃 | 第7輪 - D組 | 🏟️ | Auxer
+ re 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade des A
+ louettes\, Montceau-les-Mines
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-us-st-sernin-du-bois-auxerre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T170000Z
+DTEND:20161112T184500Z
+SUMMARY:US St Sernin-du-Bois 1-4 Auxerre
+DESCRIPTION:法國盃
+LOCATION:Stade des Alouettes\, Montceau-les-Mines
+END:VEVENT
+END:VCALENDAR

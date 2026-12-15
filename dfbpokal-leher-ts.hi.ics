@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leher TS · डीएफबी-पोकाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20170812-leher-ts-1-fc-koln-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:LEHER TS | डीएफबी-पोकाल | पहला दौ
+ र | 🏟️ | 1. FC Köln 🇩🇪
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · डीएफबी
+ -पोकाल\nस्टेडियम: Nordsee-Stadion\, Bremerhaven
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20170812-leher-ts-1-fc-koln@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170812T133000Z
+DTEND:20170812T151500Z
+SUMMARY:Leher TS 0-5 1. FC Köln
+DESCRIPTION:डीएफबी-पोकाल
+LOCATION:Nordsee-Stadion\, Bremerhaven
+END:VEVENT
+END:VCALENDAR

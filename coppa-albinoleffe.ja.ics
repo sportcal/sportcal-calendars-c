@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AlbinoLeffe · コッパ・イタリア
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20100815-albinoleffe-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100815
+DTEND;VALUE=DATE:20100816
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第2ラウンド | 🏟️
+  | Pescara 🇮🇹
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100815-albinoleffe-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100815T160000Z
+DTEND:20100815T174500Z
+SUMMARY:AlbinoLeffe 3-1 Pescara
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101027-crotone-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第3ラウンド | ✈️ 
+ | Crotone 🇮🇹
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101027-crotone-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101027T183000Z
+DTEND:20101027T201500Z
+SUMMARY:Crotone 0-1 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101125-lazio-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101125
+DTEND;VALUE=DATE:20101126
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第4ラウンド | ✈️ 
+ | S.S. Lazio 🇮🇹
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101125-lazio-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101125T170000Z
+DTEND:20101125T184500Z
+SUMMARY:S.S. Lazio 3-0 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-albinoleffe-castel-rigone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第2ラウンド | 🏟️
+  | Castel Rigone 🇮🇹
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-albinoleffe-castel-rigone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T160000Z
+DTEND:20110814T174500Z
+SUMMARY:AlbinoLeffe 2-1 Castel Rigone
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-cagliari-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110821
+DTEND;VALUE=DATE:20110822
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第3ラウンド | ✈️ 
+ | Cagliari 🇮🇹
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-cagliari-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110821T184500Z
+DTEND:20110821T203000Z
+SUMMARY:Cagliari 5-1 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-albinoleffe-chieti-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | 🏟️
+  | Chieti 🇮🇹
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-albinoleffe-chieti@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T150000Z
+DTEND:20120805T164500Z
+SUMMARY:AlbinoLeffe 0-3 Chieti
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-albinoleffe-turris-neapolis-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | 🏟️
+  | Turris Neapolis 🇮🇹
+DESCRIPTION:キックオフ: 15:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-albinoleffe-turris-neapolis@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T133000Z
+DTEND:20130804T151500Z
+SUMMARY:AlbinoLeffe 4-1 Turris Neapolis
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-trapani-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130811
+DTEND;VALUE=DATE:20130812
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第2ラウンド | ✈️ 
+ | Trapani 🇮🇹
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Polisportivo Provinciale\, Erice
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-trapani-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130811T183000Z
+DTEND:20130811T201500Z
+SUMMARY:Trapani 3-0 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Polisportivo Provinciale\, Erice
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-albinoleffe-renate-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | 🏟️
+  | Renate 🇮🇹
+DESCRIPTION:コッパ・イタリア\nスタジアム: Stadio Atleti Azzurr
+ i d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-albinoleffe-renate@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:AlbinoLeffe 0-1 Renate
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170730-giana-erminio-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | ✈️ 
+ | Giana Erminio 🇮🇹
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Comunale Città di Gorgonzola\, Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170730-giana-erminio-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170730T183000Z
+DTEND:20170730T201500Z
+SUMMARY:Giana Erminio 1-3 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Comunale Città di Gorgonzola\, Gorgonzola
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-cittadella-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第2ラウンド | ✈️ 
+ | Cittadella 🇮🇹
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Pier Cesare Tombolato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-cittadella-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170806T180000Z
+DTEND:20170806T194500Z
+SUMMARY:Cittadella 2-1 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Pier Cesare Tombolato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-albinoleffe-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | 🏟️
+  | Pordenone 🇮🇹
+DESCRIPTION:キックオフ: 18:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-albinoleffe-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T163000Z
+DTEND:20180729T181500Z
+SUMMARY:AlbinoLeffe 0-1 Pordenone
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200922-ternana-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第1ラウンド | ✈️ 
+ | Ternana 🇮🇹
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200922-ternana-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200922T183000Z
+DTEND:20200922T201500Z
+SUMMARY:Ternana 1-2 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-virtus-entella-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:ALBINOLEFFE | コッパ・イタリア | 第2ラウンド | ✈️ 
+ | Virtus Entella 🇮🇹
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · コッパ・イタリ
+ ア\nスタジアム: Stadio Comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-virtus-entella-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200930T140000Z
+DTEND:20200930T154500Z
+SUMMARY:Virtus Entella 2-1 AlbinoLeffe
+DESCRIPTION:コッパ・イタリア
+LOCATION:Stadio Comunale\, Chiavari
+END:VEVENT
+END:VCALENDAR

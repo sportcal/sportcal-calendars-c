@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Magenta · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-magenta-af-bobigny-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AS MAGENTA | 法國盃 | 第7輪 - Ties involving overseas teams | 
+ 🏟️ | AF Bobigny 🇫🇷
+DESCRIPTION:開賽: 06:00 (Europe/Madrid) · 法國盃\n球場: Stade Numa-
+ Daly\, Nouméa\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-magenta-af-bobigny@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T050000Z
+DTEND:20181117T064500Z
+SUMMARY:AS Magenta 0-1 AF Bobigny
+DESCRIPTION:法國盃
+LOCATION:Stade Numa-Daly\, Nouméa\, New Caledonia
+END:VEVENT
+END:VCALENDAR

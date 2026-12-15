@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tocha · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-tocha-nogueirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:TOCHA | तासा दे पुर्तगाल | दूसर
+ ा दौर | 🏟️ | Nogueirense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Complexo Desportiv
+ o da Tocha\, Tocha (Cantanhede)
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-tocha-nogueirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Tocha 1-2 Nogueirense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Complexo Desportivo da Tocha\, Tocha (Cantanhede)
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-anca-tocha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:TOCHA | तासा दे पुर्तगाल | पहला
+  दौर | ✈️ | Ançã 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Parque Desportivo 
+ de Ançã\, Ançã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-anca-tocha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Ançã 3-1 Tocha
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Parque Desportivo de Ançã\, Ançã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-tocha-penafiel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:TOCHA | तासा दे पुर्तगाल | दूसर
+ ा दौर | 🏟️ | Penafiel 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-tocha-penafiel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Tocha 1-4 Penafiel
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+END:VCALENDAR

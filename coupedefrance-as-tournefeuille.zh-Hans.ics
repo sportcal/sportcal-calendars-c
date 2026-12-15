@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Tournefeuille · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171111-as-tournefeuille-niort-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:AS TOURNEFEUILLE | 法国杯 | 第7轮 - Group 7E | 🏟️ | Niort
+  🇫🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 法国杯\n球场: Stade Munic
+ ipal\, Tournefeuille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-as-tournefeuille-niort@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T140000Z
+DTEND:20171111T154500Z
+SUMMARY:AS Tournefeuille 1-5 Niort
+DESCRIPTION:法国杯
+LOCATION:Stade Municipal\, Tournefeuille
+END:VEVENT
+END:VCALENDAR

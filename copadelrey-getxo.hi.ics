@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Getxo · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-getxo-betis-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:GETXO | कोपा डेल रे | प्रारंभिक
+  दौर - पहला लेग | 🏟️ | Betis Valladolid 🇪🇸
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Campo Municipal de Fadura\, Getxo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-getxo-betis-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T150000Z
+DTEND:20250927T164500Z
+SUMMARY:Getxo 0-0 Betis Valladolid
+DESCRIPTION:कोपा डेल रे
+LOCATION:Campo Municipal de Fadura\, Getxo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-betis-valladolid-getxo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:GETXO | कोपा डेल रे | प्रारंभिक
+  दौर - दूसरा लेग | ✈️ | Betis Valladolid 🇪
+ 🇸
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Finca Canterac\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-betis-valladolid-getxo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T150000Z
+DTEND:20251004T164500Z
+SUMMARY:Betis Valladolid 1-2 Getxo
+DESCRIPTION:कोपा डेल रे
+LOCATION:Finca Canterac\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-getxo-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:GETXO | कोपा डेल रे | पहला दौर - Gr
+ up 1 | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Gobela\, Getxo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-getxo-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251030T190000Z
+DTEND:20251030T204500Z
+SUMMARY:Getxo 0-7 Deportivo Alavés
+DESCRIPTION:कोपा डेल रे
+LOCATION:Gobela\, Getxo
+END:VEVENT
+END:VCALENDAR

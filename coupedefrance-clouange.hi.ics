@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clouange · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-clouange-raon-l-etape-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:CLOUANGE | कूप दे फ्रांस | दौर 7 | 🏟
+ ️ | Raon-l'Étape 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Marcel Bellinger\, Clo
+ uange
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-clouange-raon-l-etape@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T130000Z
+DTEND:20151115T144500Z
+SUMMARY:Clouange 0-3 Raon-l'Étape
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Marcel Bellinger\, Clouange
+END:VEVENT
+END:VCALENDAR

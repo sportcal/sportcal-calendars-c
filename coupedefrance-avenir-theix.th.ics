@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avenir Theix · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181117-avenir-theix-vannes-oc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AVENIR THEIX | กุปเดอฟร็องซ์ | รอบ
+ ที่ 7 - Group 7C | 🏟️ | Vannes OC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Complexe Sportif de Brestiva
+ n\, Theix-Noyalo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-avenir-theix-vannes-oc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T170000Z
+DTEND:20181117T184500Z
+SUMMARY:Avenir Theix 0-2 Vannes OC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Complexe Sportif de Brestivan\, Theix-Noyalo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-avenir-theix-red-star-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:AVENIR THEIX | กุปเดอฟร็องซ์ | รอบ
+ ที่ 7 - Group 7J | 🏟️ | Red Star FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Complexe Sportif Brestivan\,
+  Theix-Noyalo
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-avenir-theix-red-star-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T153000Z
+DTEND:20191116T171500Z
+SUMMARY:Avenir Theix 2-3 Red Star FC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Complexe Sportif Brestivan\, Theix-Noyalo
+END:VEVENT
+END:VCALENDAR

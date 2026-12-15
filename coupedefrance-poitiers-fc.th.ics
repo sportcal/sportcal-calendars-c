@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Poitiers FC · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-poitiers-fc-chateauroux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:POITIERS FC | กุปเดอฟร็องซ์ | รอบ
+ ที่ 7 - กลุ่ม A | 🏟️ | Châteauroux 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de la Pépinière\, Po
+ itiers
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-poitiers-fc-chateauroux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T170000Z
+DTEND:20161112T184500Z
+SUMMARY:Poitiers FC 1-4 Châteauroux
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de la Pépinière\, Poitiers
+END:VEVENT
+END:VCALENDAR

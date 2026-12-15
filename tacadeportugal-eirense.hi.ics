@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eirense · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-eirense-gouveia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:EIRENSE | तासा दे पुर्तगाल | पहल
+ ा दौर | 🏟️ | Gouveia 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo do Vale do F
+ ôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-eirense-gouveia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Eirense 2-0 Gouveia
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:EIRENSE | तासा दे पुर्तगाल | दूस
+ रा दौर | 🏟️ | Torreense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo do Vale do F
+ ôjo\, Eiras\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-eirense-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Eirense 0-3 Torreense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo do Vale do Fôjo\, Eiras\, Coimbra
+END:VEVENT
+END:VCALENDAR

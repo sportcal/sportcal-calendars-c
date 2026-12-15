@@ -1,0 +1,582 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lille · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20150103-bastia-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม | ✈️ | Bastia 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Armand Cesari\, Bastia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20150103-bastia-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150103T194500Z
+DTEND:20150103T213000Z
+SUMMARY:Bastia 2-0 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Armand Cesari\, Bastia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-ac-amiens-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160103
+DTEND;VALUE=DATE:20160104
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม | ✈️ | AC Amiens 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de la Licorne\, Amiens
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-ac-amiens-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160103T160000Z
+DTEND:20160103T174500Z
+SUMMARY:AC Amiens 0-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de la Licorne\, Amiens
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160120-trelissac-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160120
+DTEND;VALUE=DATE:20160121
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | Trélissac 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Francis Rongieras\, P
+ érigueux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160120-trelissac-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160120T173000Z
+DTEND:20160120T191500Z
+SUMMARY:Trélissac 1-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์\nTrélissac won 4–2 o
+ n penalties.
+LOCATION:Stade Francis Rongieras\, Périgueux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-lille-as-excelsior-d1r-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170107
+DTEND;VALUE=DATE:20170108
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม D | 🏟️ | AS Excelsior (D1R) 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-lille-as-excelsior-d1r@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170107T140000Z
+DTEND:20170107T154500Z
+SUMMARY:Lille 4-1 AS Excelsior (D1R)
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170131-lille-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170131
+DTEND;VALUE=DATE:20170201
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | 🏟️ | Nantes 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170131-lille-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170131T170000Z
+DTEND:20170131T184500Z
+SUMMARY:Lille 1-0 Nantes
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170302-bergerac-perigord-fc-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170302
+DTEND;VALUE=DATE:20170303
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | Bergerac Périgord FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Jean-Antoine Moueix\, 
+ Libourne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170302-bergerac-perigord-fc-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170302T200000Z
+DTEND:20170302T214500Z
+SUMMARY:Bergerac Périgord FC 1-2 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Jean-Antoine Moueix\, Libourne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170404-monaco-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170404
+DTEND;VALUE=DATE:20170405
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบก่
+ อนรองชนะเลิศ | ✈️ | Monaco 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170404-monaco-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170404T190000Z
+DTEND:20170404T204500Z
+SUMMARY:Monaco 2-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-le-mans-fc-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180106
+DTEND;VALUE=DATE:20180107
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - Group 9C | ✈️ | Le Mans FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: MMArena\, Le Mans
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-le-mans-fc-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180106T140000Z
+DTEND:20180106T154500Z
+SUMMARY:Le Mans FC 2-4 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:MMArena\, Le Mans
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180125-strasbourg-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180125
+DTEND;VALUE=DATE:20180126
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | Strasbourg 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de la Meinau\, Strasbo
+ urg
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180125-strasbourg-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180125T200500Z
+DTEND:20180125T215000Z
+SUMMARY:Strasbourg 2-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190107-lille-sochaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190107
+DTEND;VALUE=DATE:20190108
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - Group 9B | 🏟️ | Sochaux 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 20:55 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190107-lille-sochaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190107T195500Z
+DTEND:20190107T214000Z
+SUMMARY:Lille 1-0 Sochaux
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190122-fc-sete-34-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190122
+DTEND;VALUE=DATE:20190123
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | FC Sète 34 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 20:55 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Louis Michel\, Sète
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190122-fc-sete-34-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190122T195500Z
+DTEND:20190122T214000Z
+SUMMARY:FC Sète 34 0-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Louis Michel\, Sète
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190206-rennes-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190206
+DTEND;VALUE=DATE:20190207
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | Rennes 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20190206-rennes-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190206T200500Z
+DTEND:20190206T215000Z
+SUMMARY:Rennes 2-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-us-raon-l-etape-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - Group 9C | ✈️ | US Raon-l'Étape 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:15 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Paul Gasser\, Raon-l'
+ Étape
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-us-raon-l-etape-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200105T131500Z
+DTEND:20200105T150000Z
+SUMMARY:US Raon-l'Étape 2-3 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Paul Gasser\, Raon-l'Étape
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200118-esm-gonfreville-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | ESM Gonfreville 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200118-esm-gonfreville-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200118T140000Z
+DTEND:20200118T154500Z
+SUMMARY:ESM Gonfreville 0-2 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200129-sas-epinal-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200129
+DTEND;VALUE=DATE:20200130
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | SAS Épinal 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de la Colombière\, É
+ pinal
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200129-sas-epinal-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200129T173000Z
+DTEND:20200129T191500Z
+SUMMARY:SAS Épinal 2-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de la Colombière\, Épinal
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210210-dijon-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210210
+DTEND;VALUE=DATE:20210211
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | Professional path
+  - กลุ่ม A | ✈️ | Dijon 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Gaston Gérard\, Dijon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210210-dijon-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210210T180000Z
+DTEND:20210210T194500Z
+SUMMARY:Dijon 0-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Gaston Gérard\, Dijon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210307-gazelec-ajaccio-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210307
+DTEND;VALUE=DATE:20210308
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม - กลุ่ม A | ✈️ | Gazélec Ajaccio 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Ange Casanova\, Ajacci
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210307-gazelec-ajaccio-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210307T173000Z
+DTEND:20210307T191500Z
+SUMMARY:Gazélec Ajaccio 1-3 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Ange Casanova\, Ajaccio
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210317-paris-saint-germain-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210317
+DTEND;VALUE=DATE:20210318
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210317-paris-saint-germain-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210317T164500Z
+DTEND:20210317T183000Z
+SUMMARY:Paris Saint-Germain 3-0 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-lille-auxerre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม D | 🏟️ | Auxerre 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-lille-auxerre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211218T173000Z
+DTEND:20211218T191500Z
+SUMMARY:Lille 3-1 Auxerre
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20220104-lens-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220104
+DTEND;VALUE=DATE:20220105
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | Lens 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Bollaert-Delelis\, Len
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20220104-lens-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220104T200000Z
+DTEND:20220104T214500Z
+SUMMARY:Lens 2-2 Lille
+DESCRIPTION:กุปเดอฟร็องซ์\nLens won 4–3 on pena
+ lties.
+LOCATION:Stade Bollaert-Delelis\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230108-lille-troyes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม C | 🏟️ | Troyes 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230108-lille-troyes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230108T194500Z
+DTEND:20230108T213000Z
+SUMMARY:Lille 2-0 Troyes
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230122-lille-pau-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230122
+DTEND;VALUE=DATE:20230123
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | 🏟️ | Pau FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230122-lille-pau-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230122T173000Z
+DTEND:20230122T191500Z
+SUMMARY:Lille 2-0 Pau FC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230208-lyon-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | Lyon 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:15 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Parc Olympique Lyonnais\, D
+ écines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230208-lyon-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230208T171500Z
+DTEND:20230208T190000Z
+SUMMARY:Lyon 2-2 Lille
+DESCRIPTION:กุปเดอฟร็องซ์\nLyon won 4–2 on pena
+ lties.
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240106-lille-golden-lion-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม A | 🏟️ | Golden Lion FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Villen
+ euve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240106-lille-golden-lion-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240106T143000Z
+DTEND:20240106T161500Z
+SUMMARY:Lille 12-0 Golden Lion FC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240121-racing-club-de-france-football-lille-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | Racing Club de France Football 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Walter-Luzi\, Chambly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240121-racing-club-de-france-football-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240121T163000Z
+DTEND:20240121T181500Z
+SUMMARY:Racing Club de France Football 0-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Walter-Luzi\, Chambly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240207-lyon-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240207
+DTEND;VALUE=DATE:20240208
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | ✈️ | Lyon 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Parc Olympique Lyonnais\, D
+ écines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20240207-lyon-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240207T173000Z
+DTEND:20240207T191500Z
+SUMMARY:Lyon 2-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม B | ✈️ | Rouen 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Robert Diochon\, Le Pe
+ tit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-rouen-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T200000Z
+DTEND:20241220T214500Z
+SUMMARY:Rouen 0-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250114-marseille-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 32 ท
+ ีม | ✈️ | Marseille 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 21:10 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250114-marseille-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250114T201000Z
+DTEND:20250114T215500Z
+SUMMARY:Marseille 1-1 Lille
+DESCRIPTION:กุปเดอฟร็องซ์\nLille won 4–3 on pen
+ alties.
+LOCATION:Stade Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250204-lille-dunkerque-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250204
+DTEND;VALUE=DATE:20250205
+SUMMARY:LILLE | กุปเดอฟร็องซ์ | รอบ 16 ท
+ ีม | 🏟️ | Dunkerque 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Pierre-Mauroy\, Lille
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250204-lille-dunkerque@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250204T180000Z
+DTEND:20250204T194500Z
+SUMMARY:Lille 1-1 Dunkerque
+DESCRIPTION:กุปเดอฟร็องซ์\nDunkerque won 5–4 on
+  penalties.
+LOCATION:Stade Pierre-Mauroy\, Lille
+END:VEVENT
+END:VCALENDAR

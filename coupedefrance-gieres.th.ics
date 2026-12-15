@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gières · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-gieres-annecy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:GIÈRES | กุปเดอฟร็องซ์ | รอบที
+ ่ 7 | 🏟️ | Annecy 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Parc des Sports Paul Bourgea
+ t\, Annecy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-gieres-annecy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T170000Z
+DTEND:20151114T184500Z
+SUMMARY:Gières 0-3 Annecy
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Parc des Sports Paul Bourgeat\, Annecy
+END:VEVENT
+END:VCALENDAR

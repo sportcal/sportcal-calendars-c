@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CA Bastia · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-es-parisienne-ca-bastia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:CA BASTIA | कूप दे फ्रांस | दौर 7 - ग
+ ्रुप H | ✈️ | ES Parisienne 🇫🇷
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de Paris\, Saint-Ouen
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-es-parisienne-ca-bastia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:ES Parisienne 0-1 CA Bastia
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de Paris\, Saint-Ouen
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-as-frontignan-ac-ca-bastia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:CA BASTIA | कूप दे फ्रांस | दौर 8 - ग
+ ्रुप C | ✈️ | AS Frontignan AC 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Complexe Sportif Lucien Jean
+ \, Frontignan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-as-frontignan-ac-ca-bastia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T130000Z
+DTEND:20161204T144500Z
+SUMMARY:AS Frontignan AC 0-2 CA Bastia
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Complexe Sportif Lucien Jean\, Frontignan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-hauts-lyonnais-ca-bastia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170107
+DTEND;VALUE=DATE:20170108
+SUMMARY:CA BASTIA | कूप दे फ्रांस | राउंड 
+ ऑफ़ 64 - ग्रुप C | ✈️ | Hauts Lyonnais 🇫🇷
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Maurice Rousson\, Feur
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-hauts-lyonnais-ca-bastia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170107T140000Z
+DTEND:20170107T154500Z
+SUMMARY:Hauts Lyonnais 0-0 CA Bastia
+DESCRIPTION:कूप दे फ्रांस\nCA Bastia won 4–3 on pen
+ alties.
+LOCATION:Stade Maurice Rousson\, Feurs
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170201-ca-bastia-nancy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170201
+DTEND;VALUE=DATE:20170202
+SUMMARY:CA BASTIA | कूप दे फ्रांस | राउंड 
+ ऑफ़ 32 | 🏟️ | Nancy 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Ange Casanova\, Ajacci
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170201-ca-bastia-nancy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170201T170000Z
+DTEND:20170201T184500Z
+SUMMARY:CA Bastia 2-0 Nancy
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Ange Casanova\, Ajaccio
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170228-ca-bastia-angers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170228
+DTEND;VALUE=DATE:20170301
+SUMMARY:CA BASTIA | कूप दे फ्रांस | राउंड 
+ ऑफ़ 16 | 🏟️ | Angers 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Ange Casanova\, Ajacci
+ o
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170228-ca-bastia-angers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170228T170000Z
+DTEND:20170228T184500Z
+SUMMARY:CA Bastia 0-1 Angers
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Ange Casanova\, Ajaccio
+END:VEVENT
+END:VCALENDAR

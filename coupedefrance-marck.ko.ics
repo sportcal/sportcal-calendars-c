@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marck · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-marck-amiens-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:MARCK | 쿠프 드 프랑스 | 7라운드 | 🏟️ | Amiens 🇫
+ 🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Jean-Claude Agneray\, Marck
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-marck-amiens@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T130000Z
+DTEND:20151115T144500Z
+SUMMARY:Marck 2-1 Amiens
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Jean-Claude Agneray\, Marck
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-mantes-marck-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:MARCK | 쿠프 드 프랑스 | 8라운드 | ✈️ | Mantes 🇫
+ 🇷
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Aimé Bergeal\, Mantes-la-Ville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-mantes-marck@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Mantes 2-0 Marck
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Aimé Bergeal\, Mantes-la-Ville
+END:VEVENT
+END:VCALENDAR

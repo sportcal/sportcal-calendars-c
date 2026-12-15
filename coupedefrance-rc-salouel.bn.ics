@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RC Salouël · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211114-esm-hamel-rc-salouel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:RC SALOUËL | কুপ দে ফ্রান্স | রাউন
+ ্ড 7 - গ্রুপ F | ✈️ | ESM Hamel 🇫🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Demény\, Douai
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-esm-hamel-rc-salouel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211114T130000Z
+DTEND:20211114T144500Z
+SUMMARY:ESM Hamel 1-3 RC Salouël
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Demény\, Douai
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-rc-salouel-wasquehal-football-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:RC SALOUËL | কুপ দে ফ্রান্স | রাউন
+ ্ড 8 - গ্রুপ F | 🏟️ | Wasquehal Football 🇫🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade de la Licorne\, 
+ Amiens
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-rc-salouel-wasquehal-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211128T130000Z
+DTEND:20211128T144500Z
+SUMMARY:RC Salouël 0-3 Wasquehal Football
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade de la Licorne\, Amiens
+END:VEVENT
+END:VCALENDAR

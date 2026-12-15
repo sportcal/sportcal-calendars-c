@@ -1,0 +1,1028 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Triestina · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
+X-SPORTCAL-COMBINED:coppa,serieb
+BEGIN:VEVENT
+UID:coppa-20100814-crotone-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100814
+DTEND;VALUE=DATE:20100815
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Crotone 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Ezio Scid
+ a\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100814-crotone-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100814T183000Z
+DTEND:20100814T201500Z
+SUMMARY:Crotone 1-0 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100822-triestina-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100822
+DTEND;VALUE=DATE:20100823
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা1 | 🏟️ | Alb
+ inoLeffe 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100822-triestina-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100822
+DTEND;VALUE=DATE:20100823
+SUMMARY:Triestina 1-1 AlbinoLeffe
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100826-novara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100826
+DTEND;VALUE=DATE:20100827
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা2 | ✈️ | Nova
+ ra 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100826-novara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100826
+DTEND;VALUE=DATE:20100827
+SUMMARY:Novara 2-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100905-triestina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা3 | 🏟️ | Pes
+ cara 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100905-triestina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:Triestina 1-0 Pescara
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100911-empoli-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100911
+DTEND;VALUE=DATE:20100912
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা4 | ✈️ | Empo
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 10º p
+ osto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100911-empoli-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100911
+DTEND;VALUE=DATE:20100912
+SUMMARY:Empoli 1-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:10º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100918-triestina-padova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100918
+DTEND;VALUE=DATE:20100919
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা5 | 🏟️ | Pad
+ ova 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100918-triestina-padova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100918
+DTEND;VALUE=DATE:20100919
+SUMMARY:Triestina 0-0 Padova
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100927-modena-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100927
+DTEND;VALUE=DATE:20100928
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা6 | ✈️ | Mode
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 13º p
+ osto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20100927-modena-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100927
+DTEND;VALUE=DATE:20100928
+SUMMARY:Modena 2-2 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:13º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101002-triestina-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101002
+DTEND;VALUE=DATE:20101003
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা7 | 🏟️ | Cro
+ tone 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101002-triestina-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101002
+DTEND;VALUE=DATE:20101003
+SUMMARY:Triestina 3-0 Crotone
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101009-triestina-siena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101009
+DTEND;VALUE=DATE:20101010
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা8 | 🏟️ | Sie
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101009-triestina-siena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101009
+DTEND;VALUE=DATE:20101010
+SUMMARY:Triestina 0-0 Siena
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101013-piacenza-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101013
+DTEND;VALUE=DATE:20101014
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা9 | ✈️ | Piac
+ enza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 15º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101013-piacenza-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101013
+DTEND;VALUE=DATE:20101014
+SUMMARY:Piacenza 2-2 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:15º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101016-triestina-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা10 | 🏟️ | Re
+ ggina 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101016-triestina-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101016
+DTEND;VALUE=DATE:20101017
+SUMMARY:Triestina 0-4 Reggina
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101023-varese-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101023
+DTEND;VALUE=DATE:20101024
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা11 | ✈️ | Var
+ ese 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 2º po
+ sto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101023-varese-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101023
+DTEND;VALUE=DATE:20101024
+SUMMARY:Varese 4-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:2º posto nel girone A della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101030-frosinone-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101030
+DTEND;VALUE=DATE:20101031
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা12 | ✈️ | Fro
+ sinone 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 16º p
+ osto in Serie B\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101030-frosinone-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101030
+DTEND;VALUE=DATE:20101031
+SUMMARY:Frosinone 1-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:16º posto in Serie B\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101105-triestina-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101105
+DTEND;VALUE=DATE:20101106
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা13 | 🏟️ | At
+ alanta 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101105-triestina-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101105
+DTEND;VALUE=DATE:20101106
+SUMMARY:Triestina 0-1 Atalanta
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101109-livorno-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা14 | ✈️ | Liv
+ orno 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 20º p
+ osto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101109-livorno-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101109
+DTEND;VALUE=DATE:20101110
+SUMMARY:Livorno 1-3 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101113-triestina-portogruaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101113
+DTEND;VALUE=DATE:20101114
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা15 | 🏟️ | Po
+ rtogruaro 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101113-triestina-portogruaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101113
+DTEND;VALUE=DATE:20101114
+SUMMARY:Triestina 0-0 Portogruaro
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101120-us-sassuolo-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা16 | ✈️ | US 
+ Sassuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 4º po
+ sto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101120-us-sassuolo-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:US Sassuolo 0-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:4º posto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101127-triestina-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা17 | 🏟️ | Gr
+ osseto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101127-triestina-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:Triestina 0-1 Grosseto
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101204-cittadella-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা18 | ✈️ | Cit
+ tadella 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 6º po
+ sto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101204-cittadella-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:Cittadella 4-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:6º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101213-triestina-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101213
+DTEND;VALUE=DATE:20101214
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা19 | 🏟️ | To
+ rino 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101213-triestina-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101213
+DTEND;VALUE=DATE:20101214
+SUMMARY:Triestina 0-1 Torino
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101218-vicenza-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101218
+DTEND;VALUE=DATE:20101219
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা20 | ✈️ | Vic
+ enza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 14º p
+ osto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20101218-vicenza-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101218
+DTEND;VALUE=DATE:20101219
+SUMMARY:Vicenza 2-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:14º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110108-triestina-ascoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110108
+DTEND;VALUE=DATE:20110109
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা21 | 🏟️ | As
+ coli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110108-triestina-ascoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110108
+DTEND;VALUE=DATE:20110109
+SUMMARY:Triestina 2-0 Ascoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110115-albinoleffe-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110115
+DTEND;VALUE=DATE:20110116
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা22 | ✈️ | Alb
+ inoLeffe 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 11º p
+ osto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110115-albinoleffe-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110115
+DTEND;VALUE=DATE:20110116
+SUMMARY:AlbinoLeffe 1-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:11º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110124-triestina-novara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110124
+DTEND;VALUE=DATE:20110125
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা23 | 🏟️ | No
+ vara 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110124-triestina-novara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110124
+DTEND;VALUE=DATE:20110125
+SUMMARY:Triestina 1-1 Novara
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110129-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110129
+DTEND;VALUE=DATE:20110130
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা24 | ✈️ | Pes
+ cara 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 2º po
+ sto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110129-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110129
+DTEND;VALUE=DATE:20110130
+SUMMARY:Pescara 0-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:2º posto nel girone B della Lega Pro Prima Divisione\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110205-triestina-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110205
+DTEND;VALUE=DATE:20110206
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা25 | 🏟️ | Em
+ poli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110205-triestina-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110205
+DTEND;VALUE=DATE:20110206
+SUMMARY:Triestina 2-1 Empoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110212-padova-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110212
+DTEND;VALUE=DATE:20110213
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা26 | ✈️ | Pad
+ ova 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 19º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110212-padova-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110212
+DTEND;VALUE=DATE:20110213
+SUMMARY:Padova 1-0 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:19º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110219-triestina-modena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110219
+DTEND;VALUE=DATE:20110220
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা27 | 🏟️ | Mo
+ dena 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110219-triestina-modena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110219
+DTEND;VALUE=DATE:20110220
+SUMMARY:Triestina 2-2 Modena
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110226-crotone-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110226
+DTEND;VALUE=DATE:20110227
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা28 | ✈️ | Cro
+ tone 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 8º po
+ sto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110226-crotone-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110226
+DTEND;VALUE=DATE:20110227
+SUMMARY:Crotone 1-2 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:8º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110301-siena-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110301
+DTEND;VALUE=DATE:20110302
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা29 | ✈️ | Sie
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 19º p
+ osto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110301-siena-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110301
+DTEND;VALUE=DATE:20110302
+SUMMARY:Siena 0-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110305-triestina-piacenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110305
+DTEND;VALUE=DATE:20110306
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা30 | 🏟️ | Pi
+ acenza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110305-triestina-piacenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110305
+DTEND;VALUE=DATE:20110306
+SUMMARY:Triestina 1-0 Piacenza
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110312-reggina-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110312
+DTEND;VALUE=DATE:20110313
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা31 | ✈️ | Reg
+ gina 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 12º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110312-reggina-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110312
+DTEND;VALUE=DATE:20110313
+SUMMARY:Reggina 1-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:12º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110319-triestina-varese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110319
+DTEND;VALUE=DATE:20110320
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা32 | 🏟️ | Va
+ rese 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110319-triestina-varese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110319
+DTEND;VALUE=DATE:20110320
+SUMMARY:Triestina 1-1 Varese
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110327-triestina-frosinone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা33 | 🏟️ | Fr
+ osinone 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110327-triestina-frosinone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:Triestina 2-2 Frosinone
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110402-atalanta-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110402
+DTEND;VALUE=DATE:20110403
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা34 | ✈️ | Ata
+ lanta 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie A\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110402-atalanta-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110402
+DTEND;VALUE=DATE:20110403
+SUMMARY:Atalanta 0-4 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie A\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110409-triestina-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110409
+DTEND;VALUE=DATE:20110410
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা35 | 🏟️ | Li
+ vorno 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110409-triestina-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110409
+DTEND;VALUE=DATE:20110410
+SUMMARY:Triestina 0-0 Livorno
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110416-portogruaro-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110416
+DTEND;VALUE=DATE:20110417
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা36 | ✈️ | Por
+ togruaro 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110416-portogruaro-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110416
+DTEND;VALUE=DATE:20110417
+SUMMARY:Portogruaro 2-1 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B della Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110422-triestina-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110422
+DTEND;VALUE=DATE:20110423
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা37 | 🏟️ | US
+  Sassuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110422-triestina-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110422
+DTEND;VALUE=DATE:20110423
+SUMMARY:Triestina 1-2 US Sassuolo
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110430-grosseto-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110430
+DTEND;VALUE=DATE:20110501
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা38 | ✈️ | Gro
+ sseto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 7º po
+ sto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110430-grosseto-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110430
+DTEND;VALUE=DATE:20110501
+SUMMARY:Grosseto 0-2 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:7º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110507-triestina-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110507
+DTEND;VALUE=DATE:20110508
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা39 | 🏟️ | Ci
+ ttadella 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110507-triestina-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110507
+DTEND;VALUE=DATE:20110508
+SUMMARY:Triestina 2-3 Cittadella
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110514-torino-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110514
+DTEND;VALUE=DATE:20110515
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা40 | ✈️ | Tor
+ ino 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110514-torino-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110514
+DTEND;VALUE=DATE:20110515
+SUMMARY:Torino 0-2 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110521-triestina-vicenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110521
+DTEND;VALUE=DATE:20110522
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা41 | 🏟️ | Vi
+ cenza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110521-triestina-vicenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110521
+DTEND;VALUE=DATE:20110522
+SUMMARY:Triestina 1-0 Vicenza
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110529-ascoli-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110529
+DTEND;VALUE=DATE:20110530
+SUMMARY:TRIESTINA | সেরিয়ে B | ম্যা42 | ✈️ | Asc
+ oli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 9º po
+ sto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110529-ascoli-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110529
+DTEND;VALUE=DATE:20110530
+SUMMARY:Ascoli 0-3 Triestina
+DESCRIPTION:সেরিয়ে B
+LOCATION:9º posto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110807-triestina-voghera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110807
+DTEND;VALUE=DATE:20110808
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Voghera 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Nereo Roc
+ co\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110807-triestina-voghera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110807T160000Z
+DTEND:20110807T174500Z
+SUMMARY:Triestina 2-0 Voghera
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Nereo Rocco\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Pescara 🇮🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Adriatico
+ \, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T153000Z
+DTEND:20110814T171500Z
+SUMMARY:Pescara 2-2 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া\nTriestina won 10
+ –9 on penalties.
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-novara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110821
+DTEND;VALUE=DATE:20110822
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | Novara 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Silvio Pi
+ ola (Novara)\, Novara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-novara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110821T184500Z
+DTEND:20110821T203000Z
+SUMMARY:Novara 4-0 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Silvio Piola (Novara)\, Novara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170729-arezzo-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170729
+DTEND;VALUE=DATE:20170730
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Arezzo 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Città di
+  Arezzo\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170729-arezzo-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170729T160000Z
+DTEND:20170729T174500Z
+SUMMARY:Arezzo 0-1 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Città di Arezzo\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-pescara-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Pescara 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Adriatico
+ \, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-pescara-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170806T183000Z
+DTEND:20170806T201500Z
+SUMMARY:Pescara 5-3 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-pisa-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Pisa 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Arena Gar
+ ibaldi - Romeo Anconetani\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-pisa-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T184500Z
+DTEND:20180729T203000Z
+SUMMARY:Pisa 2-2 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া\nPisa won 5–3 on 
+ penalties.
+LOCATION:Stadio Arena Garibaldi - Romeo Anconetani\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190804-triestina-cavese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190804
+DTEND;VALUE=DATE:20190805
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Cavese 🇮🇹
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Nereo Roc
+ co\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190804-triestina-cavese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190804T180000Z
+DTEND:20190804T194500Z
+SUMMARY:Triestina 3-1 Cavese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Nereo Rocco\, Trieste
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-perugia-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Perugia 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Renato Curi\, Perugia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-perugia-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:Perugia 1-0 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Renato Curi\, Perugia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-potenza-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Potenza 🇮🇹
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Alfredo V
+ iviani\, Potenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-potenza-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200923T163000Z
+DTEND:20200923T181500Z
+SUMMARY:Potenza 0-2 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Alfredo Viviani\, Potenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200929-monza-triestina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200929
+DTEND;VALUE=DATE:20200930
+SUMMARY:TRIESTINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | AC Monza 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Brianteo\
+ , Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200929-monza-triestina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200929T184500Z
+DTEND:20200929T203000Z
+SUMMARY:AC Monza 3-0 Triestina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Brianteo\, Monza
+END:VEVENT
+END:VCALENDAR

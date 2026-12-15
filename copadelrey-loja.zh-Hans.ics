@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loja · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-albacete-loja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:LOJA | 国王杯 | 第一轮 | ✈️ | Albacete 🇪🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 国王杯\n球场: Carlos Belm
+ onte\, Albacete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-albacete-loja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:Albacete 4-0 Loja
+DESCRIPTION:国王杯
+LOCATION:Carlos Belmonte\, Albacete
+END:VEVENT
+END:VCALENDAR

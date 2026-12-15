@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Viktoria Berlin · 德國盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20140816-fc-viktoria-berlin-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:FC VIKTORIA BERLIN | 德國盃 | 第一輪 | 🏟️ | Eintracht Fr
+ ankfurt 🇩🇪
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 德國盃\n球場: Friedrich-L
+ udwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-fc-viktoria-berlin-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140816T183000Z
+DTEND:20140816T201500Z
+SUMMARY:FC Viktoria Berlin 0-2 Eintracht Frankfurt
+DESCRIPTION:德國盃
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+END:VCALENDAR

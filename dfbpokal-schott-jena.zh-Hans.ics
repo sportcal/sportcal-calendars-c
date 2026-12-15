@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCHOTT Jena · 德国杯
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20130804-schott-jena-hamburger-sv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:SCHOTT JENA | 德国杯 | 第一轮 | 🏟️ | Hamburger SV 🇩
+ 🇪
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 德国杯\n球场: Ernst-Abbe-
+ Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20130804-schott-jena-hamburger-sv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T140000Z
+DTEND:20130804T154500Z
+SUMMARY:SCHOTT Jena 0-4 Hamburger SV
+DESCRIPTION:德国杯
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+END:VCALENDAR

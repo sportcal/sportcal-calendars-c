@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Académico de Viseu · 葡萄牙杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120825-academico-de-viseu-prainha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:VISEU | 葡萄牙杯 | 第一轮 | 🏟️ | Prainha 🇵🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120825-academico-de-viseu-prainha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120825T160000Z
+DTEND:20120825T174500Z
+SUMMARY:Académico de Viseu 6-0 Prainha
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-academico-de-viseu-portimonense-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:VISEU | 葡萄牙杯 | 第二轮 | 🏟️ | Portimonense (SL) 🇵
+ 🇹
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-academico-de-viseu-portimonense-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T150000Z
+DTEND:20120916T164500Z
+SUMMARY:Académico de Viseu 0-2 Portimonense (SL)
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio do Fontelo\, Viseu
+END:VEVENT
+END:VCALENDAR

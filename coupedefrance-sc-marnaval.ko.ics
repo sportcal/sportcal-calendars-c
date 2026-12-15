@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Marnaval · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20221030-ja-armentieres-sc-marnaval-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:SC MARNAVAL | 쿠프 드 프랑스 | 7라운드 - Group 7B | ✈️
+  | JA Armentières 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Leo Lagrange\, Armentières
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221030-ja-armentieres-sc-marnaval@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221030T130000Z
+DTEND:20221030T144500Z
+SUMMARY:JA Armentières 0-2 SC Marnaval
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Leo Lagrange\, Armentières
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221119-sc-marnaval-bastia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:SC MARNAVAL | 쿠프 드 프랑스 | 8라운드 - Group 8B | 🏟
+ ️ | Bastia 🇫🇷
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Charles Jacquin\, Saint-Dizier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221119-sc-marnaval-bastia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221119T123000Z
+DTEND:20221119T141500Z
+SUMMARY:SC Marnaval 0-3 Bastia
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Charles Jacquin\, Saint-Dizier
+END:VEVENT
+END:VCALENDAR

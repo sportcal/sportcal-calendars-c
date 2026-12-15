@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maccabi Tel Aviv · 青年欧冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20150916-chelsea-maccabi-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150916
+DTEND;VALUE=DATE:20150917
+SUMMARY:MACCABI TLV | 青年欧冠 | 第1轮 | ✈️ | Chelsea
+DESCRIPTION:开赛: 14:05 (Europe/Madrid) · 欧洲青年联赛\n球场: Co
+ bham Training Centre\, Stoke d'Abernon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150916-chelsea-maccabi-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150916T120500Z
+DTEND:20150916T135000Z
+SUMMARY:Chelsea 3-0 Maccabi Tel Aviv
+DESCRIPTION:欧洲青年联赛
+LOCATION:Cobham Training Centre\, Stoke d'Abernon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-maccabi-tel-aviv-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150929
+DTEND;VALUE=DATE:20150930
+SUMMARY:MACCABI TLV | 青年欧冠 | 第2轮 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Gr
+ undman Stadium\, Ramat HaSharon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20150929-maccabi-tel-aviv-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150929T100000Z
+DTEND:20150929T114500Z
+SUMMARY:Maccabi Tel Aviv 1-1 Dynamo Kyiv
+DESCRIPTION:欧洲青年联赛
+LOCATION:Grundman Stadium\, Ramat HaSharon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-porto-maccabi-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151020
+DTEND;VALUE=DATE:20151021
+SUMMARY:MACCABI TLV | 青年欧冠 | 第3轮 | ✈️ | Porto
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 欧洲青年联赛\n球场: CT
+ FD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151020-porto-maccabi-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151020T120000Z
+DTEND:20151020T134500Z
+SUMMARY:Porto 2-0 Maccabi Tel Aviv
+DESCRIPTION:欧洲青年联赛
+LOCATION:CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-maccabi-tel-aviv-porto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151104
+DTEND;VALUE=DATE:20151105
+SUMMARY:MACCABI TLV | 青年欧冠 | 第4轮 | 🏟️ | Porto
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Bl
+ oomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151104-maccabi-tel-aviv-porto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151104T120000Z
+DTEND:20151104T134500Z
+SUMMARY:Maccabi Tel Aviv 1-2 Porto
+DESCRIPTION:欧洲青年联赛
+LOCATION:Bloomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-maccabi-tel-aviv-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151124
+DTEND;VALUE=DATE:20151125
+SUMMARY:MACCABI TLV | 青年欧冠 | 第5轮 | 🏟️ | Chelsea
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Ne
+ tanya Stadium\, Netanya
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151124-maccabi-tel-aviv-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151124T120000Z
+DTEND:20151124T134500Z
+SUMMARY:Maccabi Tel Aviv 0-4 Chelsea
+DESCRIPTION:欧洲青年联赛
+LOCATION:Netanya Stadium\, Netanya
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-dynamo-kyiv-maccabi-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151209
+DTEND;VALUE=DATE:20151210
+SUMMARY:MACCABI TLV | 青年欧冠 | 第6轮 | ✈️ | Dynamo Kyiv
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Va
+ leriy Lobanovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20151209-dynamo-kyiv-maccabi-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151209T120000Z
+DTEND:20151209T134500Z
+SUMMARY:Dynamo Kyiv 2-0 Maccabi Tel Aviv
+DESCRIPTION:欧洲青年联赛
+LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+END:VCALENDAR

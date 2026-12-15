@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1º de Maio · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-1-de-maio-serpa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:1º DE MAIO | तासा दे पुर्तगाल | दू
+ सरा दौर | 🏟️ | Serpa 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo 1º Maio\, V
+ iseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-1-de-maio-serpa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221001T140000Z
+DTEND:20221001T154500Z
+SUMMARY:1º de Maio 0-8 Serpa
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo 1º Maio\, Viseu
+END:VEVENT
+END:VCALENDAR

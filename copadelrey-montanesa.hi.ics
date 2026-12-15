@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montañesa · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20201111-montanesa-cantolagua-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:MONTAÑESA | कोपा डेल रे | प्रारंभ
+ िक दौर | 🏟️ | Cantolagua 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Municipal Nou Barris\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201111-montanesa-cantolagua@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201111T180000Z
+DTEND:20201111T194500Z
+SUMMARY:Montañesa 0-1 Cantolagua
+DESCRIPTION:कोपा डेल रे
+LOCATION:Municipal Nou Barris\, Barcelona
+END:VEVENT
+END:VCALENDAR

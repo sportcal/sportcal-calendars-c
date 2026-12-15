@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Badalona Futur · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20231101-badalona-futur-cadiz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:BADALONA FUTUR | โกปา เดล เรย์ | รอบแ
+ รก | 🏟️ | Cádiz CF 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Estadi ZEM Hipòlit Planàs\, Vi
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-badalona-futur-cadiz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Badalona Futur 0-0 Cádiz CF
+DESCRIPTION:โกปา เดล เรย์\nCádiz CF won 4–2 on pen
+ alties.
+LOCATION:Estadi ZEM Hipòlit Planàs\, Vic
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-badalona-futur-huesca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:BADALONA FUTUR | โกปา เดล เรย์ | รอบแ
+ รก | 🏟️ | SD Huesca 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Estadi Municipal\, Premià de Da
+ lt
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-badalona-futur-huesca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T190000Z
+DTEND:20241030T204500Z
+SUMMARY:Badalona Futur 0-2 SD Huesca
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Estadi Municipal\, Premià de Dalt
+END:VEVENT
+END:VCALENDAR

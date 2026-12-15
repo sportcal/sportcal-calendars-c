@@ -7,8 +7,84 @@ X-WR-CALNAME:Conquense · कोपा डेल रे
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20160831-toledo-conquense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:CONQUENSE | कोपा डेल रे | पहला दौर 
+ | ✈️ | Toledo 🇪🇸
+DESCRIPTION:किकऑफ़: 21:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Salto del Caballo\, Toledo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-toledo-conquense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T193000Z
+DTEND:20160831T211500Z
+SUMMARY:Toledo 2-0 Conquense
+DESCRIPTION:कोपा डेल रे
+LOCATION:Salto del Caballo\, Toledo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-castellon-conquense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180905
+DTEND;VALUE=DATE:20180906
+SUMMARY:CONQUENSE | कोपा डेल रे | पहला दौर 
+ | ✈️ | Castellón 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Castalia\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-castellon-conquense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180905T180000Z
+DTEND:20180905T194500Z
+SUMMARY:Castellón 1-0 Conquense
+DESCRIPTION:कोपा डेल रे
+LOCATION:Castalia\, Castellón de la Plana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-conquense-ibiza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:CONQUENSE | कोपा डेल रे | पहला दौर 
+ | 🏟️ | Ibiza 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: La Fuensanta\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-conquense-ibiza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T193000Z
+DTEND:20241030T211500Z
+SUMMARY:Conquense 1-0 Ibiza
+DESCRIPTION:कोपा डेल रे
+LOCATION:La Fuensanta\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241205-conquense-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:CONQUENSE | कोपा डेल रे | दूसरा दौ
+ र | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: La Fuensanta\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241205-conquense-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241205T200000Z
+DTEND:20241205T214500Z
+SUMMARY:Conquense 0-1 Real Sociedad
+DESCRIPTION:कोपा डेल रे
+LOCATION:La Fuensanta\, Cuenca
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261029-conquense-castellon-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:CONQUENSE | कोपा डेल रे | पहला दौर 
@@ -18,7 +94,7 @@ DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261029-conquense-castellon@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261029T190000Z
 DTEND:20261029T204500Z
 SUMMARY:Conquense 0-3 Castellón

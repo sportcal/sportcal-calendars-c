@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Dragon (L1) · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-us-avranches-as-dragon-l1-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:AS DRAGON (L1) | कूप दे फ्रांस | दौर 7 
+ - Ties involving overseas teams | ✈️ | US Avranches 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade René Fenouillère\, A
+ vranches
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-us-avranches-as-dragon-l1@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T130000Z
+DTEND:20161112T144500Z
+SUMMARY:US Avranches 9-0 AS Dragon (L1)
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade René Fenouillère\, Avranches
+END:VEVENT
+END:VCALENDAR

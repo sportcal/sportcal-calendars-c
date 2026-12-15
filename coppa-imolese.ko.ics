@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Imolese · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20170730-virtus-francavilla-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:IMOLESE | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Vir
+ tus Francavilla 🇮🇹
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio France Franuzzi\, Brindisi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170730-virtus-francavilla-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170730T150000Z
+DTEND:20170730T164500Z
+SUMMARY:Virtus Francavilla 3-1 Imolese
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio France Franuzzi\, Brindisi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-carrarese-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:IMOLESE | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Car
+ rarese 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio dei Marmi\, Carrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-carrarese-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T183000Z
+DTEND:20180729T201500Z
+SUMMARY:Carrarese 0-1 Imolese
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio dei Marmi\, Carrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-benevento-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180805
+DTEND;VALUE=DATE:20180806
+SUMMARY:IMOLESE | 코파 이탈리아 | 두 번째 라운드 | ✈️ | Ben
+ evento 🇮🇹
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-benevento-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180805T180000Z
+DTEND:20180805T194500Z
+SUMMARY:Benevento 3-1 Imolese
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190804-imolese-sambenedettese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190804
+DTEND;VALUE=DATE:20190805
+SUMMARY:IMOLESE | 코파 이탈리아 | 첫 번째 라운드 | 🏟️ | Sa
+ mbenedettese 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Romeo Galli\, Imola
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190804-imolese-sambenedettese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190804T183000Z
+DTEND:20190804T201500Z
+SUMMARY:Imolese 3-3 Sambenedettese
+DESCRIPTION:코파 이탈리아\nImolese won 4–3 on penalties.
+LOCATION:Stadio Romeo Galli\, Imola
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-juve-stabia-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:IMOLESE | 코파 이탈리아 | 두 번째 라운드 | ✈️ | Juv
+ e Stabia 🇮🇹
+DESCRIPTION:킥오프: 19:45 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Romeo Menti\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-juve-stabia-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190811T174500Z
+DTEND:20190811T193000Z
+SUMMARY:Juve Stabia 1-1 Imolese
+DESCRIPTION:코파 이탈리아\nImolese won 3–2 on penalties.
+LOCATION:Stadio Romeo Menti\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190816-genoa-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190816
+DTEND;VALUE=DATE:20190817
+SUMMARY:IMOLESE | 코파 이탈리아 | 세 번째 라운드 | ✈️ | FC 
+ Genoa 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Comunale di Chiavari\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190816-genoa-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190816T183000Z
+DTEND:20190816T201500Z
+SUMMARY:FC Genoa 4-1 Imolese
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Comunale di Chiavari\, Chiavari
+END:VEVENT
+END:VCALENDAR

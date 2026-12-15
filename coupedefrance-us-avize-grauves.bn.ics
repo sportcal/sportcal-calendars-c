@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Avize-Grauves · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181117-us-avize-grauves-sc-schiltigheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:US AVIZE-GRAUVES | কুপ দে ফ্রান্স | রা
+ উন্ড 7 - Group 7H | 🏟️ | SC Schiltigheim 🇫🇷
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Paul Chandon\, 
+ Épernay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-us-avize-grauves-sc-schiltigheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T140000Z
+DTEND:20181117T154500Z
+SUMMARY:US Avize-Grauves 0-1 SC Schiltigheim
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Paul Chandon\, Épernay
+END:VEVENT
+END:VCALENDAR

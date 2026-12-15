@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tavagnacco · 여자 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20110929-tavagnacco-malmo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:TAVAGNACCO | 여자 챔피언스리그 | 32강전 | 🏟️ | Malm
+ ö
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Stadio Comunale\, Tavagnacco
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20110929-tavagnacco-malmo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T190000Z
+DTEND:20110929T204500Z
+SUMMARY:Tavagnacco 2-1 Malmö
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Stadio Comunale\, Tavagnacco
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20111006-malmo-tavagnacco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111006
+DTEND;VALUE=DATE:20111007
+SUMMARY:TAVAGNACCO | 여자 챔피언스리그 | 32강전 | ✈️ | Malmö
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Malmö Idrottsplats\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20111006-malmo-tavagnacco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111006T170000Z
+DTEND:20111006T184500Z
+SUMMARY:Malmö 5-0 Tavagnacco
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Malmö Idrottsplats\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20131009-tavagnacco-fortuna-hj-rring-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131009
+DTEND;VALUE=DATE:20131010
+SUMMARY:TAVAGNACCO | 여자 챔피언스리그 | 32강전 | 🏟️ | Fortu
+ na Hjørring
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Comunale Di Tavagnacco\, Tavagnacco
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20131009-tavagnacco-fortuna-hj-rring@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131009T183000Z
+DTEND:20131009T201500Z
+SUMMARY:Tavagnacco 3-2 Fortuna Hjørring
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Comunale Di Tavagnacco\, Tavagnacco
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20131016-fortuna-hj-rring-tavagnacco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131016
+DTEND;VALUE=DATE:20131017
+SUMMARY:TAVAGNACCO | 여자 챔피언스리그 | 32강전 | ✈️ | Fortun
+ a Hjørring
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Hjørring Stadion\, Hjørring
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20131016-fortuna-hj-rring-tavagnacco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131016T163000Z
+DTEND:20131016T181500Z
+SUMMARY:Fortuna Hjørring 2-0 Tavagnacco
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Hjørring Stadion\, Hjørring
+END:VEVENT
+END:VCALENDAR

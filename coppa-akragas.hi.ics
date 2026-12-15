@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akragas · कोप्पा इटालिया
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20140810-catanzaro-akragas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:AKRAGAS | कोप्पा इटालिया | पहला 
+ दौर | ✈️ | Catanzaro 🇮🇹
+DESCRIPTION:कोप्पा इटालिया\nस्टेडिय
+ म: Stadio Nicola Ceravolo\, Catanzaro
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-catanzaro-akragas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Catanzaro 2-0 Akragas
+DESCRIPTION:कोप्पा इटालिया
+LOCATION:Stadio Nicola Ceravolo\, Catanzaro
+END:VEVENT
+END:VCALENDAR

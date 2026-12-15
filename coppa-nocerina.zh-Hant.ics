@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nocerina · 意大利盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:NOCERINA | 意大利盃 | 第二輪 | 🏟️ | Foggia 🇮🇹
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 意大利盃\n球場: Stadio S
+ an Francesco\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T184500Z
+DTEND:20110814T203000Z
+SUMMARY:Nocerina 2-0 Foggia
+DESCRIPTION:意大利盃
+LOCATION:Stadio San Francesco\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110820-genoa-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110820
+DTEND;VALUE=DATE:20110821
+SUMMARY:NOCERINA | 意大利盃 | 第三輪 | ✈️ | FC Genoa 🇮🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 意大利盃\n球場: Stadio L
+ uigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110820-genoa-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110820T160000Z
+DTEND:20110820T174500Z
+SUMMARY:FC Genoa 4-3 Nocerina
+DESCRIPTION:意大利盃
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-nocerina-paganese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:NOCERINA | 意大利盃 | 第一輪 | 🏟️ | Paganese 🇮🇹
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 意大利盃\n球場: Stadio S
+ an Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-nocerina-paganese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T140000Z
+DTEND:20120805T154500Z
+SUMMARY:Nocerina 1-0 Paganese
+DESCRIPTION:意大利盃
+LOCATION:Stadio San Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-reggina-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:NOCERINA | 意大利盃 | 第二輪 | ✈️ | Reggina 🇮🇹
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 意大利盃\n球場: Stadio O
+ reste Granillo\, Reggio Calabria
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-reggina-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120812T183000Z
+DTEND:20120812T201500Z
+SUMMARY:Reggina 1-0 Nocerina
+DESCRIPTION:意大利盃
+LOCATION:Stadio Oreste Granillo\, Reggio Calabria
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-nocerina-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:NOCERINA | 意大利盃 | 第一輪 | 🏟️ | Pordenone 🇮🇹
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 意大利盃\n球場: Stadio S
+ an Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-nocerina-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T180000Z
+DTEND:20130804T194500Z
+SUMMARY:Nocerina 0-2 Pordenone
+DESCRIPTION:意大利盃
+LOCATION:Stadio San Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+END:VCALENDAR

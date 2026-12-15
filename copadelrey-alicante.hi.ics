@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alicante · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20211117-alicante-ceuta-6-de-junio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211117
+DTEND;VALUE=DATE:20211118
+SUMMARY:ALICANTE | कोपा डेल रे | प्रारंभि
+ क दौर | 🏟️ | Ceuta 6 de Junio 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Antonio Valls\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211117-alicante-ceuta-6-de-junio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211117T193000Z
+DTEND:20211117T211500Z
+SUMMARY:Alicante 7-1 Ceuta 6 de Junio
+DESCRIPTION:कोपा डेल रे
+LOCATION:Antonio Valls\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-alicante-real-betis-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:ALICANTE | कोपा डेल रे | पहला दौर |
+  🏟️ | Real Betis 🇪🇸
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: El Collao\, Alcoy
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-alicante-real-betis@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T200000Z
+DTEND:20211201T214500Z
+SUMMARY:Alicante 0-4 Real Betis
+DESCRIPTION:कोपा डेल रे
+LOCATION:El Collao\, Alcoy
+END:VEVENT
+END:VCALENDAR

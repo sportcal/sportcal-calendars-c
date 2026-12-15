@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Catarroja · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-catarroja-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:CATARROJA | কোপা দেল রে | প্রথম রা
+ উন্ড | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Mundial 82\, Catarroja (Valenc
+ ia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-catarroja-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:Catarroja 0-2 Deportivo Alavés
+DESCRIPTION:কোপা দেল রে
+LOCATION:Mundial 82\, Catarroja (Valencia)
+END:VEVENT
+END:VCALENDAR

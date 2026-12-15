@@ -7,8 +7,28 @@ X-WR-CALNAME:Calvo Sotelo · โกปา เดล เรย์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20211202-calvo-sotelo-girona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211202
+DTEND;VALUE=DATE:20211203
+SUMMARY:CALVO SOTELO | โกปา เดล เรย์ | รอบแ
+ รก | 🏟️ | Girona FC 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad de Puertollano\, Puertoll
+ ano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211202-calvo-sotelo-girona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211202T190000Z
+DTEND:20211202T204500Z
+SUMMARY:Calvo Sotelo 1-5 Girona FC
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ciudad de Puertollano\, Puertollano
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261112-calvo-sotelo-albacete-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 SUMMARY:CALVO SOTELO | โกปา เดล เรย์ | รอบแ
@@ -19,7 +39,7 @@ DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261112-calvo-sotelo-albacete@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261112T173000Z
 DTEND:20261112T191500Z
 SUMMARY:Calvo Sotelo 0-3 Albacete

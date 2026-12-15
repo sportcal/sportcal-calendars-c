@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unami · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20211117-aldeano-unami-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211117
+DTEND;VALUE=DATE:20211118
+SUMMARY:UNAMI | 國王盃 | 預賽輪 | ✈️ | Aldeano 🇪🇸
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 國王盃\n球場: San Bartolo
+ mé\, Aldeanueva de Ebro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211117-aldeano-unami@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211117T183000Z
+DTEND:20211117T201500Z
+SUMMARY:Aldeano 1-3 Unami
+DESCRIPTION:國王盃
+LOCATION:San Bartolomé\, Aldeanueva de Ebro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-unami-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:UNAMI | 國王盃 | 第一輪 | 🏟️ | Deportivo Alavés 🇪
+ 🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: La Albuera\
+ , Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-unami-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211130T180000Z
+DTEND:20211130T194500Z
+SUMMARY:Unami 0-3 Deportivo Alavés
+DESCRIPTION:國王盃
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+END:VCALENDAR

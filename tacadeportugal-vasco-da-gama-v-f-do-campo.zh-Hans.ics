@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vasco da Gama V.F. do Campo · 葡萄牙杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20210912-arronches-e-benfica-vasco-da-gama-v-f-do-campo-
+ dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:VASCO DA GAMA V.F. DO CAMPO | 葡萄牙杯 | 第一轮 | ✈️ | A
+ rronches e Benfica 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estadio 
+ Municipal Arronches\, Arronches
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210912-arronches-e-benfica-vasco-da-gama-v-f-do-campo@
+ sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210912T140000Z
+DTEND:20210912T154500Z
+SUMMARY:Arronches e Benfica 3-3 Vasco da Gama V.F. do Campo
+DESCRIPTION:葡萄牙杯\nArronches e Benfica won 5–3 on penalties.
+LOCATION:Estadio Municipal Arronches\, Arronches
+END:VEVENT
+END:VCALENDAR

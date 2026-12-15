@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pistoiese · โคปปาอิตาเลีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20180729-juve-stabia-pistoiese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:PISTOIESE | โคปปาอิตาเลีย | รอบแ
+ รก | ✈️ | Juve Stabia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Romeo Menti\, Castell
+ ammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-juve-stabia-pistoiese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T183000Z
+DTEND:20180729T201500Z
+SUMMARY:Juve Stabia 1-0 Pistoiese
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Romeo Menti\, Castellammare di Stabia
+END:VEVENT
+END:VCALENDAR

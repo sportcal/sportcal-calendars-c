@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CEP Lorient · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191117-cep-lorient-stade-plabennecois-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191117
+DTEND;VALUE=DATE:20191118
+SUMMARY:CEP LORIENT | 法國盃 | 第7輪 - Group 7H | 🏟️ | Stade Plab
+ ennécois 🇫🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 法國盃\n球場: Stade de Ke
+ rvénanec\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191117-cep-lorient-stade-plabennecois@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191117T130000Z
+DTEND:20191117T144500Z
+SUMMARY:CEP Lorient 1-3 Stade Plabennécois
+DESCRIPTION:法國盃
+LOCATION:Stade de Kervénanec\, Lorient
+END:VEVENT
+END:VCALENDAR

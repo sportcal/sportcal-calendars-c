@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tuilla · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20130904-tropezon-tuilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:TUILLA | कोपा डेल रे | पहला दौर | 
+ ✈️ | Tropezón 🇪🇸
+DESCRIPTION:कोपा डेल रे\nस्टेडियम: Santa 
+ Ana\, Torrelavega
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-tropezon-tuilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:Tropezón 0-1 Tuilla
+DESCRIPTION:कोपा डेल रे
+LOCATION:Santa Ana\, Torrelavega
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-tuilla-burgos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130911
+DTEND;VALUE=DATE:20130912
+SUMMARY:TUILLA | कोपा डेल रे | दूसरा दौर 
+ | 🏟️ | Burgos 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Estadio El Candín\, Langreo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-tuilla-burgos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130911T180000Z
+DTEND:20130911T194500Z
+SUMMARY:Tuilla 0-3 Burgos
+DESCRIPTION:कोपा डेल रे
+LOCATION:Estadio El Candín\, Langreo
+END:VEVENT
+END:VCALENDAR

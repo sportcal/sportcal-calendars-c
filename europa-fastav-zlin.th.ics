@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fastav Zlín · ยูโรปาลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20170914-fastav-zlin-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด1 | 🏟️ |
+  Sheriff Tiraspol
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Andrův stadion\, Olomou
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-fastav-zlin-sheriff-tiraspol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T170000Z
+DTEND:20170914T184500Z
+SUMMARY:Fastav Zlín 0-0 Sheriff Tiraspol
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-lokomotiv-moscow-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด2 | ✈️ | 
+ Lokomotiv Moscow
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: RZD Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-lokomotiv-moscow-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T190500Z
+DTEND:20170928T205000Z
+SUMMARY:Lokomotiv Moscow 3-0 Fastav Zlín
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:RZD Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-fastav-zlin-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด3 | 🏟️ |
+  FC Kopenhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Andrův stadion\, Olomou
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-fastav-zlin-fc-kopenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T190500Z
+DTEND:20171019T205000Z
+SUMMARY:Fastav Zlín 1-1 FC Kopenhagen
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-fc-kopenhagen-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด4 | ✈️ | 
+ FC Kopenhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Parken Stadium\, Copenha
+ gen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-fc-kopenhagen-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T180000Z
+DTEND:20171102T194500Z
+SUMMARY:FC Kopenhagen 3-0 Fastav Zlín
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-sheriff-tiraspol-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด5 | ✈️ | 
+ Sheriff Tiraspol
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Sheriff Stadium\, Tirasp
+ ol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-sheriff-tiraspol-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T200500Z
+DTEND:20171123T215000Z
+SUMMARY:Sheriff Tiraspol 1-0 Fastav Zlín
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-fastav-zlin-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:FASTAV ZLÍN | ยูโรปาลีก | นัด6 | 🏟️ |
+  Lokomotiv Moscow
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Andrův stadion\, Olomou
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-fastav-zlin-lokomotiv-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T180000Z
+DTEND:20171207T194500Z
+SUMMARY:Fastav Zlín 0-2 Lokomotiv Moscow
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+END:VCALENDAR

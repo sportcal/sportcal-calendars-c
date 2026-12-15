@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AIK · ইউরোপা লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-napoli-aik-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা1 | ✈️ | Napol
+ i 🇮🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadio San P
+ aolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-napoli-aik@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:Napoli 4-0 AIK
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-aik-dnipro-dnipropetrovsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা2 | 🏟️ | Dnip
+ ro Dnipropetrovsk
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Råsunda Sta
+ dium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-aik-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:AIK 2-3 Dnipro Dnipropetrovsk
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-psv-aik-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা3 | ✈️ | PSV 
+ 🇳🇱
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Philips Stad
+ ion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-psv-aik@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:PSV 1-1 AIK
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-aik-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা4 | 🏟️ | PSV 
+ 🇳🇱
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Råsunda Sta
+ dium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-aik-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:AIK 1-0 PSV
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-aik-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা5 | 🏟️ | Napo
+ li 🇮🇹
+DESCRIPTION:কিকঅফ: 21:05 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Råsunda Sta
+ dium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-aik-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:AIK 1-2 Napoli
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-dnipro-dnipropetrovsk-aik-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:AIK | ইউরোপা লিগ | ম্যা6 | ✈️ | Dnipr
+ o Dnipropetrovsk
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Dnipro Arena
+ \, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-dnipro-dnipropetrovsk-aik@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:Dnipro Dnipropetrovsk 4-0 AIK
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Dnipro Arena\, Dnipropetrovsk
+END:VEVENT
+END:VCALENDAR

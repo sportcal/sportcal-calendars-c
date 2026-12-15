@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pampilhosa · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-sourense-pampilhosa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:PAMPILHOSA | ตาซาเดโปรตุเกส | รอบ
+ ที่สอง | ✈️ | Sourense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Campo Dr. António Coelho
+  Rodrigues\, Soure
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-sourense-pampilhosa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Sourense 0-0 Pampilhosa
+DESCRIPTION:ตาซาเดโปรตุเกส\nPampilhosa won 11
+ –10 on penalties.
+LOCATION:Campo Dr. António Coelho Rodrigues\, Soure
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-pampilhosa-sporting-da-covilha-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:PAMPILHOSA | ตาซาเดโปรตุเกส | รอบ
+ ที่สาม | 🏟️ | Sporting da Covilhã (SL) 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Germano Godinho\
+ , Pampilhosa (Mealhada)
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-pampilhosa-sporting-da-covilha-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T130000Z
+DTEND:20121021T144500Z
+SUMMARY:Pampilhosa 5-5 Sporting da Covilhã (SL)
+DESCRIPTION:ตาซาเดโปรตุเกส\nPampilhosa won 4–
+ 2 on penalties.
+LOCATION:Estádio Germano Godinho\, Pampilhosa (Mealhada)
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121116-pampilhosa-sporting-braga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121116
+DTEND;VALUE=DATE:20121117
+SUMMARY:PAMPILHOSA | ตาซาเดโปรตุเกส | รอบ
+ ที่สี่ | 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 17:46 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal Dr. Am
+ érico Couto\, Mealhada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121116-pampilhosa-sporting-braga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121116T164600Z
+DTEND:20121116T183100Z
+SUMMARY:Pampilhosa 1-3 Sporting Braga
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal Dr. Américo Couto\, Mealhada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-pampilhosa-oliveira-do-hospital-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:PAMPILHOSA | ตาซาเดโปรตุเกส | รอบ
+ แรก | 🏟️ | Oliveira do Hospital 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Campo de Jogos Municipal 
+ Carlos Duarte\, Pampilhosa\, Aveiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-pampilhosa-oliveira-do-hospital@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Pampilhosa 0-0 Oliveira do Hospital
+DESCRIPTION:ตาซาเดโปรตุเกส\nOliveira do Hospita
+ l won 4–2 on penalties.
+LOCATION:Campo de Jogos Municipal Carlos Duarte\, Pampilhosa\, Aveiro
+END:VEVENT
+END:VCALENDAR

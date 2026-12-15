@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dives · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-granville-dives-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:DIVES | 쿠프 드 프랑스 | 7라운드 | ✈️ | Granville 🇫
+ 🇷
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Louis Dior\, Granville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-granville-dives@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T170000Z
+DTEND:20151114T184500Z
+SUMMARY:Granville 2-0 Dives
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Louis Dior\, Granville
+END:VEVENT
+END:VCALENDAR

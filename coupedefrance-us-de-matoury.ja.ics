@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US de Matoury · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181117-saint-pryve-saint-hilaire-fc-us-de-matoury-dia@s
+ portcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:US DE MATOURY | クープ・ドゥ・フランス | ラウンド7 -
+  Ties involving overseas teams | ✈️ | Saint-Pryvé Saint-Hilaire FC 
+ 🇫🇷
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade du Grand Clos\, Saint-Pryvé-Saint-Me
+ smin
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-saint-pryve-saint-hilaire-fc-us-de-matoury@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T130000Z
+DTEND:20181117T144500Z
+SUMMARY:Saint-Pryvé Saint-Hilaire FC 1-0 US de Matoury
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade du Grand Clos\, Saint-Pryvé-Saint-Mesmin
+END:VEVENT
+END:VCALENDAR

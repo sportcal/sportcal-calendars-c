@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Juventude de Gaula · 타사 드 포르투갈
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-rebordosa-juventude-de-gaula-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:JUVENTUDE DE GAULA | 타사 드 포르투갈 | 첫 번째 라운드
+  | ✈️ | Rebordosa 🇵🇹
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Manuel Moreira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-rebordosa-juventude-de-gaula@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Rebordosa 3-0 Juventude de Gaula
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Manuel Moreira
+END:VEVENT
+END:VCALENDAR

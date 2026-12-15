@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middlesbrough · यूथ लीग
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20160209-middlesbrough-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160209
+DTEND;VALUE=DATE:20160210
+SUMMARY:MIDDLESBROUGH | यूथ लीग | प्ले-ऑफ़ | 🏟
+ ️ | Dynamo Kyiv
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूथ लीग\nस्टेडियम: Riverside Stadium\, Middle
+ sbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160209-middlesbrough-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160209T190000Z
+DTEND:20160209T204500Z
+SUMMARY:Middlesbrough 5-0 Dynamo Kyiv
+DESCRIPTION:यूईएफए यूथ लीग
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160224-paris-saint-germain-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160224
+DTEND;VALUE=DATE:20160225
+SUMMARY:MIDDLESBROUGH | यूथ लीग | राउंड ऑफ़ 16 
+ | ✈️ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूथ लीग\nस्टेडियम: Stade Municipal Georges Le
+ fèvre\, Saint-Germain-en-Laye
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160224-paris-saint-germain-middlesbrough@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160224T150000Z
+DTEND:20160224T164500Z
+SUMMARY:Paris Saint-Germain 1-0 Middlesbrough
+DESCRIPTION:यूईएफए यूथ लीग
+LOCATION:Stade Municipal Georges Lefèvre\, Saint-Germain-en-Laye
+END:VEVENT
+END:VCALENDAR

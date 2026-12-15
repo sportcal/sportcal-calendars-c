@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Football Club Flérien · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20231119-stade-paimpolais-fc-football-club-flerien-dia@sp
+ ortcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:FOOTBALL CLUB FLÉRIEN | कूप दे फ्रांस | द
+ ौर 7 - Group 7A | ✈️ | Stade Paimpolais FC 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Charles Bourcier\, Pai
+ mpol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-stade-paimpolais-fc-football-club-flerien@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART:20231119T130000Z
+DTEND:20231119T144500Z
+SUMMARY:Stade Paimpolais FC 2-1 Football Club Flérien
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Charles Bourcier\, Paimpol
+END:VEVENT
+END:VCALENDAR

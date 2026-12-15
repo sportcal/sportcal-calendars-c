@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vimenor · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20221113-vimenor-mirandes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:VIMENOR | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | CD M
+ irandés 🇪🇸
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: La Vidriera\, Piélagos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-vimenor-mirandes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T110000Z
+DTEND:20221113T124500Z
+SUMMARY:Vimenor 0-2 CD Mirandés
+DESCRIPTION:코파 델 레이
+LOCATION:La Vidriera\, Piélagos
+END:VEVENT
+END:VCALENDAR

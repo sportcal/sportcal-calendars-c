@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Escobedo · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20191217-escobedo-malaga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:ESCOBEDO | कोपा डेल रे | पहला दौर |
+  🏟️ | Malaga 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Eusebio Arce\, Camargo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-escobedo-malaga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T193000Z
+DTEND:20191217T211500Z
+SUMMARY:Escobedo 2-0 Malaga
+DESCRIPTION:कोपा डेल रे
+LOCATION:Eusebio Arce\, Camargo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200112-escobedo-sevilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200112
+DTEND;VALUE=DATE:20200113
+SUMMARY:ESCOBEDO | कोपा डेल रे | दूसरा दौ
+ र | 🏟️ | Sevilla FC 🇪🇸
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Eusebio Arce\, Camargo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200112-escobedo-sevilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200112T110000Z
+DTEND:20200112T124500Z
+SUMMARY:Escobedo 0-5 Sevilla FC
+DESCRIPTION:कोपा डेल रे
+LOCATION:Eusebio Arce\, Camargo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-escobedo-ponferradina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:ESCOBEDO | कोपा डेल रे | पहला दौर |
+  🏟️ | SD Ponferradina 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: La Maruca\, Muriedas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-escobedo-ponferradina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T190000Z
+DTEND:20241030T204500Z
+SUMMARY:Escobedo 0-0 SD Ponferradina
+DESCRIPTION:कोपा डेल रे\nSD Ponferradina won 5–4 on pen
+ alties.
+LOCATION:La Maruca\, Muriedas
+END:VEVENT
+END:VCALENDAR

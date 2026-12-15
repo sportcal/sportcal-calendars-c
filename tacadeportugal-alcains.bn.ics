@@ -7,8 +7,105 @@ X-WR-CALNAME:Alcains · তাসা দে পোর্তুগাল
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20180909-vit-sernache-alcains-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | প্
+ রথম রাউন্ড | ✈️ | Vit. Sernache 🇵🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Municipal Nun
+ o Álvares Pereira\, Cernache do Bonjardim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-vit-sernache-alcains@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Vit. Sernache 1-0 Alcains
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Municipal Nuno Álvares Pereira\, Cernache do Bonjardim
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-alcains-vitoria-de-sernache-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | প্
+ রথম রাউন্ড | 🏟️ | Vitória de Sernache 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Triguei
+ ros Aragão\, Alcains
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-alcains-vitoria-de-sernache@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Alcains 2-2 Vitória de Sernache
+DESCRIPTION:তাসা দে পোর্তুগাল\nVitória de Se
+ rnache won 4–3 on penalties.
+LOCATION:Campo Trigueiros Aragão\, Alcains
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-alcains-sertanense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | প্
+ রথম রাউন্ড | 🏟️ | Sertanense 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Estádio Trig
+ ueiros do Aragão\, Alcains
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-alcains-sertanense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Alcains 0-1 Sertanense
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Estádio Trigueiros do Aragão\, Alcains
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-alcains-fut-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | দ্
+ বিতীয় রাউন্ড | 🏟️ | Fut. Benfica 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল\nস্টে
+ ডিয়াম: Campo de Jogos António Coelho Trigueiros de Aragão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-alcains-fut-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Alcains 4-1 Fut. Benfica
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo de Jogos António Coelho Trigueiros de Aragão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-leixoes-alcains-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | তৃ
+ তীয় রাউন্ড | ✈️ | Leixões 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-leixoes-alcains@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Leixões 2-1 Alcains
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260830-alcains-sertanense-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | প্
@@ -18,7 +115,7 @@ DESCRIPTION:তাসা দে পোর্তুগাল\nস্টে
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-alcains-sertanense@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Alcains 1-0 Sertanense
@@ -27,7 +124,7 @@ LOCATION:Campo de Jogos António Coelho Trigueiros de Aragão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-alcains-vitoria-de-setubal-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ALCAINS | তাসা দে পোর্তুগাল | দ্
@@ -38,7 +135,7 @@ DESCRIPTION:তাসা দে পোর্তুগাল\nস্টে
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260920-alcains-vitoria-de-setubal@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Alcains 0-2 Vitória de Setúbal

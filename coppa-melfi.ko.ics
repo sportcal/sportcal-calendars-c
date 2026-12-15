@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Melfi · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20150802-juve-stabia-melfi-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:MELFI | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Juve 
+ Stabia 🇮🇹
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Romeo Menti\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-juve-stabia-melfi@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T184500Z
+DTEND:20150802T203000Z
+SUMMARY:Juve Stabia 2-0 Melfi
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Romeo Menti\, Castellammare di Stabia
+END:VEVENT
+END:VCALENDAR

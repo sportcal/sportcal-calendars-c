@@ -4,11 +4,1912 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Benevento · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
-X-SPORTCAL-COMBINED:coppa,serieb
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie A\, Serie B.
+X-SPORTCAL-COMBINED:coppa,seriea,serieb
+BEGIN:VEVENT
+UID:coppa-20100808-benevento-este-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Este 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Santa Colomba\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-benevento-este@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T140000Z
+DTEND:20100808T154500Z
+SUMMARY:Benevento 5-1 Este
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Santa Colomba\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100815-vicenza-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100815
+DTEND;VALUE=DATE:20100816
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100815-vicenza-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100815T160000Z
+DTEND:20100815T174500Z
+SUMMARY:Vicenza 2-1 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110807-benevento-tritium-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110807
+DTEND;VALUE=DATE:20110808
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Tritium 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110807-benevento-tritium@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110807T160000Z
+DTEND:20110807T174500Z
+SUMMARY:Benevento 1-1 Tritium
+DESCRIPTION:โคปปาอิตาเลีย\nBenevento won 4–3 on
+  penalties.
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-gubbio-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Gubbio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Pietro Barbetti\, Gub
+ bio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-gubbio-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T184500Z
+DTEND:20110814T203000Z
+SUMMARY:Gubbio 2-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย\nGubbio won 3–2 on pe
+ nalties.
+LOCATION:Stadio Pietro Barbetti\, Gubbio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-benevento-san-marino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | San Marino 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-benevento-san-marino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T183000Z
+DTEND:20120805T201500Z
+SUMMARY:Benevento 1-0 San Marino
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-livorno-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Livorno 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Armando Picchi\, Livo
+ rno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-livorno-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120812T184500Z
+DTEND:20120812T203000Z
+SUMMARY:Livorno 2-1 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Armando Picchi\, Livorno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-benevento-pontedera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Pontedera 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-benevento-pontedera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T173000Z
+DTEND:20130804T191500Z
+SUMMARY:Benevento 4-0 Pontedera
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-virtus-lanciano-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130811
+DTEND;VALUE=DATE:20130812
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Virtus Lanciano 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Comunale Guido Biondi
+ \, Lanciano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-virtus-lanciano-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130811T183000Z
+DTEND:20130811T201500Z
+SUMMARY:Virtus Lanciano 0-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Comunale Guido Biondi\, Lanciano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-sampdoria-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สาม | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Olimpico di Torino\, 
+ Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-sampdoria-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130817T184500Z
+DTEND:20130817T203000Z
+SUMMARY:Sampdoria 2-0 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Olimpico di Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-benevento-correggese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Correggese 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio C
+ iro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-benevento-correggese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Benevento 2-0 Correggese
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140816-virtus-entella-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Virtus Entella 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio c
+ omunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140816-virtus-entella-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:Virtus Entella 2-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย\nVirtus Entella won 5
+ –4 on penalties.
+LOCATION:Stadio comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-benevento-tuttocuoio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Tuttocuoio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-benevento-tuttocuoio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T183000Z
+DTEND:20150802T201500Z
+SUMMARY:Benevento 0-1 Tuttocuoio
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-benevento-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160807
+DTEND;VALUE=DATE:20160808
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | 🏟️ | Salernitana 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-benevento-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160807T183000Z
+DTEND:20160807T201500Z
+SUMMARY:Benevento 0-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย\nSalernitana won 4–2 
+ on penalties.
+LOCATION:Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-benevento-perugia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สาม | 🏟️ | Perugia 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio C
+ iro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-benevento-perugia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Benevento 0-4 Perugia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170820-sampdoria-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170820
+DTEND;VALUE=DATE:20170821
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Sampdori
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170820-sampdoria-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170820T184500Z
+DTEND:20170820T203000Z
+SUMMARY:Sampdoria 2-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170826-benevento-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Bologna
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170826-benevento-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170826T160000Z
+DTEND:20170826T174500Z
+SUMMARY:Benevento 0-1 Bologna
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170910-benevento-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170910
+DTEND;VALUE=DATE:20170911
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Torino 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170910-benevento-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170910T160000Z
+DTEND:20170910T174500Z
+SUMMARY:Benevento 0-1 Torino
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170917-napoli-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170917
+DTEND;VALUE=DATE:20170918
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Napoli 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170917-napoli-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170917T130000Z
+DTEND:20170917T144500Z
+SUMMARY:Napoli 6-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170920-benevento-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | AS Roma
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170920-benevento-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170920T160000Z
+DTEND:20170920T174500Z
+SUMMARY:Benevento 0-4 AS Roma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170924-crotone-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Crotone 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20170924-crotone-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170924T130000Z
+DTEND:20170924T144500Z
+SUMMARY:Crotone 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171001-benevento-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171001
+DTEND;VALUE=DATE:20171002
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171001-benevento-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171001T130000Z
+DTEND:20171001T144500Z
+SUMMARY:Benevento 1-2 Inter
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171016-hellas-verona-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171016
+DTEND;VALUE=DATE:20171017
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Hellas V
+ erona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171016-hellas-verona-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171016T184500Z
+DTEND:20171016T203000Z
+SUMMARY:Hellas Verona 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171022-benevento-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171022
+DTEND;VALUE=DATE:20171023
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Fiorent
+ ina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171022-benevento-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171022T130000Z
+DTEND:20171022T144500Z
+SUMMARY:Benevento 0-3 Fiorentina
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171025-cagliari-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Cagliari
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171025-cagliari-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171025T184500Z
+DTEND:20171025T203000Z
+SUMMARY:Cagliari 2-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171029-benevento-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171029
+DTEND;VALUE=DATE:20171030
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | S.S. La
+ zio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171029-benevento-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171029T113000Z
+DTEND:20171029T131500Z
+SUMMARY:Benevento 1-5 S.S. Lazio
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171105-juventus-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171105
+DTEND;VALUE=DATE:20171106
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Juventus
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171105-juventus-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171105T140000Z
+DTEND:20171105T154500Z
+SUMMARY:Juventus 2-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171119-benevento-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171119
+DTEND;VALUE=DATE:20171120
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | US Sass
+ uolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171119-benevento-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171119T140000Z
+DTEND:20171119T154500Z
+SUMMARY:Benevento 1-2 US Sassuolo
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171127-atalanta-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171127
+DTEND;VALUE=DATE:20171128
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Atalanta
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171127-atalanta-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171127T194500Z
+DTEND:20171127T213000Z
+SUMMARY:Atalanta 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171203-benevento-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | AC Mila
+ n 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171203-benevento-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171203T113000Z
+DTEND:20171203T131500Z
+SUMMARY:Benevento 2-2 AC Milan
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171210-udinese-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171210
+DTEND;VALUE=DATE:20171211
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Udinese 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171210-udinese-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171210T140000Z
+DTEND:20171210T154500Z
+SUMMARY:Udinese 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171217-benevento-spal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171217
+DTEND;VALUE=DATE:20171218
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | SPAL 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171217-benevento-spal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171217T170000Z
+DTEND:20171217T184500Z
+SUMMARY:Benevento 1-2 SPAL
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171223-fc-genoa-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171223
+DTEND;VALUE=DATE:20171224
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | FC Genoa
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171223-fc-genoa-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171223T140000Z
+DTEND:20171223T154500Z
+SUMMARY:FC Genoa 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171230-benevento-chievo-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171230
+DTEND;VALUE=DATE:20171231
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Chievo 
+ Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20171230-benevento-chievo-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171230T140000Z
+DTEND:20171230T154500Z
+SUMMARY:Benevento 1-0 Chievo Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180106-benevento-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180106
+DTEND;VALUE=DATE:20180107
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Sampdor
+ ia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180106-benevento-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180106T140000Z
+DTEND:20180106T154500Z
+SUMMARY:Benevento 3-2 Sampdoria
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180121-bologna-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180121
+DTEND;VALUE=DATE:20180122
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Bologna 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180121-bologna-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180121T140000Z
+DTEND:20180121T154500Z
+SUMMARY:Bologna 3-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180128-torino-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180128
+DTEND;VALUE=DATE:20180129
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Torino 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180128-torino-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180128T140000Z
+DTEND:20180128T154500Z
+SUMMARY:Torino 3-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180204-benevento-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180204
+DTEND;VALUE=DATE:20180205
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Napoli 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180204-benevento-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180204T194500Z
+DTEND:20180204T213000Z
+SUMMARY:Benevento 0-2 Napoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180211-as-roma-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180211
+DTEND;VALUE=DATE:20180212
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | AS Roma 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180211-as-roma-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180211T194500Z
+DTEND:20180211T213000Z
+SUMMARY:AS Roma 5-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180218-benevento-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180218
+DTEND;VALUE=DATE:20180219
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Crotone
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180218-benevento-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180218T140000Z
+DTEND:20180218T154500Z
+SUMMARY:Benevento 3-2 Crotone
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180224-inter-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180224
+DTEND;VALUE=DATE:20180225
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180224-inter-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180224T194500Z
+DTEND:20180224T213000Z
+SUMMARY:Inter 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180311-fiorentina-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180311
+DTEND;VALUE=DATE:20180312
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Fiorenti
+ na 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180311-fiorentina-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180311T113000Z
+DTEND:20180311T131500Z
+SUMMARY:Fiorentina 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180318-benevento-cagliari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180318
+DTEND;VALUE=DATE:20180319
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Cagliar
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180318-benevento-cagliari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180318T140000Z
+DTEND:20180318T154500Z
+SUMMARY:Benevento 1-2 Cagliari
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180331-s-s-lazio-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180331
+DTEND;VALUE=DATE:20180401
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | S.S. Laz
+ io 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180331-s-s-lazio-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180331T130000Z
+DTEND:20180331T144500Z
+SUMMARY:S.S. Lazio 6-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180404-benevento-hellas-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180404
+DTEND;VALUE=DATE:20180405
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Hellas 
+ Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180404-benevento-hellas-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180404T150000Z
+DTEND:20180404T164500Z
+SUMMARY:Benevento 3-0 Hellas Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180407-benevento-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180407
+DTEND;VALUE=DATE:20180408
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Juventu
+ s 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180407-benevento-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180407T130000Z
+DTEND:20180407T144500Z
+SUMMARY:Benevento 2-4 Juventus
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180415-us-sassuolo-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180415
+DTEND;VALUE=DATE:20180416
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | US Sassu
+ olo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Mapei Stadium – Città del Tricolore\, R
+ eggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180415-us-sassuolo-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180415T130000Z
+DTEND:20180415T144500Z
+SUMMARY:US Sassuolo 2-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180418-benevento-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Atalant
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180418-benevento-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Benevento 0-3 Atalanta
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180421-ac-milan-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | AC Milan
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180421-ac-milan-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180421T184500Z
+DTEND:20180421T203000Z
+SUMMARY:AC Milan 0-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180429-benevento-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180429
+DTEND;VALUE=DATE:20180430
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | Udinese
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180429-benevento-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180429T130000Z
+DTEND:20180429T144500Z
+SUMMARY:Benevento 3-3 Udinese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180506-spal-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180506
+DTEND;VALUE=DATE:20180507
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | SPAL 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Paolo Mazza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180506-spal-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180506T130000Z
+DTEND:20180506T144500Z
+SUMMARY:SPAL 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Paolo Mazza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180512-benevento-fc-genoa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180512
+DTEND;VALUE=DATE:20180513
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | 🏟️ | FC Geno
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180512-benevento-fc-genoa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180512T160000Z
+DTEND:20180512T174500Z
+SUMMARY:Benevento 1-0 FC Genoa
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180520-chievo-verona-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180520
+DTEND;VALUE=DATE:20180521
+SUMMARY:BENEVENTO | เซเรีย อา | 2017-18 | ✈️ | Chievo V
+ erona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marc'Antonio Bentegodi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20180520-chievo-verona-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180520T160000Z
+DTEND:20180520T174500Z
+SUMMARY:Chievo Verona 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marc'Antonio Bentegodi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-benevento-imolese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180805
+DTEND;VALUE=DATE:20180806
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | 🏟️ | Imolese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-benevento-imolese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180805T180000Z
+DTEND:20180805T194500Z
+SUMMARY:Benevento 3-1 Imolese
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180811-udinese-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สาม | ✈️ | Udinese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180811-udinese-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180811T180000Z
+DTEND:20180811T194500Z
+SUMMARY:Udinese 1-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Dacia Arena\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20181204-benevento-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สี่ | 🏟️ | Cittadella 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20181204-benevento-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181204T140000Z
+DTEND:20181204T154500Z
+SUMMARY:Benevento 1-0 Cittadella
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190113-internazionale-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190113
+DTEND;VALUE=DATE:20190114
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบ 16 
+ ทีม | ✈️ | Internazionale 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190113-internazionale-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190113T170000Z
+DTEND:20190113T184500Z
+SUMMARY:Internazionale 6-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-benevento-monza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | 🏟️ | AC Monza 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio C
+ iro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-benevento-monza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:Benevento 3-4 AC Monza
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20200926-sampdoria-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200926
+DTEND;VALUE=DATE:20200927
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Sampdori
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20200926-sampdoria-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200926T160000Z
+DTEND:20200926T174500Z
+SUMMARY:Sampdoria 2-3 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20200930-benevento-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20200930-benevento-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200930T160000Z
+DTEND:20200930T174500Z
+SUMMARY:Benevento 2-5 Inter
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201004-benevento-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201004
+DTEND;VALUE=DATE:20201005
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Bologna
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201004-benevento-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201004T130000Z
+DTEND:20201004T144500Z
+SUMMARY:Benevento 1-0 Bologna
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201018-as-roma-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201018
+DTEND;VALUE=DATE:20201019
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | AS Roma 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201018-as-roma-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201018T184500Z
+DTEND:20201018T203000Z
+SUMMARY:AS Roma 5-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201025-benevento-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201025
+DTEND;VALUE=DATE:20201026
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Napoli 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201025-benevento-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201025T140000Z
+DTEND:20201025T154500Z
+SUMMARY:Benevento 1-2 Napoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201028-benevento-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สาม | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201028-benevento-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201028T150000Z
+DTEND:20201028T164500Z
+SUMMARY:Benevento 2-4 Empoli
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201102-hellas-verona-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201102
+DTEND;VALUE=DATE:20201103
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Hellas V
+ erona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201102-hellas-verona-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201102T194500Z
+DTEND:20201102T213000Z
+SUMMARY:Hellas Verona 3-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201107-benevento-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Spezia 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201107-benevento-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201107T170000Z
+DTEND:20201107T184500Z
+SUMMARY:Benevento 0-3 Spezia
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201122-fiorentina-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201122
+DTEND;VALUE=DATE:20201123
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Fiorenti
+ na 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201122-fiorentina-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201122T113000Z
+DTEND:20201122T131500Z
+SUMMARY:Fiorentina 0-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201128-benevento-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201128
+DTEND;VALUE=DATE:20201129
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Juventu
+ s 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201128-benevento-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201128T170000Z
+DTEND:20201128T184500Z
+SUMMARY:Benevento 1-1 Juventus
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201206-parma-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201206
+DTEND;VALUE=DATE:20201207
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Parma 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201206-parma-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201206T140000Z
+DTEND:20201206T154500Z
+SUMMARY:Parma 0-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201211-us-sassuolo-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201211
+DTEND;VALUE=DATE:20201212
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | US Sassu
+ olo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Mapei Stadium\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201211-us-sassuolo-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201211T194500Z
+DTEND:20201211T213000Z
+SUMMARY:US Sassuolo 1-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Mapei Stadium\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201215-benevento-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | S.S. La
+ zio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201215-benevento-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201215T194500Z
+DTEND:20201215T213000Z
+SUMMARY:Benevento 1-1 S.S. Lazio
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201220-benevento-fc-genoa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201220
+DTEND;VALUE=DATE:20201221
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | FC Geno
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201220-benevento-fc-genoa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201220T140000Z
+DTEND:20201220T154500Z
+SUMMARY:Benevento 2-0 FC Genoa
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201223-udinese-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Udinese 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20201223-udinese-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T194500Z
+DTEND:20201223T213000Z
+SUMMARY:Udinese 0-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210103-benevento-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210103
+DTEND;VALUE=DATE:20210104
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | AC Mila
+ n 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210103-benevento-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210103T170000Z
+DTEND:20210103T184500Z
+SUMMARY:Benevento 0-2 AC Milan
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210106-cagliari-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210106
+DTEND;VALUE=DATE:20210107
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Cagliari
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210106-cagliari-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210106T113000Z
+DTEND:20210106T131500Z
+SUMMARY:Cagliari 1-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210109-benevento-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210109
+DTEND;VALUE=DATE:20210110
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Atalant
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210109-benevento-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210109T140000Z
+DTEND:20210109T154500Z
+SUMMARY:Benevento 1-4 Atalanta
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210117-crotone-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210117
+DTEND;VALUE=DATE:20210118
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Crotone 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210117-crotone-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210117T140000Z
+DTEND:20210117T154500Z
+SUMMARY:Crotone 4-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210122-benevento-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210122
+DTEND;VALUE=DATE:20210123
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Torino 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210122-benevento-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210122T194500Z
+DTEND:20210122T213000Z
+SUMMARY:Benevento 2-2 Torino
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210130-inter-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210130
+DTEND;VALUE=DATE:20210131
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210130-inter-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210130T194500Z
+DTEND:20210130T213000Z
+SUMMARY:Inter 4-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210207-benevento-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Sampdor
+ ia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210207-benevento-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T113000Z
+DTEND:20210207T131500Z
+SUMMARY:Benevento 1-1 Sampdoria
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210212-bologna-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210212
+DTEND;VALUE=DATE:20210213
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Bologna 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:50 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210212-bologna-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210212T195000Z
+DTEND:20210212T213500Z
+SUMMARY:Bologna 1-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210221-benevento-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210221
+DTEND;VALUE=DATE:20210222
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | AS Roma
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:50 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210221-benevento-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210221T195000Z
+DTEND:20210221T213500Z
+SUMMARY:Benevento 0-0 AS Roma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210228-napoli-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210228
+DTEND;VALUE=DATE:20210301
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Napoli 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210228-napoli-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210228T170000Z
+DTEND:20210228T184500Z
+SUMMARY:Napoli 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210303-benevento-hellas-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210303
+DTEND;VALUE=DATE:20210304
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Hellas 
+ Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210303-benevento-hellas-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210303T194500Z
+DTEND:20210303T213000Z
+SUMMARY:Benevento 0-3 Hellas Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210306-spezia-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210306
+DTEND;VALUE=DATE:20210307
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Spezia 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210306-spezia-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210306T140000Z
+DTEND:20210306T154500Z
+SUMMARY:Spezia 1-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210313-benevento-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210313
+DTEND;VALUE=DATE:20210314
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Fiorent
+ ina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210313-benevento-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210313T170000Z
+DTEND:20210313T184500Z
+SUMMARY:Benevento 1-4 Fiorentina
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210321-juventus-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210321
+DTEND;VALUE=DATE:20210322
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Juventus
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210321-juventus-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210321T140000Z
+DTEND:20210321T154500Z
+SUMMARY:Juventus 0-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210403-benevento-parma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210403
+DTEND;VALUE=DATE:20210404
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Parma 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210403-benevento-parma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210403T130000Z
+DTEND:20210403T144500Z
+SUMMARY:Benevento 2-2 Parma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210412-benevento-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210412
+DTEND;VALUE=DATE:20210413
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | US Sass
+ uolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210412-benevento-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210412T184500Z
+DTEND:20210412T203000Z
+SUMMARY:Benevento 0-1 US Sassuolo
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210418-s-s-lazio-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210418
+DTEND;VALUE=DATE:20210419
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | S.S. Laz
+ io 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210418-s-s-lazio-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210418T130000Z
+DTEND:20210418T144500Z
+SUMMARY:S.S. Lazio 5-3 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210421-fc-genoa-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210421
+DTEND;VALUE=DATE:20210422
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | FC Genoa
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210421-fc-genoa-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210421T184500Z
+DTEND:20210421T203000Z
+SUMMARY:FC Genoa 2-2 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210425-benevento-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210425
+DTEND;VALUE=DATE:20210426
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Udinese
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210425-benevento-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210425T103000Z
+DTEND:20210425T121500Z
+SUMMARY:Benevento 2-4 Udinese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210501-ac-milan-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | AC Milan
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210501-ac-milan-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210501T184500Z
+DTEND:20210501T203000Z
+SUMMARY:AC Milan 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210509-benevento-cagliari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210509
+DTEND;VALUE=DATE:20210510
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Cagliar
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210509-benevento-cagliari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210509T130000Z
+DTEND:20210509T144500Z
+SUMMARY:Benevento 1-3 Cagliari
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210512-atalanta-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210512
+DTEND;VALUE=DATE:20210513
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Atalanta
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210512-atalanta-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210512T184500Z
+DTEND:20210512T203000Z
+SUMMARY:Atalanta 2-0 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210516-benevento-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210516
+DTEND;VALUE=DATE:20210517
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | 🏟️ | Crotone
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210516-benevento-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210516T130000Z
+DTEND:20210516T144500Z
+SUMMARY:Benevento 1-1 Crotone
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210523-torino-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:BENEVENTO | เซเรีย อา | 2020-21 | ✈️ | Torino 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210523-torino-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210523T184500Z
+DTEND:20210523T203000Z
+SUMMARY:Torino 1-1 Benevento
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210814-benevento-spal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | SPAL 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Ciro Vigorito\, Benev
+ ento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210814-benevento-spal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210814T154500Z
+DTEND:20210814T173000Z
+SUMMARY:Benevento 2-1 SPAL
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211215-fiorentina-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211215
+DTEND;VALUE=DATE:20211216
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบท
+ ี่สอง | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Artemio Franchi\, Flo
+ rence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211215-fiorentina-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211215T200000Z
+DTEND:20211215T214500Z
+SUMMARY:Fiorentina 2-1 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220808-genoa-benevento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
+ รก | ✈️ | FC Genoa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Luigi Ferraris\, Geno
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220808-genoa-benevento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220808T154500Z
+DTEND:20220808T173000Z
+SUMMARY:FC Genoa 3-2 Benevento
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260809-benevento-ravenna-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบเ
@@ -19,7 +1920,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260809-benevento-ravenna@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260809T190000Z
 DTEND:20260809T204500Z
 SUMMARY:Benevento 5-3 Ravenna
@@ -28,7 +1929,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260814-fiorentina-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:BENEVENTO | โคปปาอิตาเลีย | รอบแ
@@ -39,7 +1940,7 @@ DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · โคป
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20260814-fiorentina-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260814T191500Z
 DTEND:20260814T210000Z
 SUMMARY:Fiorentina 4-1 Benevento
@@ -48,7 +1949,7 @@ LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260822-benevento-modena-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:BENEVENTO | เซเรีย บี | นัด1 | 🏟️ | Mode
@@ -58,7 +1959,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260822-benevento-modena@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Benevento 1-2 Modena
@@ -67,7 +1968,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260830-benevento-sudtirol-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BENEVENTO | เซเรีย บี | นัด2 | 🏟️ | Süd
@@ -77,7 +1978,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260830-benevento-sudtirol@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Benevento 1-1 Südtirol
@@ -86,7 +1987,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260905-ascoli-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:BENEVENTO | เซเรีย บี | นัด3 | ✈️ | Ascol
@@ -96,7 +1997,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Cino e Lillo De
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260905-ascoli-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Ascoli 1-0 Benevento
@@ -105,7 +2006,7 @@ LOCATION:Stadio Cino e Lillo Del Duca\, Ascoli Piceno
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260911-benevento-hellas-verona-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:BENEVENTO | เซเรีย บี | นัด4 | 🏟️ | Hell
@@ -115,7 +2016,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260911-benevento-hellas-verona@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Benevento 3-1 Hellas Verona
@@ -124,7 +2025,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260919-carrarese-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:BENEVENTO | เซเรีย บี | นัด5 | ✈️ | Carra
@@ -134,7 +2035,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio dei Marmi - IV
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20260919-carrarese-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Carrarese 0-1 Benevento
@@ -143,7 +2044,7 @@ LOCATION:Stadio dei Marmi - IV Olimpionici Azzurri
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261010-benevento-cesena-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:BENEVENTO | เซเรีย บี | นัด6 | 🏟️ | Cese
@@ -153,7 +2054,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261010-benevento-cesena@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Benevento 2-0 Cesena
@@ -162,7 +2063,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-benevento-vicenza-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:BENEVENTO | เซเรีย บี | นัด7 | 🏟️ | Vice
@@ -172,7 +2073,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261017-benevento-vicenza@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Benevento 2-2 Vicenza
@@ -181,7 +2082,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261024-arezzo-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:BENEVENTO | เซเรีย บี | นัด8 | ✈️ | Arezz
@@ -191,7 +2092,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Città di Arezz
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261024-arezzo-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Arezzo 0-3 Benevento
@@ -200,7 +2101,7 @@ LOCATION:Stadio Città di Arezzo\, Arezzo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261027-benevento-catanzaro-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:BENEVENTO | เซเรีย บี | นัด9 | 🏟️ | Cata
@@ -210,7 +2111,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261027-benevento-catanzaro@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:Benevento 1-1 Catanzaro
@@ -219,7 +2120,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261031-cremonese-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:BENEVENTO | เซเรีย บี | นัด10 | ✈️ | Crem
@@ -228,7 +2129,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Druso\, Bolzano
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261031-cremonese-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:Cremonese 2-0 Benevento
@@ -237,7 +2138,7 @@ LOCATION:Stadio Druso\, Bolzano
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261107-benevento-avellino-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:BENEVENTO | เซเรีย บี | นัด11 | 🏟️ | Ave
@@ -247,7 +2148,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261107-benevento-avellino@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Benevento 1-1 Avellino
@@ -256,7 +2157,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-sampdoria-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:BENEVENTO | เซเรีย บี | นัด12 | ✈️ | Samp
@@ -266,7 +2167,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Luigi Ferraris\
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261121-sampdoria-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Sampdoria 3-1 Benevento
@@ -275,7 +2176,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261124-benevento-empoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:BENEVENTO | เซเรีย บี | นัด13 | 🏟️ | Emp
@@ -285,7 +2186,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261124-benevento-empoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Benevento 5-0 Empoli
@@ -294,7 +2195,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261128-palermo-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:BENEVENTO | เซเรีย บี | นัด14 | ✈️ | Pale
@@ -304,7 +2205,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Renzo Barbera\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261128-palermo-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Palermo 3-0 Benevento
@@ -313,7 +2214,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261205-juve-stabia-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:BENEVENTO | เซเรีย บี | นัด15 | ✈️ | Juve
@@ -323,7 +2224,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Romeo Menti\, C
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261205-juve-stabia-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Juve Stabia 2-1 Benevento
@@ -332,7 +2233,7 @@ LOCATION:Stadio Romeo Menti\, Castellammare di Stabia
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-benevento-padova-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:BENEVENTO | เซเรีย บี | นัด16 | 🏟️ | Pad
@@ -342,7 +2243,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Ciro Vigorito\,
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261208-benevento-padova@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Benevento 3-1 Padova
@@ -351,7 +2252,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261212-mantova-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:BENEVENTO | เซเรีย บี | นัด17 | ✈️ | Mant
@@ -361,7 +2262,7 @@ DESCRIPTION:เซเรีย บี\nสนาม: Stadio Danilo Martelli
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261212-mantova-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Mantova 1-1 Benevento
@@ -370,7 +2271,7 @@ LOCATION:Stadio Danilo Martelli – Pata Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-benevento-pisa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:BENEVENTO | เซเรีย บี | นัด18 | 🏟️ | Pis
@@ -380,7 +2281,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261219-benevento-pisa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261219T140000Z
 DTEND:20261219T154500Z
 SUMMARY:Benevento - Pisa
@@ -389,7 +2290,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-virtus-entella-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:BENEVENTO | เซเรีย บี | นัด19 | ✈️ | Virt
@@ -399,7 +2300,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20261227-virtus-entella-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261227T140000Z
 DTEND:20261227T154500Z
 SUMMARY:Virtus Entella - Benevento
@@ -408,7 +2309,7 @@ LOCATION:Stadio Comunale (Chiavari)\, Chiavari
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270109-sudtirol-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:BENEVENTO | เซเรีย บี | นัด20 | ✈️ | Süd
@@ -418,7 +2319,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270109-sudtirol-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270109T140000Z
 DTEND:20270109T154500Z
 SUMMARY:Südtirol - Benevento
@@ -427,7 +2328,7 @@ LOCATION:Stadio Druso
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-benevento-arezzo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:BENEVENTO | เซเรีย บี | นัด21 | 🏟️ | Are
@@ -437,7 +2338,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270116-benevento-arezzo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270116T140000Z
 DTEND:20270116T154500Z
 SUMMARY:Benevento - Arezzo
@@ -446,7 +2347,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270122-cesena-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:BENEVENTO | เซเรีย บี | นัด22 | ✈️ | Cese
@@ -456,7 +2357,7 @@ DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270122-cesena-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270122T193000Z
 DTEND:20270122T211500Z
 SUMMARY:Cesena - Benevento
@@ -465,7 +2366,7 @@ LOCATION:Stadio Dino Manuzzi\, Cesena
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270131-benevento-sampdoria-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:BENEVENTO | เซเรีย บี | นัด23 | 🏟️ | Sam
@@ -475,7 +2376,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270131-benevento-sampdoria@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270131T140000Z
 DTEND:20270131T154500Z
 SUMMARY:Benevento - Sampdoria
@@ -484,7 +2385,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-benevento-cremonese-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:BENEVENTO | เซเรีย บี | นัด24 | 🏟️ | Cre
@@ -494,7 +2395,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270206-benevento-cremonese@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Benevento - Cremonese · TBD
@@ -505,7 +2406,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-empoli-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:BENEVENTO | เซเรีย บี | นัด25 | ✈️ | Empo
@@ -515,7 +2416,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270213-empoli-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Empoli - Benevento · TBD
@@ -526,7 +2427,7 @@ LOCATION:Stadio Carlo Castellani\, Empoli
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-benevento-mantova-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:BENEVENTO | เซเรีย บี | นัด26 | 🏟️ | Man
@@ -536,7 +2437,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270220-benevento-mantova@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Benevento - Mantova · TBD
@@ -547,7 +2448,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-pisa-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:BENEVENTO | เซเรีย บี | นัด27 | ✈️ | Pisa
@@ -557,7 +2458,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270227-pisa-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Pisa - Benevento · TBD
@@ -568,7 +2469,7 @@ LOCATION:Arena Garibaldi\, Pisa
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-benevento-juve-stabia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:BENEVENTO | เซเรีย บี | นัด28 | 🏟️ | Juv
@@ -578,7 +2479,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270302-benevento-juve-stabia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Benevento - Juve Stabia · TBD
@@ -589,7 +2490,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-padova-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:BENEVENTO | เซเรีย บี | นัด29 | ✈️ | Pado
@@ -599,7 +2500,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270306-padova-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Padova - Benevento · TBD
@@ -610,7 +2511,7 @@ LOCATION:Stadio Comunale Euganeo
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-benevento-virtus-entella-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:BENEVENTO | เซเรีย บี | นัด30 | 🏟️ | Vir
@@ -620,7 +2521,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270313-benevento-virtus-entella@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Benevento - Virtus Entella · TBD
@@ -631,7 +2532,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-avellino-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:BENEVENTO | เซเรีย บี | นัด31 | ✈️ | Avel
@@ -641,7 +2542,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270320-avellino-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Avellino - Benevento · TBD
@@ -652,7 +2553,7 @@ LOCATION:Stadio Partenio-Adriano Lombardi\, Avellino
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-benevento-ascoli-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:BENEVENTO | เซเรีย บี | นัด32 | 🏟️ | Asc
@@ -662,7 +2563,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270403-benevento-ascoli@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Benevento - Ascoli · TBD
@@ -673,7 +2574,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-vicenza-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:BENEVENTO | เซเรีย บี | นัด33 | ✈️ | Vice
@@ -683,7 +2584,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270410-vicenza-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Vicenza - Benevento · TBD
@@ -694,7 +2595,7 @@ LOCATION:Stadio Romeo Menti\, Vicenza
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-catanzaro-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:BENEVENTO | เซเรีย บี | นัด34 | ✈️ | Cata
@@ -704,7 +2605,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270417-catanzaro-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Catanzaro - Benevento · TBD
@@ -715,7 +2616,7 @@ LOCATION:Stadio Nicola Ceravolo\, Catanzaro
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-benevento-carrarese-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:BENEVENTO | เซเรีย บี | นัด35 | 🏟️ | Car
@@ -725,7 +2626,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270424-benevento-carrarese@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Benevento - Carrarese · TBD
@@ -736,7 +2637,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-hellas-verona-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:BENEVENTO | เซเรีย บี | นัด36 | ✈️ | Hell
@@ -746,7 +2647,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270501-hellas-verona-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Hellas Verona - Benevento · TBD
@@ -757,7 +2658,7 @@ LOCATION:Stadio Marcantonio Bentegodi\, Verona
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-benevento-palermo-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:BENEVENTO | เซเรีย บี | นัด37 | 🏟️ | Pal
@@ -767,7 +2668,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270508-benevento-palermo@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Benevento - Palermo · TBD
@@ -778,7 +2679,7 @@ LOCATION:Stadio Ciro Vigorito\, Benevento
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-modena-benevento-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:BENEVENTO | เซเรีย บี | นัด38 | ✈️ | Mode
@@ -788,7 +2689,7 @@ DESCRIPTION:รอยืนยันเวลา · เซเรีย บ
 END:VEVENT
 BEGIN:VEVENT
 UID:serieb-20270514-modena-benevento@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Modena - Benevento · TBD

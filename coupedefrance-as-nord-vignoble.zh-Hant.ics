@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Nord Vignoble · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-nord-vignoble-us-feurs-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AS NORD VIGNOBLE | 法國盃 | Auvergne-Rhône-Alpes group | 🏟
+ ️ | US Feurs 🇫🇷
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 法國盃\n球場: Stade Munic
+ ipal\, Besson
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-nord-vignoble-us-feurs@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T120000Z
+DTEND:20210207T134500Z
+SUMMARY:AS Nord Vignoble 1-2 US Feurs
+DESCRIPTION:法國盃
+LOCATION:Stade Municipal\, Besson
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Granadilla · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20130904-leganes-atletico-granadilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:ATLÉTICO GRANADILLA | โกปา เดล เรย์ | รอ
+ บแรก | ✈️ | CD Leganés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Butarque\, Leganés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-leganes-atletico-granadilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T180000Z
+DTEND:20130904T194500Z
+SUMMARY:CD Leganés 3-0 Atlético Granadilla
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Butarque\, Leganés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-izarra-atletico-granadilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:ATLÉTICO GRANADILLA | โกปา เดล เรย์ | รอ
+ บแรก | ✈️ | Izarra 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Merkatondoa\, Estella-Lizarra
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-izarra-atletico-granadilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140903T180000Z
+DTEND:20140903T194500Z
+SUMMARY:Izarra 1-0 Atlético Granadilla
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Merkatondoa\, Estella-Lizarra
+END:VEVENT
+END:VCALENDAR

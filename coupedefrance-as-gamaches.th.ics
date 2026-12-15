@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Gamaches · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-gamaches-le-havre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AS GAMACHES | กุปเดอฟร็องซ์ | รอบ
+ ที่ 7 - Group 7E | 🏟️ | Le Havre 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Paul Delique\, Abbevil
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-gamaches-le-havre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T173000Z
+DTEND:20181117T191500Z
+SUMMARY:AS Gamaches 1-7 Le Havre
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Paul Delique\, Abbeville
+END:VEVENT
+END:VCALENDAR

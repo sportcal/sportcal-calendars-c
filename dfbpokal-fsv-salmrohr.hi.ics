@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FSV Salmrohr · डीएफबी-पोकाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20150809-fsv-salmrohr-vfl-bochum-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:FSV SALMROHR | डीएफबी-पोकाल | पहला 
+ दौर | 🏟️ | VfL Bochum 🇩🇪
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · डीएफबी
+ -पोकाल\nस्टेडियम: Salmtalstadion\, Salmtal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150809-fsv-salmrohr-vfl-bochum@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T123000Z
+DTEND:20150809T141500Z
+SUMMARY:FSV Salmrohr 0-5 VfL Bochum
+DESCRIPTION:डीएफबी-पोकाल
+LOCATION:Salmtalstadion\, Salmtal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190811-fsv-salmrohr-holstein-kiel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:FSV SALMROHR | डीएफबी-पोकाल | पहला 
+ दौर | 🏟️ | Holstein Kiel 🇩🇪
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · डीएफबी
+ -पोकाल\nस्टेडियम: Salmtalstadion\, Salmtal
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190811-fsv-salmrohr-holstein-kiel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190811T133000Z
+DTEND:20190811T151500Z
+SUMMARY:FSV Salmrohr 0-6 Holstein Kiel
+DESCRIPTION:डीएफबी-पोकाल
+LOCATION:Salmtalstadion\, Salmtal
+END:VEVENT
+END:VCALENDAR

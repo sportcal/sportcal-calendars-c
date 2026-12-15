@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Damaiense · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20210912-damaiense-lusitania-dos-acores-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:DAMAIENSE | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Lusitânia dos Açores 🇵🇹
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo Damaiense\, 
+ Damaia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210912-damaiense-lusitania-dos-acores@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210912T100000Z
+DTEND:20210912T114500Z
+SUMMARY:Damaiense 3-1 Lusitânia dos Açores
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo Damaiense\, Damaia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-aguias-do-moradal-damaiense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:DAMAIENSE | तासा दे पुर्तगाल | दू
+ सरा दौर | ✈️ | Águias do Moradal 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo Ventoso\, Ol
+ eiros
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-aguias-do-moradal-damaiense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Águias do Moradal 2-1 Damaiense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo Ventoso\, Oleiros
+END:VEVENT
+END:VCALENDAR

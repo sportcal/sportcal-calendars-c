@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Este · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20100808-benevento-este-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:ESTE | কোপ্পা ইতালিয়া | প্রথ
+ ম রাউন্ড | ✈️ | Benevento 🇮🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Santa Col
+ omba\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-benevento-este@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T140000Z
+DTEND:20100808T154500Z
+SUMMARY:Benevento 5-1 Este
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Santa Colomba\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-trapani-este-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:ESTE | কোপ্পা ইতালিয়া | প্রথ
+ ম রাউন্ড | ✈️ | Trapani 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Polisport
+ ivo Provinciale\, Erice
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-trapani-este@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T184500Z
+DTEND:20120805T203000Z
+SUMMARY:Trapani 2-1 Este
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Polisportivo Provinciale\, Erice
+END:VEVENT
+END:VCALENDAR

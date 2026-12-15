@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Angoulême-Soyaux Charente · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191116-us-la-baule-le-pouliguen-angouleme-soyaux-charen
+ te-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:ANGOULÊME-SOYAUX CHARENTE | 法國盃 | 第7輪 - Group 7J | ✈
+ ️ | US La Baule-Le Pouliguen 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Morea
+ u Defarges\, La Baule-Escoublac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-us-la-baule-le-pouliguen-angouleme-soyaux-charen
+ te@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T170000Z
+DTEND:20191116T184500Z
+SUMMARY:US La Baule-Le Pouliguen 0-1 Angoulême-Soyaux Charente
+DESCRIPTION:法國盃
+LOCATION:Stade Moreau Defarges\, La Baule-Escoublac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-angouleme-soyaux-charente-us-saint-flour-dia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191207
+DTEND;VALUE=DATE:20191208
+SUMMARY:ANGOULÊME-SOYAUX CHARENTE | 法國盃 | 第8輪 - Group 8C | 🏟
+ ️ | US Saint-Flour 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Lebon
+ \, Angoulême
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-angouleme-soyaux-charente-us-saint-flour@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART:20191207T170000Z
+DTEND:20191207T184500Z
+SUMMARY:Angoulême-Soyaux Charente 5-1 US Saint-Flour
+DESCRIPTION:法國盃
+LOCATION:Stade Lebon\, Angoulême
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200104-angouleme-soyaux-charente-fc-challans-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200104
+DTEND;VALUE=DATE:20200105
+SUMMARY:ANGOULÊME-SOYAUX CHARENTE | 法國盃 | 64強賽 - Group 9B | 🏟
+ ️ | FC Challans 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Lebon
+ \, Angoulême
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200104-angouleme-soyaux-charente-fc-challans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200104T170000Z
+DTEND:20200104T184500Z
+SUMMARY:Angoulême-Soyaux Charente 3-1 FC Challans
+DESCRIPTION:法國盃
+LOCATION:Stade Lebon\, Angoulême
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200118-angouleme-soyaux-charente-strasbourg-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:ANGOULÊME-SOYAUX CHARENTE | 法國盃 | 32強賽 | 🏟️ | Stras
+ bourg 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Chanz
+ y\, Angoulême
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200118-angouleme-soyaux-charente-strasbourg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200118T170000Z
+DTEND:20200118T184500Z
+SUMMARY:Angoulême-Soyaux Charente 1-5 Strasbourg
+DESCRIPTION:法國盃
+LOCATION:Stade Chanzy\, Angoulême
+END:VEVENT
+END:VCALENDAR

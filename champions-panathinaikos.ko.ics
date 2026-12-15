@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panathinaikos · 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-20100914-fc-barcelona-panathinaikos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100914
+DTEND;VALUE=DATE:20100915
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 1R | ✈️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100914-fc-barcelona-panathinaikos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100914T184500Z
+DTEND:20100914T203000Z
+SUMMARY:FC Barcelona 5-1 Panathinaikos
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100929-panathinaikos-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100929
+DTEND;VALUE=DATE:20100930
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 2R | 🏟️ | FC Kopenhagen 
+ 🇩🇰
+DESCRIPTION:킥오프: 19:45 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20100929-panathinaikos-fc-kopenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100929T174500Z
+DTEND:20100929T193000Z
+SUMMARY:Panathinaikos 0-2 FC Kopenhagen
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101020-panathinaikos-rubin-kazan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 3R | 🏟️ | Rubin Kazan
+DESCRIPTION:킥오프: 19:45 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101020-panathinaikos-rubin-kazan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101020T174500Z
+DTEND:20101020T193000Z
+SUMMARY:Panathinaikos 0-0 Rubin Kazan
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101102-rubin-kazan-panathinaikos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101102
+DTEND;VALUE=DATE:20101103
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 4R | ✈️ | Rubin Kazan
+DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101102-rubin-kazan-panathinaikos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101102T153000Z
+DTEND:20101102T171500Z
+SUMMARY:Rubin Kazan 0-0 Panathinaikos
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Central Stadium\, Kazan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101124-panathinaikos-fc-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101124
+DTEND;VALUE=DATE:20101125
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 5R | 🏟️ | FC Barcelona 
+ 🇪🇸
+DESCRIPTION:킥오프: 19:45 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101124-panathinaikos-fc-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101124T184500Z
+DTEND:20101124T203000Z
+SUMMARY:Panathinaikos 0-3 FC Barcelona
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101207-fc-kopenhagen-panathinaikos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101207
+DTEND;VALUE=DATE:20101208
+SUMMARY:PANATHINAIKOS | 챔피언스리그 | 6R | ✈️ | FC Kopenhagen 
+ 🇩🇰
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20101207-fc-kopenhagen-panathinaikos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101207T194500Z
+DTEND:20101207T213000Z
+SUMMARY:FC Kopenhagen 3-1 Panathinaikos
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+END:VCALENDAR

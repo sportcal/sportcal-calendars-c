@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sariñena · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20130904-sarinena-puerta-bonita-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:SARIÑENA | 國王盃 | 第一輪 | 🏟️ | Puerta Bonita 🇪
+ 🇸
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 國王盃\n球場: El Carmen\,
+  Sariñena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-sarinena-puerta-bonita@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T160000Z
+DTEND:20130904T174500Z
+SUMMARY:Sariñena 1-0 Puerta Bonita
+DESCRIPTION:國王盃
+LOCATION:El Carmen\, Sariñena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-haro-sarinena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130911
+DTEND;VALUE=DATE:20130912
+SUMMARY:SARIÑENA | 國王盃 | 第二輪 | ✈️ | Haro 🇪🇸
+DESCRIPTION:開賽: 20:15 (Europe/Madrid) · 國王盃\n球場: Estadio El 
+ Mazo\, Haro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-haro-sarinena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130911T181500Z
+DTEND:20130911T200000Z
+SUMMARY:Haro 1-0 Sariñena
+DESCRIPTION:國王盃
+LOCATION:Estadio El Mazo\, Haro
+END:VEVENT
+END:VCALENDAR

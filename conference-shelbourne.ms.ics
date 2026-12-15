@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shelbourne · Liga Konferensi
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20251002-shelbourne-hacken-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:SHELBOURNE | Liga Konferensi | HP1 | 🏟️ | Häcken
+DESCRIPTION:Sepak mula: 22:00 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-shelbourne-hacken@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T200000Z
+DTEND:20251002T214500Z
+SUMMARY:Shelbourne 0-0 Häcken
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shkendija-shelbourne-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:SHELBOURNE | Liga Konferensi | HP2 | ✈️ | Shkëndija
+DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: Toše Proeski Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shkendija-shelbourne@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T164500Z
+DTEND:20251023T183000Z
+SUMMARY:Shkëndija 1-0 Shelbourne
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:Toše Proeski Arena\, Skopje
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-shelbourne-drita-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:SHELBOURNE | Liga Konferensi | HP3 | 🏟️ | Drita
+DESCRIPTION:Sepak mula: 22:00 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-shelbourne-drita@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T210000Z
+DTEND:20251106T224500Z
+SUMMARY:Shelbourne 0-1 Drita
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-az-shelbourne-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:SHELBOURNE | Liga Konferensi | HP4 | ✈️ | AZ 🇳🇱
+DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: AFAS Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-az-shelbourne@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T174500Z
+DTEND:20251127T193000Z
+SUMMARY:AZ 2-0 Shelbourne
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:AFAS Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-shelbourne-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:SHELBOURNE | Liga Konferensi | HP5 | 🏟️ | Crystal Palace 🇬
+ 🇧
+DESCRIPTION:Sepak mula: 22:00 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-shelbourne-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T210000Z
+DTEND:20251211T224500Z
+SUMMARY:Shelbourne 0-3 Crystal Palace
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-celje-shelbourne-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:SHELBOURNE | Liga Konferensi | HP6 | ✈️ | Celje 🇸🇮
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Konferensi UEFA\nStad
+ ium: Stadion Z'dežele\, Celje
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-celje-shelbourne@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T200000Z
+DTEND:20251218T214500Z
+SUMMARY:Celje 0-0 Shelbourne
+DESCRIPTION:Liga Konferensi UEFA
+LOCATION:Stadion Z'dežele\, Celje
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aliança de Gandra · タッサ・デ・ポルトガル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-alianca-de-gandra-salgueiros-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:ALIANÇA DE GANDRA | タッサ・デ・ポルトガル | 第1ラウ
+ ンド | 🏟️ | Salgueiros 🇵🇹
+DESCRIPTION:タッサ・デ・ポルトガル
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-alianca-de-gandra-salgueiros@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Aliança de Gandra 2-1 Salgueiros
+DESCRIPTION:タッサ・デ・ポルトガル\n延長戦の末。
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-gondomar-alianca-de-gandra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:ALIANÇA DE GANDRA | タッサ・デ・ポルトガル | 第2ラウ
+ ンド | ✈️ | Gondomar 🇵🇹
+DESCRIPTION:タッサ・デ・ポルトガル
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-gondomar-alianca-de-gandra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Gondomar 1-0 Aliança de Gandra
+DESCRIPTION:タッサ・デ・ポルトガル
+END:VEVENT
+END:VCALENDAR

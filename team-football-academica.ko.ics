@@ -4,11 +4,333 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Académica · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Liga Portugal 2\, Taça de Portugal.
-X-SPORTCAL-COMBINED:ligaportugal2,tacadeportugal
+X-WR-CALDESC:Totes les competicions: Europa League\, Liga Portugal 2\, Taç
+ a de Portugal.
+X-SPORTCAL-COMBINED:europa,ligaportugal2,tacadeportugal
+BEGIN:VEVENT
+UID:europa-20120920-fc-viktoria-plzen-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:ACADÉMICA | 유로파리그 | 1R | ✈️ | FC Viktoria Plzen 🇨
+ 🇿
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadion města Plzně\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-fc-viktoria-plzen-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:FC Viktoria Plzen 3-1 Académica
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadion města Plzně\, Plzeň
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-academica-hapoel-tel-aviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:ACADÉMICA | 유로파리그 | 2R | 🏟️ | Hapoel Tel Aviv 🇮
+ 🇱
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-academica-hapoel-tel-aviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:Académica 1-1 Hapoel Tel Aviv
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-atletico-madrid-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:ACADÉMICA | 유로파리그 | 3R | ✈️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-atletico-madrid-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:Atlético de Madrid 2-1 Académica
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-academica-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:ACADÉMICA | 유로파리그 | 4R | 🏟️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-academica-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:Académica 2-0 Atlético de Madrid
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-academica-fc-viktoria-plzen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:ACADÉMICA | 유로파리그 | 5R | 🏟️ | FC Viktoria Plzen 
+ 🇨🇿
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-academica-fc-viktoria-plzen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:Académica 1-1 FC Viktoria Plzen
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-hapoel-tel-aviv-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:ACADÉMICA | 유로파리그 | 6R | ✈️ | Hapoel Tel Aviv 🇮
+ 🇱
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Bloomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-hapoel-tel-aviv-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:Hapoel Tel Aviv 2-0 Académica
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Bloomfield Stadium\, Tel Aviv
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-pedras-salgadas-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | ✈
+ ️ | Pedras Salgadas 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio da Portelinha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-pedras-salgadas-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Pedras Salgadas 1-0 Académica
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio da Portelinha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-lusitano-vildemoinhos-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | ✈
+ ️ | Lusitano Vildemoinhos 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio dos Trambelos\, Vildemoinhos\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-lusitano-vildemoinhos-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Lusitano Vildemoinhos 0-1 Académica
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio dos Trambelos\, Vildemoinhos\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-academica-portimonense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 세 번째 라운드 | 🏟
+ ️ | Portimonense 🇵🇹
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191019-academica-portimonense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191019T170000Z
+DTEND:20191019T184500Z
+SUMMARY:Académica 2-1 Portimonense
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191123-fc-famalicao-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 네 번째 라운드 | ✈
+ ️ | FC Famalicão 🇵🇹
+DESCRIPTION:킥오프: 17:45 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20191123-fc-famalicao-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191123T164500Z
+DTEND:20191123T183000Z
+SUMMARY:FC Famalicão 1-0 Académica
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201123-academica-varzim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201123
+DTEND;VALUE=DATE:20201124
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 세 번째 라운드 | 🏟
+ ️ | Varzim 🇵🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201123-academica-varzim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201123T193000Z
+DTEND:20201123T211500Z
+SUMMARY:Académica 1-0 Varzim
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201211-academico-viseu-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201211
+DTEND;VALUE=DATE:20201212
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 네 번째 라운드 | ✈
+ ️ | Academico Viseu 🇵🇹
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201211-academico-viseu-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201211T140000Z
+DTEND:20201211T154500Z
+SUMMARY:Academico Viseu 3-0 Académica
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio do Fontelo\, Viseu
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-alpendorada-academica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | ✈
+ ️ | Alpendorada 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Municipal de Alpendorada\, Alpendurada e Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-alpendorada-academica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Alpendorada 1-2 Académica
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Municipal de Alpendorada\, Alpendurada e Matos
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211015-academica-fc-famalicao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211015
+DTEND;VALUE=DATE:20211016
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 세 번째 라운드 | 🏟
+ ️ | FC Famalicão 🇵🇹
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20211015-academica-fc-famalicao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211015T170000Z
+DTEND:20211015T184500Z
+SUMMARY:Académica 0-4 FC Famalicão
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-academica-tondela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | 🏟
+ ️ | Tondela 🇵🇹
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-academica-tondela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T190000Z
+DTEND:20221002T204500Z
+SUMMARY:Académica 1-1 Tondela
+DESCRIPTION:타사 드 포르투갈\nTondela won 4–2 on penalties.
+LOCATION:Estádio Cidade de Coimbra\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-academica-benfica-castelo-branco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 첫 번째 라운드 | 🏟
+ ️ | Benfica Castelo Branco 🇵🇹
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-academica-benfica-castelo-branco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Académica 2-0 Benfica Castelo Branco
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | 🏟
+ ️ | Torreense 🇵🇹
+DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Cidade de Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240921-academica-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:Académica 0-1 Torreense
+DESCRIPTION:타사 드 포르투갈\n연장전 끝에.
+LOCATION:Estádio Cidade de Coimbra
+END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260808-chaves-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 1R | ✈️ | Chaves 🇵🇹
@@ -17,7 +339,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260808-chaves-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T100000Z
 DTEND:20260808T114500Z
 SUMMARY:Chaves 1-4 Académica
@@ -26,7 +348,7 @@ LOCATION:Estádio Municipal de Chaves
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260814-academica-feirense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260815
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 2R | 🏟️ | Feirense 🇵
@@ -36,7 +358,7 @@ DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260814-academica-feirense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260814T170000Z
 DTEND:20260814T184500Z
 SUMMARY:Académica 1-0 Feirense
@@ -45,7 +367,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 3R | ✈️ | Tondela 🇵🇹
@@ -54,7 +376,7 @@ DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260821-tondela-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260821T191500Z
 DTEND:20260821T210000Z
 SUMMARY:Tondela 0-2 Académica
@@ -63,7 +385,7 @@ LOCATION:Estádio João Cardoso
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-academica-lusitania-de-lourosa-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 4R | 🏟️ | Lusitânia de L
@@ -73,7 +395,7 @@ DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260829-academica-lusitania-de-lourosa@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260829T130000Z
 DTEND:20260829T144500Z
 SUMMARY:Académica 0-2 Lusitânia de Lourosa
@@ -82,7 +404,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-penafiel-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 5R | ✈️ | Penafiel 🇵
@@ -92,7 +414,7 @@ DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260905-penafiel-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260905T130000Z
 DTEND:20260905T144500Z
 SUMMARY:Penafiel 4-1 Académica
@@ -101,7 +423,7 @@ LOCATION:Estádio Municipal 25 de Abril
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-academica-benfica-b-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 6R | 🏟️ | Benfica B 🇵
@@ -111,7 +433,7 @@ DESCRIPTION:킥오프: 21:45 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20260911-academica-benfica-b@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260911T194500Z
 DTEND:20260911T213000Z
 SUMMARY:Académica 0-3 Benfica B
@@ -120,7 +442,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260918-real-sc-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 두 번째 라운드 | ✈
@@ -130,7 +452,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Complexo Desportivo do Real
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260918-real-sc-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Real SC 1-4 Académica
@@ -139,7 +461,7 @@ LOCATION:Complexo Desportivo do Real SC
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261011-uniao-de-leiria-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 7R | ✈️ | União de Leiria
@@ -149,7 +471,7 @@ DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261011-uniao-de-leiria-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261011T170000Z
 DTEND:20261011T184500Z
 SUMMARY:União de Leiria 0-2 Académica
@@ -158,7 +480,7 @@ LOCATION:Estádio Dr. Magalhães Pessoa
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-academica-amarante-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 세 번째 라운드 | 🏟
@@ -167,7 +489,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261017-academica-amarante@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Académica 3-2 Amarante
@@ -176,7 +498,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261024-academica-leixoes-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 8R | 🏟️ | Leixões 🇵
@@ -186,7 +508,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261024-academica-leixoes@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261024T100000Z
 DTEND:20261024T114500Z
 SUMMARY:Académica 4-0 Leixões
@@ -195,7 +517,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-vizela-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 9R | ✈️ | Vizela 🇵🇹
@@ -204,7 +526,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261101-vizela-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261101T110000Z
 DTEND:20261101T124500Z
 SUMMARY:Vizela 2-1 Académica
@@ -213,7 +535,7 @@ LOCATION:Estádio do FC Vizela
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261107-academica-amarante-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 10R | 🏟️ | Amarante 🇵
@@ -223,7 +545,7 @@ DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261107-academica-amarante@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261107T153000Z
 DTEND:20261107T171500Z
 SUMMARY:Académica 1-1 Amarante
@@ -232,7 +554,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-portimonense-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 11R | ✈️ | Portimonense 
@@ -242,7 +564,7 @@ DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261115-portimonense-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261115T140000Z
 DTEND:20261115T154500Z
 SUMMARY:Portimonense 0-0 Académica
@@ -251,7 +573,7 @@ LOCATION:Estádio Municipal de Portimão
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-sanjoanense-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 네 번째 라운드 | ✈
@@ -260,7 +582,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio Conde Dias Garcia
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20261122-sanjoanense-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:Sanjoanense 1-2 Académica
@@ -269,7 +591,7 @@ LOCATION:Estádio Conde Dias Garcia
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 12R | 🏟️ | Torreense 🇵
@@ -279,7 +601,7 @@ DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261130-academica-torreense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261130T180000Z
 DTEND:20261130T194500Z
 SUMMARY:Académica 0-0 Torreense
@@ -288,7 +610,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-porto-b-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 13R | ✈️ | Porto B 🇵
@@ -298,7 +620,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261205-porto-b-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261205T110000Z
 DTEND:20261205T124500Z
 SUMMARY:Porto B 2-3 Académica
@@ -307,7 +629,7 @@ LOCATION:Estádio Luís Filipe de Menezes
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261213-sporting-b-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 14R | ✈️ | Sporting B 🇵
@@ -317,7 +639,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261213-sporting-b-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Sporting B 2-3 Académica
@@ -326,7 +648,7 @@ LOCATION:Estádio Aurélio Pereira
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261219-academica-avs-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 15R | 🏟️ | AVS 🇵🇹
@@ -335,7 +657,7 @@ DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261219-academica-avs@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261219T110000Z
 DTEND:20261219T124500Z
 SUMMARY:Académica - AVS
@@ -344,7 +666,7 @@ LOCATION:Estádio Cidade de Coimbra
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-felgueiras-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 16R | ✈️ | Felgueiras 🇵
@@ -354,7 +676,7 @@ DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 리가 포르투갈 2\n경
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20261227-felgueiras-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261227T180000Z
 DTEND:20261227T194500Z
 SUMMARY:Felgueiras - Académica
@@ -363,7 +685,7 @@ LOCATION:Estádio Dr. Machado de Matos
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:ACADÉMICA | 타사 드 포르투갈 | 다섯 번째 라운드 | 
@@ -372,7 +694,7 @@ DESCRIPTION:시작 시간 미확정 · 타사 드 포르투갈
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20270103-farense-academica@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Farense - Académica · TBD
@@ -382,7 +704,7 @@ LOCATION:Estádio de São Luís
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-academica-farense-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ACADÉMICA | 리가 포르투갈 2 | 17R | 🏟️ | Farense 🇵
@@ -391,7 +713,7 @@ DESCRIPTION:시작 시간 미확정 · 리가 포르투갈 2
 END:VEVENT
 BEGIN:VEVENT
 UID:ligaportugal2-20270108-academica-farense@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Académica - Farense · TBD

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calonne-Ricouart FC Cite 6 · कूप दे फ्रां
+ स
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-calonne-ricouart-fc-cite-6-cms-oissel-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:CALONNE-RICOUART FC CITE 6 | कूप दे फ्रांस | 
+ दौर 7 - ग्रुप F | 🏟️ | CMS Oissel 🇫🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Hermant-Deprez\, Béth
+ une
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-calonne-ricouart-fc-cite-6-cms-oissel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T150000Z
+DTEND:20211113T164500Z
+SUMMARY:Calonne-Ricouart FC Cite 6 0-0 CMS Oissel
+DESCRIPTION:कूप दे फ्रांस\nCalonne-Ricouart FC Cite 6
+  won 5–3 on penalties.
+LOCATION:Stade Hermant-Deprez\, Béthune
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211127-calonne-ricouart-fc-cite-6-valenciennes-dia@spor
+ tcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:CALONNE-RICOUART FC CITE 6 | कूप दे फ्रांस | 
+ दौर 8 - ग्रुप F | 🏟️ | Valenciennes 🇫🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade François Blin\, Avion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211127-calonne-ricouart-fc-cite-6-valenciennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Calonne-Ricouart FC Cite 6 1-4 Valenciennes
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade François Blin\, Avion
+END:VEVENT
+END:VCALENDAR

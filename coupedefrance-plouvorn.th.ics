@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plouvorn · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141206-plouvorn-vendee-poire-sur-vie-football-dia@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:PLOUVORN | กุปเดอฟร็องซ์ | รอบท
+ ี่ 8 | 🏟️ | Vendée Poiré-sur-Vie Football 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Guy de Reals\, Plouvor
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-plouvorn-vendee-poire-sur-vie-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T133000Z
+DTEND:20141206T151500Z
+SUMMARY:Plouvorn 1-2 Vendée Poiré-sur-Vie Football
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Guy de Reals\, Plouvorn
+END:VEVENT
+END:VCALENDAR

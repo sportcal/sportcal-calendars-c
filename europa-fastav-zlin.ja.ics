@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fastav Zlín · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20170914-fastav-zlin-sheriff-tiraspol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第1節 | 🏟️ | Sheri
+ ff Tiraspol
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170914-fastav-zlin-sheriff-tiraspol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170914T170000Z
+DTEND:20170914T184500Z
+SUMMARY:Fastav Zlín 0-0 Sheriff Tiraspol
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-lokomotiv-moscow-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170928
+DTEND;VALUE=DATE:20170929
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第2節 | ✈️ | Lokomo
+ tiv Moscow
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: RZD Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20170928-lokomotiv-moscow-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170928T190500Z
+DTEND:20170928T205000Z
+SUMMARY:Lokomotiv Moscow 3-0 Fastav Zlín
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:RZD Arena\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-fastav-zlin-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第3節 | 🏟️ | FC Ko
+ penhagen 🇩🇰
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171019-fastav-zlin-fc-kopenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171019T190500Z
+DTEND:20171019T205000Z
+SUMMARY:Fastav Zlín 1-1 FC Kopenhagen
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-fc-kopenhagen-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171102
+DTEND;VALUE=DATE:20171103
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第4節 | ✈️ | FC Kop
+ enhagen 🇩🇰
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171102-fc-kopenhagen-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171102T180000Z
+DTEND:20171102T194500Z
+SUMMARY:FC Kopenhagen 3-0 Fastav Zlín
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-sheriff-tiraspol-fastav-zlin-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171123
+DTEND;VALUE=DATE:20171124
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第5節 | ✈️ | Sherif
+ f Tiraspol
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171123-sheriff-tiraspol-fastav-zlin@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171123T200500Z
+DTEND:20171123T215000Z
+SUMMARY:Sheriff Tiraspol 1-0 Fastav Zlín
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Sheriff Stadium\, Tiraspol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-fastav-zlin-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171207
+DTEND;VALUE=DATE:20171208
+SUMMARY:FASTAV ZLÍN | ヨーロッパリーグ | 第6節 | 🏟️ | Lokom
+ otiv Moscow
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Andrův stadion\, Olomouc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20171207-fastav-zlin-lokomotiv-moscow@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171207T180000Z
+DTEND:20171207T194500Z
+SUMMARY:Fastav Zlín 0-2 Lokomotiv Moscow
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Andrův stadion\, Olomouc
+END:VEVENT
+END:VCALENDAR

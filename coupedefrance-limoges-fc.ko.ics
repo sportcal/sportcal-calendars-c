@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Limoges FC · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-ua-niort-st-florent-limoges-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:LIMOGES FC | 쿠프 드 프랑스 | 7라운드 - A조 | ✈️ | UA
+  Niort St Florent 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade de Massujat\, Niort
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-ua-niort-st-florent-limoges-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T130000Z
+DTEND:20161113T144500Z
+SUMMARY:UA Niort St Florent 0-6 Limoges FC
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade de Massujat\, Niort
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161202-limoges-fc-les-herbiers-vf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161202
+DTEND;VALUE=DATE:20161203
+SUMMARY:LIMOGES FC | 쿠프 드 프랑스 | 8라운드 - B조 | 🏟️ | L
+ es Herbiers VF 🇫🇷
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161202-limoges-fc-les-herbiers-vf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161202T190000Z
+DTEND:20161202T204500Z
+SUMMARY:Limoges FC 0-1 Les Herbiers VF
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-jsc-bellevue-nantes-limoges-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:LIMOGES FC | 쿠프 드 프랑스 | 7라운드 - Group 7F | ✈️ 
+ | JSC Bellevue Nantes 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade de l'Orvasserie\, Saint-Herblain
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-jsc-bellevue-nantes-limoges-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T130000Z
+DTEND:20171112T144500Z
+SUMMARY:JSC Bellevue Nantes 2-2 Limoges FC
+DESCRIPTION:쿠프 드 프랑스\nLimoges FC won 2–1 on penalties.
+LOCATION:Stade de l'Orvasserie\, Saint-Herblain
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-limoges-fc-tours-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:LIMOGES FC | 쿠프 드 프랑스 | 8라운드 - Group 8E | 🏟️
+  | Tours 🇫🇷
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Saint Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-limoges-fc-tours@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171202T170000Z
+DTEND:20171202T184500Z
+SUMMARY:Limoges FC 2-4 Tours
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Saint Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-limoges-fc-fc-villefranche-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:LIMOGES FC | 쿠프 드 프랑스 | 7라운드 - Group 7J | 🏟️
+  | FC Villefranche 🇫🇷
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-limoges-fc-fc-villefranche@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T143000Z
+DTEND:20181117T161500Z
+SUMMARY:Limoges FC 0-1 FC Villefranche
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Saint-Lazare\, Limoges
+END:VEVENT
+END:VCALENDAR

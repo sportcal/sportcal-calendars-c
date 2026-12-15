@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting da Covilhã (SL) · तासा दे पुर्
+ तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-sporting-da-covilha-sl-cinfaes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:SPORTING DA COVILHÃ (SL) | तासा दे पुर्तग
+ ाल | दूसरा दौर | 🏟️ | Cinfães 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Complexo Desportiv
+ o da Covilhã\, Covilhã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-sporting-da-covilha-sl-cinfaes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Sporting da Covilhã (SL) 4-0 Cinfães
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Complexo Desportivo da Covilhã\, Covilhã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-pampilhosa-sporting-da-covilha-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:SPORTING DA COVILHÃ (SL) | तासा दे पुर्तग
+ ाल | तीसरा दौर | ✈️ | Pampilhosa 🇵🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio Germano G
+ odinho\, Pampilhosa (Mealhada)
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-pampilhosa-sporting-da-covilha-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T130000Z
+DTEND:20121021T144500Z
+SUMMARY:Pampilhosa 5-5 Sporting da Covilhã (SL)
+DESCRIPTION:तासा दे पुर्तगाल\nPampilhosa won 4
+ –2 on penalties.
+LOCATION:Estádio Germano Godinho\, Pampilhosa (Mealhada)
+END:VEVENT
+END:VCALENDAR

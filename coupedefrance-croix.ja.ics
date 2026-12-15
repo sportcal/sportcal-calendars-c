@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Croix · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-saint-amand-croix-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:CROIX | クープ・ドゥ・フランス | ラウンド7 | ✈️ 
+ | Saint-Amand 🇫🇷
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Municipal\, Saint-Amand-les-Eaux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-saint-amand-croix@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T130000Z
+DTEND:20151115T144500Z
+SUMMARY:Saint-Amand 0-1 Croix
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Municipal\, Saint-Amand-les-Eaux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-sedan-croix-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:CROIX | クープ・ドゥ・フランス | ラウンド8 | ✈️ 
+ | Sedan 🇫🇷
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Louis Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-sedan-croix@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Sedan 2-1 Croix
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Louis Dugauguez\, Sedan
+END:VEVENT
+END:VCALENDAR

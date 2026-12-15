@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Textil Escudo · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:TEXTIL ESCUDO | কোপা দেল রে | প্রাথম
+ িক পর্ব - প্রথম লেগ | 🏟️ | Negreira 🇪
+ 🇸
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Juan María Parés Serra\, Cab
+ ezón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-textil-escudo-negreira@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T160000Z
+DTEND:20250927T174500Z
+SUMMARY:Textil Escudo 2-1 Negreira
+DESCRIPTION:কোপা দেল রে
+LOCATION:Juan María Parés Serra\, Cabezón de la Sal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:TEXTIL ESCUDO | কোপা দেল রে | প্রাথম
+ িক পর্ব - দ্বিতীয় লেগ | ✈️ | Negrei
+ ra 🇪🇸
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Jesús García Calvo\, Negreir
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-negreira-textil-escudo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T153000Z
+DTEND:20251004T171500Z
+SUMMARY:Negreira 4-0 Textil Escudo
+DESCRIPTION:কোপা দেল রে
+LOCATION:Jesús García Calvo\, Negreira
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bologna · ユースリーグ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20240918-bologna-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240918
+DTEND;VALUE=DATE:20240919
+SUMMARY:BOLOGNA | ユースリーグ | 第1節 | 🏟️ | Shakhtar Donetsk
+  🇺🇦
+DESCRIPTION:キックオフ: 12:00 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Crespellano Training Center\, Valsamoggia Stadio Ren
+ ato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20240918-bologna-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240918T100000Z
+DTEND:20240918T114500Z
+SUMMARY:Bologna 3-4 Shakhtar Donetsk
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Crespellano Training Center\, Valsamoggia Stadio Renato Dall'Ara\,
+  Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241002-liverpool-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241002
+DTEND;VALUE=DATE:20241003
+SUMMARY:BOLOGNA | ユースリーグ | 第2節 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Liverpool FC Academy Training Ground\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241002-liverpool-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241002T140000Z
+DTEND:20241002T154500Z
+SUMMARY:Liverpool 2-1 Bologna
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Liverpool FC Academy Training Ground\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241022-aston-villa-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+SUMMARY:BOLOGNA | ユースリーグ | 第3節 | ✈️ | Aston Villa 🇬
+ 🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Bodymoor Heath Training Ground\, Tamworth
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241022-aston-villa-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241022T130000Z
+DTEND:20241022T144500Z
+SUMMARY:Aston Villa 3-1 Bologna
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Bodymoor Heath Training Ground\, Tamworth
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241105-bologna-monaco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241105
+DTEND;VALUE=DATE:20241106
+SUMMARY:BOLOGNA | ユースリーグ | 第4節 | 🏟️ | Monaco
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Crespellano Training Center\, Valsamoggia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241105-bologna-monaco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241105T133000Z
+DTEND:20241105T151500Z
+SUMMARY:Bologna 0-0 Monaco
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Crespellano Training Center\, Valsamoggia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241127-bologna-lille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+SUMMARY:BOLOGNA | ユースリーグ | 第5節 | 🏟️ | Lille 🇫🇷
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Crespellano Training Center\, Valsamoggia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241127-bologna-lille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241127T140000Z
+DTEND:20241127T154500Z
+SUMMARY:Bologna 2-2 Lille
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Crespellano Training Center\, Valsamoggia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241211-benfica-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+SUMMARY:BOLOGNA | ユースリーグ | 第6節 | ✈️ | Benfica 🇵🇹
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · UEFAユースリー
+ グ\nスタジアム: Benfica Campus\, Seixal
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20241211-benfica-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241211T120000Z
+DTEND:20241211T134500Z
+SUMMARY:Benfica 3-0 Bologna
+DESCRIPTION:UEFAユースリーグ
+LOCATION:Benfica Campus\, Seixal
+END:VEVENT
+END:VCALENDAR

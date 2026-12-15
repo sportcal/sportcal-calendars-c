@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corte · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241221-corte-nice-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:CORTE | กุปเดอฟร็องซ์ | รอบ 64 ท
+ ีม - กลุ่ม A | 🏟️ | Nice 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Armand-Cesari\, Furian
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241221-corte-nice@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241221T170000Z
+DTEND:20241221T184500Z
+SUMMARY:Corte 1-1 Nice
+DESCRIPTION:กุปเดอฟร็องซ์\nNice won 5–3 on pena
+ lties.
+LOCATION:Stade Armand-Cesari\, Furiani
+END:VEVENT
+END:VCALENDAR

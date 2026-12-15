@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CO Avallon · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171112-co-avallon-hauts-lyonnais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:CO AVALLON | कूप दे फ्रांस | दौर 7 - Gr
+ oup 7C | 🏟️ | Hauts Lyonnais 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Léon Laurent\, Avallo
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-co-avallon-hauts-lyonnais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T130000Z
+DTEND:20171112T144500Z
+SUMMARY:CO Avallon 1-1 Hauts Lyonnais
+DESCRIPTION:कूप दे फ्रांस\nCO Avallon won 4–2 on pe
+ nalties.
+LOCATION:Stade Léon Laurent\, Avallon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-co-avallon-cluses-scionzier-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:CO AVALLON | कूप दे फ्रांस | दौर 8 - Gr
+ oup 8F | 🏟️ | Cluses-Scionzier FC 🇫🇷
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Léon Laurent\, Avallo
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-co-avallon-cluses-scionzier-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171202T123000Z
+DTEND:20171202T141500Z
+SUMMARY:CO Avallon 1-0 Cluses-Scionzier FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Léon Laurent\, Avallon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-co-avallon-fc-chambly-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180106
+DTEND;VALUE=DATE:20180107
+SUMMARY:CO AVALLON | कूप दे फ्रांस | राउंड 
+ ऑफ़ 64 - Group 9A | 🏟️ | FC Chambly 🇫🇷
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de l'Abbé-Deschamps\,
+  Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-co-avallon-fc-chambly@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180106T123000Z
+DTEND:20180106T141500Z
+SUMMARY:CO Avallon 0-2 FC Chambly
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+END:VCALENDAR

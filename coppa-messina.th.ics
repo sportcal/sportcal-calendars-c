@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Messina · โคปปาอิตาเลีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20140810-pontedera-messina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:MESSINA | โคปปาอิตาเลีย | รอบแร
+ ก | ✈️ | Pontedera 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio E
+ ttore Mannucci\, Pontedera
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-pontedera-messina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Pontedera 3-1 Messina
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Ettore Mannucci\, Pontedera
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160731-siena-messina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:MESSINA | โคปปาอิตาเลีย | รอบแร
+ ก | ✈️ | Siena 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Artemio Franchi\, Siena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160731-siena-messina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160731T190000Z
+DTEND:20160731T204500Z
+SUMMARY:Siena 0-3 Messina
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Artemio Franchi\, Siena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-spal-messina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160807
+DTEND;VALUE=DATE:20160808
+SUMMARY:MESSINA | โคปปาอิตาเลีย | รอบที
+ ่สอง | ✈️ | SPAL 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Tullo Morgagni\, Forlì
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-spal-messina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160807T163000Z
+DTEND:20160807T181500Z
+SUMMARY:SPAL 2-0 Messina
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Tullo Morgagni\, Forlì
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rio Maior · 타사 드 포르투갈
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20220909-alverca-rio-maior-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220909
+DTEND;VALUE=DATE:20220910
+SUMMARY:RIO MAIOR | 타사 드 포르투갈 | 첫 번째 라운드 | ✈️
+  | Alverca 🇵🇹
+DESCRIPTION:킥오프: 17:45 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Complexo Desportivo FC Alverca\, Alverca do Ribatejo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220909-alverca-rio-maior@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220909T154500Z
+DTEND:20220909T173000Z
+SUMMARY:Alverca 2-0 Rio Maior
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Complexo Desportivo FC Alverca\, Alverca do Ribatejo
+END:VEVENT
+END:VCALENDAR

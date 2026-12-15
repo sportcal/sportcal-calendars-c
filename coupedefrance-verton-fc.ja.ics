@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verton FC · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191117-verton-fc-stade-portelois-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191117
+DTEND;VALUE=DATE:20191118
+SUMMARY:VERTON FC | クープ・ドゥ・フランス | ラウンド7 - Gro
+ up 7A | 🏟️ | Stade Portelois 🇫🇷
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Complexe Sportif\, Le Touquet
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191117-verton-fc-stade-portelois@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191117T130000Z
+DTEND:20191117T144500Z
+SUMMARY:Verton FC 0-3 Stade Portelois
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Complexe Sportif\, Le Touquet
+END:VEVENT
+END:VCALENDAR

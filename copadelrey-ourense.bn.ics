@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ourense · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-ourense-real-avila-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:OURENSE | কোপা দেল রে | প্রথম রাউ
+ ন্ড | 🏟️ | Real Ávila 🇪🇸
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: O Couto\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-ourense-real-avila@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T183000Z
+DTEND:20120829T201500Z
+SUMMARY:Ourense 2-1 Real Ávila
+DESCRIPTION:কোপা দেল রে
+LOCATION:O Couto\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-constancia-ourense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:OURENSE | কোপা দেল রে | দ্বিতীয় 
+ রাউন্ড | ✈️ | Constància 🇪🇸
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Nou Camp\, Inca (Balearic Isla
+ nds)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-constancia-ourense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T183000Z
+DTEND:20120912T201500Z
+SUMMARY:Constància 1-1 Ourense
+DESCRIPTION:কোপা দেল রে\nConstància won 3–1 on penalti
+ es.
+LOCATION:Nou Camp\, Inca (Balearic Islands)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-ourense-alcorcon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:OURENSE | কোপা দেল রে | প্রথম রাউ
+ ন্ড | 🏟️ | Alcorcón 🇪🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: O Couto\, Ourense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-ourense-alcorcon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T160000Z
+DTEND:20221113T174500Z
+SUMMARY:Ourense 1-1 Alcorcón
+DESCRIPTION:কোপা দেল রে\nAlcorcón won 4–2 on penalties
+ .
+LOCATION:O Couto\, Ourense
+END:VEVENT
+END:VCALENDAR

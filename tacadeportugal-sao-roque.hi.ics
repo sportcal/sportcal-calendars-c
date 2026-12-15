@@ -7,8 +7,86 @@ X-WR-CALNAME:São Roque · तासा दे पुर्तगाल
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:SÃO ROQUE | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Torreense 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo de Jogos de 
+ São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-sao-roque-torreense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:São Roque 0-1 Torreense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo de Jogos de São Roque\, São Roque
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-sao-roque-farense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:SÃO ROQUE | तासा दे पुर्तगाल | दू
+ सरा दौर | 🏟️ | Farense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo de Jogos de 
+ São Roque\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-sao-roque-farense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:São Roque 0-3 Farense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo de Jogos de São Roque\, Ponta Delgada
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lajense-sao-roque-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SÃO ROQUE | तासा दे पुर्तगाल | पह
+ ला दौर | ✈️ | Lajense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo Municipal Ma
+ nuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lajense-sao-roque@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Lajense 3-2 São Roque
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo Municipal Manuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sao-roque-lusitania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:SÃO ROQUE | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Lusitânia 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sao-roque-lusitania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:São Roque 1-2 Lusitânia
+DESCRIPTION:तासा दे पुर्तगाल\nअतिरि
+ क्त समय के बाद।
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260906-o-elvas-sao-roque-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SÃO ROQUE | तासा दे पुर्तगाल | पह
@@ -18,7 +96,7 @@ DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260906-o-elvas-sao-roque@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:O Elvas 9-0 São Roque

@@ -1,0 +1,1247 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ternana · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
+X-SPORTCAL-COMBINED:coppa,serieb
+BEGIN:VEVENT
+UID:coppa-20100808-ternana-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Spezia 🇮🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-ternana-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T150000Z
+DTEND:20100808T164500Z
+SUMMARY:Ternana 3-1 Spezia
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100812-siena-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100812
+DTEND;VALUE=DATE:20100813
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Siena 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Artemio F
+ ranchi\, Siena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100812-siena-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100812T184500Z
+DTEND:20100812T203000Z
+SUMMARY:Siena 2-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Artemio Franchi\, Siena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120811-ternana-trapani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120811
+DTEND;VALUE=DATE:20120812
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Trapani 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Pietro Ba
+ rbetti\, Gubbio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120811-ternana-trapani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120811T160000Z
+DTEND:20120811T174500Z
+SUMMARY:Ternana 2-0 Trapani
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Pietro Barbetti\, Gubbio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-cittadella-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | Cittadella 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Pier Cesa
+ re Tombolato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-cittadella-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120818T183000Z
+DTEND:20120818T201500Z
+SUMMARY:Cittadella 1-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Pier Cesare Tombolato\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120825-pro-vercelli-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা1 | ✈️ | Pro Ve
+ rcelli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto nel girone A di Lega Pro Prima Divisione\, Vercelli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120825-pro-vercelli-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:Pro Vercelli 1-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto nel girone A di Lega Pro Prima Divisione\, Vercelli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120901-ternana-modena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120901
+DTEND;VALUE=DATE:20120902
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা2 | 🏟️ | Moden
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120901-ternana-modena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120901
+DTEND;VALUE=DATE:20120902
+SUMMARY:Ternana 0-1 Modena
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120909-bari-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120909
+DTEND;VALUE=DATE:20120910
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা3 | ✈️ | Bari 
+ 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 13º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120909-bari-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120909
+DTEND;VALUE=DATE:20120910
+SUMMARY:Bari 2-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:13º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120915-ternana-cesena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা4 | 🏟️ | Cesen
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120915-ternana-cesena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:Ternana 0-0 Cesena
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120921-empoli-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120921
+DTEND;VALUE=DATE:20120922
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা5 | ✈️ | Empoli
+  🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120921-empoli-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120921
+DTEND;VALUE=DATE:20120922
+SUMMARY:Empoli 0-2 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120925-ternana-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা6 | 🏟️ | Croto
+ ne 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120925-ternana-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:Ternana 1-0 Crotone
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120929-novara-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120929
+DTEND;VALUE=DATE:20120930
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা7 | ✈️ | Novara
+  🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 19º p
+ osto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120929-novara-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120929
+DTEND;VALUE=DATE:20120930
+SUMMARY:Novara 1-2 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121006-ternana-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121006
+DTEND;VALUE=DATE:20121007
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা8 | 🏟️ | Citta
+ della 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121006-ternana-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121006
+DTEND;VALUE=DATE:20121007
+SUMMARY:Ternana 3-1 Cittadella
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121014-spezia-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121014
+DTEND;VALUE=DATE:20121015
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা9 | ✈️ | Spezia
+  🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121014-spezia-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121014
+DTEND;VALUE=DATE:20121015
+SUMMARY:Spezia 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121020-ternana-vicenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা10 | 🏟️ | Vice
+ nza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121020-ternana-vicenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Ternana 0-0 Vicenza
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121027-grosseto-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121027
+DTEND;VALUE=DATE:20121028
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা11 | ✈️ | Gross
+ eto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 14º p
+ osto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121027-grosseto-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121027
+DTEND;VALUE=DATE:20121028
+SUMMARY:Grosseto 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:14º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121030-ternana-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121030
+DTEND;VALUE=DATE:20121031
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা12 | 🏟️ | US S
+ assuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121030-ternana-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121030
+DTEND;VALUE=DATE:20121031
+SUMMARY:Ternana 1-3 US Sassuolo
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121103-brescia-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা13 | ✈️ | Bresc
+ ia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 8º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121103-brescia-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:Brescia 1-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:8º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121110-ternana-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121110
+DTEND;VALUE=DATE:20121111
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা14 | 🏟️ | Vero
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121110-ternana-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121110
+DTEND;VALUE=DATE:20121111
+SUMMARY:Ternana 0-2 Verona
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121117-reggina-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121117
+DTEND;VALUE=DATE:20121118
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা15 | ✈️ | Reggi
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 10º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121117-reggina-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121117
+DTEND;VALUE=DATE:20121118
+SUMMARY:Reggina 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:10º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121124-ternana-virtus-lanciano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121124
+DTEND;VALUE=DATE:20121125
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা16 | 🏟️ | Virt
+ us Lanciano 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121124-ternana-virtus-lanciano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121124
+DTEND;VALUE=DATE:20121125
+SUMMARY:Ternana 2-2 Virtus Lanciano
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121201-varese-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা17 | ✈️ | Vares
+ e 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121201-varese-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121201
+DTEND;VALUE=DATE:20121202
+SUMMARY:Varese 1-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121208-ternana-juve-stabia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা18 | 🏟️ | Juve
+  Stabia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121208-ternana-juve-stabia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Ternana 3-2 Juve Stabia
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121214-livorno-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121214
+DTEND;VALUE=DATE:20121215
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা19 | ✈️ | Livor
+ no 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 17º p
+ osto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121214-livorno-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121214
+DTEND;VALUE=DATE:20121215
+SUMMARY:Livorno 2-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:17º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121223-ternana-ascoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121223
+DTEND;VALUE=DATE:20121224
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা20 | 🏟️ | Asco
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121223-ternana-ascoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121223
+DTEND;VALUE=DATE:20121224
+SUMMARY:Ternana 1-2 Ascoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121226-padova-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121226
+DTEND;VALUE=DATE:20121227
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা21 | ✈️ | Padov
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 7º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121226-padova-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121226
+DTEND;VALUE=DATE:20121227
+SUMMARY:Padova 0-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:7º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121230-ternana-pro-vercelli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121230
+DTEND;VALUE=DATE:20121231
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা22 | 🏟️ | Pro 
+ Vercelli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20121230-ternana-pro-vercelli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121230
+DTEND;VALUE=DATE:20121231
+SUMMARY:Ternana 2-4 Pro Vercelli
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130126-modena-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130126
+DTEND;VALUE=DATE:20130127
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা23 | ✈️ | Moden
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 12º p
+ osto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130126-modena-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130126
+DTEND;VALUE=DATE:20130127
+SUMMARY:Modena 2-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:12º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130202-ternana-bari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130202
+DTEND;VALUE=DATE:20130203
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা24 | 🏟️ | Bari
+  🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130202-ternana-bari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130202
+DTEND;VALUE=DATE:20130203
+SUMMARY:Ternana 0-0 Bari
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130208-cesena-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130208
+DTEND;VALUE=DATE:20130209
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা25 | ✈️ | Cesen
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 20º p
+ osto in Serie A\, Cesena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130208-cesena-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130208
+DTEND;VALUE=DATE:20130209
+SUMMARY:Cesena 0-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:20º posto in Serie A\, Cesena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130216-ternana-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130216
+DTEND;VALUE=DATE:20130217
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা26 | 🏟️ | Empo
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130216-ternana-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130216
+DTEND;VALUE=DATE:20130217
+SUMMARY:Ternana 0-0 Empoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130223-crotone-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130223
+DTEND;VALUE=DATE:20130224
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা27 | ✈️ | Croto
+ ne 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 11º p
+ osto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130223-crotone-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130223
+DTEND;VALUE=DATE:20130224
+SUMMARY:Crotone 1-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:11º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130226-ternana-novara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা28 | 🏟️ | Nova
+ ra 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130226-ternana-novara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130226
+DTEND;VALUE=DATE:20130227
+SUMMARY:Ternana 1-1 Novara
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130302-cittadella-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা29 | ✈️ | Citta
+ della 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 16º p
+ osto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130302-cittadella-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130302
+DTEND;VALUE=DATE:20130303
+SUMMARY:Cittadella 0-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:16º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130309-ternana-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130309
+DTEND;VALUE=DATE:20130310
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা30 | 🏟️ | Spez
+ ia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130309-ternana-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130309
+DTEND;VALUE=DATE:20130310
+SUMMARY:Ternana 0-0 Spezia
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130316-vicenza-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130316
+DTEND;VALUE=DATE:20130317
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা31 | ✈️ | Vicen
+ za 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: scomme
+ ssopoli\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130316-vicenza-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130316
+DTEND;VALUE=DATE:20130317
+SUMMARY:Vicenza 1-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:scommessopoli\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130319-ternana-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130319
+DTEND;VALUE=DATE:20130320
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা32 | 🏟️ | Gros
+ seto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130319-ternana-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130319
+DTEND;VALUE=DATE:20130320
+SUMMARY:Ternana 0-0 Grosseto
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130324-us-sassuolo-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130324
+DTEND;VALUE=DATE:20130325
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা33 | ✈️ | US Sa
+ ssuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 3º po
+ sto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130324-us-sassuolo-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130324
+DTEND;VALUE=DATE:20130325
+SUMMARY:US Sassuolo 0-0 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:3º posto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130328-ternana-brescia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130328
+DTEND;VALUE=DATE:20130329
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা34 | 🏟️ | Bres
+ cia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130328-ternana-brescia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130328
+DTEND;VALUE=DATE:20130329
+SUMMARY:Ternana 0-1 Brescia
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130406-verona-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা35 | ✈️ | Veron
+ a 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 4º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130406-verona-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:Verona 1-2 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:4º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130413-ternana-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130413
+DTEND;VALUE=DATE:20130414
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা36 | 🏟️ | Regg
+ ina 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130413-ternana-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130413
+DTEND;VALUE=DATE:20130414
+SUMMARY:Ternana 0-1 Reggina
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130416-virtus-lanciano-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা37 | ✈️ | Virtu
+ s Lanciano 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 4º po
+ sto nel girone B di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130416-virtus-lanciano-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:Virtus Lanciano 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:4º posto nel girone B di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130420-ternana-varese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130420
+DTEND;VALUE=DATE:20130421
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা38 | 🏟️ | Vare
+ se 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130420-ternana-varese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130420
+DTEND;VALUE=DATE:20130421
+SUMMARY:Ternana 1-0 Varese
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130427-juve-stabia-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130427
+DTEND;VALUE=DATE:20130428
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা39 | ✈️ | Juve 
+ Stabia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 9º po
+ sto in Serie B\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130427-juve-stabia-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130427
+DTEND;VALUE=DATE:20130428
+SUMMARY:Juve Stabia 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:9º posto in Serie B\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130504-ternana-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা40 | 🏟️ | Livo
+ rno 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130504-ternana-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:Ternana 1-1 Livorno
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130511-ascoli-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130511
+DTEND;VALUE=DATE:20130512
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা41 | ✈️ | Ascol
+ i 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 15º p
+ osto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130511-ascoli-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130511
+DTEND;VALUE=DATE:20130512
+SUMMARY:Ascoli 1-1 Ternana
+DESCRIPTION:সেরিয়ে B
+LOCATION:15º posto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130518-ternana-padova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:TERNANA | সেরিয়ে B | ম্যা42 | 🏟️ | Pado
+ va 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20130518-ternana-padova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130518
+DTEND;VALUE=DATE:20130519
+SUMMARY:Ternana 1-2 Padova
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Lega Pro Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-ternana-lecce-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130811
+DTEND;VALUE=DATE:20130812
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Lecce 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130811-ternana-lecce@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130811T184500Z
+DTEND:20130811T203000Z
+SUMMARY:Ternana 2-4 Lecce
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-ternana-catanzaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Catanzaro 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-ternana-catanzaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:Ternana 2-1 Catanzaro
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140824-udinese-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140824
+DTEND;VALUE=DATE:20140825
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | Udinese 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140824-udinese-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140824
+DTEND;VALUE=DATE:20140825
+SUMMARY:Udinese 5-1 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-ternana-bassano-virtus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Bassano Virtus 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-ternana-bassano-virtus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T183000Z
+DTEND:20150809T201500Z
+SUMMARY:Ternana 2-0 Bassano Virtus
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150814-crotone-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150814
+DTEND;VALUE=DATE:20150815
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | Crotone 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Ezio Scid
+ a\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150814-crotone-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150814T184500Z
+DTEND:20150814T203000Z
+SUMMARY:Crotone 1-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Ezio Scida\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-ternana-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160807
+DTEND;VALUE=DATE:20160808
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Pordenone 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Libero Liberati\
+ , Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-ternana-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160807T183000Z
+DTEND:20160807T201500Z
+SUMMARY:Ternana 2-0 Pordenone
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-cesena-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160813
+DTEND;VALUE=DATE:20160814
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | Cesena 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Dino Manu
+ zzi\, Cesena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-cesena-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160813T184500Z
+DTEND:20160813T203000Z
+SUMMARY:Cesena 2-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Dino Manuzzi\, Cesena
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-ternana-trapani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Trapani 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-ternana-trapani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170806T184500Z
+DTEND:20170806T203000Z
+SUMMARY:Ternana 0-1 Trapani
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-ternana-pontedera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Pontedera 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-ternana-pontedera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T183000Z
+DTEND:20180729T201500Z
+SUMMARY:Ternana 1-1 Pontedera
+DESCRIPTION:কোপ্পা ইতালিয়া\nTernana won 4–2 
+ on penalties.
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180804-carpi-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180804
+DTEND;VALUE=DATE:20180805
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Carpi 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Ettore Ma
+ nnucci\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180804-carpi-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180804T183000Z
+DTEND:20180804T201500Z
+SUMMARY:Carpi 0-2 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Ettore Mannucci\, Pisa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-sassuolo-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | US Sassuolo 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Mapei Stadium 
+ – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-sassuolo-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180812T183000Z
+DTEND:20180812T201500Z
+SUMMARY:US Sassuolo 5-1 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200922-ternana-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | AlbinoLeffe 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200922-ternana-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200922T183000Z
+DTEND:20200922T201500Z
+SUMMARY:Ternana 1-2 AlbinoLeffe
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210808-ternana-avellino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210808
+DTEND;VALUE=DATE:20210809
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ াথমিক পর্ব | 🏟️ | Avellino 🇮🇹
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Libero Li
+ berati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210808-ternana-avellino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210808T163000Z
+DTEND:20210808T181500Z
+SUMMARY:Ternana 1-1 Avellino
+DESCRIPTION:কোপ্পা ইতালিয়া\nTernana won 4–3 
+ on penalties.
+LOCATION:Stadio Libero Liberati\, Terni
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210816-bologna-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210816
+DTEND;VALUE=DATE:20210817
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Bologna 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Renato Da
+ ll'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210816-bologna-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210816T160000Z
+DTEND:20210816T174500Z
+SUMMARY:Bologna 4-5 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211214-venezia-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211214
+DTEND;VALUE=DATE:20211215
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Venezia 🇮🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Pier Luig
+ i Penzo\, Venice
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211214-venezia-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211214T140000Z
+DTEND:20211214T154500Z
+SUMMARY:Venezia 3-1 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Pier Luigi Penzo\, Venice
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220808-cremonese-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220808
+DTEND;VALUE=DATE:20220809
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Cremonese 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Paolo Maz
+ za\, Ferrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220808-cremonese-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220808T190000Z
+DTEND:20220808T204500Z
+SUMMARY:Cremonese 3-2 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Paolo Mazza\, Ferrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230813-salernitana-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Salernitana 🇮🇹
+DESCRIPTION:কিকঅফ: 17:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Arechi\, 
+ Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230813-salernitana-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230813T154500Z
+DTEND:20230813T173000Z
+SUMMARY:Salernitana 1-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250809-virtus-entella-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:TERNANA | কোপ্পা ইতালিয়া | প্র
+ াথমিক পর্ব | ✈️ | Virtus Entella 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Enrico Sa
+ nnazzari\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250809-virtus-entella-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250809T183000Z
+DTEND:20250809T201500Z
+SUMMARY:Virtus Entella 4-0 Ternana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Enrico Sannazzari\, Chiavari
+END:VEVENT
+END:VCALENDAR

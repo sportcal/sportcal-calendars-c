@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Muret · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-stade-bordelais-as-muret-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:AS MURET | 法国杯 | 第7轮 - E组 | ✈️ | Stade Bordelais 
+ 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade Saint
+ e Germaine\, Le Bouscat
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-stade-bordelais-as-muret@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T130000Z
+DTEND:20211113T144500Z
+SUMMARY:Stade Bordelais 2-1 AS Muret
+DESCRIPTION:法国杯
+LOCATION:Stade Sainte Germaine\, Le Bouscat
+END:VEVENT
+END:VCALENDAR

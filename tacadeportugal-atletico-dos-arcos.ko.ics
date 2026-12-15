@@ -7,8 +7,100 @@ X-WR-CALNAME:Atlético dos Arcos · 타사 드 포르투갈
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20190908-mirandela-atletico-dos-arcos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:ARCOS | 타사 드 포르투갈 | 첫 번째 라운드 | ✈️ | M
+ irandela 🇵🇹
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio São Sebastião\, Mirandela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-mirandela-atletico-dos-arcos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Mirandela 2-0 Atlético dos Arcos
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio São Sebastião\, Mirandela
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-atletico-dos-arcos-praiense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:ARCOS | 타사 드 포르투갈 | 두 번째 라운드 | 🏟️ | 
+ Praiense 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Municipal da Coutada\, Arcos de Valdevez
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-atletico-dos-arcos-praiense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Atlético dos Arcos 0-2 Praiense
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Municipal da Coutada\, Arcos de Valdevez
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lank-vilaverdense-atletico-dos-arcos-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:ARCOS | 타사 드 포르투갈 | 첫 번째 라운드 | ✈️ | L
+ änk Vilaverdense 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Campo Cruz do Reguengo\, Vila Verde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lank-vilaverdense-atletico-dos-arcos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Länk Vilaverdense 3-1 Atlético dos Arcos
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Campo Cruz do Reguengo\, Vila Verde
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-academica-sf-atletico-dos-arcos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:ARCOS | 타사 드 포르투갈 | 두 번째 라운드 | ✈️ | A
+ cadémica-SF 🇵🇹
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-academica-sf-atletico-dos-arcos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Académica-SF 1-2 Atlético dos Arcos
+DESCRIPTION:타사 드 포르투갈\n연장전 끝에.
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-vila-real-atletico-dos-arcos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:ARCOS | 타사 드 포르투갈 | 세 번째 라운드 | ✈️ | V
+ ila Real 🇵🇹
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-vila-real-atletico-dos-arcos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Vila Real 2-0 Atlético dos Arcos
+DESCRIPTION:타사 드 포르투갈
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260830-merelinense-atletico-dos-arcos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ARCOS | 타사 드 포르투갈 | 첫 번째 라운드 | ✈️ | M
@@ -18,7 +110,7 @@ DESCRIPTION:타사 드 포르투갈\n경기장: Estádio João Soares Vieir
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-merelinense-atletico-dos-arcos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Merelinense 2-0 Atlético dos Arcos

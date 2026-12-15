@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SD Logroñés · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 첫 번째 라운드 | 🏟️ 
+ | UD Logroñés 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Nuevo Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:SD Logroñés 2-1 UD Logroñés
+DESCRIPTION:코파 델 레이
+LOCATION:Nuevo Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 두 번째 라운드 | ✈️ |
+  Lucena 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Ciudad Deportiva\, Lucena (Córdoba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T190000Z
+DTEND:20120912T204500Z
+SUMMARY:Lucena 4-1 SD Logroñés
+DESCRIPTION:코파 델 레이
+LOCATION:Ciudad Deportiva\, Lucena (Córdoba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 첫 번째 라운드 | 🏟️ 
+ | SD Eibar 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T180000Z
+DTEND:20191217T194500Z
+SUMMARY:SD Logroñés 0-5 SD Eibar
+DESCRIPTION:코파 델 레이
+LOCATION:Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 첫 번째 라운드 | ✈️ |
+  Zamora CF 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Ruta de la Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T180000Z
+DTEND:20201223T194500Z
+SUMMARY:Zamora CF 2-1 SD Logroñés
+DESCRIPTION:코파 델 레이
+LOCATION:Ruta de la Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 첫 번째 라운드 | ✈️ |
+  Arenteiro 🇪🇸
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Espiñedo\, O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T193000Z
+DTEND:20211201T211500Z
+SUMMARY:Arenteiro 2-1 SD Logroñés
+DESCRIPTION:코파 델 레이
+LOCATION:Espiñedo\, O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:SD LOGROÑÉS | 코파 델 레이 | 첫 번째 라운드 - Grup 1 |
+  🏟️ | Racing de Santander 🇪🇸
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T183000Z
+DTEND:20251028T201500Z
+SUMMARY:SD Logroñés 0-4 Racing de Santander
+DESCRIPTION:코파 델 레이
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+END:VCALENDAR

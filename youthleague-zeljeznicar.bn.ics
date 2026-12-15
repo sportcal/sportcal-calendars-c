@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Željezničar · যুব লিগ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20180207-zeljeznicar-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180207
+DTEND;VALUE=DATE:20180208
+SUMMARY:ŽELJEZNIČAR | যুব লিগ | প্লে-অফ | 🏟️
+  | Atlético de Madrid 🇪🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · উয়েফা 
+ যুব লিগ\nস্টেডিয়াম: Stadion Grbavica\, Sa
+ rajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20180207-zeljeznicar-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180207T150000Z
+DTEND:20180207T164500Z
+SUMMARY:Željezničar 1-3 Atlético de Madrid
+DESCRIPTION:উয়েফা যুব লিগ
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,82 @@ X-WR-CALNAME:Ávila · 國王盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20241031-avila-oviedo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:ÁVILA | 國王盃 | 第一輪 | 🏟️ | Real Oviedo 🇪🇸
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
+ lfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241031-avila-oviedo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241031T190000Z
+DTEND:20241031T204500Z
+SUMMARY:Ávila 0-0 Real Oviedo
+DESCRIPTION:國王盃\nÁvila won 3–0 on penalties.
+LOCATION:Estadio Adolfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241203-avila-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:ÁVILA | 國王盃 | 第二輪 | 🏟️ | Real Valladolid 🇪🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Adolfo Suá
+ rez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241203-avila-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241203T180000Z
+DTEND:20241203T194500Z
+SUMMARY:Ávila 2-4 Real Valladolid
+DESCRIPTION:國王盃
+LOCATION:Adolfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-avila-aviles-industrial-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:ÁVILA | 國王盃 | 第一輪 - Grup 1 | 🏟️ | Avilés Industr
+ ial 🇪🇸
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
+ lfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-avila-aviles-industrial@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251030T190000Z
+DTEND:20251030T204500Z
+SUMMARY:Ávila 1-0 Avilés Industrial
+DESCRIPTION:國王盃
+LOCATION:Estadio Adolfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251204-avila-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251204
+DTEND;VALUE=DATE:20251205
+SUMMARY:ÁVILA | 國王盃 | 第二輪 - Grup 2 | 🏟️ | Rayo Vallecano 
+ 🇪🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
+ lfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251204-avila-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251204T180000Z
+DTEND:20251204T194500Z
+SUMMARY:Ávila 1-2 Rayo Vallecano
+DESCRIPTION:國王盃
+LOCATION:Estadio Adolfo Suárez\, Ávila
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261029-avila-unionistas-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:ÁVILA | 國王盃 | 第一輪 - Grup 1 | 🏟️ | Unionistas 🇪
@@ -18,7 +92,7 @@ DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261029-avila-unionistas@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261029T190000Z
 DTEND:20261029T204500Z
 SUMMARY:Ávila 1-0 Unionistas
@@ -27,7 +101,7 @@ LOCATION:Estadio Adolfo Suárez\, Ávila
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261203-avila-getafe-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:ÁVILA | 國王盃 | 第二輪 - Grup 1 | 🏟️ | Getafe 🇪🇸
@@ -36,7 +110,7 @@ DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261203-avila-getafe@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261203T180000Z
 DTEND:20261203T194500Z
 SUMMARY:Ávila 1-0 Getafe
@@ -45,7 +119,7 @@ LOCATION:Estadio Adolfo Suárez\, Ávila
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261217-avila-real-madrid-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:ÁVILA | 國王盃 | 32強賽 | 🏟️ | Real Madrid 🇪🇸
@@ -54,7 +128,7 @@ DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 國王盃\n球場: Estadio Ado
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261217-avila-real-madrid@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261217T200000Z
 DTEND:20261217T214500Z
 SUMMARY:Ávila - Real Madrid

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Villamuriel · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20241009-villamuriel-aurrera-de-vitoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:VILLAMURIEL | कोपा डेल रे | प्रारंभ
+ िक दौर | 🏟️ | Aurrerá de Vitoria 🇪🇸
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Rafael Vázquez Sedano\, Villamur
+ iel de Cerrato
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241009-villamuriel-aurrera-de-vitoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241009T173000Z
+DTEND:20241009T191500Z
+SUMMARY:Villamuriel 1-0 Aurrerá de Vitoria
+DESCRIPTION:कोपा डेल रे
+LOCATION:Rafael Vázquez Sedano\, Villamuriel de Cerrato
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-villamuriel-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:VILLAMURIEL | कोपा डेल रे | पहला दौ
+ र | 🏟️ | Rayo Vallecano 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Nueva Balastera\, Palencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-villamuriel-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T180000Z
+DTEND:20241029T194500Z
+SUMMARY:Villamuriel 0-5 Rayo Vallecano
+DESCRIPTION:कोपा डेल रे
+LOCATION:Nueva Balastera\, Palencia
+END:VEVENT
+END:VCALENDAR

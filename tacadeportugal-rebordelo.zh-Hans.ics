@@ -7,8 +7,81 @@ X-WR-CALNAME:Rebordelo · 葡萄牙杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20190908-fafe-rebordelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:REBORDELO | 葡萄牙杯 | 第一轮 | ✈️ | Fafe 🇵🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙杯\n球场: Parque M
+ unicipal dos Desportos de Fafe\, Fafe
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-fafe-rebordelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Fafe 3-0 Rebordelo
+DESCRIPTION:葡萄牙杯
+LOCATION:Parque Municipal dos Desportos de Fafe\, Fafe
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201028-rebordelo-varzim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201028
+DTEND;VALUE=DATE:20201029
+SUMMARY:REBORDELO | 葡萄牙杯 | 第二轮 | 🏟️ | Varzim 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo de
+  Jogos de Rebordelo\, Amarante
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201028-rebordelo-varzim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201028T150000Z
+DTEND:20201028T164500Z
+SUMMARY:Rebordelo 1-3 Varzim
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo de Jogos de Rebordelo\, Amarante
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-rebordelo-cinfaes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:REBORDELO | 葡萄牙杯 | 第二轮 | 🏟️ | Cinfães 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo de
+  Jogos de Rebordelo\, Rebordelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210925-rebordelo-cinfaes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Rebordelo 1-2 Cinfães
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo de Jogos de Rebordelo\, Rebordelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-rebordelo-montalegre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:REBORDELO | 葡萄牙杯 | 第一轮 | 🏟️ | Montalegre 🇵
+ 🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo de
+  Jogos de Rebordelo\, Rebordelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-rebordelo-montalegre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Rebordelo 0-5 Montalegre
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo de Jogos de Rebordelo\, Rebordelo
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260830-rebordelo-braganca-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:REBORDELO | 葡萄牙杯 | 第一轮 | 🏟️ | Bragança 🇵🇹
@@ -16,7 +89,7 @@ DESCRIPTION:葡萄牙杯
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-rebordelo-braganca@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Rebordelo 0-4 Bragança

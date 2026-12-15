@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hertha BSC · 青年欧冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20190219-hertha-bsc-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190219
+DTEND;VALUE=DATE:20190220
+SUMMARY:HERTHA | 青年欧冠 | 附加赛 | 🏟️ | Paris Saint-Germain 
+ 🇫🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Ol
+ ympiapark-Amateurstadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190219-hertha-bsc-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190219T150000Z
+DTEND:20190219T164500Z
+SUMMARY:Hertha BSC 2-1 Paris Saint-Germain
+DESCRIPTION:欧洲青年联赛
+LOCATION:Olympiapark-Amateurstadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190312-fc-barcelona-hertha-bsc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190312
+DTEND;VALUE=DATE:20190313
+SUMMARY:HERTHA | 青年欧冠 | 16强赛 | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Mi
+ ni Estadi\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190312-fc-barcelona-hertha-bsc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190312T170000Z
+DTEND:20190312T184500Z
+SUMMARY:FC Barcelona 3-0 Hertha BSC
+DESCRIPTION:欧洲青年联赛
+LOCATION:Mini Estadi\, Barcelona
+END:VEVENT
+END:VCALENDAR

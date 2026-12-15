@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:União de Tomar · タッサ・デ・ポルトガル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-idanhense-uniao-de-tomar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:UNIÃO DE TOMAR | タッサ・デ・ポルトガル | 第1ラウン
+ ド | ✈️ | Idanhense 🇵🇹
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · タッサ・デ・ポ
+ ルトガル\nスタジアム: Municipal de Idanha-a-Nova\, Idanha-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-idanhense-uniao-de-tomar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Idanhense 1-2 União de Tomar
+DESCRIPTION:タッサ・デ・ポルトガル
+LOCATION:Municipal de Idanha-a-Nova\, Idanha-a-Nova
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-uniao-de-tomar-vilafranquense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:UNIÃO DE TOMAR | タッサ・デ・ポルトガル | 第2ラウン
+ ド | 🏟️ | Vilafranquense 🇵🇹
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · タッサ・デ・ポ
+ ルトガル\nスタジアム: Municipal de Tomar\, Tomar
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-uniao-de-tomar-vilafranquense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:União de Tomar 0-3 Vilafranquense
+DESCRIPTION:タッサ・デ・ポルトガル
+LOCATION:Municipal de Tomar\, Tomar
+END:VEVENT
+END:VCALENDAR

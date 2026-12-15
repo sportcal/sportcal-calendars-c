@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santa Marta de Penaguião · तासा दे पुर्
+ तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-santa-marta-de-penaguiao-leixoes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:SANTA MARTA DE PENAGUIÃO | तासा दे पुर्तग
+ ाल | दूसरा दौर | 🏟️ | Leixões 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio Municipal
+  de Santa Marta de Penaguião\, Santa Marta de Penaguião
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-santa-marta-de-penaguiao-leixoes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Santa Marta de Penaguião 1-5 Leixões
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal de Santa Marta de Penaguião\, Santa Marta de P
+ enaguião
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-santa-marta-de-penaguiao-camacha-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:SANTA MARTA DE PENAGUIÃO | तासा दे पुर्तग
+ ाल | पहला दौर | 🏟️ | Camacha 🇵🇹
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio Municipal
+  Santa Marta Penaguião\, Santa Marta de Penaguião
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-santa-marta-de-penaguiao-camacha@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T100000Z
+DTEND:20210911T114500Z
+SUMMARY:Santa Marta de Penaguião 0-3 Camacha
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal Santa Marta Penaguião\, Santa Marta de Penagui
+ ão
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SD Logroñés · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบแ
+ รก | 🏟️ | UD Logroñés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Nuevo Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:SD Logroñés 2-1 UD Logroñés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Nuevo Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบท
+ ี่สอง | ✈️ | Lucena 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad Deportiva\, Lucena (Córd
+ oba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T190000Z
+DTEND:20120912T204500Z
+SUMMARY:Lucena 4-1 SD Logroñés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ciudad Deportiva\, Lucena (Córdoba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบแ
+ รก | 🏟️ | SD Eibar 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T180000Z
+DTEND:20191217T194500Z
+SUMMARY:SD Logroñés 0-5 SD Eibar
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบแ
+ รก | ✈️ | Zamora CF 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ruta de la Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T180000Z
+DTEND:20201223T194500Z
+SUMMARY:Zamora CF 2-1 SD Logroñés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ruta de la Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบแ
+ รก | ✈️ | Arenteiro 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Espiñedo\, O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T193000Z
+DTEND:20211201T211500Z
+SUMMARY:Arenteiro 2-1 SD Logroñés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Espiñedo\, O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:SD LOGROÑÉS | โกปา เดล เรย์ | รอบแ
+ รก - Grup 1 | 🏟️ | Racing de Santander 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Estadio Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T183000Z
+DTEND:20251028T201500Z
+SUMMARY:SD Logroñés 0-4 Racing de Santander
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Istres · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-petit-bard-montpellier-fc-istres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:FC ISTRES | 法国杯 | 第7轮 | ✈️ | FC Petit-Bard Montpellie
+ r 🇫🇷
+DESCRIPTION:法国杯
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-petit-bard-montpellier-fc-istres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:FC Petit-Bard Montpellier 0-1 FC Istres
+DESCRIPTION:法国杯
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-fc-bressuire-fc-istres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:FC ISTRES | 法国杯 | 第8轮 | ✈️ | FC Bressuire 🇫🇷
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 法国杯\n球场: Stade Alain
+  Métayer\, Bressuire
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-fc-bressuire-fc-istres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T173000Z
+DTEND:20141206T191500Z
+SUMMARY:FC Bressuire 2-1 FC Istres
+DESCRIPTION:法国杯
+LOCATION:Stade Alain Métayer\, Bressuire
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-fc-istres-nimes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:FC ISTRES | 法国杯 | 第7轮 - B组 | 🏟️ | Nîmes 🇫🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Stade Parse
+ main\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-fc-istres-nimes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T160000Z
+DTEND:20161112T174500Z
+SUMMARY:FC Istres 3-2 Nîmes
+DESCRIPTION:法国杯
+LOCATION:Stade Parsemain\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-fc-istres-rodez-af-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:FC ISTRES | 法国杯 | 第8轮 - C组 | 🏟️ | Rodez AF 🇫
+ 🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Stade Parse
+ main\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-fc-istres-rodez-af@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161203T160000Z
+DTEND:20161203T174500Z
+SUMMARY:FC Istres 1-0 Rodez AF
+DESCRIPTION:法国杯
+LOCATION:Stade Parsemain\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170108-fc-istres-gs-consolat-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:FC ISTRES | 法国杯 | 64强赛 - C组 | 🏟️ | GS Consolat 
+ 🇫🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Stade Parse
+ main\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170108-fc-istres-gs-consolat@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170108T160000Z
+DTEND:20170108T174500Z
+SUMMARY:FC Istres 1-3 GS Consolat
+DESCRIPTION:法国杯
+LOCATION:Stade Parsemain\, Fos-sur-Mer
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-cannet-rocheville-fc-istres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:FC ISTRES | 法国杯 | 第7轮 - D组 | ✈️ | ES Cannet Rochevi
+ lle 🇫🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Stade Maill
+ an\, Le Cannet
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-cannet-rocheville-fc-istres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T160000Z
+DTEND:20211113T174500Z
+SUMMARY:ES Cannet Rocheville 3-2 FC Istres
+DESCRIPTION:法国杯
+LOCATION:Stade Maillan\, Le Cannet
+END:VEVENT
+END:VCALENDAR

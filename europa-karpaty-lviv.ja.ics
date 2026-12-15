@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karpaty Lviv · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20100916-karpaty-lviv-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:KARPATY | ヨーロッパリーグ | 第1節 | 🏟️ | Borussia D
+ ortmund 🇩🇪
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100916-karpaty-lviv-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100916T190500Z
+DTEND:20100916T205000Z
+SUMMARY:Karpaty Lviv 3-4 Borussia Dortmund
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-paris-saint-germain-karpaty-lviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100930
+DTEND;VALUE=DATE:20101001
+SUMMARY:KARPATY | ヨーロッパリーグ | 第2節 | ✈️ | Paris Saint
+ -Germain 🇫🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-paris-saint-germain-karpaty-lviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100930T170000Z
+DTEND:20100930T184500Z
+SUMMARY:Paris Saint-Germain 2-0 Karpaty Lviv
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-karpaty-lviv-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101021
+DTEND;VALUE=DATE:20101022
+SUMMARY:KARPATY | ヨーロッパリーグ | 第3節 | 🏟️ | Sevilla FC
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-karpaty-lviv-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101021T170000Z
+DTEND:20101021T184500Z
+SUMMARY:Karpaty Lviv 0-1 Sevilla FC
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-sevilla-fc-karpaty-lviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101104
+DTEND;VALUE=DATE:20101105
+SUMMARY:KARPATY | ヨーロッパリーグ | 第4節 | ✈️ | Sevilla FC
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-sevilla-fc-karpaty-lviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101104T200500Z
+DTEND:20101104T215000Z
+SUMMARY:Sevilla FC 4-0 Karpaty Lviv
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101202-borussia-dortmund-karpaty-lviv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101202
+DTEND;VALUE=DATE:20101203
+SUMMARY:KARPATY | ヨーロッパリーグ | 第5節 | ✈️ | Borussia Do
+ rtmund 🇩🇪
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101202-borussia-dortmund-karpaty-lviv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101202T180000Z
+DTEND:20101202T194500Z
+SUMMARY:Borussia Dortmund 3-0 Karpaty Lviv
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101215-karpaty-lviv-paris-saint-germain-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101215
+DTEND;VALUE=DATE:20101216
+SUMMARY:KARPATY | ヨーロッパリーグ | 第6節 | 🏟️ | Paris Sain
+ t-Germain 🇫🇷
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101215-karpaty-lviv-paris-saint-germain@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101215T200500Z
+DTEND:20101215T215000Z
+SUMMARY:Karpaty Lviv 1-1 Paris Saint-Germain
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+END:VCALENDAR

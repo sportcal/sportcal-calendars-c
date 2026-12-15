@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Panazol · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-panazol-olympique-ales-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AS PANAZOL | 法国杯 | Combined Nouvelle-Aquitaine and Occitanie 
+ group | 🏟️ | Olympique Alès 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade de Mo
+ rpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-panazol-olympique-ales@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T130000Z
+DTEND:20210207T144500Z
+SUMMARY:AS Panazol 0-3 Olympique Alès
+DESCRIPTION:法国杯
+LOCATION:Stade de Morpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-panazol-us-senart-moissy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:AS PANAZOL | 法国杯 | 第7轮 - H组 | 🏟️ | US Sénart-Mois
+ sy 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade de Mo
+ rpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-panazol-us-senart-moissy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211114T130000Z
+DTEND:20211114T144500Z
+SUMMARY:AS Panazol 2-1 US Sénart-Moissy
+DESCRIPTION:法国杯
+LOCATION:Stade de Morpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-as-panazol-angouleme-charente-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:AS PANAZOL | 法国杯 | 第8轮 - H组 | 🏟️ | Angoulême Char
+ ente FC 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade de Mo
+ rpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-as-panazol-angouleme-charente-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211128T130000Z
+DTEND:20211128T144500Z
+SUMMARY:AS Panazol 1-1 Angoulême Charente FC
+DESCRIPTION:法国杯\nAS Panazol won 4–3 on penalties.
+LOCATION:Stade de Morpiènas\, Panazol
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-as-panazol-as-vitre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211218
+DTEND;VALUE=DATE:20211219
+SUMMARY:AS PANAZOL | 法国杯 | 64强赛 - A组 | 🏟️ | AS Vitré 🇫
+ 🇷
+DESCRIPTION:开赛: 13:45 (Europe/Madrid) · 法国杯\n球场: Stade Saint
+ -Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211218-as-panazol-as-vitre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211218T124500Z
+DTEND:20211218T143000Z
+SUMMARY:AS Panazol 1-1 AS Vitré
+DESCRIPTION:法国杯\nAS Vitré won 4–3 on penalties.
+LOCATION:Stade Saint-Lazare\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-fa-morlaas-est-bearn-as-panazol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:AS PANAZOL | 法国杯 | 第7轮 - Group 7G | ✈️ | FA Morlaàs 
+ Est Béarn 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade de la
+  Hourquie\, Morlaàs
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-fa-morlaas-est-bearn-as-panazol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231119T130000Z
+DTEND:20231119T144500Z
+SUMMARY:FA Morlaàs Est Béarn 0-1 AS Panazol
+DESCRIPTION:法国杯
+LOCATION:Stade de la Hourquie\, Morlaàs
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231210-bergerac-perigord-fc-as-panazol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:AS PANAZOL | 法国杯 | 第8轮 - Group 8G | ✈️ | Bergerac Pé
+ rigord FC 🇫🇷
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 法国杯\n球场: Stade de Ca
+ mpréal\, Bergerac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231210-bergerac-perigord-fc-as-panazol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231210T123000Z
+DTEND:20231210T141500Z
+SUMMARY:Bergerac Périgord FC 4-2 AS Panazol
+DESCRIPTION:法国杯
+LOCATION:Stade de Campréal\, Bergerac
+END:VEVENT
+END:VCALENDAR

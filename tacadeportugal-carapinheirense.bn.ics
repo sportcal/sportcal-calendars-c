@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Carapinheirense · তাসা দে পোর্তুগ
+ াল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-calvao-carapinheirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:CARAPINHEIRENSE | তাসা দে পোর্তুগাল |
+  প্রথম রাউন্ড | ✈️ | Calvão 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Padre B
+ aptista\, Calvão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-calvao-carapinheirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Calvão 0-1 Carapinheirense
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo Padre Baptista\, Calvão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-carapinheirense-pinhalnovense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:CARAPINHEIRENSE | তাসা দে পোর্তুগাল |
+  দ্বিতীয় রাউন্ড | 🏟️ | Pinhalnovense 
+ 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo S. Pedr
+ o\, Montemor-o-Velho
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-carapinheirense-pinhalnovense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Carapinheirense 0-2 Pinhalnovense
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo S. Pedro\, Montemor-o-Velho
+END:VEVENT
+END:VCALENDAR

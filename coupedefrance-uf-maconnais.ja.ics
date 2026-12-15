@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UF Mâconnais · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-uf-maconnais-as-lyon-duchere-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | ラウンド7 -
+  グループD | 🏟️ | AS Lyon-Duchère 🇫🇷
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-uf-maconnais-as-lyon-duchere@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:UF Mâconnais 1-3 AS Lyon-Duchère
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-uf-maconnais-union-cosnoise-sportive-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | Combined Paris-
+ Île-de-France and Bourgogne-Franche-Comté group | 🏟️ | Union Cosnoi
+ se Sportive 🇫🇷
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-uf-maconnais-union-cosnoise-sportive@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:UF Mâconnais 2-1 Union Cosnoise Sportive
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210214-racing-besancon-uf-maconnais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210214
+DTEND;VALUE=DATE:20210215
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | Combined Paris-
+ Île-de-France and Bourgogne-Franche-Comté group | ✈️ | Racing Besan
+ çon 🇫🇷
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Léo Lagrange\, Besançon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210214-racing-besancon-uf-maconnais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210214T123000Z
+DTEND:20210214T141500Z
+SUMMARY:Racing Besançon 0-1 UF Mâconnais
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Léo Lagrange\, Besançon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210221-uf-maconnais-fc-saint-louis-neuweg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210221
+DTEND;VALUE=DATE:20210222
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | Amateur path - 
+ グループB | 🏟️ | FC Saint-Louis Neuweg 🇫🇷
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210221-uf-maconnais-fc-saint-louis-neuweg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210221T140000Z
+DTEND:20210221T154500Z
+SUMMARY:UF Mâconnais 0-0 FC Saint-Louis Neuweg
+DESCRIPTION:クープ・ドゥ・フランス\nFC Saint-Louis Neuweg won 4
+ –2 on penalties.
+LOCATION:Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221029-velay-fc-uf-maconnais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | ラウンド7 -
+  Group 7H | ✈️ | Velay FC 🇫🇷
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Guy Roux\, Saint-Paulien
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221029-velay-fc-uf-maconnais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221029T120000Z
+DTEND:20221029T134500Z
+SUMMARY:Velay FC 2-3 UF Mâconnais
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Guy Roux\, Saint-Paulien
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221119-fc-chamalieres-uf-maconnais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221119
+DTEND;VALUE=DATE:20221120
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | ラウンド8 -
+  Group 8H | ✈️ | FC Chamalières 🇫🇷
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Complexe Sportif Claude Wolff\, Chamalière
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221119-fc-chamalieres-uf-maconnais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221119T160000Z
+DTEND:20221119T174500Z
+SUMMARY:FC Chamalières 4-1 UF Mâconnais
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Complexe Sportif Claude Wolff\, Chamalières
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-uf-maconnais-louhans-cuiseaux-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
+SUMMARY:UF MÂCONNAIS | クープ・ドゥ・フランス | ラウンド7 -
+  Group 7C | 🏟️ | Louhans-Cuiseaux FC 🇫🇷
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Pierre Guérin\, Mâcon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-uf-maconnais-louhans-cuiseaux-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231118T170000Z
+DTEND:20231118T184500Z
+SUMMARY:UF Mâconnais 1-2 Louhans-Cuiseaux FC
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Pierre Guérin\, Mâcon
+END:VEVENT
+END:VCALENDAR

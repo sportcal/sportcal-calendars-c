@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Oberschaeffolsheim · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191117-us-oberschaeffolsheim-us-raon-l-etape-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191117
+DTEND;VALUE=DATE:20191118
+SUMMARY:US OBERSCHAEFFOLSHEIM | कूप दे फ्रांस | द
+ ौर 7 - Group 7F | 🏟️ | US Raon-l'Étape 🇫🇷
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Municipal\, Geispolshe
+ im
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191117-us-oberschaeffolsheim-us-raon-l-etape@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191117T140000Z
+DTEND:20191117T154500Z
+SUMMARY:US Oberschaeffolsheim 1-3 US Raon-l'Étape
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Municipal\, Geispolsheim
+END:VEVENT
+END:VCALENDAR

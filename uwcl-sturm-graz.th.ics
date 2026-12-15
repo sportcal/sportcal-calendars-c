@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sturm Graz · ยูฟ่า วีเมนส์ แชม
+ เปียนส์ลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20161005-sturm-graz-fc-zurich-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161005
+DTEND;VALUE=DATE:20161006
+SUMMARY:STURM GRAZ | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบ 32 ทีม | 🏟️ | FC Zürich W
+ omen
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Trainingszentrum Messendorf\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20161005-sturm-graz-fc-zurich-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161005T160000Z
+DTEND:20161005T174500Z
+SUMMARY:Sturm Graz 0-6 FC Zürich Women
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Trainingszentrum Messendorf\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20161012-fc-zurich-women-sturm-graz-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:STURM GRAZ | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบ 32 ทีม | ✈️ | FC Zürich Wo
+ men
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Letzigrund\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20161012-fc-zurich-women-sturm-graz@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161012T170000Z
+DTEND:20161012T184500Z
+SUMMARY:FC Zürich Women 3-0 Sturm Graz
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Letzigrund\, Zürich
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,201 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Genk · ยูธลีก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20190917-red-bull-salzburg-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190917
+DTEND;VALUE=DATE:20190918
+SUMMARY:GENK | ยูธลีก | นัด1 | ✈️ | Red Bull Salzburg
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20190917-red-bull-salzburg-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190917T130000Z
+DTEND:20190917T144500Z
+SUMMARY:Red Bull Salzburg 1-1 Genk
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191002-genk-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191002
+DTEND;VALUE=DATE:20191003
+SUMMARY:GENK | ยูธลีก | นัด2 | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191002-genk-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191002T110000Z
+DTEND:20191002T124500Z
+SUMMARY:Genk 3-1 Napoli
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191023-genk-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191023
+DTEND;VALUE=DATE:20191024
+SUMMARY:GENK | ยูธลีก | นัด3 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191023-genk-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191023T120000Z
+DTEND:20191023T134500Z
+SUMMARY:Genk 0-2 Liverpool
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191105-liverpool-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191105
+DTEND;VALUE=DATE:20191106
+SUMMARY:GENK | ยูธลีก | นัด4 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Liverpool FC Academy Training Gro
+ und\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191105-liverpool-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191105T150000Z
+DTEND:20191105T164500Z
+SUMMARY:Liverpool 0-1 Genk
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Liverpool FC Academy Training Ground\, Kirkby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191127-genk-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:GENK | ยูธลีก | นัด5 | 🏟️ | Red Bull Salzbur
+ g
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191127-genk-red-bull-salzburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191127T130000Z
+DTEND:20191127T144500Z
+SUMMARY:Genk 0-2 Red Bull Salzburg
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Luminus Arena stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191210-napoli-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191210
+DTEND;VALUE=DATE:20191211
+SUMMARY:GENK | ยูธลีก | นัด6 | ✈️ | Napoli 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Stadio Comunale Pasquale Ianniell
+ o\, Frattamaggiore
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20191210-napoli-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191210T120000Z
+DTEND:20191210T134500Z
+SUMMARY:Napoli 0-0 Genk
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Stadio Comunale Pasquale Ianniello\, Frattamaggiore
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220209-genk-chelsea-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220209
+DTEND;VALUE=DATE:20220210
+SUMMARY:GENK | ยูธลีก | รอบเพลย์ออฟ | 
+ 🏟️ | Chelsea
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Cegeka Arena – Stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220209-genk-chelsea@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220209T150000Z
+DTEND:20220209T164500Z
+SUMMARY:Genk 5-1 Chelsea
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Cegeka Arena – Stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220302-liverpool-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:GENK | ยูธลีก | รอบ 16 ทีม | ✈️ | Liver
+ pool 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Liverpool FC Academy Training Gro
+ und\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20220302-liverpool-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220302T140000Z
+DTEND:20220302T154500Z
+SUMMARY:Liverpool 1-1 Genk
+DESCRIPTION:ยูฟ่า ยูธลีก\nLiverpool won 4–3 on pena
+ lties.
+LOCATION:Liverpool FC Academy Training Ground\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230208-genk-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:GENK | ยูธลีก | รอบเพลย์ออฟ | 
+ 🏟️ | Juventus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Cegeka Arena - Stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230208-genk-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230208T150000Z
+DTEND:20230208T164500Z
+SUMMARY:Genk 0-0 Juventus
+DESCRIPTION:ยูฟ่า ยูธลีก\nGenk won 4–3 on penalties
+ .
+LOCATION:Cegeka Arena - Stadium B\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230301-atletico-madrid-genk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230301
+DTEND;VALUE=DATE:20230302
+SUMMARY:GENK | ยูธลีก | รอบ 16 ทีม | ✈️ | Atlé
+ tico de Madrid 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Metropolitano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230301-atletico-madrid-genk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230301T180000Z
+DTEND:20230301T194500Z
+SUMMARY:Atlético de Madrid 4-1 Genk
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Metropolitano Stadium\, Madrid
+END:VEVENT
+END:VCALENDAR

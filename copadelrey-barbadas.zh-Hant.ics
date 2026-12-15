@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barbadás · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20221019-barbadas-atletico-lugones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:BARBADÁS | 國王盃 | 預賽輪 | 🏟️ | Atlético Lugones 
+ 🇪🇸
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 國王盃\n球場: Os Carrís\
+ , Barbadás
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221019-barbadas-atletico-lugones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221019T183000Z
+DTEND:20221019T201500Z
+SUMMARY:Barbadás 2-1 Atlético Lugones
+DESCRIPTION:國王盃
+LOCATION:Os Carrís\, Barbadás
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221112-barbadas-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:BARBADÁS | 國王盃 | 第一輪 | 🏟️ | Real Valladolid 🇪
+ 🇸
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 國王盃\n球場: O Couto\, O
+ urense
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221112-barbadas-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221112T150000Z
+DTEND:20221112T164500Z
+SUMMARY:Barbadás 0-2 Real Valladolid
+DESCRIPTION:國王盃
+LOCATION:O Couto\, Ourense
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,383 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shamrock Rovers · คอนเฟอเรนซ์ลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด1 
+ | 🏟️ | Djurgården
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220908-shamrock-rovers-djurgarden@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Shamrock Rovers 0-0 Djurgården
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด2 
+ | ✈️ | KAA Gent 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Planet Gr
+ oup Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20220915-kaa-gent-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:KAA Gent 3-0 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Planet Group Arena\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด3 
+ | ✈️ | Molde
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221006-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T164500Z
+DTEND:20221006T183000Z
+SUMMARY:Molde 3-0 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด4 
+ | 🏟️ | Molde
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221013-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T190000Z
+DTEND:20221013T204500Z
+SUMMARY:Shamrock Rovers 0-2 Molde
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด5 
+ | 🏟️ | KAA Gent 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221027-shamrock-rovers-kaa-gent@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:Shamrock Rovers 1-1 KAA Gent
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด6 
+ | ✈️ | Djurgården
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20221103-djurgarden-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Djurgården 1-0 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241003
+DTEND;VALUE=DATE:20241004
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด1 
+ | 🏟️ | APOEL
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241003-shamrock-rovers-apoel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241003T190000Z
+DTEND:20241003T204500Z
+SUMMARY:Shamrock Rovers 1-1 APOEL
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241024
+DTEND;VALUE=DATE:20241025
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด2 
+ | ✈️ | Larne
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241024-larne-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241024T164500Z
+DTEND:20241024T183000Z
+SUMMARY:Larne 1-4 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241107
+DTEND;VALUE=DATE:20241108
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด3 
+ | 🏟️ | The New Saints
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241107-shamrock-rovers-the-new-saints@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241107T174500Z
+DTEND:20241107T193000Z
+SUMMARY:Shamrock Rovers 2-1 The New Saints
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241128
+DTEND;VALUE=DATE:20241129
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด4 
+ | ✈️ | Rapid Wien
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241128-rapid-wien-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241128T200000Z
+DTEND:20241128T214500Z
+SUMMARY:Rapid Wien 1-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241212
+DTEND;VALUE=DATE:20241213
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด5 
+ | 🏟️ | Borac Banja Luka 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241212-shamrock-rovers-borac-banja-luka@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241212T200000Z
+DTEND:20241212T214500Z
+SUMMARY:Shamrock Rovers 3-0 Borac Banja Luka
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด6 
+ | ✈️ | Chelsea
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20241219-chelsea-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241219T200000Z
+DTEND:20241219T214500Z
+SUMMARY:Chelsea 5-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250213
+DTEND;VALUE=DATE:20250214
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | รอบ
+ เพลย์ออฟ | ✈️ | Molde
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250213-molde-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250213T174500Z
+DTEND:20250213T193000Z
+SUMMARY:Molde 0-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250220
+DTEND;VALUE=DATE:20250221
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | รอบ
+ เพลย์ออฟ | 🏟️ | Molde
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20250220-shamrock-rovers-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250220T200000Z
+DTEND:20250220T214500Z
+SUMMARY:Shamrock Rovers 0-1 Molde
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด1 
+ | ✈️ | Sparta Praag 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Stadion L
+ etná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251002-sparta-praag-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251002T190000Z
+DTEND:20251002T204500Z
+SUMMARY:Sparta Praag 4-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด2 
+ | 🏟️ | Celje 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Tallaght 
+ Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251023-shamrock-rovers-celje@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251023T200000Z
+DTEND:20251023T214500Z
+SUMMARY:Shamrock Rovers 0-2 Celje
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด3 
+ | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Agia Soph
+ ia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251106-aek-athene-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251106T164500Z
+DTEND:20251106T183000Z
+SUMMARY:AEK Athene 1-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Agia Sophia Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251127
+DTEND;VALUE=DATE:20251128
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด4 
+ | 🏟️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Tallaght 
+ Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251127-shamrock-rovers-shakhtar-donetsk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251127T210000Z
+DTEND:20251127T224500Z
+SUMMARY:Shamrock Rovers 1-2 Shakhtar Donetsk
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251211
+DTEND;VALUE=DATE:20251212
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด5 
+ | ✈️ | Breiðablik
+DESCRIPTION:เริ่มแข่ง: 19:45 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Laugardal
+ svöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251211-brei-ablik-shamrock-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251211T184500Z
+DTEND:20251211T203000Z
+SUMMARY:Breiðablik 3-1 Shamrock Rovers
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251218
+DTEND;VALUE=DATE:20251219
+SUMMARY:SHAMROCK | คอนเฟอเรนซ์ลีก | นัด6 
+ | 🏟️ | Ħamrun Spartans
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
+ ่า คอนเฟอเรนซ์ลีก\nสนาม: Tallaght 
+ Stadium\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:conference-20251218-shamrock-rovers-amrun-spartans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251218T210000Z
+DTEND:20251218T224500Z
+SUMMARY:Shamrock Rovers 3-1 Ħamrun Spartans
+DESCRIPTION:ยูฟ่า คอนเฟอเรนซ์ลีก
+LOCATION:Tallaght Stadium\, Dublin
+END:VEVENT
+END:VCALENDAR

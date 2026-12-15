@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Noisy-le-Sec · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-golden-lion-dh-noisy-le-sec-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:NOISY-LE-SEC | 法国杯 | 第7轮 | ✈️ | Golden Lion (DH ) 
+ 🇫🇷
+DESCRIPTION:开赛: 00:30 (Europe/Madrid) · 法国杯\n球场: Stade Pierr
+ e Aliker\, Saint-Joseph
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-golden-lion-dh-noisy-le-sec@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T233000Z
+DTEND:20151115T011500Z
+SUMMARY:Golden Lion (DH ) 1-1 Noisy-le-Sec
+DESCRIPTION:法国杯\nGolden Lion (DH ) won 12–11 on penalties.
+LOCATION:Stade Pierre Aliker\, Saint-Joseph
+END:VEVENT
+END:VCALENDAR

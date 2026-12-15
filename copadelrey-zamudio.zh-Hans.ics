@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zamudio · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20160831-barakaldo-zamudio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:ZAMUDIO | 国王杯 | 第一轮 | ✈️ | Barakaldo 🇪🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 国王杯\n球场: Lasesarre\,
+  Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-barakaldo-zamudio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T183000Z
+DTEND:20160831T201500Z
+SUMMARY:Barakaldo 4-0 Zamudio
+DESCRIPTION:国王杯
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+END:VCALENDAR

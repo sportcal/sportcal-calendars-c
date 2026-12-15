@@ -7,8 +7,28 @@ X-WR-CALNAME:Cuarte · কোপা দেল রে
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20241031-cuarte-racing-ferrol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:CUARTE | কোপা দেল রে | প্রথম রাউ
+ ন্ড | 🏟️ | Racing Ferrol 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Nuevo Municipal\, Cuarte de Hu
+ erva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241031-cuarte-racing-ferrol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241031T200000Z
+DTEND:20241031T214500Z
+SUMMARY:Cuarte 1-3 Racing Ferrol
+DESCRIPTION:কোপা দেল রে
+LOCATION:Nuevo Municipal\, Cuarte de Huerva
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261027-cuarte-girona-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:CUARTE | কোপা দেল রে | প্রথম রাউ
@@ -19,7 +39,7 @@ DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · কোপা দে
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-cuarte-girona@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T173000Z
 DTEND:20261027T191500Z
 SUMMARY:Cuarte 0-2 Girona FC

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trancoso · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-agueda-trancoso-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:TRANCOSO | ตาซาเดโปรตุเกส | รอบ
+ แรก | ✈️ | Águeda 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal de Ág
+ ueda\, Águeda
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-agueda-trancoso@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Águeda 2-1 Trancoso
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal de Águeda\, Águeda
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-castro-daire-trancoso-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:TRANCOSO | ตาซาเดโปรตุเกส | รอบ
+ แรก | ✈️ | Castro Daire 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Complexo Desportivo Castr
+ o Daire\, Castro Daire
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-castro-daire-trancoso@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Castro Daire 1-0 Trancoso
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Complexo Desportivo Castro Daire\, Castro Daire
+END:VEVENT
+END:VCALENDAR

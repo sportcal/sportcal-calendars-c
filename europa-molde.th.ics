@@ -1,0 +1,567 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Molde · ยูโรปาลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-fc-kopenhagen-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:MOLDE | ยูโรปาลีก | นัด1 | ✈️ | FC Kope
+ nhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Parken Stadium\, Copenha
+ gen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-fc-kopenhagen-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:FC Kopenhagen 2-1 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-molde-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:MOLDE | ยูโรปาลีก | นัด2 | 🏟️ | VfB St
+ uttgart 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-molde-vfb-stuttgart@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:Molde 2-0 VfB Stuttgart
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-fcsb-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:MOLDE | ยูโรปาลีก | นัด3 | ✈️ | FCSB
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Arena Națională\, Buch
+ arest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-fcsb-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:FCSB 2-0 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Arena Națională\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-molde-fcsb-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:MOLDE | ยูโรปาลีก | นัด4 | 🏟️ | FCSB
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-molde-fcsb@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:Molde 1-2 FCSB
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-molde-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:MOLDE | ยูโรปาลีก | นัด5 | 🏟️ | FC Kop
+ enhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-molde-fc-kopenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:Molde 1-2 FC Kopenhagen
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-vfb-stuttgart-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:MOLDE | ยูโรปาลีก | นัด6 | ✈️ | VfB Stu
+ ttgart 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Mercedes-Benz Arena\, St
+ uttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-vfb-stuttgart-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:VfB Stuttgart 0-1 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-fenerbahce-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150917
+DTEND;VALUE=DATE:20150918
+SUMMARY:MOLDE | ยูโรปาลีก | นัด1 | ✈️ | Fenerba
+ hçe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Şükrü Saracoğlu Stad
+ ium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20150917-fenerbahce-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150917T170000Z
+DTEND:20150917T184500Z
+SUMMARY:Fenerbahçe 1-3 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-molde-ajax-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151001
+DTEND;VALUE=DATE:20151002
+SUMMARY:MOLDE | ยูโรปาลีก | นัด2 | 🏟️ | Ajax 
+ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151001-molde-ajax@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151001T190500Z
+DTEND:20151001T205000Z
+SUMMARY:Molde 1-1 Ajax
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-molde-celtic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151022
+DTEND;VALUE=DATE:20151023
+SUMMARY:MOLDE | ยูโรปาลีก | นัด3 | 🏟️ | Celtic
+  🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151022-molde-celtic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151022T190500Z
+DTEND:20151022T205000Z
+SUMMARY:Molde 3-1 Celtic
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-celtic-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151105
+DTEND;VALUE=DATE:20151106
+SUMMARY:MOLDE | ยูโรปาลีก | นัด4 | ✈️ | Celtic 
+ 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151105-celtic-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151105T180000Z
+DTEND:20151105T194500Z
+SUMMARY:Celtic 1-2 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-molde-fenerbahce-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151126
+DTEND;VALUE=DATE:20151127
+SUMMARY:MOLDE | ยูโรปาลีก | นัด5 | 🏟️ | Fenerb
+ ahçe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151126-molde-fenerbahce@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151126T200500Z
+DTEND:20151126T215000Z
+SUMMARY:Molde 0-2 Fenerbahçe
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-ajax-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151210
+DTEND;VALUE=DATE:20151211
+SUMMARY:MOLDE | ยูโรปาลีก | นัด6 | ✈️ | Ajax 
+ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Amsterdam Arena\, Amster
+ dam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20151210-ajax-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151210T180000Z
+DTEND:20151210T194500Z
+SUMMARY:Ajax 1-1 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Amsterdam Arena\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160218-sevilla-fc-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160218
+DTEND;VALUE=DATE:20160219
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 32 ทีม | ✈
+ ️ | Sevilla FC
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Ramón Sánchez Pizjuán
+ \, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160218-sevilla-fc-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160218T180000Z
+DTEND:20160218T194500Z
+SUMMARY:Sevilla FC 3-0 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160225-molde-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160225
+DTEND;VALUE=DATE:20160226
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 32 ทีม | 🏟
+ ️ | Sevilla FC
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20160225-molde-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160225T200500Z
+DTEND:20160225T215000Z
+SUMMARY:Molde 1-0 Sevilla FC
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aker Stadion\, Molde
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201022-dundalk-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201022
+DTEND;VALUE=DATE:20201023
+SUMMARY:MOLDE | ยูโรปาลีก | นัด1 | ✈️ | Dundalk
+DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201022-dundalk-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201022T165500Z
+DTEND:20201022T184000Z
+SUMMARY:Dundalk 1-2 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201029-molde-rapid-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201029
+DTEND;VALUE=DATE:20201030
+SUMMARY:MOLDE | ยูโรปาลีก | นัด2 | 🏟️ | Rapid 
+ Wien
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201029-molde-rapid-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201029T200000Z
+DTEND:20201029T214500Z
+SUMMARY:Molde 1-0 Rapid Wien
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201105-arsenal-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:MOLDE | ยูโรปาลีก | นัด3 | ✈️ | Arsenal
+  🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201105-arsenal-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201105T200000Z
+DTEND:20201105T214500Z
+SUMMARY:Arsenal 4-1 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201126-molde-arsenal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:MOLDE | ยูโรปาลีก | นัด4 | 🏟️ | Arsena
+ l 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201126-molde-arsenal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201126T175500Z
+DTEND:20201126T194000Z
+SUMMARY:Molde 0-3 Arsenal
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201203-molde-dundalk-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201203
+DTEND;VALUE=DATE:20201204
+SUMMARY:MOLDE | ยูโรปาลีก | นัด5 | 🏟️ | Dundal
+ k
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201203-molde-dundalk@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201203T200000Z
+DTEND:20201203T214500Z
+SUMMARY:Molde 3-1 Dundalk
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201210-rapid-wien-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201210
+DTEND;VALUE=DATE:20201211
+SUMMARY:MOLDE | ยูโรปาลีก | นัด6 | ✈️ | Rapid W
+ ien
+DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20201210-rapid-wien-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201210T175500Z
+DTEND:20201210T194000Z
+SUMMARY:Rapid Wien 2-2 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210218-molde-1899-hoffenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210218
+DTEND;VALUE=DATE:20210219
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 32 ทีม | 🏟
+ ️ | 1899 Hoffenheim 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210218-molde-1899-hoffenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210218T200000Z
+DTEND:20210218T214500Z
+SUMMARY:Molde 3-3 1899 Hoffenheim
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210225-1899-hoffenheim-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210225
+DTEND;VALUE=DATE:20210226
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 32 ทีม | ✈
+ ️ | 1899 Hoffenheim 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: PreZero Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210225-1899-hoffenheim-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210225T175500Z
+DTEND:20210225T194000Z
+SUMMARY:1899 Hoffenheim 0-2 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:PreZero Arena\, Sinsheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210311-granada-cf-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210311
+DTEND;VALUE=DATE:20210312
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 16 ทีม | ✈
+ ️ | Granada CF
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210311-granada-cf-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210311T200000Z
+DTEND:20210311T214500Z
+SUMMARY:Granada CF 2-0 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210318-molde-granada-cf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210318
+DTEND;VALUE=DATE:20210319
+SUMMARY:MOLDE | ยูโรปาลีก | รอบ 16 ทีม | 🏟
+ ️ | Granada CF
+DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20210318-molde-granada-cf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210318T175500Z
+DTEND:20210318T194000Z
+SUMMARY:Molde 2-1 Granada CF
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230921-qarabag-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230921
+DTEND;VALUE=DATE:20230922
+SUMMARY:MOLDE | ยูโรปาลีก | นัด1 | ✈️ | Qaraba
+ ğ
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230921-qarabag-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230921T164500Z
+DTEND:20230921T183000Z
+SUMMARY:Qarabağ 1-0 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231005-molde-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231005
+DTEND;VALUE=DATE:20231006
+SUMMARY:MOLDE | ยูโรปาลีก | นัด2 | 🏟️ | Bayer 
+ Leverkusen 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231005-molde-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231005T190000Z
+DTEND:20231005T204500Z
+SUMMARY:Molde 1-2 Bayer Leverkusen
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231026-molde-hacken-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231026
+DTEND;VALUE=DATE:20231027
+SUMMARY:MOLDE | ยูโรปาลีก | นัด3 | 🏟️ | Häcke
+ n
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231026-molde-hacken@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231026T164500Z
+DTEND:20231026T183000Z
+SUMMARY:Molde 5-1 Häcken
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231109-hacken-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231109
+DTEND;VALUE=DATE:20231110
+SUMMARY:MOLDE | ยูโรปาลีก | นัด4 | ✈️ | Häcken
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231109-hacken-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231109T200000Z
+DTEND:20231109T214500Z
+SUMMARY:Häcken 1-3 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231130-molde-qarabag-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231130
+DTEND;VALUE=DATE:20231201
+SUMMARY:MOLDE | ยูโรปาลีก | นัด5 | 🏟️ | Qaraba
+ ğ
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231130-molde-qarabag@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231130T200000Z
+DTEND:20231130T214500Z
+SUMMARY:Molde 2-2 Qarabağ
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231214-bayer-leverkusen-molde-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231214
+DTEND;VALUE=DATE:20231215
+SUMMARY:MOLDE | ยูโรปาลีก | นัด6 | ✈️ | Bayer L
+ everkusen 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20231214-bayer-leverkusen-molde@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231214T174500Z
+DTEND:20231214T193000Z
+SUMMARY:Bayer Leverkusen 5-1 Molde
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,261 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Formentera · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20150902-alcoyano-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150902
+DTEND;VALUE=DATE:20150903
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Alcoyano 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: El Collao\, Alcoy
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-alcoyano-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150902T183000Z
+DTEND:20150902T201500Z
+SUMMARY:Alcoyano 1-2 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:El Collao\, Alcoy
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-barakaldo-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบที
+ ่สอง | ✈️ | Barakaldo 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-barakaldo-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T181500Z
+DTEND:20150909T200000Z
+SUMMARY:Barakaldo 3-1 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-atletico-saguntino-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Atlético Saguntino 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Morvedre\, Sagunto
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-atletico-saguntino-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T180000Z
+DTEND:20160831T194500Z
+SUMMARY:Atlético Saguntino 1-1 Formentera
+DESCRIPTION:โกปา เดล เรย์\nFormentera won 4–3 on pe
+ nalties.
+LOCATION:Morvedre\, Sagunto
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-formentera-lorca-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160907
+DTEND;VALUE=DATE:20160908
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบที
+ ่สอง | 🏟️ | Lorca FC 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-formentera-lorca-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160907T173000Z
+DTEND:20160907T191500Z
+SUMMARY:Formentera 2-2 Lorca FC
+DESCRIPTION:โกปา เดล เรย์\nFormentera won 10–9 on p
+ enalties.
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161012-tudelano-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161012
+DTEND;VALUE=DATE:20161013
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบที
+ ่สาม | ✈️ | Tudelano 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161012-tudelano-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161012T100000Z
+DTEND:20161012T114500Z
+SUMMARY:Tudelano 0-0 Formentera
+DESCRIPTION:โกปา เดล เรย์\nFormentera won 4–3 on pe
+ nalties.
+LOCATION:Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161130-formentera-sevilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกแรก | 🏟️ | Sevilla FC 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161130-formentera-sevilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161130T180000Z
+DTEND:20161130T194500Z
+SUMMARY:Formentera 1-5 Sevilla FC
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161221-sevilla-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161221
+DTEND;VALUE=DATE:20161222
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกที่สอง | ✈️ | Sevilla FC 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ramón Sánchez Pizjuán\, Sevil
+ le
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20161221-sevilla-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161221T180000Z
+DTEND:20161221T194500Z
+SUMMARY:Sevilla FC 9-1 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170906-formentera-tarazona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170906
+DTEND;VALUE=DATE:20170907
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Tarazona 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170906-formentera-tarazona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170906T183000Z
+DTEND:20170906T201500Z
+SUMMARY:Formentera 1-1 Tarazona
+DESCRIPTION:โกปา เดล เรย์\nFormentera won 5–4 on pe
+ nalties.
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170920-formentera-ud-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบที
+ ่สาม | 🏟️ | UD Logroñés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170920-formentera-ud-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170920T180000Z
+DTEND:20170920T194500Z
+SUMMARY:Formentera 4-3 UD Logroñés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171025-formentera-athletic-bilbao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกแรก | 🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171025-formentera-athletic-bilbao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171025T170000Z
+DTEND:20171025T184500Z
+SUMMARY:Formentera 1-1 Athletic Club
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171129-athletic-bilbao-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกที่สอง | ✈️ | Athletic Club 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20171129-athletic-bilbao-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171129T203000Z
+DTEND:20171129T221500Z
+SUMMARY:Athletic Club 0-1 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180103-formentera-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180103
+DTEND;VALUE=DATE:20180104
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 16 ท
+ ีม - เลกแรก | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180103-formentera-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180103T180000Z
+DTEND:20180103T194500Z
+SUMMARY:Formentera 1-3 Deportivo Alavés
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Municipal\, Sant Francesc Xavier
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180110-alaves-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180110
+DTEND;VALUE=DATE:20180111
+SUMMARY:FORMENTERA | โกปา เดล เรย์ | รอบ 16 ท
+ ีม - เลกที่สอง | ✈️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Mendizorrotza\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180110-alaves-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180110T183000Z
+DTEND:20180110T201500Z
+SUMMARY:Deportivo Alavés 2-0 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Mendizorrotza\, Vitoria-Gasteiz
+END:VEVENT
+END:VCALENDAR

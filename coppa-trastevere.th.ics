@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trastevere · โคปปาอิตาเลีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20170730-trastevere-reggiana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170730
+DTEND;VALUE=DATE:20170731
+SUMMARY:TRASTEVERE | โคปปาอิตาเลีย | รอบแ
+ รก | 🏟️ | Reggiana 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Trastevere Stadium\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170730-trastevere-reggiana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170730T143000Z
+DTEND:20170730T161500Z
+SUMMARY:Trastevere 1-2 Reggiana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Trastevere Stadium\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-bari-trastevere-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:TRASTEVERE | โคปปาอิตาเลีย | รอบแ
+ รก | ✈️ | Bari 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-bari-trastevere@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200923T153000Z
+DTEND:20200923T171500Z
+SUMMARY:Bari 4-0 Trastevere
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio San Nicola\, Bari
+END:VEVENT
+END:VCALENDAR

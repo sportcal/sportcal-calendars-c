@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FK Jablonec 97 · Europa League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20180920-stade-rennais-fk-jablonec-97-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:JABLONEC | Europa League | V1 | ✈️ | Stade Rennais 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 18:55 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180920-stade-rennais-fk-jablonec-97@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180920T165500Z
+DTEND:20180920T184000Z
+SUMMARY:Stade Rennais 2-1 FK Jablonec 97
+DESCRIPTION:UEFA Europa League
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-fk-jablonec-97-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181004
+DTEND;VALUE=DATE:20181005
+SUMMARY:JABLONEC | Europa League | V2 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-fk-jablonec-97-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181004T190000Z
+DTEND:20181004T204500Z
+SUMMARY:FK Jablonec 97 2-2 Dynamo Kyiv
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-fk-jablonec-97-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181025
+DTEND;VALUE=DATE:20181026
+SUMMARY:JABLONEC | Europa League | V3 | 🏟️ | Astana
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-fk-jablonec-97-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181025T190000Z
+DTEND:20181025T204500Z
+SUMMARY:FK Jablonec 97 1-1 Astana
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-astana-fk-jablonec-97-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181108
+DTEND;VALUE=DATE:20181109
+SUMMARY:JABLONEC | Europa League | V4 | ✈️ | Astana
+DESCRIPTION:Giờ bắt đầu: 11:50 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-astana-fk-jablonec-97@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181108T105000Z
+DTEND:20181108T123500Z
+SUMMARY:Astana 2-1 FK Jablonec 97
+DESCRIPTION:UEFA Europa League
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-fk-jablonec-97-stade-rennais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181129
+DTEND;VALUE=DATE:20181130
+SUMMARY:JABLONEC | Europa League | V5 | 🏟️ | Stade Rennais 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-fk-jablonec-97-stade-rennais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181129T200000Z
+DTEND:20181129T214500Z
+SUMMARY:FK Jablonec 97 0-1 Stade Rennais
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadion Střelnice\, Jablonec nad Nisou
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-dynamo-kyiv-fk-jablonec-97-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181213
+DTEND;VALUE=DATE:20181214
+SUMMARY:JABLONEC | Europa League | V6 | ✈️ | Dynamo Kyiv
+DESCRIPTION:Giờ bắt đầu: 17:55 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-dynamo-kyiv-fk-jablonec-97@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181213T165500Z
+DTEND:20181213T184000Z
+SUMMARY:Dynamo Kyiv 0-1 FK Jablonec 97
+DESCRIPTION:UEFA Europa League
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,45 @@ X-WR-CALNAME:Alcalá · 国王杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20110907-cadiz-alcala-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:ALCALÁ | 国王杯 | 第二轮 | ✈️ | Cádiz CF 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: Ramón de C
+ arranza\, Cádiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20110907-cadiz-alcala@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110907T190000Z
+DTEND:20110907T204500Z
+SUMMARY:Cádiz CF 3-1 Alcalá
+DESCRIPTION:国王杯
+LOCATION:Ramón de Carranza\, Cádiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-alcala-tenerife-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:ALCALÁ | 国王杯 | 第一轮 - Grup 4 | 🏟️ | Tenerife 🇪
+ 🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 国王杯\n球场: Municipal d
+ el Val\, Alcalá de Henares
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-alcala-tenerife@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T193000Z
+DTEND:20251028T211500Z
+SUMMARY:Alcalá 0-4 Tenerife
+DESCRIPTION:国王杯
+LOCATION:Municipal del Val\, Alcalá de Henares
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261027-alcala-las-palmas-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:ALCALÁ | 国王杯 | 第一轮 - Grup 4 | 🏟️ | Las Palmas 
@@ -18,7 +55,7 @@ DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 国王杯\n球场: Estadio Mun
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-alcala-las-palmas@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
 SUMMARY:Alcalá 1-3 Las Palmas

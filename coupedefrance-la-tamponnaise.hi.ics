@@ -7,8 +7,88 @@ X-WR-CALNAME:La Tamponnaise · कूप दे फ्रांस
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:coupedefrance-20221030-js-saint-pierroise-la-tamponnaise-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:TAMPONNAISE | कूप दे फ्रांस | दौर 7 - O
+ verseas playoff ties | ✈️ | JS Saint-Pierroise 🇫🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Michel Volnay\, Saint-
+ Pierre\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221030-js-saint-pierroise-la-tamponnaise@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221030T120000Z
+DTEND:20221030T134500Z
+SUMMARY:JS Saint-Pierroise 0-0 La Tamponnaise
+DESCRIPTION:कूप दे फ्रांस\nLa Tamponnaise won 5–4 o
+ n penalties.
+LOCATION:Stade Michel Volnay\, Saint-Pierre\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221120-la-tamponnaise-fcm-aubervilliers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221120
+DTEND;VALUE=DATE:20221121
+SUMMARY:TAMPONNAISE | कूप दे फ्रांस | दौर 8 - G
+ roup 8G | 🏟️ | FCM Aubervilliers 🇫🇷
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Klébert Picard\, Le T
+ ampon\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221120-la-tamponnaise-fcm-aubervilliers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221120T110000Z
+DTEND:20221120T124500Z
+SUMMARY:La Tamponnaise 1-0 FCM Aubervilliers
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Klébert Picard\, Le Tampon\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230107-rc-grasse-la-tamponnaise-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230107
+DTEND;VALUE=DATE:20230108
+SUMMARY:TAMPONNAISE | कूप दे फ्रांस | राउंड
+  ऑफ़ 64 - ग्रुप A | ✈️ | RC Grasse 🇫🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de la Paoute\, Grasse
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20230107-rc-grasse-la-tamponnaise@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230107T120000Z
+DTEND:20230107T134500Z
+SUMMARY:RC Grasse 1-0 La Tamponnaise
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de la Paoute\, Grasse
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-la-tamponnaise-saint-denis-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:TAMPONNAISE | कूप दे फ्रांस | दौर 7 - O
+ verseas playoff ties | 🏟️ | Saint-Denis FC 🇫🇷
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Michel Volnay\, Saint-
+ Pierre\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-la-tamponnaise-saint-denis-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231119T140000Z
+DTEND:20231119T154500Z
+SUMMARY:La Tamponnaise 2-3 Saint-Denis FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Michel Volnay\, Saint-Pierre\, Réunion
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20261115-saint-pauloise-fc-la-tamponnaise-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:TAMPONNAISE | कूप दे फ्रांस | दौर 7 | 
@@ -19,7 +99,7 @@ DESCRIPTION:किकऑफ़: 11:45 (Europe/Madrid) · कूप दे
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261115-saint-pauloise-fc-la-tamponnaise@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261115T104500Z
 DTEND:20261115T123000Z
 SUMMARY:Saint-Pauloise FC 1-2 La Tamponnaise
@@ -29,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261129-la-tamponnaise-angouleme-charente-fc-dia@sportca
  l
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:TAMPONNAISE | कूप दे फ्रांस | दौर 8 | 
@@ -40,7 +120,7 @@ DESCRIPTION:किकऑफ़: 12:45 (Europe/Madrid) · कूप दे
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261129-la-tamponnaise-angouleme-charente-fc@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261129T114500Z
 DTEND:20261129T133000Z
 SUMMARY:La Tamponnaise 2-1 Angoulême Charente FC

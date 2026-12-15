@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ES Anzin-Saint-Aubin · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-anzin-saint-aubin-amiens-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:ES ANZIN-SAINT-AUBIN | 法国杯 | 第7轮 - F组 | 🏟️ | Amien
+ s 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade Degou
+ ve-Brabant\, Arras
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-anzin-saint-aubin-amiens@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T130000Z
+DTEND:20211113T144500Z
+SUMMARY:ES Anzin-Saint-Aubin 0-5 Amiens
+DESCRIPTION:法国杯
+LOCATION:Stade Degouve-Brabant\, Arras
+END:VEVENT
+END:VCALENDAR

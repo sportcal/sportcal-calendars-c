@@ -1,0 +1,628 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metalist Kharkiv · 歐霸盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20100916-debrecen-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100916
+DTEND;VALUE=DATE:20100917
+SUMMARY:METALIST | 歐霸盃 | 第1輪 | ✈️ | Debrecen
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Ferenc Pusk
+ ás Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100916-debrecen-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100916T190500Z
+DTEND:20100916T205000Z
+SUMMARY:Debrecen 0-5 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Ferenc Puskás Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-metalist-kharkiv-psv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100930
+DTEND;VALUE=DATE:20101001
+SUMMARY:METALIST | 歐霸盃 | 第2輪 | 🏟️ | PSV 🇳🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100930-metalist-kharkiv-psv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100930T170000Z
+DTEND:20100930T184500Z
+SUMMARY:Metalist Kharkiv 0-2 PSV
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-metalist-kharkiv-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101021
+DTEND;VALUE=DATE:20101022
+SUMMARY:METALIST | 歐霸盃 | 第3輪 | 🏟️ | Sampdoria
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101021-metalist-kharkiv-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101021T170000Z
+DTEND:20101021T184500Z
+SUMMARY:Metalist Kharkiv 2-1 Sampdoria
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-sampdoria-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101104
+DTEND;VALUE=DATE:20101105
+SUMMARY:METALIST | 歐霸盃 | 第4輪 | ✈️ | Sampdoria
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Stadio Luig
+ i Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101104-sampdoria-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101104T200500Z
+DTEND:20101104T215000Z
+SUMMARY:Sampdoria 0-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101201-metalist-kharkiv-debrecen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101201
+DTEND;VALUE=DATE:20101202
+SUMMARY:METALIST | 歐霸盃 | 第5輪 | 🏟️ | Debrecen
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101201-metalist-kharkiv-debrecen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101201T180000Z
+DTEND:20101201T194500Z
+SUMMARY:Metalist Kharkiv 2-1 Debrecen
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101216-psv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101216
+DTEND;VALUE=DATE:20101217
+SUMMARY:METALIST | 歐霸盃 | 第6輪 | ✈️ | PSV 🇳🇱
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Philips Sta
+ dion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20101216-psv-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101216T200500Z
+DTEND:20101216T215000Z
+SUMMARY:PSV 0-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110217-metalist-kharkiv-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110217
+DTEND;VALUE=DATE:20110218
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | 🏟️ | Bayer Leverkusen 🇩
+ 🇪
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110217-metalist-kharkiv-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110217T150000Z
+DTEND:20110217T164500Z
+SUMMARY:Metalist Kharkiv 0-4 Bayer Leverkusen
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110224-bayer-leverkusen-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | ✈️ | Bayer Leverkusen 🇩
+ 🇪
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: BayArena\, 
+ Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110224-bayer-leverkusen-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110224T180000Z
+DTEND:20110224T194500Z
+SUMMARY:Bayer Leverkusen 2-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-austria-wien-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:METALIST | 歐霸盃 | 第1輪 | ✈️ | Austria Wien
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Generali Ar
+ ena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110915-austria-wien-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110915T190500Z
+DTEND:20110915T205000Z
+SUMMARY:Austria Wien 1-2 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-metalist-kharkiv-az-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110929
+DTEND;VALUE=DATE:20110930
+SUMMARY:METALIST | 歐霸盃 | 第2輪 | 🏟️ | AZ 🇳🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20110929-metalist-kharkiv-az@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110929T170000Z
+DTEND:20110929T184500Z
+SUMMARY:Metalist Kharkiv 1-1 AZ
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-malmo-ff-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:METALIST | 歐霸盃 | 第3輪 | ✈️ | Malmö FF 🇸🇪
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Swedbank St
+ adion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111020-malmo-ff-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111020T170000Z
+DTEND:20111020T184500Z
+SUMMARY:Malmö FF 1-4 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Swedbank Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-metalist-kharkiv-malmo-ff-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111103
+DTEND;VALUE=DATE:20111104
+SUMMARY:METALIST | 歐霸盃 | 第4輪 | 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111103-metalist-kharkiv-malmo-ff@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111103T200500Z
+DTEND:20111103T215000Z
+SUMMARY:Metalist Kharkiv 3-1 Malmö FF
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-metalist-kharkiv-austria-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111130
+DTEND;VALUE=DATE:20111201
+SUMMARY:METALIST | 歐霸盃 | 第5輪 | 🏟️ | Austria Wien
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111130-metalist-kharkiv-austria-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111130T180000Z
+DTEND:20111130T194500Z
+SUMMARY:Metalist Kharkiv 4-1 Austria Wien
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-az-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111215
+DTEND;VALUE=DATE:20111216
+SUMMARY:METALIST | 歐霸盃 | 第6輪 | ✈️ | AZ 🇳🇱
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: AFAS Stadio
+ n\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20111215-az-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111215T200500Z
+DTEND:20111215T215000Z
+SUMMARY:AZ 1-1 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:AFAS Stadion\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-rb-salzburg-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120216
+DTEND;VALUE=DATE:20120217
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | ✈️ | RB Salzburg 🇦🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Red Bull Ar
+ ena\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120216-rb-salzburg-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120216T180000Z
+DTEND:20120216T194500Z
+SUMMARY:RB Salzburg 0-4 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Red Bull Arena\, Wals-Siezenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120223-metalist-kharkiv-rb-salzburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120223
+DTEND;VALUE=DATE:20120224
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120223-metalist-kharkiv-rb-salzburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120223T200500Z
+DTEND:20120223T215000Z
+SUMMARY:Metalist Kharkiv 4-1 RB Salzburg
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120308-metalist-kharkiv-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120308
+DTEND;VALUE=DATE:20120309
+SUMMARY:METALIST | 歐霸盃 | 16強賽 | 🏟️ | Olympiakos Piraeus 🇬
+ 🇷
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120308-metalist-kharkiv-olympiakos-piraeus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120308T180000Z
+DTEND:20120308T194500Z
+SUMMARY:Metalist Kharkiv 0-1 Olympiakos Piraeus
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120315-olympiakos-piraeus-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120315
+DTEND;VALUE=DATE:20120316
+SUMMARY:METALIST | 歐霸盃 | 16強賽 | ✈️ | Olympiakos Piraeus 🇬
+ 🇷
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Karaiskakis
+  Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120315-olympiakos-piraeus-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120315T200500Z
+DTEND:20120315T215000Z
+SUMMARY:Olympiakos Piraeus 1-2 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120329-sporting-portugal-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120329
+DTEND;VALUE=DATE:20120330
+SUMMARY:METALIST | 歐霸盃 | 八強賽 | ✈️ | Sporting Portugal 🇵
+ 🇹
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Estádio Jo
+ sé Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120329-sporting-portugal-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120329T190500Z
+DTEND:20120329T205000Z
+SUMMARY:Sporting Portugal 2-1 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120405-metalist-kharkiv-sporting-portugal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120405
+DTEND;VALUE=DATE:20120406
+SUMMARY:METALIST | 歐霸盃 | 八強賽 | 🏟️ | Sporting Portugal 🇵
+ 🇹
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120405-metalist-kharkiv-sporting-portugal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120405T190500Z
+DTEND:20120405T205000Z
+SUMMARY:Metalist Kharkiv 1-1 Sporting Portugal
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-bayer-leverkusen-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:METALIST | 歐霸盃 | 第1輪 | ✈️ | Bayer Leverkusen 🇩🇪
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: BayArena\, 
+ Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-bayer-leverkusen-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T190500Z
+DTEND:20120920T205000Z
+SUMMARY:Bayer Leverkusen 0-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-metalist-kharkiv-rapid-wien-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:METALIST | 歐霸盃 | 第2輪 | 🏟️ | Rapid Wien
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-metalist-kharkiv-rapid-wien@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T170000Z
+DTEND:20121004T184500Z
+SUMMARY:Metalist Kharkiv 2-0 Rapid Wien
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-rosenborg-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:METALIST | 歐霸盃 | 第3輪 | ✈️ | Rosenborg
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Lerkendal S
+ tadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-rosenborg-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T170000Z
+DTEND:20121025T184500Z
+SUMMARY:Rosenborg 1-2 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-metalist-kharkiv-rosenborg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:METALIST | 歐霸盃 | 第4輪 | 🏟️ | Rosenborg
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-metalist-kharkiv-rosenborg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T200500Z
+DTEND:20121108T215000Z
+SUMMARY:Metalist Kharkiv 3-1 Rosenborg
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-metalist-kharkiv-bayer-leverkusen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:METALIST | 歐霸盃 | 第5輪 | 🏟️ | Bayer Leverkusen 🇩
+ 🇪
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-metalist-kharkiv-bayer-leverkusen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T180000Z
+DTEND:20121122T194500Z
+SUMMARY:Metalist Kharkiv 2-0 Bayer Leverkusen
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-rapid-wien-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:METALIST | 歐霸盃 | 第6輪 | ✈️ | Rapid Wien
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Ernst-Happe
+ l-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-rapid-wien-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T200500Z
+DTEND:20121206T215000Z
+SUMMARY:Rapid Wien 1-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-newcastle-united-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130214
+DTEND;VALUE=DATE:20130215
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | ✈️ | Newcastle United
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: St James' P
+ ark\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-newcastle-united-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130214T200500Z
+DTEND:20130214T215000Z
+SUMMARY:Newcastle United 0-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-metalist-kharkiv-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130221
+DTEND;VALUE=DATE:20130222
+SUMMARY:METALIST | 歐霸盃 | 32強賽 | 🏟️ | Newcastle United
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Metalist St
+ adium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-metalist-kharkiv-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130221T180000Z
+DTEND:20130221T194500Z
+SUMMARY:Metalist Kharkiv 0-1 Newcastle United
+DESCRIPTION:歐霸盃
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-metalist-kharkiv-trabzonspor-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140918
+DTEND;VALUE=DATE:20140919
+SUMMARY:METALIST | 歐霸盃 | 第1輪 | 🏟️ | Trabzonspor 🇹🇷
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Arena Lviv\
+ , Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20140918-metalist-kharkiv-trabzonspor@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140918T190500Z
+DTEND:20140918T205000Z
+SUMMARY:Metalist Kharkiv 1-2 Trabzonspor
+DESCRIPTION:歐霸盃
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-lokeren-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141002
+DTEND;VALUE=DATE:20141003
+SUMMARY:METALIST | 歐霸盃 | 第2輪 | ✈️ | Lokeren
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Daknamstadi
+ on\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141002-lokeren-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141002T170000Z
+DTEND:20141002T184500Z
+SUMMARY:Lokeren 1-0 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141022-metalist-kharkiv-legia-warszawa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:METALIST | 歐霸盃 | 第3輪 | 🏟️ | Legia Warszawa
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 歐霸盃\n球場: Valeriy Lob
+ anovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141022-metalist-kharkiv-legia-warszawa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141022T160000Z
+DTEND:20141022T174500Z
+SUMMARY:Metalist Kharkiv 0-1 Legia Warszawa
+DESCRIPTION:歐霸盃
+LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-legia-warszawa-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:METALIST | 歐霸盃 | 第4輪 | ✈️ | Legia Warszawa
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Polish Army
+  Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141106-legia-warszawa-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141106T200500Z
+DTEND:20141106T215000Z
+SUMMARY:Legia Warszawa 2-1 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-trabzonspor-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:METALIST | 歐霸盃 | 第5輪 | ✈️ | Trabzonspor 🇹🇷
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Hüseyin Av
+ ni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141127-trabzonspor-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141127T180000Z
+DTEND:20141127T194500Z
+SUMMARY:Trabzonspor 3-1 Metalist Kharkiv
+DESCRIPTION:歐霸盃
+LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-metalist-kharkiv-lokeren-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:METALIST | 歐霸盃 | 第6輪 | 🏟️ | Lokeren
+DESCRIPTION:開賽: 21:05 (Europe/Madrid) · 歐霸盃\n球場: Arena Lviv\
+ , Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20141211-metalist-kharkiv-lokeren@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141211T200500Z
+DTEND:20141211T215000Z
+SUMMARY:Metalist Kharkiv 0-1 Lokeren
+DESCRIPTION:歐霸盃
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+END:VCALENDAR

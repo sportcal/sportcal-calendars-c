@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bourges 18 · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-fc-libourne-bourges-18-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:BOURGES 18 | クープ・ドゥ・フランス | ラウンド7 | 
+ ✈️ | FC Libourne 🇫🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Jean-Antoine Moueix\, Libourne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-fc-libourne-bourges-18@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T180000Z
+DTEND:20151114T194500Z
+SUMMARY:FC Libourne 1-1 Bourges 18
+DESCRIPTION:クープ・ドゥ・フランス\nFC Libourne won 5–4 on pen
+ alties.
+LOCATION:Stade Jean-Antoine Moueix\, Libourne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210206-us-orleans-bourges-18-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210206
+DTEND;VALUE=DATE:20210207
+SUMMARY:BOURGES 18 | クープ・ドゥ・フランス | Centre-Val de Loir
+ e group | ✈️ | US Orléans 🇫🇷
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade de la Source\, Orléans
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210206-us-orleans-bourges-18@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210206T123000Z
+DTEND:20210206T141500Z
+SUMMARY:US Orléans 2-2 Bourges 18
+DESCRIPTION:クープ・ドゥ・フランス\nUS Orléans won 6–5 on pen
+ alties.
+LOCATION:Stade de la Source\, Orléans
+END:VEVENT
+END:VCALENDAR

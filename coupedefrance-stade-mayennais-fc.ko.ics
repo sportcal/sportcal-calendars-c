@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stade Mayennais FC · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20231119-aunis-afc-stade-mayennais-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:STADE MAYENNAIS FC | 쿠프 드 프랑스 | 7라운드 - Group 7F |
+  ✈️ | Aunis AFC 🇫🇷
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade François Le Parco\, La Rochelle
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-aunis-afc-stade-mayennais-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231119T130000Z
+DTEND:20231119T144500Z
+SUMMARY:Aunis AFC 0-1 Stade Mayennais FC
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade François Le Parco\, La Rochelle
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231209-stade-mayennais-fc-rodez-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:STADE MAYENNAIS FC | 쿠프 드 프랑스 | 8라운드 - Group 8F |
+  🏟️ | Rodez 🇫🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Parc des Sports\, Mayenne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231209-stade-mayennais-fc-rodez@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231209T140000Z
+DTEND:20231209T154500Z
+SUMMARY:Stade Mayennais FC 0-9 Rodez
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Parc des Sports\, Mayenne
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,311 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Woking · FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20101106-brighton-hove-albion-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101106
+DTEND;VALUE=DATE:20101107
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Brighton & Hove 
+ Albion FC 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Withdean Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101106-brighton-hove-albion-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101106T150000Z
+DTEND:20101106T164500Z
+SUMMARY:Brighton & Hove Albion FC 0-0 Woking
+DESCRIPTION:FAカップ
+LOCATION:Withdean Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101116-woking-brighton-hove-albion-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101116
+DTEND;VALUE=DATE:20101117
+SUMMARY:WOKING | FAカップ | 第1ラウンド | 🏟️ | Brighton & Hove
+  Albion FC 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101116-woking-brighton-hove-albion@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101116T194500Z
+DTEND:20101116T213000Z
+SUMMARY:Woking 2-2 Brighton & Hove Albion FC
+DESCRIPTION:FAカップ\nBrighton & Hove Albion FC won 3–0 on penalties.
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141109-wrexham-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141109
+DTEND;VALUE=DATE:20141110
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Wrexham AFC 🇬
+ 🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141109-wrexham-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141109T140000Z
+DTEND:20141109T154500Z
+SUMMARY:Wrexham AFC 3-0 Woking
+DESCRIPTION:FAカップ
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-stockport-county-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Stockport County
+  🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-stockport-county-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161105T150000Z
+DTEND:20161105T164500Z
+SUMMARY:Stockport County 2-4 Woking
+DESCRIPTION:FAカップ
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161204-woking-accrington-stanley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:WOKING | FAカップ | 第2ラウンド | 🏟️ | Accrington Stan
+ ley 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161204-woking-accrington-stanley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T140000Z
+DTEND:20161204T154500Z
+SUMMARY:Woking 0-3 Accrington Stanley
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171105-woking-bury-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171105
+DTEND;VALUE=DATE:20171106
+SUMMARY:WOKING | FAカップ | 第1ラウンド | 🏟️ | Bury 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171105-woking-bury@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171105T140000Z
+DTEND:20171105T154500Z
+SUMMARY:Woking 1-1 Bury
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171114-bury-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171114
+DTEND;VALUE=DATE:20171115
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Bury 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Gigg Lane\, Bury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171114-bury-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171114T194500Z
+DTEND:20171114T213000Z
+SUMMARY:Bury 0-3 Woking
+DESCRIPTION:FAカップ
+LOCATION:Gigg Lane\, Bury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-woking-peterborough-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:WOKING | FAカップ | 第2ラウンド | 🏟️ | Peterborough Un
+ ited 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-woking-peterborough-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171203T140000Z
+DTEND:20171203T154500Z
+SUMMARY:Woking 1-1 Peterborough United
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171212-peterborough-united-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:WOKING | FAカップ | 第2ラウンド | ✈️ | Peterborough Uni
+ ted 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: London Road\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171212-peterborough-united-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171212T194500Z
+DTEND:20171212T213000Z
+SUMMARY:Peterborough United 5-2 Woking
+DESCRIPTION:FAカップ
+LOCATION:London Road\, Peterborough
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181110-torquay-united-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181110
+DTEND;VALUE=DATE:20181111
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Torquay United 
+ 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Plainmoor\, Torquay
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181110-torquay-united-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181110T150000Z
+DTEND:20181110T164500Z
+SUMMARY:Torquay United 0-1 Woking
+DESCRIPTION:FAカップ
+LOCATION:Plainmoor\, Torquay
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181202-swindon-town-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:WOKING | FAカップ | 第2ラウンド | ✈️ | Swindon Town 
+ 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181202-swindon-town-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181202T140000Z
+DTEND:20181202T154500Z
+SUMMARY:Swindon Town 0-1 Woking
+DESCRIPTION:FAカップ
+LOCATION:County Ground\, Swindon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190106-woking-watford-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:WOKING | FAカップ | 第3ラウンド | 🏟️ | Watford FC 🇬
+ 🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190106-woking-watford@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190106T140000Z
+DTEND:20190106T154500Z
+SUMMARY:Woking 0-2 Watford FC
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201107-gillingham-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201107
+DTEND;VALUE=DATE:20201108
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Gillingham 🇬
+ 🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201107-gillingham-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201107T150000Z
+DTEND:20201107T164500Z
+SUMMARY:Gillingham 3-2 Woking
+DESCRIPTION:FAカップ
+LOCATION:Priestfield Stadium\, Gillingham
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221116-woking-oxford-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221116
+DTEND;VALUE=DATE:20221117
+SUMMARY:WOKING | FAカップ | 第1ラウンド | 🏟️ | Oxford United 
+ 🇬🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221116-woking-oxford-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221116T194500Z
+DTEND:20221116T213000Z
+SUMMARY:Woking 1-2 Oxford United
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-ramsgate-woking-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:WOKING | FAカップ | 第1ラウンド | ✈️ | Ramsgate 🇬
+ 🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Southwood Stadium\, Ramsgate
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-ramsgate-woking@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T150000Z
+DTEND:20231104T164500Z
+SUMMARY:Ramsgate 2-1 Woking
+DESCRIPTION:FAカップ
+LOCATION:Southwood Stadium\, Ramsgate
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241102-woking-cambridge-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:WOKING | FAカップ | 第1ラウンド | 🏟️ | Cambridge Unite
+ d 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · FAカップ\nスタ
+ ジアム: Kingfield Stadium\, Woking
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241102-woking-cambridge-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241102T150000Z
+DTEND:20241102T164500Z
+SUMMARY:Woking 0-1 Cambridge United
+DESCRIPTION:FAカップ
+LOCATION:Kingfield Stadium\, Woking
+END:VEVENT
+END:VCALENDAR

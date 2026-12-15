@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:RC Rannée-La Guerche-Drouges · กุปเดอฟร็
+ องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-rc-rannee-la-guerche-drouges-ussa-vertou-dia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:RC RANNÉE-LA GUERCHE-DROUGES | กุปเดอฟร็อง
+ ซ์ | รอบที่ 7 - กลุ่ม G | 🏟️ | USSA Vertou 
+ 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Municipal\, La Guerche
+ -de-Bretagne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-rc-rannee-la-guerche-drouges-ussa-vertou@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:RC Rannée-La Guerche-Drouges 1-0 USSA Vertou
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Municipal\, La Guerche-de-Bretagne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-rc-rannee-la-guerche-drouges-blois-foot-41-dia@s
+ portcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:RC RANNÉE-LA GUERCHE-DROUGES | กุปเดอฟร็อง
+ ซ์ | รอบที่ 8 - กลุ่ม A | 🏟️ | Blois Foot 4
+ 1 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Municipal\, La Guerche
+ -de-Bretagne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-rc-rannee-la-guerche-drouges-blois-foot-41@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T133000Z
+DTEND:20161204T151500Z
+SUMMARY:RC Rannée-La Guerche-Drouges 0-3 Blois Foot 41
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Municipal\, La Guerche-de-Bretagne
+END:VEVENT
+END:VCALENDAR

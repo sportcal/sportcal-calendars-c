@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Jumeaux de M'zouazia · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211120-plancoet-arguenon-fc-as-jumeaux-de-m-zouazia-dia
+ @sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211120
+DTEND;VALUE=DATE:20211121
+SUMMARY:AS JUMEAUX DE M'ZOUAZIA | 쿠프 드 프랑스 | 8라운드 - Grup 
+ I | ✈️ | Plancoët-Arguenon FC 🇫🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade de Roudourou\, Guingamp
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211120-plancoet-arguenon-fc-as-jumeaux-de-m-zouazia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211120T140000Z
+DTEND:20211120T154500Z
+SUMMARY:Plancoët-Arguenon FC 1-3 AS Jumeaux de M'zouazia
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade de Roudourou\, Guingamp
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-bordeaux-as-jumeaux-de-m-zouazia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:AS JUMEAUX DE M'ZOUAZIA | 쿠프 드 프랑스 | 64강전 - A조 | 
+ ✈️ | Bordeaux 🇫🇷
+DESCRIPTION:킥오프: 18:20 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Matmut Atlantique\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-bordeaux-as-jumeaux-de-m-zouazia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211219T172000Z
+DTEND:20211219T190500Z
+SUMMARY:Bordeaux 10-0 AS Jumeaux de M'zouazia
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Matmut Atlantique\, Bordeaux
+END:VEVENT
+END:VCALENDAR

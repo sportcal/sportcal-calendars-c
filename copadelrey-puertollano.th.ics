@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Puertollano · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20100825-puertollano-murcia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:PUERTOLLANO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Murcia 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Francisco Sánchez Menor\, Puert
+ ollano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20100825-puertollano-murcia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100825T190000Z
+DTEND:20100825T204500Z
+SUMMARY:Puertollano 0-0 Murcia
+DESCRIPTION:โกปา เดล เรย์\nMurcia won 3–0 on penalt
+ ies.
+LOCATION:Francisco Sánchez Menor\, Puertollano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-puertollano-teruel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:PUERTOLLANO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Teruel 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Ciudad de Puertollano\, Puertoll
+ ano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-puertollano-teruel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140903T180000Z
+DTEND:20140903T194500Z
+SUMMARY:Puertollano 0-3 Teruel
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Ciudad de Puertollano\, Puertollano
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,825 @@ X-WR-CALNAME:AFC Wimbledon · एफए कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:facup-20101106-afc-wimbledon-ebbsfleet-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101106
+DTEND;VALUE=DATE:20101107
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | E
+ bbsfleet United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101106-afc-wimbledon-ebbsfleet-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101106T150000Z
+DTEND:20101106T164500Z
+SUMMARY:AFC Wimbledon 0-0 Ebbsfleet United
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101118-ebbsfleet-united-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101118
+DTEND;VALUE=DATE:20101119
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Eb
+ bsfleet United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Stonebridge Road\, Northfleet
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101118-ebbsfleet-united-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101118T194500Z
+DTEND:20101118T213000Z
+SUMMARY:Ebbsfleet United 2-3 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Stonebridge Road\, Northfleet
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101127-afc-wimbledon-stevenage-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20101127
+DTEND;VALUE=DATE:20101128
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Stevenage 🇬🇧
+DESCRIPTION:किकऑफ़: 13:50 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20101127-afc-wimbledon-stevenage@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20101127T125000Z
+DTEND:20101127T143500Z
+SUMMARY:AFC Wimbledon 0-2 Stevenage
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111112-afc-wimbledon-scunthorpe-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111112
+DTEND;VALUE=DATE:20111113
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | S
+ cunthorpe United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111112-afc-wimbledon-scunthorpe-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111112T150000Z
+DTEND:20111112T164500Z
+SUMMARY:AFC Wimbledon 0-0 Scunthorpe United
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111122-scunthorpe-united-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111122
+DTEND;VALUE=DATE:20111123
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Sc
+ unthorpe United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111122-scunthorpe-united-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111122T194500Z
+DTEND:20111122T213000Z
+SUMMARY:Scunthorpe United 0-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Glanford Park\, Scunthorpe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111203-bradford-city-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | ✈️ |
+  Bradford City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20111203-bradford-city-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111203T150000Z
+DTEND:20111203T164500Z
+SUMMARY:Bradford City 3-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Valley Parade\, Bradford
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121103-york-city-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Yo
+ rk City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121103-york-city-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:York City 1-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121112-afc-wimbledon-york-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121112
+DTEND;VALUE=DATE:20121113
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | Y
+ ork City 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121112-afc-wimbledon-york-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121112T194500Z
+DTEND:20121112T213000Z
+SUMMARY:AFC Wimbledon 4-3 York City
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121202-milton-keynes-dons-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121202
+DTEND;VALUE=DATE:20121203
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | ✈️ |
+  Milton Keynes Dons 🇬🇧
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Stadium mk\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20121202-milton-keynes-dons-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121202T123000Z
+DTEND:20121202T141500Z
+SUMMARY:Milton Keynes Dons 2-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Stadium mk\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141108-york-city-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141108
+DTEND;VALUE=DATE:20141109
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Yo
+ rk City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141108-york-city-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141108T150000Z
+DTEND:20141108T164500Z
+SUMMARY:York City 1-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Bootham Crescent\, York
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141118-afc-wimbledon-york-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141118
+DTEND;VALUE=DATE:20141119
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | Y
+ ork City 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141118-afc-wimbledon-york-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141118T194500Z
+DTEND:20141118T213000Z
+SUMMARY:AFC Wimbledon 3-1 York City
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141207-wycombe-wanderers-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | ✈️ |
+  Wycombe Wanderers 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20141207-wycombe-wanderers-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141207T140000Z
+DTEND:20141207T154500Z
+SUMMARY:Wycombe Wanderers 0-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Adams Park\, High Wycombe
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150105-afc-wimbledon-liverpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150105
+DTEND;VALUE=DATE:20150106
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | 🏟️ 
+ | Liverpool 🇬🇧
+DESCRIPTION:किकऑफ़: 20:55 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20150105-afc-wimbledon-liverpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150105T195500Z
+DTEND:20150105T214000Z
+SUMMARY:AFC Wimbledon 1-2 Liverpool
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-afc-wimbledon-forest-green-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | F
+ orest Green Rovers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-afc-wimbledon-forest-green-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151107T150000Z
+DTEND:20151107T164500Z
+SUMMARY:AFC Wimbledon 1-2 Forest Green Rovers
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-bury-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161105
+DTEND;VALUE=DATE:20161106
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Bu
+ ry 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Gigg Lane\, Bury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161105-bury-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161105T150000Z
+DTEND:20161105T164500Z
+SUMMARY:Bury 2-2 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Gigg Lane\, Bury
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161115-afc-wimbledon-bury-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161115
+DTEND;VALUE=DATE:20161116
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | B
+ ury 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161115-afc-wimbledon-bury@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161115T194500Z
+DTEND:20161115T213000Z
+SUMMARY:AFC Wimbledon 5-0 Bury
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161204-curzon-ashton-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | ✈️ |
+  Curzon Ashton 🇬🇧
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Tameside Stadium\, Ashton-under-Lyne
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20161204-curzon-ashton-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T120000Z
+DTEND:20161204T134500Z
+SUMMARY:Curzon Ashton 3-4 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Tameside Stadium\, Ashton-under-Lyne
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20170107-sutton-united-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170107
+DTEND;VALUE=DATE:20170108
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | ✈️ |
+  Sutton United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Gander Green Lane\, Sutton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20170107-sutton-united-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170107T150000Z
+DTEND:20170107T164500Z
+SUMMARY:Sutton United 0-0 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Gander Green Lane\, Sutton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20170117-afc-wimbledon-sutton-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170117
+DTEND;VALUE=DATE:20170118
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | 🏟️ 
+ | Sutton United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20170117-afc-wimbledon-sutton-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170117T194500Z
+DTEND:20170117T213000Z
+SUMMARY:AFC Wimbledon 1-3 Sutton United
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Kingston upon Thames\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171104-afc-wimbledon-lincoln-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171104
+DTEND;VALUE=DATE:20171105
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | L
+ incoln City FC 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171104-afc-wimbledon-lincoln-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171104T150000Z
+DTEND:20171104T164500Z
+SUMMARY:AFC Wimbledon 1-0 Lincoln City FC
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-afc-wimbledon-charlton-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Charlton Athletic 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20171203-afc-wimbledon-charlton-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171203T140000Z
+DTEND:20171203T154500Z
+SUMMARY:AFC Wimbledon 3-1 Charlton Athletic
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20180107-tottenham-hotspur-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | ✈️ |
+  Tottenham Hotspur 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Wembley Stadium\, Wembley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20180107-tottenham-hotspur-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180107T150000Z
+DTEND:20180107T164500Z
+SUMMARY:Tottenham Hotspur 3-0 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Wembley Stadium\, Wembley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181109-haringey-borough-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181109
+DTEND;VALUE=DATE:20181110
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Ha
+ ringey Borough 🇬🇧
+DESCRIPTION:किकऑफ़: 20:55 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Coles Park\, Tottenham\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181109-haringey-borough-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181109T195500Z
+DTEND:20181109T214000Z
+SUMMARY:Haringey Borough 0-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Coles Park\, Tottenham\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181201-fc-halifax-town-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181201
+DTEND;VALUE=DATE:20181202
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | ✈️ |
+  FC Halifax Town 🇬🇧
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: The Shay\, Halifax
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20181201-fc-halifax-town-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181201T123000Z
+DTEND:20181201T141500Z
+SUMMARY:FC Halifax Town 1-3 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:The Shay\, Halifax
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190105-fleetwood-town-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190105
+DTEND;VALUE=DATE:20190106
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | ✈️ |
+  Fleetwood Town 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190105-fleetwood-town-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190105T150000Z
+DTEND:20190105T164500Z
+SUMMARY:Fleetwood Town 2-3 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Highbury Stadium\, Fleetwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190126-afc-wimbledon-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:WIMBLEDON | एफए कप | चौथा दौर | 🏟️ | W
+ est Ham United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190126-afc-wimbledon-west-ham-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190126T194500Z
+DTEND:20190126T213000Z
+SUMMARY:AFC Wimbledon 4-2 West Ham United
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190216-afc-wimbledon-millwall-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190216
+DTEND;VALUE=DATE:20190217
+SUMMARY:WIMBLEDON | एफए कप | पाँचवाँ दौर | 
+ 🏟️ | Millwall FC 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20190216-afc-wimbledon-millwall@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190216T150000Z
+DTEND:20190216T164500Z
+SUMMARY:AFC Wimbledon 0-1 Millwall FC
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191109-afc-wimbledon-doncaster-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191109
+DTEND;VALUE=DATE:20191110
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | D
+ oncaster Rovers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191109-afc-wimbledon-doncaster-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191109T150000Z
+DTEND:20191109T164500Z
+SUMMARY:AFC Wimbledon 1-1 Doncaster Rovers
+DESCRIPTION:एफए कप
+LOCATION:Kingsmeadow\, Norbiton\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191119-doncaster-rovers-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191119
+DTEND;VALUE=DATE:20191120
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Do
+ ncaster Rovers 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20191119-doncaster-rovers-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191119T194500Z
+DTEND:20191119T213000Z
+SUMMARY:Doncaster Rovers 2-0 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Keepmoat Stadium\, Doncaster
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201126-barrow-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201126
+DTEND;VALUE=DATE:20201127
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Ba
+ rrow 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201126-barrow-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201126T194500Z
+DTEND:20201126T213000Z
+SUMMARY:Barrow 0-0 AFC Wimbledon
+DESCRIPTION:एफए कप\nAFC Wimbledon won 4–2 on penalties.
+LOCATION:Holker Street\, Barrow-in-Furness
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201129-afc-wimbledon-crawley-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201129
+DTEND;VALUE=DATE:20201130
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Crawley Town 🇬🇧
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20201129-afc-wimbledon-crawley-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201129T133000Z
+DTEND:20201129T151500Z
+SUMMARY:AFC Wimbledon 1-2 Crawley Town
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-afc-wimbledon-guiseley-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211106
+DTEND;VALUE=DATE:20211107
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | G
+ uiseley 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211106-afc-wimbledon-guiseley@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211106T150000Z
+DTEND:20211106T164500Z
+SUMMARY:AFC Wimbledon 1-0 Guiseley
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211204-afc-wimbledon-cheltenham-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Cheltenham Town 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20211204-afc-wimbledon-cheltenham-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211204T150000Z
+DTEND:20211204T164500Z
+SUMMARY:AFC Wimbledon 4-3 Cheltenham Town
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20220108-boreham-wood-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220108
+DTEND;VALUE=DATE:20220109
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | ✈️ |
+  Boreham Wood 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20220108-boreham-wood-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220108T150000Z
+DTEND:20220108T164500Z
+SUMMARY:Boreham Wood 2-0 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221105-weymouth-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | We
+ ymouth 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Bob Lucas Stadium\, Weymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221105-weymouth-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221105T150000Z
+DTEND:20221105T164500Z
+SUMMARY:Weymouth 1-1 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Bob Lucas Stadium\, Weymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221115-afc-wimbledon-weymouth-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221115
+DTEND;VALUE=DATE:20221116
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | W
+ eymouth 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Merton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221115-afc-wimbledon-weymouth@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221115T194500Z
+DTEND:20221115T213000Z
+SUMMARY:AFC Wimbledon 3-1 Weymouth
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Merton
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221126-afc-wimbledon-chesterfield-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Chesterfield 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20221126-afc-wimbledon-chesterfield@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221126T150000Z
+DTEND:20221126T164500Z
+SUMMARY:AFC Wimbledon 0-2 Chesterfield
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-afc-wimbledon-cheltenham-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | C
+ heltenham Town 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231104-afc-wimbledon-cheltenham-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T150000Z
+DTEND:20231104T164500Z
+SUMMARY:AFC Wimbledon 5-1 Cheltenham Town
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231204-afc-wimbledon-ramsgate-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231204
+DTEND;VALUE=DATE:20231205
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Ramsgate 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20231204-afc-wimbledon-ramsgate@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231204T194500Z
+DTEND:20231204T213000Z
+SUMMARY:AFC Wimbledon 5-0 Ramsgate
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20240106-afc-wimbledon-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240106
+DTEND;VALUE=DATE:20240107
+SUMMARY:WIMBLEDON | एफए कप | तीसरा दौर | 🏟️ 
+ | Ipswich Town 🇬🇧
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20240106-afc-wimbledon-ipswich-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240106T123000Z
+DTEND:20240106T141500Z
+SUMMARY:AFC Wimbledon 1-3 Ipswich Town
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241103-milton-keynes-dons-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Mi
+ lton Keynes Dons 🇬🇧
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241103-milton-keynes-dons-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241103T123000Z
+DTEND:20241103T141500Z
+SUMMARY:Milton Keynes Dons 0-2 AFC Wimbledon
+DESCRIPTION:एफए कप
+LOCATION:Stadium MK\, Milton Keynes
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241130-afc-wimbledon-dagenham-redbridge-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:WIMBLEDON | एफए कप | दूसरा दौर | 🏟️ 
+ | Dagenham & Redbridge 🇬🇧
+DESCRIPTION:किकऑफ़: 20:15 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20241130-afc-wimbledon-dagenham-redbridge@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241130T191500Z
+DTEND:20241130T210000Z
+SUMMARY:AFC Wimbledon 1-2 Dagenham & Redbridge
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-afc-wimbledon-gateshead-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251101
+DTEND;VALUE=DATE:20251102
+SUMMARY:WIMBLEDON | एफए कप | पहला दौर | 🏟️ | G
+ ateshead 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
+ स्टेडियम: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20251101-afc-wimbledon-gateshead@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251101T150000Z
+DTEND:20251101T164500Z
+SUMMARY:AFC Wimbledon 0-2 Gateshead
+DESCRIPTION:एफए कप
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
 UID:facup-20261107-crewe-alexandra-afc-wimbledon-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:WIMBLEDON | एफए कप | पहला दौर | ✈️ | Cr
@@ -18,7 +835,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · एफए कप\n
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-20261107-crewe-alexandra-afc-wimbledon@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Crewe Alexandra 2-1 AFC Wimbledon

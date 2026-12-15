@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Chartres · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171112-fc-chartres-orleans-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:FC CHARTRES | 法国杯 | 第7轮 - Group 7H | 🏟️ | Orléans 
+ 🇫🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 法国杯\n球场: Stade Jacqu
+ es-Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-fc-chartres-orleans@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T140000Z
+DTEND:20171112T154500Z
+SUMMARY:FC Chartres 3-1 Orléans
+DESCRIPTION:法国杯
+LOCATION:Stade Jacques-Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-fc-rouen-fc-chartres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:FC CHARTRES | 法国杯 | 第8轮 - Group 8C | ✈️ | FC Rouen 
+ 🇫🇷
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade Rober
+ t Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171202-fc-rouen-fc-chartres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171202T170000Z
+DTEND:20171202T184500Z
+SUMMARY:FC Rouen 0-2 FC Chartres
+DESCRIPTION:法国杯
+LOCATION:Stade Robert Diochon\, Le Petit-Quevilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-fc-chartres-tours-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180106
+DTEND;VALUE=DATE:20180107
+SUMMARY:FC CHARTRES | 法国杯 | 64强赛 - Group 9C | 🏟️ | Tours 
+ 🇫🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 法国杯\n球场: Stade Jacqu
+ es Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20180106-fc-chartres-tours@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180106T140000Z
+DTEND:20180106T154500Z
+SUMMARY:FC Chartres 1-2 Tours
+DESCRIPTION:法国杯
+LOCATION:Stade Jacques Couvret\, Chartres
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pavia · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20150802-pavia-poggibonsi-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:PAVIA | 코파 이탈리아 | 첫 번째 라운드 | 🏟️ | Pogg
+ ibonsi 🇮🇹
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Pietro Fortunati\, Pavia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-pavia-poggibonsi@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T160000Z
+DTEND:20150802T174500Z
+SUMMARY:Pavia 3-0 Poggibonsi
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Pietro Fortunati\, Pavia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-latina-pavia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:PAVIA | 코파 이탈리아 | 두 번째 라운드 | ✈️ | Latin
+ a 🇮🇹
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Domenico Francioni\, Latina
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-latina-pavia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T184500Z
+DTEND:20150809T203000Z
+SUMMARY:Latina 1-4 Pavia
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Domenico Francioni\, Latina
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150814-bologna-pavia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150814
+DTEND;VALUE=DATE:20150815
+SUMMARY:PAVIA | 코파 이탈리아 | 세 번째 라운드 | ✈️ | Bolog
+ na 🇮🇹
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150814-bologna-pavia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150814T190000Z
+DTEND:20150814T204500Z
+SUMMARY:Bologna 0-1 Pavia
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20151202-hellas-verona-pavia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:PAVIA | 코파 이탈리아 | 네 번째 라운드 | ✈️ | Hella
+ s Verona 🇮🇹
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20151202-hellas-verona-pavia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151202T170000Z
+DTEND:20151202T184500Z
+SUMMARY:Hellas Verona 1-0 Pavia
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+END:VCALENDAR

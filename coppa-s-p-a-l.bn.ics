@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:S.P.A.L. · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20150802-s-p-a-l-rende-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:S.P.A.L. | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Rende 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Paolo Maz
+ za\, Ferrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-s-p-a-l-rende@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T183000Z
+DTEND:20150802T201500Z
+SUMMARY:S.P.A.L. 1-0 Rende
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Paolo Mazza\, Ferrara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150810-catania-s-p-a-l-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150810
+DTEND;VALUE=DATE:20150811
+SUMMARY:S.P.A.L. | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Catania 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Angelo Ma
+ ssimino\, Catania
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150810-catania-s-p-a-l@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150810T183000Z
+DTEND:20150810T201500Z
+SUMMARY:Catania 3-0 S.P.A.L.
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Angelo Massimino\, Catania
+END:VEVENT
+END:VCALENDAR

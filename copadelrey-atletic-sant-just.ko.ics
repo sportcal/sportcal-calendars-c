@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlètic Sant Just · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-atletic-sant-just-atletico-calatayud-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:ATLÈTIC SANT JUST | 코파 델 레이 | 예비 라운드 - 1차전
+  | 🏟️ | Atlético Calatayud 🇪🇸
+DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal\, Sant Just Desvern
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-atletic-sant-just-atletico-calatayud@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T143000Z
+DTEND:20250927T161500Z
+SUMMARY:Atlètic Sant Just 3-0 Atlético Calatayud
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal\, Sant Just Desvern
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-atletico-calatayud-atletic-sant-just-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:ATLÈTIC SANT JUST | 코파 델 레이 | 예비 라운드 - 2차전
+  | ✈️ | Atlético Calatayud 🇪🇸
+DESCRIPTION:킥오프: 17:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: San Íñigo\, Calatayud
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-atletico-calatayud-atletic-sant-just@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T153000Z
+DTEND:20251004T171500Z
+SUMMARY:Atlético Calatayud 1-4 Atlètic Sant Just
+DESCRIPTION:코파 델 레이
+LOCATION:San Íñigo\, Calatayud
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251029-atletic-sant-just-mallorca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:ATLÈTIC SANT JUST | 코파 델 레이 | 첫 번째 라운드 - Gru
+ p 2 | 🏟️ | RCD Mallorca 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Municipal de L'Hospitalet\, L'Hospitalet
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251029-atletic-sant-just-mallorca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251029T190000Z
+DTEND:20251029T204500Z
+SUMMARY:Atlètic Sant Just 0-2 RCD Mallorca
+DESCRIPTION:코파 델 레이
+LOCATION:Municipal de L'Hospitalet\, L'Hospitalet
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Échirolles · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-us-marseille-endoume-fc-echirolles-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:FC ÉCHIROLLES | 法国杯 | 第7轮 | ✈️ | US Marseille Endoum
+ e 🇫🇷
+DESCRIPTION:法国杯
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-us-marseille-endoume-fc-echirolles@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:US Marseille Endoume 3-1 FC Échirolles
+DESCRIPTION:法国杯
+END:VEVENT
+END:VCALENDAR

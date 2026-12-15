@@ -7,8 +7,335 @@ X-WR-CALNAME:Barakaldo · โกปา เดล เรย์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20130904-barakaldo-amorebieta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Amorebieta 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-barakaldo-amorebieta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T180000Z
+DTEND:20130904T194500Z
+SUMMARY:Barakaldo 1-0 Amorebieta
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-olimpic-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130911
+DTEND;VALUE=DATE:20130912
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | ✈️ | Olímpic 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Murta\, Xàtiva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130911-olimpic-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130911T183000Z
+DTEND:20130911T201500Z
+SUMMARY:Olímpic 1-0 Barakaldo
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Murta\, Xàtiva
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-barakaldo-trival-valderas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Trival Valderas 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Nuevo Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-barakaldo-trival-valderas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140903T181500Z
+DTEND:20140903T200000Z
+SUMMARY:Barakaldo 3-0 Trival Valderas
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Nuevo Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-aviles-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140910
+DTEND;VALUE=DATE:20140911
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | ✈️ | Avilés 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-aviles-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140910T183000Z
+DTEND:20140910T201500Z
+SUMMARY:Avilés 0-1 Barakaldo
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141015-huesca-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141015
+DTEND;VALUE=DATE:20141016
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สาม | ✈️ | SD Huesca 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Estadio El Alcoraz\, Huesca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20141015-huesca-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141015T183000Z
+DTEND:20141015T201500Z
+SUMMARY:SD Huesca 2-1 Barakaldo
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Estadio El Alcoraz\, Huesca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-barakaldo-formentera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | 🏟️ | Formentera 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-barakaldo-formentera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T181500Z
+DTEND:20150909T200000Z
+SUMMARY:Barakaldo 3-1 Formentera
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สาม | 🏟️ | Huracán Valencia 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151014T183000Z
+DTEND:20151014T201500Z
+SUMMARY:Barakaldo 1-0 Huracán Valencia
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151202-barakaldo-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151202
+DTEND;VALUE=DATE:20151203
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกแรก | 🏟️ | Valencia 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151202-barakaldo-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151202T200000Z
+DTEND:20151202T214500Z
+SUMMARY:Barakaldo 1-3 Valencia
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151216-valencia-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบ 32 ท
+ ีม - เลกที่สอง | ✈️ | Valencia 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Mestalla Stadium\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151216-valencia-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151216T200000Z
+DTEND:20151216T214500Z
+SUMMARY:Valencia 2-0 Barakaldo
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Mestalla Stadium\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-barakaldo-zamudio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Zamudio 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-barakaldo-zamudio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T183000Z
+DTEND:20160831T201500Z
+SUMMARY:Barakaldo 4-0 Zamudio
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-barakaldo-amorebieta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160907
+DTEND;VALUE=DATE:20160908
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | 🏟️ | Amorebieta 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-barakaldo-amorebieta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160907T183000Z
+DTEND:20160907T201500Z
+SUMMARY:Barakaldo 3-3 Amorebieta
+DESCRIPTION:โกปา เดล เรย์\nAmorebieta won 3–2 on pe
+ nalties.
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-barakaldo-mutilvera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180905
+DTEND;VALUE=DATE:20180906
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Mutilvera 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20180905-barakaldo-mutilvera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180905T181500Z
+DTEND:20180905T200000Z
+SUMMARY:Barakaldo 1-1 Mutilvera
+DESCRIPTION:โกปา เดล เรย์\nMutilvera won 4–3 on pen
+ alties.
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191218-barakaldo-villarrubia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191218
+DTEND;VALUE=DATE:20191219
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Villarrubia 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191218-barakaldo-villarrubia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191218T191500Z
+DTEND:20191218T210000Z
+SUMMARY:Barakaldo 0-0 Villarrubia
+DESCRIPTION:โกปา เดล เรย์\nBarakaldo won 5–3 on pen
+ alties.
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200112-barakaldo-rayo-vallecano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200112
+DTEND;VALUE=DATE:20200113
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | 🏟️ | Rayo Vallecano 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20200112-barakaldo-rayo-vallecano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200112T160000Z
+DTEND:20200112T174500Z
+SUMMARY:Barakaldo 0-2 Rayo Vallecano
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-barakaldo-malaga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Malaga 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-barakaldo-malaga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T170000Z
+DTEND:20231101T184500Z
+SUMMARY:Barakaldo 0-0 Malaga
+DESCRIPTION:โกปา เดล เรย์\nMalaga won 4–2 on penalt
+ ies.
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-lleida-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Lleida 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-lleida-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T190000Z
+DTEND:20241030T204500Z
+SUMMARY:Lleida 1-3 Barakaldo
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Camp d'Esports\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241205-barakaldo-racing-ferrol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241205
+DTEND;VALUE=DATE:20241206
+SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบที
+ ่สอง | 🏟️ | Racing Ferrol 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241205-barakaldo-racing-ferrol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241205T190000Z
+DTEND:20241205T204500Z
+SUMMARY:Barakaldo 1-2 Racing Ferrol
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261118-reus-fcr-barakaldo-dia@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:BARAKALDO | โกปา เดล เรย์ | รอบแร
@@ -18,7 +345,7 @@ DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261118-reus-fcr-barakaldo@sportcal
-DTSTAMP:20261211T112035Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261118T193000Z
 DTEND:20261118T211500Z
 SUMMARY:Reus FCR 1-1 Barakaldo

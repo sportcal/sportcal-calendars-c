@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rennes · यूथ लीग
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200212-rennes-club-brugge-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200212
+DTEND;VALUE=DATE:20200213
+SUMMARY:RENNES | यूथ लीग | प्ले-ऑफ़ | 🏟️ | C
+ lub Brugge
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूथ लीग\nस्टेडियम: Stade de la Piverdière No
+ rd 1\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200212-rennes-club-brugge@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200212T170000Z
+DTEND:20200212T184500Z
+SUMMARY:Rennes 1-1 Club Brugge
+DESCRIPTION:यूईएफए यूथ लीग\nRennes won 5–3 on pen
+ alties.
+LOCATION:Stade de la Piverdière Nord 1\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200816-inter-rennes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200816
+DTEND;VALUE=DATE:20200817
+SUMMARY:RENNES | यूथ लीग | राउंड ऑफ़ 16 | ✈
+ ️ | Inter 🇮🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · यूईएफए
+  यूथ लीग\nस्टेडियम: Colovray Stadium\, Nyon
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200816-inter-rennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200816T130000Z
+DTEND:20200816T144500Z
+SUMMARY:Inter 1-0 Rennes
+DESCRIPTION:यूईएफए यूथ लीग
+LOCATION:Colovray Stadium\, Nyon
+END:VEVENT
+END:VCALENDAR

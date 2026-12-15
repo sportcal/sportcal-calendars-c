@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cardassar · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20201111-cardassar-epila-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:CARDASSAR | 国王杯 | 预赛轮 | 🏟️ | Épila 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Es Moleter\
+ , Sant Llorenç des Cardassar
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201111-cardassar-epila@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201111T180000Z
+DTEND:20201111T194500Z
+SUMMARY:Cardassar 0-0 Épila
+DESCRIPTION:国王杯\nCardassar won 4–3 on penalties.
+LOCATION:Es Moleter\, Sant Llorenç des Cardassar
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201216-cardassar-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:CARDASSAR | 国王杯 | 第一轮 | 🏟️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Es Moleter\
+ , Sant Llorenç des Cardassar
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201216-cardassar-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201216T180000Z
+DTEND:20201216T194500Z
+SUMMARY:Cardassar 0-3 Atlético de Madrid
+DESCRIPTION:国王杯
+LOCATION:Es Moleter\, Sant Llorenç des Cardassar
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221019-mollerussa-cardassar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:CARDASSAR | 国王杯 | 预赛轮 | ✈️ | Mollerussa 🇪🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 国王杯\n球场: Camp Munici
+ pal\, Mollerussa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221019-mollerussa-cardassar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221019T183000Z
+DTEND:20221019T201500Z
+SUMMARY:Mollerussa 4-2 Cardassar
+DESCRIPTION:国王杯
+LOCATION:Camp Municipal\, Mollerussa
+END:VEVENT
+END:VCALENDAR

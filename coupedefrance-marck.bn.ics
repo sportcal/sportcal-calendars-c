@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marck · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-marck-amiens-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:MARCK | কুপ দে ফ্রান্স | রাউন্ড
+  7 | 🏟️ | Amiens 🇫🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Jean-Claude Agne
+ ray\, Marck
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-marck-amiens@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T130000Z
+DTEND:20151115T144500Z
+SUMMARY:Marck 2-1 Amiens
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Jean-Claude Agneray\, Marck
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-mantes-marck-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:MARCK | কুপ দে ফ্রান্স | রাউন্ড
+  8 | ✈️ | Mantes 🇫🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Aimé Bergeal\, 
+ Mantes-la-Ville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-mantes-marck@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Mantes 2-0 Marck
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Aimé Bergeal\, Mantes-la-Ville
+END:VEVENT
+END:VCALENDAR

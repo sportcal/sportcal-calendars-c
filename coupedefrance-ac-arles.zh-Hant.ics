@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AC Arles · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241117-olympique-de-valence-ac-arles-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:AC ARLES | 法國盃 | 第7輪 - Group 7H | ✈️ | Olympique de V
+ alence 🇫🇷
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241117-olympique-de-valence-ac-arles@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241117
+DTEND;VALUE=DATE:20241118
+SUMMARY:Olympique de Valence 1-0 AC Arles
+DESCRIPTION:法國盃
+END:VEVENT
+END:VCALENDAR

@@ -7,9 +7,161 @@ X-WR-CALNAME:Gimnástica Segoviana · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Copa del Rey\, Segunda Federación.
 X-SPORTCAL-COMBINED:copadelrey,segundafederacion-g5
 BEGIN:VEVENT
+UID:copadelrey-20170830-gimnastica-segoviana-pontevedra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Pontevedra 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170830-gimnastica-segoviana-pontevedra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170830T180000Z
+DTEND:20170830T194500Z
+SUMMARY:Gimnástica Segoviana 2-0 Pontevedra
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170906-marbella-gimnastica-segoviana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170906
+DTEND;VALUE=DATE:20170907
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบที
+ ่สอง | ✈️ | Marbella 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal\, Marbella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170906-marbella-gimnastica-segoviana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170906T180000Z
+DTEND:20170906T194500Z
+SUMMARY:Marbella 1-2 Gimnástica Segoviana
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Municipal\, Marbella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170920-gimnastica-segoviana-ponferradina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบที
+ ่สาม | 🏟️ | SD Ponferradina 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170920-gimnastica-segoviana-ponferradina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170920T181500Z
+DTEND:20170920T200000Z
+SUMMARY:Gimnástica Segoviana 0-1 SD Ponferradina
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-gimnastica-segoviana-elche-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Elche CF 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-gimnastica-segoviana-elche@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T193000Z
+DTEND:20191217T211500Z
+SUMMARY:Gimnástica Segoviana 0-2 Elche CF
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-gimnastica-segoviana-girona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201217
+DTEND;VALUE=DATE:20201218
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Girona FC 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201217-gimnastica-segoviana-girona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201217T180000Z
+DTEND:20201217T194500Z
+SUMMARY:Gimnástica Segoviana 0-2 Girona FC
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-gimnastica-segoviana-mallorca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | RCD Mallorca 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-gimnastica-segoviana-mallorca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T180000Z
+DTEND:20211201T194500Z
+SUMMARY:Gimnástica Segoviana 0-2 RCD Mallorca
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231108-gimnastica-segoviana-sestao-river-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | 🏟️ | Sestao River 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231108-gimnastica-segoviana-sestao-river@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231108T170000Z
+DTEND:20231108T184500Z
+SUMMARY:Gimnástica Segoviana 3-4 Sestao River
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-cacereno-gimnastica-segoviana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
+ ก | ✈️ | Cacereño 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Príncipe Felipe\, Cáceres
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241030-cacereno-gimnastica-segoviana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T193000Z
+DTEND:20241030T211500Z
+SUMMARY:Cacereño 2-1 Gimnástica Segoviana
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Príncipe Felipe\, Cáceres
+END:VEVENT
+BEGIN:VEVENT
 UID:segundafederacion-g5-20260906-calvo-sotelo-puertollano-gimnastica-segov
  iana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด1 | ✈️ | C
@@ -20,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260906-calvo-sotelo-puertollano-gimnastica-segov
  iana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:Calvo Sotelo Puertollano 0-3 Gimnástica Segoviana
@@ -30,7 +182,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260913-gimnastica-segoviana-ub-conquense-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด2 | 🏟️ | 
@@ -40,7 +192,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260913-gimnastica-segoviana-ub-conquense@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Gimnástica Segoviana 1-2 UB Conquense
@@ -50,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260920-rsd-alcala-gimnastica-segoviana-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด3 | ✈️ | R
@@ -60,7 +212,7 @@ DESCRIPTION:Segunda Federación · Grup 5\nสนาม: Estadio Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260920-rsd-alcala-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RSD Alcalá 5-2 Gimnástica Segoviana
@@ -70,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260926-gimnastica-segoviana-ud-san-sebastian-de-
  los-reyes-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด4 | 🏟️ | 
@@ -80,7 +232,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20260926-gimnastica-segoviana-ud-san-sebastian-de-
  los-reyes@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Gimnástica Segoviana 2-0 UD San Sebastián de los Reyes
@@ -90,7 +242,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261003-cd-guadalajara-gimnastica-segoviana-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด5 | ✈️ | C
@@ -100,7 +252,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261003-cd-guadalajara-gimnastica-segoviana@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:CD Guadalajara 3-3 Gimnástica Segoviana
@@ -110,7 +262,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261011-gimnastica-segoviana-real-valladolid-prom
  esas-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด6 | 🏟️ | 
@@ -120,7 +272,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261011-gimnastica-segoviana-real-valladolid-prom
  esas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Gimnástica Segoviana 1-1 Real Valladolid Promesas
@@ -130,7 +282,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261017-atletico-de-madrid-c-gimnastica-segoviana
  -dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด7 | ✈️ | A
@@ -141,7 +293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261017-atletico-de-madrid-c-gimnastica-segoviana
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Atlético de Madrid C 1-1 Gimnástica Segoviana
@@ -151,7 +303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261024-gimnastica-segoviana-atletico-tordesillas
  -dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด8 | 🏟️ | 
@@ -161,7 +313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261024-gimnastica-segoviana-atletico-tordesillas
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Gimnástica Segoviana 1-1 Atlético Tordesillas
@@ -170,7 +322,7 @@ LOCATION:La Albuera
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-gimnastica-segoviana-cultural-leonesa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:SEGOVIANA | โกปา เดล เรย์ | รอบแร
@@ -180,7 +332,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261027-gimnastica-segoviana-cultural-leonesa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261027T190000Z
 DTEND:20261027T204500Z
 SUMMARY:Gimnástica Segoviana 0-1 Cultural Leonesa
@@ -190,7 +342,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261101-salamanca-cf-uds-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด9 | ✈️ | S
@@ -201,7 +353,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261101-salamanca-cf-uds-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Salamanca CF UDS 1-0 Gimnástica Segoviana
@@ -211,7 +363,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261108-atletico-albacete-gimnastica-segoviana-di
  a@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด10 | ✈️ | 
@@ -222,7 +374,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261108-atletico-albacete-gimnastica-segoviana@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Atlético Albacete 1-0 Gimnástica Segoviana
@@ -232,7 +384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261115-gimnastica-segoviana-real-avila-cf-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด11 | 🏟️ |
@@ -242,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261115-gimnastica-segoviana-real-avila-cf@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
 SUMMARY:Gimnástica Segoviana 1-0 Real Ávila CF
@@ -252,7 +404,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261122-cda-navalcarnero-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด12 | ✈️ | 
@@ -262,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261122-cda-navalcarnero-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:CDA Navalcarnero 1-3 Gimnástica Segoviana
@@ -272,7 +424,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261128-gimnastica-segoviana-cf-talavera-de-la-re
  ina-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด13 | 🏟️ |
@@ -282,7 +434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261128-gimnastica-segoviana-cf-talavera-de-la-re
  ina@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Gimnástica Segoviana 3-1 CF Talavera de la Reina
@@ -292,7 +444,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261206-cd-atletico-paso-gimnastica-segoviana-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด14 | ✈️ | 
@@ -302,7 +454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261206-cd-atletico-paso-gimnastica-segoviana@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:CD Atlético Paso 1-1 Gimnástica Segoviana
@@ -312,7 +464,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261213-gimnastica-segoviana-real-madrid-c-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด15 | 🏟️ |
@@ -322,7 +474,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261213-gimnastica-segoviana-real-madrid-c@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Gimnástica Segoviana 3-3 Real Madrid C
@@ -332,7 +484,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261220-gimnastica-segoviana-cd-numancia-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด16 | 🏟️ |
@@ -342,7 +494,7 @@ DESCRIPTION:รอยืนยันเวลา · Segunda Federación ·
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20261220-gimnastica-segoviana-cd-numancia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Gimnástica Segoviana - CD Numancia · TBD
@@ -354,7 +506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270110-getafe-cf-b-gimnastica-segoviana-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด17 | ✈️ | 
@@ -364,7 +516,7 @@ DESCRIPTION:รอยืนยันเวลา · Segunda Federación ·
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270110-getafe-cf-b-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Getafe CF B - Gimnástica Segoviana · TBD
@@ -376,7 +528,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270117-gimnastica-segoviana-calvo-sotelo-puertol
  lano-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด18 | 🏟️ |
@@ -387,7 +539,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270117-gimnastica-segoviana-calvo-sotelo-puertol
  lano@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Gimnástica Segoviana - Calvo Sotelo Puertollano · TBD
@@ -399,7 +551,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270124-real-valladolid-promesas-gimnastica-segov
  iana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด19 | ✈️ | 
@@ -410,7 +562,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270124-real-valladolid-promesas-gimnastica-segov
  iana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Real Valladolid Promesas - Gimnástica Segoviana · TBD
@@ -422,7 +574,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270131-gimnastica-segoviana-cd-guadalajara-dia@s
  portcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด20 | 🏟️ |
@@ -433,7 +585,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270131-gimnastica-segoviana-cd-guadalajara@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Gimnástica Segoviana - CD Guadalajara · TBD
@@ -445,7 +597,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270206-atletico-tordesillas-gimnastica-segoviana
  -dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด21 | ✈️ | 
@@ -456,7 +608,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270206-atletico-tordesillas-gimnastica-segoviana
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Atlético Tordesillas - Gimnástica Segoviana · TBD
@@ -468,7 +620,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270214-gimnastica-segoviana-salamanca-cf-uds-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด22 | 🏟️ |
@@ -479,7 +631,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270214-gimnastica-segoviana-salamanca-cf-uds@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Gimnástica Segoviana - Salamanca CF UDS · TBD
@@ -491,7 +643,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270221-gimnastica-segoviana-cd-atletico-paso-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด23 | 🏟️ |
@@ -502,7 +654,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270221-gimnastica-segoviana-cd-atletico-paso@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Gimnástica Segoviana - CD Atlético Paso · TBD
@@ -514,7 +666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270228-ud-san-sebastian-de-los-reyes-gimnastica-
  segoviana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด24 | ✈️ | 
@@ -525,7 +677,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270228-ud-san-sebastian-de-los-reyes-gimnastica-
  segoviana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:UD San Sebastián de los Reyes - Gimnástica Segoviana · TBD
@@ -537,7 +689,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270307-gimnastica-segoviana-cda-navalcarnero-dia
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด25 | 🏟️ |
@@ -548,7 +700,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270307-gimnastica-segoviana-cda-navalcarnero@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Gimnástica Segoviana - CDA Navalcarnero · TBD
@@ -560,7 +712,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270314-real-madrid-c-gimnastica-segoviana-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด26 | ✈️ | 
@@ -571,7 +723,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270314-real-madrid-c-gimnastica-segoviana@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Real Madrid C - Gimnástica Segoviana · TBD
@@ -583,7 +735,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270321-gimnastica-segoviana-atletico-albacete-di
  a@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด27 | 🏟️ |
@@ -594,7 +746,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270321-gimnastica-segoviana-atletico-albacete@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:Gimnástica Segoviana - Atlético Albacete · TBD
@@ -606,7 +758,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270328-cd-numancia-gimnastica-segoviana-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด28 | ✈️ | 
@@ -616,7 +768,7 @@ DESCRIPTION:รอยืนยันเวลา · Segunda Federación ·
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270328-cd-numancia-gimnastica-segoviana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:CD Numancia - Gimnástica Segoviana · TBD
@@ -628,7 +780,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270404-real-avila-cf-gimnastica-segoviana-dia@sp
  ortcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด29 | ✈️ | 
@@ -639,7 +791,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270404-real-avila-cf-gimnastica-segoviana@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Real Ávila CF - Gimnástica Segoviana · TBD
@@ -651,7 +803,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270411-gimnastica-segoviana-atletico-de-madrid-c
  -dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด30 | 🏟️ |
@@ -662,7 +814,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270411-gimnastica-segoviana-atletico-de-madrid-c
  @sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Gimnástica Segoviana - Atlético de Madrid C · TBD
@@ -674,7 +826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270418-gimnastica-segoviana-rsd-alcala-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด31 | 🏟️ |
@@ -684,7 +836,7 @@ DESCRIPTION:รอยืนยันเวลา · Segunda Federación ·
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270418-gimnastica-segoviana-rsd-alcala@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Gimnástica Segoviana - RSD Alcalá · TBD
@@ -696,7 +848,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270425-cf-talavera-de-la-reina-gimnastica-segovi
  ana-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด32 | ✈️ | 
@@ -707,7 +859,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270425-cf-talavera-de-la-reina-gimnastica-segovi
  ana@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:CF Talavera de la Reina - Gimnástica Segoviana · TBD
@@ -719,7 +871,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270502-gimnastica-segoviana-getafe-cf-b-dia@spor
  tcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด33 | 🏟️ |
@@ -729,7 +881,7 @@ DESCRIPTION:รอยืนยันเวลา · Segunda Federación ·
 END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270502-gimnastica-segoviana-getafe-cf-b@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Gimnástica Segoviana - Getafe CF B · TBD
@@ -741,7 +893,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270509-ub-conquense-gimnastica-segoviana-dia@spo
  rtcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:SEGOVIANA | Segunda Federación · Grup 5 | นัด34 | ✈️ | 
@@ -752,7 +904,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:segundafederacion-g5-20270509-ub-conquense-gimnastica-segoviana@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:UB Conquense - Gimnástica Segoviana · TBD

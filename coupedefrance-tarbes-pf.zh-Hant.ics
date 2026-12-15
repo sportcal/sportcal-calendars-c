@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tarbes PF · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-semeac-olympique-tarbes-pf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:TARBES PF | 法國盃 | 第7輪 | ✈️ | Séméac Olympique 🇫
+ 🇷
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-semeac-olympique-tarbes-pf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:Séméac Olympique 0-0 Tarbes PF
+DESCRIPTION:法國盃\nTarbes PF won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-tarbes-pf-lb-chateauroux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:TARBES PF | 法國盃 | 第8輪 | 🏟️ | LB Châteauroux 🇫
+ 🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Mauri
+ ce Trélut\, Tarbes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-tarbes-pf-lb-chateauroux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T170000Z
+DTEND:20141206T184500Z
+SUMMARY:Tarbes PF 0-1 LB Châteauroux
+DESCRIPTION:法國盃
+LOCATION:Stade Maurice Trélut\, Tarbes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-tarbes-pf-golden-lion-fc-lr1-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:TARBES PF | 法國盃 | 第7輪 - Ties involving overseas teams | 
+ 🏟️ | Golden Lion FC (LR1) 🇫🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 法國盃\n球場: Stade Mauri
+ ce Trélut\, Tarbes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-tarbes-pf-golden-lion-fc-lr1@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T130000Z
+DTEND:20161112T144500Z
+SUMMARY:Tarbes PF 1-0 Golden Lion FC (LR1)
+DESCRIPTION:法國盃
+LOCATION:Stade Maurice Trélut\, Tarbes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-pau-fc-tarbes-pf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:TARBES PF | 法國盃 | 第8輪 - B組 | ✈️ | Pau FC 🇫🇷
+DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 法國盃\n球場: Stade du Ha
+ meau\, Pau
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161204-pau-fc-tarbes-pf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161204T133000Z
+DTEND:20161204T151500Z
+SUMMARY:Pau FC 1-0 Tarbes PF
+DESCRIPTION:法國盃
+LOCATION:Stade du Hameau\, Pau
+END:VEVENT
+END:VCALENDAR

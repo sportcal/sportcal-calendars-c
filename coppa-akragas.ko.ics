@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akragas · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20140810-catanzaro-akragas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:AKRAGAS | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Cat
+ anzaro 🇮🇹
+DESCRIPTION:코파 이탈리아\n경기장: Stadio Nicola Ceravolo\, Catanz
+ aro
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-catanzaro-akragas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Catanzaro 2-0 Akragas
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Nicola Ceravolo\, Catanzaro
+END:VEVENT
+END:VCALENDAR

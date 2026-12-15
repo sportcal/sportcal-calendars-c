@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Makkabi Berlin · ডিএফবি-পোকাল
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20230813-makkabi-berlin-vfl-wolfsburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:MAKKABI BERLIN | ডিএফবি-পোকাল | প্রথ
+ ম রাউন্ড | 🏟️ | VfL Wolfsburg 🇩🇪
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · ডিএফবি-
+ পোকাল\nস্টেডিয়াম: Mommsenstadion\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230813-makkabi-berlin-vfl-wolfsburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230813T133000Z
+DTEND:20230813T151500Z
+SUMMARY:Makkabi Berlin 0-6 VfL Wolfsburg
+DESCRIPTION:ডিএফবি-পোকাল
+LOCATION:Mommsenstadion\, Berlin
+END:VEVENT
+END:VCALENDAR

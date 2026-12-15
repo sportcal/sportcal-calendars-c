@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haguenau · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241220-haguenau-boulogne-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:HAGUENAU | 法国杯 | 64强赛 - B组 | 🏟️ | Boulogne 🇫
+ 🇷
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 法国杯\n球场: Parc des Sp
+ orts de Haguenau\, Haguenau
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-haguenau-boulogne@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T194500Z
+DTEND:20241220T213000Z
+SUMMARY:Haguenau 4-1 Boulogne
+DESCRIPTION:法国杯
+LOCATION:Parc des Sports de Haguenau\, Haguenau
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250122-haguenau-dunkerque-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250122
+DTEND;VALUE=DATE:20250123
+SUMMARY:HAGUENAU | 法国杯 | 32强赛 | 🏟️ | Dunkerque 🇫🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Parc des Sp
+ orts de Haguenau\, Haguenau
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20250122-haguenau-dunkerque@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250122T160000Z
+DTEND:20250122T174500Z
+SUMMARY:Haguenau 1-3 Dunkerque
+DESCRIPTION:法国杯
+LOCATION:Parc des Sports de Haguenau\, Haguenau
+END:VEVENT
+END:VCALENDAR

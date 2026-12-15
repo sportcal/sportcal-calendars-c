@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corte · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241221-corte-nice-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:CORTE | কুপ দে ফ্রান্স | রাউন্ড
+  অব 64 - গ্রুপ A | 🏟️ | Nice 🇫🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Armand-Cesari\, 
+ Furiani
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241221-corte-nice@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241221T170000Z
+DTEND:20241221T184500Z
+SUMMARY:Corte 1-1 Nice
+DESCRIPTION:কুপ দে ফ্রান্স\nNice won 5–3 on penal
+ ties.
+LOCATION:Stade Armand-Cesari\, Furiani
+END:VEVENT
+END:VCALENDAR

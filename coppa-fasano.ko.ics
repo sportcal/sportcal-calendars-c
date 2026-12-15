@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fasano · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20190804-sudtirol-fasano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190804
+DTEND;VALUE=DATE:20190805
+SUMMARY:FASANO | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Süd
+ tirol 🇮🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Druso\, Bolzano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190804-sudtirol-fasano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190804T140000Z
+DTEND:20190804T154500Z
+SUMMARY:Südtirol 4-2 Fasano
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Druso\, Bolzano
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:C'Chartres Football · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191116-ancienne-chateau-gontier-c-chartres-football-dia
+ @sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 第7轮 - Group 7I | ✈️ | Anc
+ ienne Château-Gontier 🇫🇷
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade du Pa
+ vé\, Château-Gontier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-ancienne-chateau-gontier-c-chartres-football@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T170000Z
+DTEND:20191116T184500Z
+SUMMARY:Ancienne Château-Gontier 0-1 C'Chartres Football
+DESCRIPTION:法国杯
+LOCATION:Stade du Pavé\, Château-Gontier
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-c-chartres-football-caen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191207
+DTEND;VALUE=DATE:20191208
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 第8轮 - Group 8E | 🏟️ | Ca
+ en 🇫🇷
+DESCRIPTION:开赛: 14:15 (Europe/Madrid) · 法国杯\n球场: Stade Jacqu
+ es-Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-c-chartres-football-caen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191207T131500Z
+DTEND:20191207T150000Z
+SUMMARY:C'Chartres Football 0-1 Caen
+DESCRIPTION:法国杯
+LOCATION:Stade Jacques-Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-gueretoise-c-chartres-football-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 第7轮 - H组 | ✈️ | ES Gué
+ rétoise 🇫🇷
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 法国杯\n球场: Stade Léo 
+ Lagrange\, Guéret
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-gueretoise-c-chartres-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T180000Z
+DTEND:20211113T194500Z
+SUMMARY:ES Guérétoise 1-1 C'Chartres Football
+DESCRIPTION:法国杯\nC'Chartres Football won 4–2 on penalties.
+LOCATION:Stade Léo Lagrange\, Guéret
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-as-chatou-c-chartres-football-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 第8轮 - H组 | ✈️ | AS Chat
+ ou 🇫🇷
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 法国杯\n球场: Stade Léo 
+ Legrange\, Poissy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211128-as-chatou-c-chartres-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211128T123000Z
+DTEND:20211128T141500Z
+SUMMARY:AS Chatou 4-5 C'Chartres Football
+DESCRIPTION:法国杯
+LOCATION:Stade Léo Legrange\, Poissy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-us-chauvigny-c-chartres-football-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 64强赛 - B组 | ✈️ | US Cha
+ uvigny 🇫🇷
+DESCRIPTION:开赛: 18:20 (Europe/Madrid) · 法国杯\n球场: Stade de la
+  Montée Rouge\, Châtellerault
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211219-us-chauvigny-c-chartres-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211219T172000Z
+DTEND:20211219T190500Z
+SUMMARY:US Chauvigny 2-1 C'Chartres Football
+DESCRIPTION:法国杯
+LOCATION:Stade de la Montée Rouge\, Châtellerault
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-c-chartres-football-sm-caen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:C'CHARTRES FOOTBALL | 法国杯 | 第7轮 - Group 7E | 🏟️ | SM
+  Caen 🇫🇷
+DESCRIPTION:开赛: 13:45 (Europe/Madrid) · 法国杯\n球场: Stade Jacqu
+ es-Couvret\, Chartres
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-c-chartres-football-sm-caen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241116T124500Z
+DTEND:20241116T143000Z
+SUMMARY:C'Chartres Football 0-4 SM Caen
+DESCRIPTION:法国杯
+LOCATION:Stade Jacques-Couvret\, Chartres
+END:VEVENT
+END:VCALENDAR

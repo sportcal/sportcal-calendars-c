@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sacavense · タッサ・デ・ポルトガル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-anca-sacavense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:SACAVENSE | タッサ・デ・ポルトガル | 第2ラウンド | 
+ ✈️ | Ançã 🇵🇹
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · タッサ・デ・ポ
+ ルトガル\nスタジアム: Parque Desportivo de Ança\, Ançã
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201011-anca-sacavense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Ançã 2-2 Sacavense
+DESCRIPTION:タッサ・デ・ポルトガル\nSacavense won 4–3 on penal
+ ties.
+LOCATION:Parque Desportivo de Ança\, Ançã
+END:VEVENT
+END:VCALENDAR

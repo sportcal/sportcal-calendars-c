@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rusadir · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20201111-rusadir-rincon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:RUSADIR | 国王杯 | 预赛轮 | 🏟️ | Rincón 🇪🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 国王杯\n球场: La Espiguer
+ a\, Melilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201111-rusadir-rincon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201111T170000Z
+DTEND:20201111T184500Z
+SUMMARY:Rusadir 1-2 Rincón
+DESCRIPTION:国王杯
+LOCATION:La Espiguera\, Melilla
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calonne-Ricouart FC Cite 6 · กุปเดอฟร็อ
+ งซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-calonne-ricouart-fc-cite-6-cms-oissel-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:CALONNE-RICOUART FC CITE 6 | กุปเดอฟร็องซ
+ ์ | รอบที่ 7 - กลุ่ม F | 🏟️ | CMS Oissel 🇫
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Hermant-Deprez\, Béth
+ une
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-calonne-ricouart-fc-cite-6-cms-oissel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T150000Z
+DTEND:20211113T164500Z
+SUMMARY:Calonne-Ricouart FC Cite 6 0-0 CMS Oissel
+DESCRIPTION:กุปเดอฟร็องซ์\nCalonne-Ricouart FC Ci
+ te 6 won 5–3 on penalties.
+LOCATION:Stade Hermant-Deprez\, Béthune
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211127-calonne-ricouart-fc-cite-6-valenciennes-dia@spor
+ tcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:CALONNE-RICOUART FC CITE 6 | กุปเดอฟร็องซ
+ ์ | รอบที่ 8 - กลุ่ม F | 🏟️ | Valenciennes 
+ 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade François Blin\, Avion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211127-calonne-ricouart-fc-cite-6-valenciennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Calonne-Ricouart FC Cite 6 1-4 Valenciennes
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade François Blin\, Avion
+END:VEVENT
+END:VCALENDAR

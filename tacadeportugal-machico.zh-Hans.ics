@@ -7,8 +7,136 @@ X-WR-CALNAME:Machico · 葡萄牙杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20180909-sao-martinho-machico-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:MACHICO | 葡萄牙杯 | 第一轮 | ✈️ | São Martinho 🇵
+ 🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Comendador Abílio Ferreira de Oliveira\, São Martinho do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-sao-martinho-machico@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:São Martinho 6-1 Machico
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Comendador Abílio Ferreira de Oliveira\, São Martinho d
+ o Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-machico-sao-martinho-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:MACHICO | 葡萄牙杯 | 第一轮 | 🏟️ | São Martinho 🇵
+ 🇹
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-machico-sao-martinho@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T150000Z
+DTEND:20210911T164500Z
+SUMMARY:Machico 0-5 São Martinho
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-machico-alverca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:MACHICO | 葡萄牙杯 | 第二轮 | 🏟️ | Alverca 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-machico-alverca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T140000Z
+DTEND:20221002T154500Z
+SUMMARY:Machico 1-1 Alverca
+DESCRIPTION:葡萄牙杯\nMachico won 4–3 on penalties.
+LOCATION:Estádio Municipal de Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-machico-boavista-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:MACHICO | 葡萄牙杯 | 第三轮 | 🏟️ | Boavista 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Municipal de Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221016-machico-boavista@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221016T140000Z
+DTEND:20221016T154500Z
+SUMMARY:Machico 1-0 Boavista
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Municipal de Machico\, Machico
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221110-b-sad-machico-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:MACHICO | 葡萄牙杯 | 第四轮 | ✈️ | B-SAD 🇵🇹
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 葡萄牙杯\n球场: Estádio
+  Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221110-b-sad-machico@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221110T110000Z
+DTEND:20221110T124500Z
+SUMMARY:B-SAD 4-0 Machico
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Nacional\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-machico-macedo-de-cavaleiros-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:MACHICO | 葡萄牙杯 | 第一轮 | 🏟️ | Macedo de Cavaleiros
+  🇵🇹
+DESCRIPTION:葡萄牙杯
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-machico-macedo-de-cavaleiros@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Machico 3-0 Macedo de Cavaleiros
+DESCRIPTION:葡萄牙杯
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-oliveira-do-hospital-machico-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:MACHICO | 葡萄牙杯 | 第二轮 | ✈️ | Oliveira do Hospital 
+ 🇵🇹
+DESCRIPTION:葡萄牙杯\n球场: Estádio Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-oliveira-do-hospital-machico@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Oliveira do Hospital 2-0 Machico
+DESCRIPTION:葡萄牙杯
+LOCATION:Estádio Municipal
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260830-machico-camacha-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:MACHICO | 葡萄牙杯 | 第一轮 | 🏟️ | Camacha 🇵🇹
@@ -16,7 +144,7 @@ DESCRIPTION:葡萄牙杯
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-machico-camacha@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Machico 2-2 Camacha

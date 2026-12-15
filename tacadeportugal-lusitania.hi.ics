@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lusitânia · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-lusitania-santa-maria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Santa Maria 🇵🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio João Pau
+ lo II\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-lusitania-santa-maria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Lusitânia 0-1 Santa Maria
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio João Paulo II\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220909-lusitania-praiense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220909
+DTEND;VALUE=DATE:20220910
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Praiense 🇵🇹
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio João Pau
+ lo II\, Angra do Heroísmo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220909-lusitania-praiense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220909T180000Z
+DTEND:20220909T194500Z
+SUMMARY:Lusitânia 2-3 Praiense
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio João Paulo II\, Angra do Heroísmo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sao-roque-lusitania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | पह
+ ला दौर | ✈️ | São Roque 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-sao-roque-lusitania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:São Roque 1-2 Lusitânia
+DESCRIPTION:तासा दे पुर्तगाल\nअतिरि
+ क्त समय के बाद।
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-lusitania-regua-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | दू
+ सरा दौर | 🏟️ | Régua 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-lusitania-regua@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Lusitânia 2-1 Régua
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241021-penafiel-lusitania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241021
+DTEND;VALUE=DATE:20241022
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | ती
+ सरा दौर | ✈️ | Penafiel 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio Municipal 25 de Abril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241021-penafiel-lusitania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241021
+DTEND;VALUE=DATE:20241022
+SUMMARY:Penafiel 2-3 Lusitânia
+DESCRIPTION:तासा दे पुर्तगाल\nअतिरि
+ क्त समय के बाद।
+LOCATION:Estádio Municipal 25 de Abril
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241123-lusitania-sao-joao-de-ver-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:LUSITÂNIA | तासा दे पुर्तगाल | चौ
+ था दौर | 🏟️ | São João de Ver 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241123-lusitania-sao-joao-de-ver@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Lusitânia 0-2 São João de Ver
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+END:VCALENDAR

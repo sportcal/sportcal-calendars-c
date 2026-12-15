@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pafos · 青年歐冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20250917-olympiacos-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:PAFOS | 青年歐冠 | 第1輪 | ✈️ | Olympiacos 🇬🇷
+DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 歐洲青年聯賽\n球場: Ol
+ ympiacos FC Training Centre\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250917-olympiacos-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250917T103000Z
+DTEND:20250917T121500Z
+SUMMARY:Olympiacos 4-0 Pafos
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Olympiacos FC Training Centre\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250930-pafos-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:PAFOS | 青年歐冠 | 第2輪 | 🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: St
+ elios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20250930-pafos-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250930T110000Z
+DTEND:20250930T124500Z
+SUMMARY:Pafos 0-3 Bayern Munich
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-kairat-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251021
+DTEND;VALUE=DATE:20251022
+SUMMARY:PAFOS | 青年歐冠 | 第3輪 | ✈️ | Kairat 🇰🇿
+DESCRIPTION:開賽: 09:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: FC
+  Kairat Academy\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251021-kairat-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251021T070000Z
+DTEND:20251021T084500Z
+SUMMARY:Kairat 1-3 Pafos
+DESCRIPTION:歐洲青年聯賽
+LOCATION:FC Kairat Academy\, Almaty
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-pafos-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:PAFOS | 青年歐冠 | 第4輪 | 🏟️ | Villarreal 🇪🇸
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: St
+ elios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251105-pafos-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251105T120000Z
+DTEND:20251105T134500Z
+SUMMARY:Pafos 0-2 Villarreal
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251126-pafos-monaco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251126
+DTEND;VALUE=DATE:20251127
+SUMMARY:PAFOS | 青年歐冠 | 第5輪 | 🏟️ | Monaco
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: St
+ elios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251126-pafos-monaco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251126T120000Z
+DTEND:20251126T134500Z
+SUMMARY:Pafos 0-3 Monaco
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-juventus-pafos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:PAFOS | 青年歐冠 | 第6輪 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: Ju
+ ventus Training Ground\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20251210-juventus-pafos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251210T140000Z
+DTEND:20251210T154500Z
+SUMMARY:Juventus 2-2 Pafos
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Juventus Training Ground\, Turin
+END:VEVENT
+END:VCALENDAR

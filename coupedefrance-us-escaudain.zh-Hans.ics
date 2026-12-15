@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Escaudain · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20221030-entente-feignies-aulnoye-fc-us-escaudain-dia@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:US ESCAUDAIN | 法国杯 | 第7轮 - Group 7B | ✈️ | Entente Fe
+ ignies Aulnoye FC 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Complexe Sp
+ ortif Didier Eloy\, Feignies
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221030-entente-feignies-aulnoye-fc-us-escaudain@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART:20221030T130000Z
+DTEND:20221030T144500Z
+SUMMARY:Entente Feignies Aulnoye FC 2-1 US Escaudain
+DESCRIPTION:法国杯
+LOCATION:Complexe Sportif Didier Eloy\, Feignies
+END:VEVENT
+END:VCALENDAR

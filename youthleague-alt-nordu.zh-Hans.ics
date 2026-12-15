@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Altınordu · 青年欧冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20170208-alt-nordu-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:ALTINORDU | 青年欧冠 | 附加赛 | 🏟️ | Atlético de Madri
+ d 🇪🇸
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Bo
+ rnova Stadyumu\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170208-alt-nordu-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170208T150000Z
+DTEND:20170208T164500Z
+SUMMARY:Altınordu 0-2 Atlético de Madrid
+DESCRIPTION:欧洲青年联赛
+LOCATION:Bornova Stadyumu\, İzmir
+END:VEVENT
+END:VCALENDAR

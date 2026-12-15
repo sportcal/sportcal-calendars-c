@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foligno · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20100808-foligno-san-marino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:FOLIGNO | 코파 이탈리아 | 첫 번째 라운드 | 🏟️ | Sa
+ n Marino 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Enzo Blasone\, Foligno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-foligno-san-marino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T183000Z
+DTEND:20100808T201500Z
+SUMMARY:Foligno 3-2 San Marino
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Enzo Blasone\, Foligno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100814-atalanta-foligno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100814
+DTEND;VALUE=DATE:20100815
+SUMMARY:FOLIGNO | 코파 이탈리아 | 두 번째 라운드 | ✈️ | Ata
+ lanta 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100814-atalanta-foligno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100814T183000Z
+DTEND:20100814T201500Z
+SUMMARY:Atalanta 3-1 Foligno
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-lecce-foligno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:FOLIGNO | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | Lec
+ ce 🇮🇹
+DESCRIPTION:코파 이탈리아\n경기장: Stadio Via del Mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-lecce-foligno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Lecce 5-0 Foligno
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Via del Mare\, Lecce
+END:VEVENT
+END:VCALENDAR

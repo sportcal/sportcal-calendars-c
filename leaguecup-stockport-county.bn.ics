@@ -7,8 +7,127 @@ X-WR-CALNAME:Stockport County · লিগ কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20220809-harrogate-town-stockport-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220809
+DTEND;VALUE=DATE:20220810
+SUMMARY:STOCKPORT | লিগ কাপ | প্রথম রাউন্
+ ড - উত্তর বিভাগ | ✈️ | Harrogate Town 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220809-harrogate-town-stockport-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220809T184500Z
+DTEND:20220809T203000Z
+SUMMARY:Harrogate Town 0-1 Stockport County
+DESCRIPTION:লিগ কাপ
+LOCATION:Wetherby Road\, Harrogate
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-stockport-county-leicester-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220823
+DTEND;VALUE=DATE:20220824
+SUMMARY:STOCKPORT | লিগ কাপ | দ্বিতীয় রা
+ উন্ড - উত্তর বিভাগ | 🏟️ | Leicester City 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Edgeley Park\, Edgeley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-stockport-county-leicester-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220823T184500Z
+DTEND:20220823T203000Z
+SUMMARY:Stockport County 0-0 Leicester City
+DESCRIPTION:লিগ কাপ\nLeicester City won 3–1 on penalties.
+LOCATION:Edgeley Park\, Edgeley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-sheffield-wednesday-stockport-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230808
+DTEND;VALUE=DATE:20230809
+SUMMARY:STOCKPORT | লিগ কাপ | প্রথম রাউন্
+ ড - উত্তর বিভাগ | ✈️ | Sheffield Wednesday 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230808-sheffield-wednesday-stockport-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230808T184500Z
+DTEND:20230808T203000Z
+SUMMARY:Sheffield Wednesday 1-1 Stockport County
+DESCRIPTION:লিগ কাপ\nSheffield Wednesday won 4–1 on penalties
+ .
+LOCATION:Hillsborough Stadium\, Sheffield
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-stockport-county-blackburn-rovers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:STOCKPORT | লিগ কাপ | প্রথম রাউন্
+ ড - উত্তর বিভাগ | 🏟️ | Blackburn Rovers 🇬
+ 🇧
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-stockport-county-blackburn-rovers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T183000Z
+DTEND:20240813T201500Z
+SUMMARY:Stockport County 1-6 Blackburn Rovers
+DESCRIPTION:লিগ কাপ
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-stockport-county-crewe-alexandra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:STOCKPORT | লিগ কাপ | প্রথম রাউন্
+ ড - উত্তর বিভাগ | 🏟️ | Crewe Alexandra 🇬🇧
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-stockport-county-crewe-alexandra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T183000Z
+DTEND:20250812T201500Z
+SUMMARY:Stockport County 3-1 Crewe Alexandra
+DESCRIPTION:লিগ কাপ
+LOCATION:Edgeley Park\, Stockport
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-wigan-athletic-stockport-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:STOCKPORT | লিগ কাপ | দ্বিতীয় রা
+ উন্ড - উত্তর বিভাগ | ✈️ | Wigan Athletic 
+ 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · লিগ কাপ\n
+ স্টেডিয়াম: Brick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-wigan-athletic-stockport-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250826T184500Z
+DTEND:20250826T203000Z
+SUMMARY:Wigan Athletic 1-0 Stockport County
+DESCRIPTION:লিগ কাপ
+LOCATION:Brick Community Stadium\, Wigan
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-stockport-county-doncaster-rovers-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:STOCKPORT | লিগ কাপ | প্রথম রাউন্
@@ -19,7 +138,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · লিগ কাপ\n
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-stockport-county-doncaster-rovers@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Stockport County 1-1 Doncaster Rovers

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Velay FC · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20221029-velay-fc-uf-maconnais-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221029
+DTEND;VALUE=DATE:20221030
+SUMMARY:VELAY FC | कूप दे फ्रांस | दौर 7 - Grou
+ p 7H | 🏟️ | UF Mâconnais 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Guy Roux\, Saint-Pauli
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221029-velay-fc-uf-maconnais@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221029T120000Z
+DTEND:20221029T134500Z
+SUMMARY:Velay FC 2-3 UF Mâconnais
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Guy Roux\, Saint-Paulien
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-velay-fc-fc-martigues-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
+SUMMARY:VELAY FC | कूप दे फ्रांस | दौर 7 - Grou
+ p 7H | 🏟️ | FC Martigues 🇫🇷
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Guy Roux\, Saint-Pauli
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-velay-fc-fc-martigues@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231118T160000Z
+DTEND:20231118T174500Z
+SUMMARY:Velay FC 1-3 FC Martigues
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Guy Roux\, Saint-Paulien
+END:VEVENT
+END:VCALENDAR

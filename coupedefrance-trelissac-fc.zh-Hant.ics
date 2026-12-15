@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trélissac FC · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-a-s-magenta-flagicon-new-caledonia-local-treliss
+ ac-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:TRÉLISSAC FC | 法國盃 | 第7輪 | ✈️ | A.S. Magenta {{flagi
+ con|New Caledonia|local}} 🇫🇷
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-a-s-magenta-flagicon-new-caledonia-local-treliss
+ ac-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:A.S. Magenta {{flagicon|New Caledonia|local}} 0-3 Trélissac FC
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-vendee-lucon-football-trelissac-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:TRÉLISSAC FC | 法國盃 | 第8輪 | ✈️ | Vendée Luçon Footb
+ all 🇫🇷
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 法國盃\n球場: Stade Jean 
+ de Mouzon\, Luçon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-vendee-lucon-football-trelissac-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T173000Z
+DTEND:20141206T191500Z
+SUMMARY:Vendée Luçon Football 1-0 Trélissac FC
+DESCRIPTION:法國盃
+LOCATION:Stade Jean de Mouzon\, Luçon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-trelissac-fc-stade-montois-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:TRÉLISSAC FC | 法國盃 | 第7輪 - Group 7C | 🏟️ | Stade Mo
+ ntois 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade Firmi
+ n Daudou\, Trélissac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-trelissac-fc-stade-montois@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T170000Z
+DTEND:20191116T184500Z
+SUMMARY:Trélissac FC 2-0 Stade Montois
+DESCRIPTION:法國盃
+LOCATION:Stade Firmin Daudou\, Trélissac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-bergerac-perigord-fc-trelissac-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191207
+DTEND;VALUE=DATE:20191208
+SUMMARY:TRÉLISSAC FC | 法國盃 | 第8輪 - Group 8C | ✈️ | Bergerac 
+ Périgord FC 🇫🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 法國盃\n球場: Stade de Ca
+ mpréal\, Bergerac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-bergerac-perigord-fc-trelissac-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191207T170000Z
+DTEND:20191207T184500Z
+SUMMARY:Bergerac Périgord FC 0-0 Trélissac FC
+DESCRIPTION:法國盃\nTrélissac FC won 7–6 on penalties.
+LOCATION:Stade de Campréal\, Bergerac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-trelissac-fc-marseille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200105
+DTEND;VALUE=DATE:20200106
+SUMMARY:TRÉLISSAC FC | 法國盃 | 64強賽 - Group 9B | 🏟️ | Marseil
+ le 🇫🇷
+DESCRIPTION:開賽: 14:15 (Europe/Madrid) · 法國盃\n球場: Stade Munic
+ ipal de Beaublanc\, Limoges
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20200105-trelissac-fc-marseille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200105T131500Z
+DTEND:20200105T150000Z
+SUMMARY:Trélissac FC 1-1 Marseille
+DESCRIPTION:法國盃\nMarseille won 4–2 on penalties.
+LOCATION:Stade Municipal de Beaublanc\, Limoges
+END:VEVENT
+END:VCALENDAR

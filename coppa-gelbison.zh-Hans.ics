@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gelbison · 意大利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20200923-novara-gelbison-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200923
+DTEND;VALUE=DATE:20200924
+SUMMARY:GELBISON | 意大利杯 | 第一轮 | ✈️ | Novara 🇮🇹
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 意大利杯\n球场: Stadio S
+ ilvio Piola\, Novara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200923-novara-gelbison@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200923T143000Z
+DTEND:20200923T161500Z
+SUMMARY:Novara 3-1 Gelbison
+DESCRIPTION:意大利杯
+LOCATION:Stadio Silvio Piola\, Novara
+END:VEVENT
+END:VCALENDAR

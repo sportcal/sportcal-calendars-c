@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belenenses (SL) · 葡萄牙盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-belenenses-sl-vizela-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 第二輪 | 🏟️ | Vizela 🇵
+ 🇹
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-belenenses-sl-vizela@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Belenenses (SL) 4-0 Vizela
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-anadia-belenenses-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121021
+DTEND;VALUE=DATE:20121022
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 第三輪 | ✈️ | Anadia 🇵
+ 🇹
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  Municipal Eng. Sílvio Henriques Cerveira\, Anadia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121021-anadia-belenenses-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121021T140000Z
+DTEND:20121021T154500Z
+SUMMARY:Anadia 2-5 Belenenses (SL)
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio Municipal Eng. Sílvio Henriques Cerveira\, Anadia
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121118-belenenses-sl-pedras-rubras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121118
+DTEND;VALUE=DATE:20121119
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 第四輪 | 🏟️ | Pedras Rubra
+ s 🇵🇹
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121118-belenenses-sl-pedras-rubras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121118T150000Z
+DTEND:20121118T164500Z
+SUMMARY:Belenenses (SL) 3-0 Pedras Rubras
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121202-belenenses-sl-fabril-barreiro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121202
+DTEND;VALUE=DATE:20121203
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 第五輪 | 🏟️ | Fabril Barre
+ iro 🇵🇹
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20121202-belenenses-sl-fabril-barreiro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121202T150000Z
+DTEND:20121202T164500Z
+SUMMARY:Belenenses (SL) 4-0 Fabril Barreiro
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130117-fc-arouca-belenenses-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130117
+DTEND;VALUE=DATE:20130118
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 八強賽 | ✈️ | FC Arouca 
+ 🇵🇹
+DESCRIPTION:開賽: 19:45 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  Municipal de Arouca\, Arouca
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130117-fc-arouca-belenenses-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130117T184500Z
+DTEND:20130117T203000Z
+SUMMARY:FC Arouca 1-4 Belenenses (SL)
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio Municipal de Arouca\, Arouca
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130327-belenenses-sl-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130327
+DTEND;VALUE=DATE:20130328
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 準決賽 - 首回合 | 🏟️ | 
+ Vitoria Guimaraes 🇵🇹
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130327-belenenses-sl-vitoria-guimaraes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130327T200000Z
+DTEND:20130327T214500Z
+SUMMARY:Belenenses (SL) 0-2 Vitoria Guimaraes
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130417-vitoria-guimaraes-belenenses-sl-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:BELENENSES (SL) | 葡萄牙盃 | 準決賽 - 次回合 | ✈️ | V
+ itoria Guimaraes 🇵🇹
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 葡萄牙盃\n球場: Estádio
+  D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20130417-vitoria-guimaraes-belenenses-sl@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130417T190000Z
+DTEND:20130417T204500Z
+SUMMARY:Vitoria Guimaraes 1-0 Belenenses (SL)
+DESCRIPTION:葡萄牙盃
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+END:VCALENDAR

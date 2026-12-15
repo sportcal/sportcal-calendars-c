@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GFC Ajaccio · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20160102-gfc-ajaccio-us-sainte-marienne-dh-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160102
+DTEND;VALUE=DATE:20160103
+SUMMARY:GFC AJACCIO | 쿠프 드 프랑스 | 64강전 | 🏟️ | US Sainte
+ -Marienne (DH) 🇫🇷
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Ange Casanova\, Ajaccio
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160102-gfc-ajaccio-us-sainte-marienne-dh@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160102T123000Z
+DTEND:20160102T141500Z
+SUMMARY:GFC Ajaccio 2-0 US Sainte-Marienne (DH)
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Ange Casanova\, Ajaccio
+END:VEVENT
+END:VCALENDAR

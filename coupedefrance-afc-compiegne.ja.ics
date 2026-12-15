@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Compiègne · クープ・ドゥ・フランス
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161111-afc-compiegne-cs-sedan-ardennes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161111
+DTEND;VALUE=DATE:20161112
+SUMMARY:AFC COMPIÈGNE | クープ・ドゥ・フランス | ラウンド7 
+ - グループF | 🏟️ | CS Sedan Ardennes 🇫🇷
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Paul Cosyns\, Compiègne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161111-afc-compiegne-cs-sedan-ardennes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161111T153000Z
+DTEND:20161111T171500Z
+SUMMARY:AFC Compiègne 1-2 CS Sedan Ardennes
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Paul Cosyns\, Compiègne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-afc-compiegne-as-furiani-agliani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:AFC COMPIÈGNE | クープ・ドゥ・フランス | ラウンド7 
+ - Group 7J | 🏟️ | AS Furiani-Agliani 🇫🇷
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Paul Cosyns\, Compiegne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-afc-compiegne-as-furiani-agliani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T133000Z
+DTEND:20171112T151500Z
+SUMMARY:AFC Compiègne 0-1 AS Furiani-Agliani
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Paul Cosyns\, Compiegne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-afc-compiegne-troyes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AFC COMPIÈGNE | クープ・ドゥ・フランス | ラウンド7 
+ - Group 7G | 🏟️ | Troyes 🇫🇷
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · クープ・ドゥ・
+ フランス\nスタジアム: Stade Paul Cosyns\, Compiègne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-afc-compiegne-troyes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T170000Z
+DTEND:20181117T184500Z
+SUMMARY:AFC Compiègne 0-2 Troyes
+DESCRIPTION:クープ・ドゥ・フランス
+LOCATION:Stade Paul Cosyns\, Compiègne
+END:VEVENT
+END:VCALENDAR

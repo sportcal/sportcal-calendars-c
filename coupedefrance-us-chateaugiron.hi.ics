@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Châteaugiron · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20231119-us-chateaugiron-as-vitre-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:US CHÂTEAUGIRON | कूप दे फ्रांस | दौर 
+ 7 - Group 7A | 🏟️ | AS Vitré 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Municipal\, Châteaugi
+ ron
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231119-us-chateaugiron-as-vitre@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231119T130000Z
+DTEND:20231119T144500Z
+SUMMARY:US Châteaugiron 0-6 AS Vitré
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Municipal\, Châteaugiron
+END:VEVENT
+END:VCALENDAR

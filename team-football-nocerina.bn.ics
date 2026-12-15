@@ -1,0 +1,908 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nocerina · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie B.
+X-SPORTCAL-COMBINED:coppa,serieb
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:NOCERINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Foggia 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio San Franc
+ esco\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T184500Z
+DTEND:20110814T203000Z
+SUMMARY:Nocerina 2-0 Foggia
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio San Francesco\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110820-genoa-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110820
+DTEND;VALUE=DATE:20110821
+SUMMARY:NOCERINA | কোপ্পা ইতালিয়া | তৃত
+ ীয় রাউন্ড | ✈️ | FC Genoa 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Luigi Fer
+ raris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110820-genoa-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110820T160000Z
+DTEND:20110820T174500Z
+SUMMARY:FC Genoa 4-3 Nocerina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110827-us-sassuolo-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110827
+DTEND;VALUE=DATE:20110828
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা1 | ✈️ | US Sa
+ ssuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 16º p
+ osto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110827-us-sassuolo-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110827
+DTEND;VALUE=DATE:20110828
+SUMMARY:US Sassuolo 3-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:16º posto in Serie B\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110830-nocerina-brescia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110830
+DTEND;VALUE=DATE:20110831
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা2 | 🏟️ | Bres
+ cia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110830-nocerina-brescia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110830
+DTEND;VALUE=DATE:20110831
+SUMMARY:Nocerina 1-1 Brescia
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110904-livorno-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110904
+DTEND;VALUE=DATE:20110905
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা3 | ✈️ | Livor
+ no 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 7º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110904-livorno-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110904
+DTEND;VALUE=DATE:20110905
+SUMMARY:Livorno 0-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:7º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110910-nocerina-ascoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110910
+DTEND;VALUE=DATE:20110911
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা4 | 🏟️ | Asco
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110910-nocerina-ascoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110910
+DTEND;VALUE=DATE:20110911
+SUMMARY:Nocerina 0-1 Ascoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110917-bari-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা5 | ✈️ | Bari 
+ 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 20º p
+ osto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110917-bari-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110917
+DTEND;VALUE=DATE:20110918
+SUMMARY:Bari 1-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:20º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110924-nocerina-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা6 | 🏟️ | Tori
+ no 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20110924-nocerina-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110924
+DTEND;VALUE=DATE:20110925
+SUMMARY:Nocerina 1-2 Torino
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111001-cittadella-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111001
+DTEND;VALUE=DATE:20111002
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা7 | ✈️ | Citta
+ della 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 14º p
+ osto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111001-cittadella-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111001
+DTEND;VALUE=DATE:20111002
+SUMMARY:Cittadella 1-3 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:14º posto in Serie B\, Cittadella
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111005-nocerina-juve-stabia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা8 | 🏟️ | Juve
+  Stabia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111005-nocerina-juve-stabia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111005
+DTEND;VALUE=DATE:20111006
+SUMMARY:Nocerina 2-3 Juve Stabia
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111009-gubbio-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111009
+DTEND;VALUE=DATE:20111010
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা9 | ✈️ | Gubbi
+ o 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111009-gubbio-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111009
+DTEND;VALUE=DATE:20111010
+SUMMARY:Gubbio 2-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111015-nocerina-modena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111015
+DTEND;VALUE=DATE:20111016
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা10 | 🏟️ | Mod
+ ena 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111015-nocerina-modena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111015
+DTEND;VALUE=DATE:20111016
+SUMMARY:Nocerina 1-1 Modena
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111021-verona-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111021
+DTEND;VALUE=DATE:20111022
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা11 | ✈️ | Vero
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111021-verona-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111021
+DTEND;VALUE=DATE:20111022
+SUMMARY:Verona 1-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto nel girone A di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111029-nocerina-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111029
+DTEND;VALUE=DATE:20111030
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা12 | 🏟️ | Sam
+ pdoria 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111029-nocerina-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111029
+DTEND;VALUE=DATE:20111030
+SUMMARY:Nocerina 4-2 Sampdoria
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111101-empoli-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা13 | ✈️ | Empo
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 9º po
+ sto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111101-empoli-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111101
+DTEND;VALUE=DATE:20111102
+SUMMARY:Empoli 2-0 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:9º posto in Serie B\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111105-nocerina-grosseto-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111105
+DTEND;VALUE=DATE:20111106
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা14 | 🏟️ | Gro
+ sseto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111105-nocerina-grosseto@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111105
+DTEND;VALUE=DATE:20111106
+SUMMARY:Nocerina 1-2 Grosseto
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111113-reggina-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111113
+DTEND;VALUE=DATE:20111114
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা15 | ✈️ | Regg
+ ina 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 6º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111113-reggina-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111113
+DTEND;VALUE=DATE:20111114
+SUMMARY:Reggina 2-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:6º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111119-nocerina-vicenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা16 | 🏟️ | Vic
+ enza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111119-nocerina-vicenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:Nocerina 2-2 Vicenza
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111126-nocerina-varese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111126
+DTEND;VALUE=DATE:20111127
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা17 | 🏟️ | Var
+ ese 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111126-nocerina-varese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111126
+DTEND;VALUE=DATE:20111127
+SUMMARY:Nocerina 2-4 Varese
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111203-albinoleffe-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা18 | ✈️ | Albi
+ noLeffe 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111203-albinoleffe-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111203
+DTEND;VALUE=DATE:20111204
+SUMMARY:AlbinoLeffe 2-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie B\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111210-nocerina-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111210
+DTEND;VALUE=DATE:20111211
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা19 | 🏟️ | Cro
+ tone 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111210-nocerina-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111210
+DTEND;VALUE=DATE:20111211
+SUMMARY:Nocerina 0-2 Crotone
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111217-padova-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111217
+DTEND;VALUE=DATE:20111218
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা20 | ✈️ | Pado
+ va 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20111217-padova-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111217
+DTEND;VALUE=DATE:20111218
+SUMMARY:Padova 2-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120106-nocerina-pescara-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120106
+DTEND;VALUE=DATE:20120107
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা21 | 🏟️ | Pes
+ cara 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120106-nocerina-pescara@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120106
+DTEND;VALUE=DATE:20120107
+SUMMARY:Nocerina 2-4 Pescara
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120113-nocerina-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120113
+DTEND;VALUE=DATE:20120114
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা22 | 🏟️ | US 
+ Sassuolo 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120113-nocerina-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120113
+DTEND;VALUE=DATE:20120114
+SUMMARY:Nocerina 1-0 US Sassuolo
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120122-brescia-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120122
+DTEND;VALUE=DATE:20120123
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা23 | ✈️ | Bres
+ cia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 19º p
+ osto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120122-brescia-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120122
+DTEND;VALUE=DATE:20120123
+SUMMARY:Brescia 0-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:19º posto in Serie A
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120128-nocerina-livorno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120128
+DTEND;VALUE=DATE:20120129
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা24 | 🏟️ | Liv
+ orno 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120128-nocerina-livorno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120128
+DTEND;VALUE=DATE:20120129
+SUMMARY:Nocerina 2-2 Livorno
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120131-ascoli-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা25 | ✈️ | Asco
+ li 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 17º p
+ osto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120131-ascoli-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120131
+DTEND;VALUE=DATE:20120201
+SUMMARY:Ascoli 0-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:17º posto in Serie B\, Ascoli Piceno
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120204-nocerina-bari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120204
+DTEND;VALUE=DATE:20120205
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা26 | 🏟️ | Bar
+ i 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120204-nocerina-bari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120204
+DTEND;VALUE=DATE:20120205
+SUMMARY:Nocerina 1-1 Bari
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120211-torino-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120211
+DTEND;VALUE=DATE:20120212
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা27 | ✈️ | Tori
+ no 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 8º po
+ sto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120211-torino-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120211
+DTEND;VALUE=DATE:20120212
+SUMMARY:Torino 1-3 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:8º posto in Serie B\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120218-nocerina-cittadella-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120218
+DTEND;VALUE=DATE:20120219
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা28 | 🏟️ | Cit
+ tadella 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120218-nocerina-cittadella@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120218
+DTEND;VALUE=DATE:20120219
+SUMMARY:Nocerina 1-0 Cittadella
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120303-juve-stabia-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120303
+DTEND;VALUE=DATE:20120304
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা29 | ✈️ | Juve
+  Stabia 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 5º po
+ sto nel girone B di Prima Divisione\, Castellammare di Stabia
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120303-juve-stabia-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120303
+DTEND;VALUE=DATE:20120304
+SUMMARY:Juve Stabia 2-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:5º posto nel girone B di Prima Divisione\, Castellammare di Stabi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120310-nocerina-gubbio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120310
+DTEND;VALUE=DATE:20120311
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা30 | 🏟️ | Gub
+ bio 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120310-nocerina-gubbio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120310
+DTEND;VALUE=DATE:20120311
+SUMMARY:Nocerina 1-2 Gubbio
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120317-modena-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120317
+DTEND;VALUE=DATE:20120318
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা31 | ✈️ | Mode
+ na 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 10º p
+ osto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120317-modena-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120317
+DTEND;VALUE=DATE:20120318
+SUMMARY:Modena 0-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:10º posto in Serie B\, Modena
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120324-nocerina-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা32 | 🏟️ | Ver
+ ona 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120324-nocerina-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120324
+DTEND;VALUE=DATE:20120325
+SUMMARY:Nocerina 1-3 Verona
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120331-sampdoria-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা33 | ✈️ | Samp
+ doria 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 18º p
+ osto in Serie A\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120331-sampdoria-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120331
+DTEND;VALUE=DATE:20120401
+SUMMARY:Sampdoria 0-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:18º posto in Serie A\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120406-nocerina-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120406
+DTEND;VALUE=DATE:20120407
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা34 | 🏟️ | Emp
+ oli 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120406-nocerina-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120406
+DTEND;VALUE=DATE:20120407
+SUMMARY:Nocerina 1-2 Empoli
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120414-grosseto-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120414
+DTEND;VALUE=DATE:20120415
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা35 | ✈️ | Gros
+ seto 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 15º p
+ osto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120414-grosseto-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120414
+DTEND;VALUE=DATE:20120415
+SUMMARY:Grosseto 2-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:15º posto in Serie B\, Grosseto
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120421-nocerina-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120421
+DTEND;VALUE=DATE:20120422
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা36 | 🏟️ | Reg
+ gina 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120421-nocerina-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120421
+DTEND;VALUE=DATE:20120422
+SUMMARY:Nocerina 4-0 Reggina
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120428-vicenza-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা37 | ✈️ | Vice
+ nza 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 12º p
+ osto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120428-vicenza-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:Vicenza 1-0 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:12º posto in Serie B\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120501-varese-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা38 | ✈️ | Vare
+ se 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 4º po
+ sto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120501-varese-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:Varese 1-2 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:4º posto in Serie B
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120505-nocerina-albinoleffe-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120505
+DTEND;VALUE=DATE:20120506
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা39 | 🏟️ | Alb
+ inoLeffe 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120505-nocerina-albinoleffe@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120505
+DTEND;VALUE=DATE:20120506
+SUMMARY:Nocerina 0-1 AlbinoLeffe
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120512-crotone-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120512
+DTEND;VALUE=DATE:20120513
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা40 | ✈️ | Crot
+ one 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 11º p
+ osto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120512-crotone-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120512
+DTEND;VALUE=DATE:20120513
+SUMMARY:Crotone 1-3 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:11º posto in Serie B\, Crotone
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120520-nocerina-padova-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা41 | 🏟️ | Pad
+ ova 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 1º po
+ sto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120520-nocerina-padova@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120520
+DTEND;VALUE=DATE:20120521
+SUMMARY:Nocerina 0-3 Padova
+DESCRIPTION:সেরিয়ে B
+LOCATION:1º posto nel girone B di Prima Divisione
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120526-pescara-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120526
+DTEND;VALUE=DATE:20120527
+SUMMARY:NOCERINA | সেরিয়ে B | ম্যা42 | ✈️ | Pesc
+ ara 🇮🇹
+DESCRIPTION:সেরিয়ে B\nস্টেডিয়াম: 13º p
+ osto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:serieb-20120526-pescara-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120526
+DTEND;VALUE=DATE:20120527
+SUMMARY:Pescara 0-1 Nocerina
+DESCRIPTION:সেরিয়ে B
+LOCATION:13º posto in Serie B\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-nocerina-paganese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:NOCERINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Paganese 🇮🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio San Franc
+ esco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120805-nocerina-paganese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120805T140000Z
+DTEND:20120805T154500Z
+SUMMARY:Nocerina 1-0 Paganese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio San Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-reggina-nocerina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:NOCERINA | কোপ্পা ইতালিয়া | দ্ব
+ িতীয় রাউন্ড | ✈️ | Reggina 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Oreste Gr
+ anillo\, Reggio Calabria
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120812-reggina-nocerina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120812T183000Z
+DTEND:20120812T201500Z
+SUMMARY:Reggina 1-0 Nocerina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Oreste Granillo\, Reggio Calabria
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-nocerina-pordenone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:NOCERINA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | 🏟️ | Pordenone 🇮🇹
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio San Franc
+ esco d'Assisi\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-nocerina-pordenone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T180000Z
+DTEND:20130804T194500Z
+SUMMARY:Nocerina 0-2 Pordenone
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio San Francesco d'Assisi\, Nocera Inferiore
+END:VEVENT
+END:VCALENDAR

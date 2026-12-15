@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Sénart-Moissy · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-tvec-les-sables-d-olonne-us-senart-moissy-dia@sp
+ ortcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:US SÉNART-MOISSY | กุปเดอฟร็องซ์ | ร
+ อบที่ 7 - กลุ่ม G | ✈️ | TVEC Les Sables-d'Olonne 
+ 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade De La Rudelière\, Les
+  Sables-d'Olonne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-tvec-les-sables-d-olonne-us-senart-moissy@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T180000Z
+DTEND:20161112T194500Z
+SUMMARY:TVEC Les Sables-d'Olonne 4-1 US Sénart-Moissy
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade De La Rudelière\, Les Sables-d'Olonne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ja-drancy-us-senart-moissy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:US SÉNART-MOISSY | กุปเดอฟร็องซ์ | Combi
+ ned Paris-Île-de-France and Bourgogne-Franche-Comté group | ✈️ | JA 
+ Drancy 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Paul André\, Drancy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ja-drancy-us-senart-moissy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:JA Drancy 2-0 US Sénart-Moissy
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Paul André\, Drancy
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-panazol-us-senart-moissy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:US SÉNART-MOISSY | กุปเดอฟร็องซ์ | ร
+ อบที่ 7 - กลุ่ม H | ✈️ | AS Panazol 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de Morpiènas\, Panazo
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-panazol-us-senart-moissy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211114T130000Z
+DTEND:20211114T144500Z
+SUMMARY:AS Panazol 2-1 US Sénart-Moissy
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de Morpiènas\, Panazol
+END:VEVENT
+END:VCALENDAR

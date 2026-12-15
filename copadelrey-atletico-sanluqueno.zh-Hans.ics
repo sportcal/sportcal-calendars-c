@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Sanluqueño · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120830-atletico-sanluqueno-cartagena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120830
+DTEND;VALUE=DATE:20120831
+SUMMARY:SANLUQUEÑO | 国王杯 | 第一轮 | 🏟️ | FC Cartagena 🇪
+ 🇸
+DESCRIPTION:开赛: 21:30 (Europe/Madrid) · 国王杯\n球场: El Palmar\,
+  Sanlúcar de Barrameda (Cádiz)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120830-atletico-sanluqueno-cartagena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120830T193000Z
+DTEND:20120830T211500Z
+SUMMARY:Atlético Sanluqueño 1-0 FC Cartagena
+DESCRIPTION:国王杯
+LOCATION:El Palmar\, Sanlúcar de Barrameda (Cádiz)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-alaves-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:SANLUQUEÑO | 国王杯 | 第二轮 | ✈️ | Deportivo Alavés 
+ 🇪🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 国王杯\n球场: Mendizorroz
+ a\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-alaves-atletico-sanluqueno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T180000Z
+DTEND:20120912T194500Z
+SUMMARY:Deportivo Alavés 2-1 Atlético Sanluqueño
+DESCRIPTION:国王杯
+LOCATION:Mendizorroza\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-atletico-sanluqueno-murcia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160831
+DTEND;VALUE=DATE:20160901
+SUMMARY:SANLUQUEÑO | 国王杯 | 第一轮 | 🏟️ | Murcia 🇪🇸
+DESCRIPTION:开赛: 21:30 (Europe/Madrid) · 国王杯\n球场: El Palmar\,
+  Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160831-atletico-sanluqueno-murcia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160831T193000Z
+DTEND:20160831T211500Z
+SUMMARY:Atlético Sanluqueño 1-0 Murcia
+DESCRIPTION:国王杯
+LOCATION:El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-tudelano-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160907
+DTEND;VALUE=DATE:20160908
+SUMMARY:SANLUQUEÑO | 国王杯 | 第二轮 | ✈️ | Tudelano 🇪🇸
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 国王杯\n球场: Ciudad de T
+ udela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20160907-tudelano-atletico-sanluqueno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160907T150000Z
+DTEND:20160907T164500Z
+SUMMARY:Tudelano 1-0 Atlético Sanluqueño
+DESCRIPTION:国王杯
+LOCATION:Ciudad de Tudela\, Tudela
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-atletico-sanluqueno-sabadell-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:SANLUQUEÑO | 国王杯 | 第一轮 | 🏟️ | Sabadell 🇪🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 国王杯\n球场: El Palmar\,
+  Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-atletico-sanluqueno-sabadell@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211130T193000Z
+DTEND:20211130T211500Z
+SUMMARY:Atlético Sanluqueño 2-0 Sabadell
+DESCRIPTION:国王杯
+LOCATION:El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211215-atletico-sanluqueno-villarreal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211215
+DTEND;VALUE=DATE:20211216
+SUMMARY:SANLUQUEÑO | 国王杯 | 第二轮 | 🏟️ | Villarreal 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: El Palmar\,
+  Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211215-atletico-sanluqueno-villarreal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211215T200000Z
+DTEND:20211215T214500Z
+SUMMARY:Atlético Sanluqueño 1-7 Villarreal
+DESCRIPTION:国王杯
+LOCATION:El Palmar\, Sanlúcar de Barrameda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-yeclano-atletico-sanluqueno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:SANLUQUEÑO | 国王杯 | 第一轮 | ✈️ | Yeclano 🇪🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 国王杯\n球场: La Constitu
+ ción\, Yecla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-yeclano-atletico-sanluqueno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T170000Z
+DTEND:20231101T184500Z
+SUMMARY:Yeclano 2-0 Atlético Sanluqueño
+DESCRIPTION:国王杯
+LOCATION:La Constitución\, Yecla
+END:VEVENT
+END:VCALENDAR

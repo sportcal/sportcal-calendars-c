@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Os Sandinenses · তাসা দে পোর্তুগা
+ ল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-ferreira-do-zezere-os-sandinenses-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:OS SANDINENSES | তাসা দে পোর্তুগাল | 
+ দ্বিতীয় রাউন্ড | ✈️ | Ferreira do Zêzere
+  🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240922-ferreira-do-zezere-os-sandinenses@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240922
+DTEND;VALUE=DATE:20240923
+SUMMARY:Ferreira do Zêzere 1-2 Os Sandinenses
+DESCRIPTION:তাসা দে পোর্তুগাল\nঅতির
+ িক্ত সময়ের পর।
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-os-sandinenses-avs-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:OS SANDINENSES | তাসা দে পোর্তুগাল | 
+ তৃতীয় রাউন্ড | 🏟️ | AVS 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20241020-os-sandinenses-avs@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Os Sandinenses 0-2 AVS
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+END:VCALENDAR

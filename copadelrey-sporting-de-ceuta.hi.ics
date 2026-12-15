@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting de Ceuta · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-sporting-de-ceuta-maracena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:SPORTING DE CEUTA | कोपा डेल रे | प्रार
+ ंभिक दौर - पहला लेग | 🏟️ | Maracena 🇪
+ 🇸
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: José Martínez Pirri\, Ceuta
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-sporting-de-ceuta-maracena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T160000Z
+DTEND:20250927T174500Z
+SUMMARY:Sporting de Ceuta 1-1 Maracena
+DESCRIPTION:कोपा डेल रे
+LOCATION:José Martínez Pirri\, Ceuta
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-maracena-sporting-de-ceuta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:SPORTING DE CEUTA | कोपा डेल रे | प्रार
+ ंभिक दौर - दूसरा लेग | ✈️ | Maracena 
+ 🇪🇸
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Ciudad Deportiva de Maracena\, Ma
+ racena
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-maracena-sporting-de-ceuta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T163000Z
+DTEND:20251004T181500Z
+SUMMARY:Maracena 2-0 Sporting de Ceuta
+DESCRIPTION:कोपा डेल रे
+LOCATION:Ciudad Deportiva de Maracena\, Maracena
+END:VEVENT
+END:VCALENDAR

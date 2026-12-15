@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Domérat · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20231118-fc-limonest-dardilly-saint-didier-as-domerat-dia
+ @sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
+SUMMARY:AS DOMÉRAT | কুপ দে ফ্রান্স | রাউন
+ ্ড 7 - Group 7H | ✈️ | FC Limonest Dardilly Saint-Didier 🇫🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Parc des Sports Courto
+ is Fillot\, Limonest
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-fc-limonest-dardilly-saint-didier-as-domerat@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231118T150000Z
+DTEND:20231118T164500Z
+SUMMARY:FC Limonest Dardilly Saint-Didier 0-0 AS Domérat
+DESCRIPTION:কুপ দে ফ্রান্স\nAS Domérat won 5–4 o
+ n penalties.
+LOCATION:Parc des Sports Courtois Fillot\, Limonest
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231209-as-saint-priest-as-domerat-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231209
+DTEND;VALUE=DATE:20231210
+SUMMARY:AS DOMÉRAT | কুপ দে ফ্রান্স | রাউন
+ ্ড 8 - Group 8H | ✈️ | AS Saint-Priest 🇫🇷
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Jacques Joly\, S
+ aint-Priest
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231209-as-saint-priest-as-domerat@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231209T160000Z
+DTEND:20231209T174500Z
+SUMMARY:AS Saint-Priest 3-0 AS Domérat
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Jacques Joly\, Saint-Priest
+END:VEVENT
+END:VCALENDAR

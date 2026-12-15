@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:US Matoury · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141206-us-matoury-us-avranches-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:US MATOURY | 法國盃 | 第8輪 | 🏟️ | US Avranches 🇫🇷
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 法國盃\n球場: Stade Munic
+ ipal Dr. Edmard Lama\, Remire-Montjoly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-us-matoury-us-avranches@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T200000Z
+DTEND:20141206T214500Z
+SUMMARY:US Matoury 0-1 US Avranches
+DESCRIPTION:法國盃
+LOCATION:Stade Municipal Dr. Edmard Lama\, Remire-Montjoly
+END:VEVENT
+END:VCALENDAR

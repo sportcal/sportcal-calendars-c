@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hernani · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20211117-victoria-hernani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211117
+DTEND;VALUE=DATE:20211118
+SUMMARY:HERNANI | कोपा डेल रे | प्रारंभि
+ क दौर | ✈️ | Victoria 🇪🇸
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: A Grela\, La Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211117-victoria-hernani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211117T183000Z
+DTEND:20211117T201500Z
+SUMMARY:Victoria 1-0 Hernani
+DESCRIPTION:कोपा डेल रे
+LOCATION:A Grela\, La Coruña
+END:VEVENT
+END:VCALENDAR

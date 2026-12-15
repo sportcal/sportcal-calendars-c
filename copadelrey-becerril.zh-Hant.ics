@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Becerril · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20191113-becerril-urraca-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191113
+DTEND;VALUE=DATE:20191114
+SUMMARY:BECERRIL | 國王盃 | 預賽輪 | 🏟️ | Urraca 🇪🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Mariano Har
+ o\, Becerril de Campos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191113-becerril-urraca@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191113T180000Z
+DTEND:20191113T194500Z
+SUMMARY:Becerril 1-0 Urraca
+DESCRIPTION:國王盃
+LOCATION:Mariano Haro\, Becerril de Campos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191219-becerril-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191219
+DTEND;VALUE=DATE:20191220
+SUMMARY:BECERRIL | 國王盃 | 第一輪 | 🏟️ | Real Sociedad 🇪🇸
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 國王盃\n球場: Nueva Balas
+ tera\, Palencia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191219-becerril-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191219T200000Z
+DTEND:20191219T214500Z
+SUMMARY:Becerril 0-8 Real Sociedad
+DESCRIPTION:國王盃
+LOCATION:Nueva Balastera\, Palencia
+END:VEVENT
+END:VCALENDAR

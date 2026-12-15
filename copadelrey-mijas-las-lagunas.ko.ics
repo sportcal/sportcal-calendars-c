@@ -7,8 +7,27 @@ X-WR-CALNAME:Mijas-Las Lagunas · 코파 델 레이
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadelrey-20231011-mijas-las-lagunas-chiclana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:MIJAS | 코파 델 레이 | 예비 라운드 | 🏟️ | Chiclana 
+ 🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: Juan Gambero Culebra\, Mijas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231011-mijas-las-lagunas-chiclana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231011T180000Z
+DTEND:20231011T194500Z
+SUMMARY:Mijas-Las Lagunas 0-1 Chiclana
+DESCRIPTION:코파 델 레이
+LOCATION:Juan Gambero Culebra\, Mijas
+END:VEVENT
+BEGIN:VEVENT
 UID:copadelrey-20261110-mijas-las-lagunas-jaen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 SUMMARY:MIJAS | 코파 델 레이 | 첫 번째 라운드 - Grup 3 | 🏟️
@@ -18,7 +37,7 @@ DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-20261110-mijas-las-lagunas-jaen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261110T190000Z
 DTEND:20261110T204500Z
 SUMMARY:Mijas-Las Lagunas 1-2 Real Jaén CF

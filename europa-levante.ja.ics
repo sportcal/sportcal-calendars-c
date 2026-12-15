@@ -1,0 +1,198 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Levante · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-levante-helsingborgs-if-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第1節 | 🏟️ | Helsingbor
+ gs IF
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-levante-helsingborgs-if@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T190500Z
+DTEND:20120920T205000Z
+SUMMARY:Levante 1-0 Helsingborgs IF
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-hannover-96-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第2節 | ✈️ | Hannover 96
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: AWD-Arena\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-hannover-96-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T170000Z
+DTEND:20121004T184500Z
+SUMMARY:Hannover 96 2-1 Levante
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:AWD-Arena\, Hanover
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-levante-fc-twente-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第3節 | 🏟️ | FC Twente 
+ 🇳🇱
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-levante-fc-twente@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T170000Z
+DTEND:20121025T184500Z
+SUMMARY:Levante 3-0 FC Twente
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-fc-twente-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第4節 | ✈️ | FC Twente 
+ 🇳🇱
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-fc-twente-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T200500Z
+DTEND:20121108T215000Z
+SUMMARY:FC Twente 0-0 Levante
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-helsingborgs-if-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第5節 | ✈️ | Helsingborg
+ s IF
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-helsingborgs-if-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T180000Z
+DTEND:20121122T194500Z
+SUMMARY:Helsingborgs IF 1-3 Levante
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Olympia\, Helsingborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-levante-hannover-96-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:LEVANTE | ヨーロッパリーグ | 第6節 | 🏟️ | Hannover 9
+ 6
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-levante-hannover-96@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T200500Z
+DTEND:20121206T215000Z
+SUMMARY:Levante 2-2 Hannover 96
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-levante-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130214
+DTEND;VALUE=DATE:20130215
+SUMMARY:LEVANTE | ヨーロッパリーグ | ラウンド32 | 🏟️ | Oly
+ mpiakos Piraeus 🇬🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-levante-olympiakos-piraeus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130214T180000Z
+DTEND:20130214T194500Z
+SUMMARY:Levante 3-0 Olympiakos Piraeus
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-olympiakos-piraeus-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130221
+DTEND;VALUE=DATE:20130222
+SUMMARY:LEVANTE | ヨーロッパリーグ | ラウンド32 | ✈️ | Olym
+ piakos Piraeus 🇬🇷
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-olympiakos-piraeus-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130221T200500Z
+DTEND:20130221T215000Z
+SUMMARY:Olympiakos Piraeus 0-1 Levante
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130307-levante-rubin-kazan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130307
+DTEND;VALUE=DATE:20130308
+SUMMARY:LEVANTE | ヨーロッパリーグ | ラウンド16 | 🏟️ | Rub
+ in Kazan
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130307-levante-rubin-kazan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130307T200500Z
+DTEND:20130307T215000Z
+SUMMARY:Levante 0-0 Rubin Kazan
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Ciutat de València\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130314-rubin-kazan-levante-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130314
+DTEND;VALUE=DATE:20130315
+SUMMARY:LEVANTE | ヨーロッパリーグ | ラウンド16 | ✈️ | Rubi
+ n Kazan
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130314-rubin-kazan-levante@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130314T170000Z
+DTEND:20130314T184500Z
+SUMMARY:Rubin Kazan 2-0 Levante
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Welling United · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:facup-20131102-welling-united-luton-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:WELLING UNITED | এফএ কাপ | প্রথম রাউন
+ ্ড | 🏟️ | Luton Town 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Park View Road\, Welling
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20131102-welling-united-luton-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Welling United 2-1 Luton Town
+DESCRIPTION:এফএ কাপ
+LOCATION:Park View Road\, Welling
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20131130-plymouth-argyle-welling-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131130
+DTEND;VALUE=DATE:20131201
+SUMMARY:WELLING UNITED | এফএ কাপ | দ্বিতীয় র
+ াউন্ড | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20131130-plymouth-argyle-welling-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131130T150000Z
+DTEND:20131130T164500Z
+SUMMARY:Plymouth Argyle 3-1 Welling United
+DESCRIPTION:এফএ কাপ
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-barwell-welling-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151107
+DTEND;VALUE=DATE:20151108
+SUMMARY:WELLING UNITED | এফএ কাপ | প্রথম রাউন
+ ্ড | ✈️ | Barwell 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Kirkby Road\, Barwell
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151107-barwell-welling-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151107T150000Z
+DTEND:20151107T164500Z
+SUMMARY:Barwell 0-2 Welling United
+DESCRIPTION:এফএ কাপ
+LOCATION:Kirkby Road\, Barwell
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-welling-united-carlisle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:WELLING UNITED | এফএ কাপ | দ্বিতীয় র
+ াউন্ড | 🏟️ | Carlisle United 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · এফএ কাপ\n
+ স্টেডিয়াম: Park View Road\, Welling
+END:VEVENT
+BEGIN:VEVENT
+UID:facup-20151206-welling-united-carlisle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151206T140000Z
+DTEND:20151206T154500Z
+SUMMARY:Welling United 0-5 Carlisle United
+DESCRIPTION:এফএ কাপ
+LOCATION:Park View Road\, Welling
+END:VEVENT
+END:VCALENDAR

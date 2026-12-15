@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lanchkhuti · ยูฟ่า วีเมนส์ แชม
+ เปียนส์ลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20201209-lanchkhuti-rosengard-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201209
+DTEND;VALUE=DATE:20201210
+SUMMARY:LANCHKHUTI | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบ 32 ทีม | 🏟️ | Rosengård
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Mikheil Meskhi Stadium-2\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20201209-lanchkhuti-rosengard@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201209T100000Z
+DTEND:20201209T114500Z
+SUMMARY:Lanchkhuti 0-7 Rosengård
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Mikheil Meskhi Stadium-2\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20201216-rosengard-lanchkhuti-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:LANCHKHUTI | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบ 32 ทีม | ✈️ | Rosengård
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Malmö IP\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20201216-rosengard-lanchkhuti@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201216T170000Z
+DTEND:20201216T184500Z
+SUMMARY:Rosengård 10-0 Lanchkhuti
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Malmö IP\, Malmö
+END:VEVENT
+END:VCALENDAR

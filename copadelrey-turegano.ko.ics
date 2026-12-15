@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Turégano · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20221019-velarde-turegano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:TURÉGANO | 코파 델 레이 | 예비 라운드 | ✈️ | Velarde
+  🇪🇸
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: La Maruca\, Muriedas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221019-velarde-turegano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221019T180000Z
+DTEND:20221019T194500Z
+SUMMARY:Velarde 1-0 Turégano
+DESCRIPTION:코파 델 레이
+LOCATION:La Maruca\, Muriedas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231012-turegano-santurtzi-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231012
+DTEND;VALUE=DATE:20231013
+SUMMARY:TURÉGANO | 코파 델 레이 | 예비 라운드 | 🏟️ | Santur
+ tzi 🇪🇸
+DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: El Burgo\, Turégano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231012-turegano-santurtzi@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231012T143000Z
+DTEND:20231012T161500Z
+SUMMARY:Turégano 3-1 Santurtzi
+DESCRIPTION:코파 델 레이
+LOCATION:El Burgo\, Turégano
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-turegano-celta-vigo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:TURÉGANO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Ce
+ lta de Vigo 🇪🇸
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: La Albuera\, Segovia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-turegano-celta-vigo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T143000Z
+DTEND:20231101T161500Z
+SUMMARY:Turégano 0-4 Celta de Vigo
+DESCRIPTION:코파 델 레이
+LOCATION:La Albuera\, Segovia
+END:VEVENT
+END:VCALENDAR

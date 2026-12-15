@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saint-Ouen l'Aumône · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151121-sannois-saint-gratien-saint-ouen-l-aumone-dia@sp
+ ortcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151121
+DTEND;VALUE=DATE:20151122
+SUMMARY:SAINT-OUEN L'AUMÔNE | कूप दे फ्रांस | दौ
+ र 7 | ✈️ | Sannois Saint-Gratien 🇫🇷
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Michel Hidalgo\, Saint
+ -Gratien
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151121-sannois-saint-gratien-saint-ouen-l-aumone@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART:20151121T160000Z
+DTEND:20151121T174500Z
+SUMMARY:Sannois Saint-Gratien 3-2 Saint-Ouen l'Aumône
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Michel Hidalgo\, Saint-Gratien
+END:VEVENT
+END:VCALENDAR

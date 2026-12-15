@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intercity · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20191113-intercity-gran-tarajal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191113
+DTEND;VALUE=DATE:20191114
+SUMMARY:INTERCITY | 国王杯 | 预赛轮 | 🏟️ | Gran Tarajal 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: Poliesporti
+ u Municipal\, Sant Joan d'Alacant
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191113-intercity-gran-tarajal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191113T200000Z
+DTEND:20191113T214500Z
+SUMMARY:Intercity 3-0 Gran Tarajal
+DESCRIPTION:国王杯
+LOCATION:Poliesportiu Municipal\, Sant Joan d'Alacant
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-intercity-athletic-bilbao-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:INTERCITY | 国王杯 | 第一轮 | 🏟️ | Athletic Club 🇪
+ 🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: Martínez V
+ alero\, Elche
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-intercity-athletic-bilbao@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T200000Z
+DTEND:20191217T214500Z
+SUMMARY:Intercity 0-3 Athletic Club
+DESCRIPTION:国王杯
+LOCATION:Martínez Valero\, Elche
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-cirbonero-intercity-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:INTERCITY | 国王杯 | 第一轮 | ✈️ | Cirbonero 🇪🇸
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 国王杯\n球场: Ombatillo\,
+  Corella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-cirbonero-intercity@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T150000Z
+DTEND:20221113T164500Z
+SUMMARY:Cirbonero 0-1 Intercity
+DESCRIPTION:国王杯
+LOCATION:Ombatillo\, Corella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221220-intercity-mirandes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:INTERCITY | 国王杯 | 第二轮 | 🏟️ | CD Mirandés 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Antonio Sol
+ ana\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221220-intercity-mirandes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221220T180000Z
+DTEND:20221220T194500Z
+SUMMARY:Intercity 2-0 CD Mirandés
+DESCRIPTION:国王杯
+LOCATION:Antonio Solana\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20230104-intercity-barcelona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230104
+DTEND;VALUE=DATE:20230105
+SUMMARY:INTERCITY | 国王杯 | 32强赛 | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: José Rico 
+ Pérez\, Alicante
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20230104-intercity-barcelona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230104T200000Z
+DTEND:20230104T214500Z
+SUMMARY:Intercity 3-4 FC Barcelona
+DESCRIPTION:国王杯
+LOCATION:José Rico Pérez\, Alicante
+END:VEVENT
+END:VCALENDAR

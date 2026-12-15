@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County · ยูธลีก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:DERBY | ยูธลีก | รอบเพลย์ออฟ | 
+ 🏟️ | Borussia Dortmund 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200211T140000Z
+DTEND:20200211T154500Z
+SUMMARY:Derby County 3-1 Borussia Dortmund
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:DERBY | ยูธลีก | รอบ 16 ทีม | ✈️ | Red 
+ Bull Salzburg
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200304T150000Z
+DTEND:20200304T164500Z
+SUMMARY:Red Bull Salzburg 4-1 Derby County
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+END:VCALENDAR

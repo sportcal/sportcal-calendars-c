@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AJ Petite-Île (R1) · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20171112-aj-petite-ile-r1-as-beauvais-oise-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:AJ PETITE-ÎLE (R1) | 法國盃 | 第7輪 - Ties involving overseas
+  teams | 🏟️ | AS Beauvais Oise 🇫🇷
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 法國盃\n球場: Stade Miche
+ l Volnay\, Saint-Pierre\, Réunion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171112-aj-petite-ile-r1-as-beauvais-oise@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171112T140000Z
+DTEND:20171112T154500Z
+SUMMARY:AJ Petite-Île (R1) 0-1 AS Beauvais Oise
+DESCRIPTION:法國盃
+LOCATION:Stade Michel Volnay\, Saint-Pierre\, Réunion
+END:VEVENT
+END:VCALENDAR

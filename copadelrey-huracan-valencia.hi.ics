@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huracán Valencia · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120912-huracan-valencia-albacete-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:HURACÁN VALENCIA | कोपा डेल रे | दूसरा
+  दौर | 🏟️ | Albacete 🇪🇸
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Municipal Vicente Martínez Catal
+ á\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-huracan-valencia-albacete@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T173000Z
+DTEND:20120912T191500Z
+SUMMARY:Huracán Valencia 1-1 Albacete
+DESCRIPTION:कोपा डेल रे\nHuracán Valencia won 4–2 on p
+ enalties.
+LOCATION:Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20121017-huracan-valencia-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121017
+DTEND;VALUE=DATE:20121018
+SUMMARY:HURACÁN VALENCIA | कोपा डेल रे | तीसरा
+  दौर | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Municipal Vicente Martínez Catal
+ á\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20121017-huracan-valencia-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121017T180000Z
+DTEND:20121017T194500Z
+SUMMARY:Huracán Valencia 1-2 Deportivo Alavés
+DESCRIPTION:कोपा डेल रे
+LOCATION:Municipal Vicente Martínez Catalá\, Manises (Valencia)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-olot-huracan-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:HURACÁN VALENCIA | कोपा डेल रे | पहला 
+ दौर | ✈️ | Olot 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Municipal d'Olot\, Olot
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-olot-huracan-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T180000Z
+DTEND:20130904T194500Z
+SUMMARY:Olot 3-2 Huracán Valencia
+DESCRIPTION:कोपा डेल रे
+LOCATION:Municipal d'Olot\, Olot
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-huracan-valencia-socuellamos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:HURACÁN VALENCIA | कोपा डेल रे | दूसरा
+  दौर | 🏟️ | Socuéllamos 🇪🇸
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: San Gregorio\, Torrent
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-huracan-valencia-socuellamos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T173000Z
+DTEND:20150909T191500Z
+SUMMARY:Huracán Valencia 2-0 Socuéllamos
+DESCRIPTION:कोपा डेल रे
+LOCATION:San Gregorio\, Torrent
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:HURACÁN VALENCIA | कोपा डेल रे | तीसरा
+  दौर | ✈️ | Barakaldo 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Lasesarre\, Barakaldo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20151014-barakaldo-huracan-valencia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151014T183000Z
+DTEND:20151014T201500Z
+SUMMARY:Barakaldo 1-0 Huracán Valencia
+DESCRIPTION:कोपा डेल रे
+LOCATION:Lasesarre\, Barakaldo
+END:VEVENT
+END:VCALENDAR

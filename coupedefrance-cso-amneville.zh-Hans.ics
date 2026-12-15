@@ -7,8 +7,86 @@ X-WR-CALNAME:CSO Amnéville · 法国杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:coupedefrance-20171111-cso-amneville-sc-schiltigheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171111
+DTEND;VALUE=DATE:20171112
+SUMMARY:AMNÉVILLE | 法国杯 | 第7轮 - Group 7D | 🏟️ | SC Schiltig
+ heim 🇫🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 法国杯\n球场: Stade Munic
+ ipal\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20171111-cso-amneville-sc-schiltigheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171111T150000Z
+DTEND:20171111T164500Z
+SUMMARY:CSO Amnéville 1-3 SC Schiltigheim
+DESCRIPTION:法国杯
+LOCATION:Stade Municipal\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-cso-amneville-paris-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191116
+DTEND;VALUE=DATE:20191117
+SUMMARY:AMNÉVILLE | 法国杯 | 第7轮 - Group 7G | 🏟️ | Paris FC 
+ 🇫🇷
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 法国杯\n球场: Stade Andre
+  Valentin\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191116-cso-amneville-paris-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191116T160000Z
+DTEND:20191116T174500Z
+SUMMARY:CSO Amnéville 0-2 Paris FC
+DESCRIPTION:法国杯
+LOCATION:Stade Andre Valentin\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-portugais-saint-francois-thionville-cso-amnev
+ ille-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AMNÉVILLE | 法国杯 | Grand Est group | ✈️ | AS Portugais Sa
+ int-Francois Thionville 🇫🇷
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 法国杯\n球场: Stade de la
+  Plaine\, Thionville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-as-portugais-saint-francois-thionville-cso-amnev
+ ille@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:AS Portugais Saint-Francois Thionville 0-3 CSO Amnéville
+DESCRIPTION:法国杯
+LOCATION:Stade de la Plaine\, Thionville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210214-cso-amneville-as-prix-les-mezieres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210214
+DTEND;VALUE=DATE:20210215
+SUMMARY:AMNÉVILLE | 法国杯 | Grand Est group | 🏟️ | AS Prix-lès-M
+ ézières 🇫🇷
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 法国杯\n球场: Stade Munic
+ ipal\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210214-cso-amneville-as-prix-les-mezieres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210214T123000Z
+DTEND:20210214T141500Z
+SUMMARY:CSO Amnéville 0-0 AS Prix-lès-Mézières
+DESCRIPTION:法国杯\nAS Prix-lès-Mézières won 5–4 on penalties.
+LOCATION:Stade Municipal\, Amnéville
+END:VEVENT
+BEGIN:VEVENT
 UID:coupedefrance-20261114-cso-amneville-as-sundhoffen-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:AMNÉVILLE | 法国杯 | 第7轮 | 🏟️ | AS Sundhoffen 🇫🇷
@@ -17,7 +95,7 @@ DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade Andr
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20261114-cso-amneville-as-sundhoffen@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261114T170000Z
 DTEND:20261114T184500Z
 SUMMARY:CSO Amnéville 0-1 AS Sundhoffen

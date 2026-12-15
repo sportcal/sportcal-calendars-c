@@ -1,0 +1,227 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United · 유로파리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120920
+DTEND;VALUE=DATE:20120921
+SUMMARY:NEWCASTLE | 유로파리그 | 1R | ✈️ | Marítimo
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20120920-maritimo-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120920T170000Z
+DTEND:20120920T184500Z
+SUMMARY:Marítimo 0-0 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Estádio dos Barreiros\, Funchal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-newcastle-united-bordeaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121004
+DTEND;VALUE=DATE:20121005
+SUMMARY:NEWCASTLE | 유로파리그 | 2R | 🏟️ | Bordeaux
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121004-newcastle-united-bordeaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121004T190500Z
+DTEND:20121004T205000Z
+SUMMARY:Newcastle United 3-0 Bordeaux
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-newcastle-united-club-brugge-kv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121025
+DTEND;VALUE=DATE:20121026
+SUMMARY:NEWCASTLE | 유로파리그 | 3R | 🏟️ | Club Brugge KV 🇧
+ 🇪
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121025-newcastle-united-club-brugge-kv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121025T190500Z
+DTEND:20121025T205000Z
+SUMMARY:Newcastle United 1-0 Club Brugge KV
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-club-brugge-kv-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:NEWCASTLE | 유로파리그 | 4R | ✈️ | Club Brugge KV 🇧🇪
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121108-club-brugge-kv-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121108T180000Z
+DTEND:20121108T194500Z
+SUMMARY:Club Brugge KV 2-2 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121122
+DTEND;VALUE=DATE:20121123
+SUMMARY:NEWCASTLE | 유로파리그 | 5R | 🏟️ | Marítimo
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121122-newcastle-united-maritimo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121122T200500Z
+DTEND:20121122T215000Z
+SUMMARY:Newcastle United 1-1 Marítimo
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-bordeaux-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20121206
+DTEND;VALUE=DATE:20121207
+SUMMARY:NEWCASTLE | 유로파리그 | 6R | ✈️ | Bordeaux
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20121206-bordeaux-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20121206T180000Z
+DTEND:20121206T194500Z
+SUMMARY:Bordeaux 2-0 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-newcastle-united-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130214
+DTEND;VALUE=DATE:20130215
+SUMMARY:NEWCASTLE | 유로파리그 | 32강전 | 🏟️ | Metalist Kharkiv
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130214-newcastle-united-metalist-kharkiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130214T200500Z
+DTEND:20130214T215000Z
+SUMMARY:Newcastle United 0-0 Metalist Kharkiv
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-metalist-kharkiv-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130221
+DTEND;VALUE=DATE:20130222
+SUMMARY:NEWCASTLE | 유로파리그 | 32강전 | ✈️ | Metalist Kharkiv
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130221-metalist-kharkiv-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130221T180000Z
+DTEND:20130221T194500Z
+SUMMARY:Metalist Kharkiv 0-1 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130307-anzhi-makhachkala-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130307
+DTEND;VALUE=DATE:20130308
+SUMMARY:NEWCASTLE | 유로파리그 | 16강전 | ✈️ | Anzhi Makhachkala
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130307-anzhi-makhachkala-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130307T170000Z
+DTEND:20130307T184500Z
+SUMMARY:Anzhi Makhachkala 0-0 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Luzhniki Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130314-newcastle-united-anzhi-makhachkala-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130314
+DTEND;VALUE=DATE:20130315
+SUMMARY:NEWCASTLE | 유로파리그 | 16강전 | 🏟️ | Anzhi Makhachkal
+ a
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130314-newcastle-united-anzhi-makhachkala@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130314T200500Z
+DTEND:20130314T215000Z
+SUMMARY:Newcastle United 1-0 Anzhi Makhachkala
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130404-benfica-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130404
+DTEND;VALUE=DATE:20130405
+SUMMARY:NEWCASTLE | 유로파리그 | 8강전 | ✈️ | Benfica 🇵🇹
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130404-benfica-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130404T190500Z
+DTEND:20130404T205000Z
+SUMMARY:Benfica 3-1 Newcastle United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130411-newcastle-united-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130411
+DTEND;VALUE=DATE:20130412
+SUMMARY:NEWCASTLE | 유로파리그 | 8강전 | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:킥오프: 21:05 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20130411-newcastle-united-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130411T190500Z
+DTEND:20130411T205000Z
+SUMMARY:Newcastle United 1-1 Benfica
+DESCRIPTION:UEFA 유로파리그
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+END:VCALENDAR

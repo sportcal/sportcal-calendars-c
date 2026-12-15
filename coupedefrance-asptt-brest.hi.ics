@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASPTT Brest · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asptt-brest-brest-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:ASPTT BREST | कूप दे फ्रांस | दौर 7 - G
+ rup I | 🏟️ | Brest 🇫🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Francis-Le Blé\, Bres
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asptt-brest-brest@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T180000Z
+DTEND:20161112T194500Z
+SUMMARY:ASPTT Brest 0-3 Brest
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Francis-Le Blé\, Brest
+END:VEVENT
+END:VCALENDAR

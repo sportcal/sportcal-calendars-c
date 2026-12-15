@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Balompédica Linense · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120912-balompedica-linense-melilla-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:BALOMPÉDICA LINENSE | โกปา เดล เรย์ | รอ
+ บที่สอง | 🏟️ | Melilla 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Municipal de La Línea\, La Lín
+ ea de la Concepción (Cádiz)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-balompedica-linense-melilla@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T190000Z
+DTEND:20120912T204500Z
+SUMMARY:Balompédica Linense 2-2 Melilla
+DESCRIPTION:โกปา เดล เรย์\nMelilla won 6–5 on penal
+ ties.
+LOCATION:Municipal de La Línea\, La Línea de la Concepción (Cádiz)
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlas Delmenhorst · 德国杯
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20190810-atlas-delmenhorst-sv-werder-bremen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190810
+DTEND;VALUE=DATE:20190811
+SUMMARY:ATLAS DELMENHORST | 德国杯 | 第一轮 | 🏟️ | Werder Bremen
+  🇩🇪
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 德国杯\n球场: Wohninvest 
+ Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20190810-atlas-delmenhorst-sv-werder-bremen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190810T184500Z
+DTEND:20190810T203000Z
+SUMMARY:Atlas Delmenhorst 1-6 Werder Bremen
+DESCRIPTION:德国杯
+LOCATION:Wohninvest Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-atlas-delmenhorst-fc-st-pauli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:ATLAS DELMENHORST | 德国杯 | 第一轮 | 🏟️ | FC St. Pauli 
+ 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Städtische
+ s Stadion an der Düsternortstraße\, Delmenhorst
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20230812-atlas-delmenhorst-fc-st-pauli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230812T133000Z
+DTEND:20230812T151500Z
+SUMMARY:Atlas Delmenhorst 0-5 FC St. Pauli
+DESCRIPTION:德国杯
+LOCATION:Städtisches Stadion an der Düsternortstraße\, Delmenhorst
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-atlas-delmenhorst-borussia-monchengladbach-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250817
+DTEND;VALUE=DATE:20250818
+SUMMARY:ATLAS DELMENHORST | 德国杯 | 第一轮 | 🏟️ | Borussia Mön
+ chengladbach 🇩🇪
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 德国杯\n球场: Marschweg-S
+ tadion\, Oldenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20250817-atlas-delmenhorst-borussia-monchengladbach@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250817T133000Z
+DTEND:20250817T151500Z
+SUMMARY:Atlas Delmenhorst 2-3 Borussia Mönchengladbach
+DESCRIPTION:德国杯
+LOCATION:Marschweg-Stadion\, Oldenburg
+END:VEVENT
+END:VCALENDAR

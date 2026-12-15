@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Novara Calcio · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20140817-latina-novara-calcio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:NOVARA CALCIO | 코파 이탈리아 | 두 번째 라운드 | ✈️
+  | Latina 🇮🇹
+DESCRIPTION:코파 이탈리아\n경기장: Stadio Domenico Francioni\, Lat
+ ina
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140817-latina-novara-calcio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140817
+DTEND;VALUE=DATE:20140818
+SUMMARY:Latina 1-1 Novara Calcio
+DESCRIPTION:코파 이탈리아\nLatina won 4–3 on penalties.
+LOCATION:Stadio Domenico Francioni\, Latina
+END:VEVENT
+END:VCALENDAR

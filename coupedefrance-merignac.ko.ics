@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mérignac · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20241220-merignac-laval-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:MÉRIGNAC | 쿠프 드 프랑스 | 64강전 - C조 | 🏟️ | Lava
+ l 🇫🇷
+DESCRIPTION:킥오프: 20:45 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Robert Brettes\, Mérignac
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241220-merignac-laval@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241220T194500Z
+DTEND:20241220T213000Z
+SUMMARY:Mérignac 0-0 Laval
+DESCRIPTION:쿠프 드 프랑스\nLaval won 4–3 on penalties.
+LOCATION:Stade Robert Brettes\, Mérignac
+END:VEVENT
+END:VCALENDAR

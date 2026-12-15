@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avilés · コパ・デル・レイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20140903-aviles-marino-luanco-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:AVILÉS | コパ・デル・レイ | 第1ラウンド | 🏟️ | M
+ arino Luanco 🇪🇸
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140903-aviles-marino-luanco@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140903T183000Z
+DTEND:20140903T201500Z
+SUMMARY:Avilés 0-0 Marino Luanco
+DESCRIPTION:コパ・デル・レイ\nAvilés won 4–2 on penalties.
+LOCATION:Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-aviles-barakaldo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140910
+DTEND;VALUE=DATE:20140911
+SUMMARY:AVILÉS | コパ・デル・レイ | 第2ラウンド | 🏟️ | B
+ arakaldo 🇪🇸
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20140910-aviles-barakaldo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140910T183000Z
+DTEND:20140910T201500Z
+SUMMARY:Avilés 0-1 Barakaldo
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170830-ud-logrones-aviles-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:AVILÉS | コパ・デル・レイ | 第1ラウンド | ✈️ | UD
+  Logroñés 🇪🇸
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20170830-ud-logrones-aviles@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170830T183000Z
+DTEND:20170830T201500Z
+SUMMARY:UD Logroñés 4-0 Avilés
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-aviles-arenteiro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:AVILÉS | コパ・デル・レイ | 第1ラウンド | 🏟️ | A
+ renteiro 🇪🇸
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Román Suárez Puerta\, Avilés
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20231101-aviles-arenteiro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231101T153000Z
+DTEND:20231101T171500Z
+SUMMARY:Avilés 0-1 Arenteiro
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Román Suárez Puerta\, Avilés
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caronnese · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20160731-matera-caronnese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:CARONNESE | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Matera 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio XXI Sette
+ mbre\, Matera
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160731-matera-caronnese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160731T183000Z
+DTEND:20160731T201500Z
+SUMMARY:Matera 3-0 Caronnese
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio XXI Settembre\, Matera
+END:VEVENT
+END:VCALENDAR

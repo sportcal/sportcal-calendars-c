@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESOF La Roche-sur-Yon · กุปเดอฟร็องซ
+ ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-esof-la-roche-sur-yon-le-mans-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:ESOF LA ROCHE-SUR-YON | กุปเดอฟร็องซ์ | 
+ รอบที่ 7 - Grup J | 🏟️ | Le Mans FC 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de Saint-André-d'Orna
+ y\, La Roche-sur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-esof-la-roche-sur-yon-le-mans-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T160000Z
+DTEND:20211113T174500Z
+SUMMARY:ESOF La Roche-sur-Yon 1-4 Le Mans FC
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de Saint-André-d'Ornay\, La Roche-sur-Yon
+END:VEVENT
+END:VCALENDAR

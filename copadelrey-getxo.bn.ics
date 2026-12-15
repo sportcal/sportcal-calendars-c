@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Getxo · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-getxo-betis-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:GETXO | কোপা দেল রে | প্রাথমিক 
+ পর্ব - প্রথম লেগ | 🏟️ | Betis Valladolid 🇪
+ 🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Campo Municipal de Fadura\, Ge
+ txo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-getxo-betis-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T150000Z
+DTEND:20250927T164500Z
+SUMMARY:Getxo 0-0 Betis Valladolid
+DESCRIPTION:কোপা দেল রে
+LOCATION:Campo Municipal de Fadura\, Getxo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-betis-valladolid-getxo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:GETXO | কোপা দেল রে | প্রাথমিক 
+ পর্ব - দ্বিতীয় লেগ | ✈️ | Betis Vallado
+ lid 🇪🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Finca Canterac\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-betis-valladolid-getxo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T150000Z
+DTEND:20251004T164500Z
+SUMMARY:Betis Valladolid 1-2 Getxo
+DESCRIPTION:কোপা দেল রে
+LOCATION:Finca Canterac\, Valladolid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-getxo-alaves-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251030
+DTEND;VALUE=DATE:20251031
+SUMMARY:GETXO | কোপা দেল রে | প্রথম রাউ
+ ন্ড - Grup 1 | 🏟️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Gobela\, Getxo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251030-getxo-alaves@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251030T190000Z
+DTEND:20251030T204500Z
+SUMMARY:Getxo 0-7 Deportivo Alavés
+DESCRIPTION:কোপা দেল রে
+LOCATION:Gobela\, Getxo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celta · কোপা দেল রে
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20100901-alcorcon-celta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100901
+DTEND;VALUE=DATE:20100902
+SUMMARY:CELTA | কোপা দেল রে | দ্বিতীয় 
+ রাউন্ড | ✈️ | Alcorcón 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে
+ ল রে\nস্টেডিয়াম: Estadio Santo Domingo\, Alcorc
+ ón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20100901-alcorcon-celta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100901T190000Z
+DTEND:20100901T204500Z
+SUMMARY:Alcorcón 3-2 Celta
+DESCRIPTION:কোপা দেল রে
+LOCATION:Estadio Santo Domingo\, Alcorcón
+END:VEVENT
+END:VCALENDAR

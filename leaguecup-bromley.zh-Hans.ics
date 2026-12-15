@@ -7,8 +7,65 @@ X-WR-CALNAME:Bromley · 联赛杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20240813-bromley-afc-wimbledon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240813
+DTEND;VALUE=DATE:20240814
+SUMMARY:BROMLEY | 联赛杯 | 第一轮 - 南区 | 🏟️ | AFC Wimbledon 
+ 🇬🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 联赛杯\n球场: Hayes Lane\
+ , Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240813-bromley-afc-wimbledon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240813T184500Z
+DTEND:20240813T203000Z
+SUMMARY:Bromley 1-2 AFC Wimbledon
+DESCRIPTION:联赛杯
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-bromley-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250812
+DTEND;VALUE=DATE:20250813
+SUMMARY:BROMLEY | 联赛杯 | 第一轮 - 南区 | 🏟️ | Ipswich Town 
+ 🇬🇧
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 联赛杯\n球场: Hayes Lane\
+ , Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250812-bromley-ipswich-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250812T190000Z
+DTEND:20250812T204500Z
+SUMMARY:Bromley 1-1 Ipswich Town
+DESCRIPTION:联赛杯\nBromley won 5–4 on penalties.
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-bromley-wycombe-wanderers-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BROMLEY | 联赛杯 | 第二轮 - 南区 | 🏟️ | Wycombe Wander
+ ers 🇬🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 联赛杯\n球场: Hayes Lane\
+ , Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250826-bromley-wycombe-wanderers@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250826T184500Z
+DTEND:20250826T203000Z
+SUMMARY:Bromley 1-1 Wycombe Wanderers
+DESCRIPTION:联赛杯\nWycombe Wanderers won 5–4 on penalties.
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260808-bromley-reading-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:BROMLEY | 联赛杯 | 第一轮 - 南区 | 🏟️ | Reading 🇬
@@ -18,7 +75,7 @@ DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 联赛杯\n球场: Hayes Lane\
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260808-bromley-reading@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Bromley 1-1 Reading

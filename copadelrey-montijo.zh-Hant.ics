@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montijo · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20211130-montijo-burgos-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:MONTIJO | 國王盃 | 第一輪 | 🏟️ | Burgos 🇪🇸
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 國王盃\n球場: Emilio Maca
+ rro Rodríguez\, Montijo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211130-montijo-burgos@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211130T200000Z
+DTEND:20211130T214500Z
+SUMMARY:Montijo 0-1 Burgos
+DESCRIPTION:國王盃
+LOCATION:Emilio Macarro Rodríguez\, Montijo
+END:VEVENT
+END:VCALENDAR

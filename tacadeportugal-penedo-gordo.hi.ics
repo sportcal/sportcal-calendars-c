@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Penedo Gordo · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-penedo-gordo-praia-milfontes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:PENEDO GORDO | तासा दे पुर्तगाल | प
+ हला दौर | 🏟️ | Praia Milfontes 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo de Jogos Car
+ olina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-penedo-gordo-praia-milfontes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Penedo Gordo 2-0 Praia Milfontes
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo de Jogos Carolina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-penedo-gordo-fabril-barreiro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:PENEDO GORDO | तासा दे पुर्तगाल | द
+ ूसरा दौर | 🏟️ | Fabril Barreiro 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo de Jogos Car
+ olina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-penedo-gordo-fabril-barreiro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Penedo Gordo 0-1 Fabril Barreiro
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo de Jogos Carolina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-ferreiras-penedo-gordo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:PENEDO GORDO | तासा दे पुर्तगाल | प
+ हला दौर | ✈️ | Ferreiras 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Complexo Desportiv
+ o da Nora\, Vandoma
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-ferreiras-penedo-gordo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Ferreiras 1-0 Penedo Gordo
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Complexo Desportivo da Nora\, Vandoma
+END:VEVENT
+END:VCALENDAR

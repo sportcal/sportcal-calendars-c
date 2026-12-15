@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viitorul Constanța · 青年歐冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20170208-viitorul-constanta-fc-copenhagen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170208
+DTEND;VALUE=DATE:20170209
+SUMMARY:VIITORUL CONSTANȚA | 青年歐冠 | 附加賽 | 🏟️ | FC Copen
+ hagen
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: Ce
+ ntral Stadium Hagi Academy\, Ovidiu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170208-viitorul-constanta-fc-copenhagen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170208T150000Z
+DTEND:20170208T164500Z
+SUMMARY:Viitorul Constanța 4-2 FC Copenhagen
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Central Stadium Hagi Academy\, Ovidiu
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170221-porto-viitorul-constanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170221
+DTEND;VALUE=DATE:20170222
+SUMMARY:VIITORUL CONSTANȚA | 青年歐冠 | 16強賽 | ✈️ | Porto
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: CT
+ FD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20170221-porto-viitorul-constanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170221T140000Z
+DTEND:20170221T154500Z
+SUMMARY:Porto 3-0 Viitorul Constanța
+DESCRIPTION:歐洲青年聯賽
+LOCATION:CTFD PortoGaia\, Vila Nova de Gaia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Sainte-Suzanne · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181118-sainte-genevieve-sports-as-sainte-suzanne-dia@sp
+ ortcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:AS SAINTE-SUZANNE | कूप दे फ्रांस | दौर
+  7 - Ties involving overseas teams | ✈️ | Sainte-Geneviève Sports 
+ 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Parc Des Sports Léo Lagrang
+ e\, Sainte-Geneviève-des-Bois
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181118-sainte-genevieve-sports-as-sainte-suzanne@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART:20181118T130000Z
+DTEND:20181118T144500Z
+SUMMARY:Sainte-Geneviève Sports 4-0 AS Sainte-Suzanne
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Parc Des Sports Léo Lagrange\, Sainte-Geneviève-des-Bois
+END:VEVENT
+END:VCALENDAR

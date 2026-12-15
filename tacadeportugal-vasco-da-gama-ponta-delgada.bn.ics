@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vasco da Gama Ponta Delgada · তাসা দে পোর
+ ্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-vasco-da-gama-ponta-delgada-imortal-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:VASCO DA GAMA PONTA DELGADA | তাসা দে পোর্ত
+ ুগাল | দ্বিতীয় রাউন্ড | 🏟️ | Imo
+ rtal 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Municip
+ al Povoação\, Vila da Povoação
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-vasco-da-gama-ponta-delgada-imortal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T140000Z
+DTEND:20221002T154500Z
+SUMMARY:Vasco da Gama Ponta Delgada 0-1 Imortal
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo Municipal Povoação\, Vila da Povoação
+END:VEVENT
+END:VCALENDAR

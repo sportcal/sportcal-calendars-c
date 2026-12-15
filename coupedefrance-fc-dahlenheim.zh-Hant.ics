@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Dahlenheim · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sr-kaysersberg-fc-dahlenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:FC DAHLENHEIM | 法國盃 | 第7輪 - E組 | ✈️ | SR Kaysersber
+ g 🇫🇷
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 法國盃\n球場: Stade Josep
+ h Aiolfi\, Kaysersberg
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sr-kaysersberg-fc-dahlenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:SR Kaysersberg 3-2 FC Dahlenheim
+DESCRIPTION:法國盃
+LOCATION:Stade Joseph Aiolfi\, Kaysersberg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vigor da Mocidade · ตาซาเดโปรตุเก
+ ส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-vigor-da-mocidade-uniao-de-coimbra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:VIGOR DA MOCIDADE | ตาซาเดโปรตุเกส | 
+ รอบแรก | 🏟️ | União de Coimbra 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Complexo Desportivo Do Vi
+ gor\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-vigor-da-mocidade-uniao-de-coimbra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Vigor da Mocidade 0-0 União de Coimbra
+DESCRIPTION:ตาซาเดโปรตุเกส\nUnião de Coimbra w
+ on 5–4 on penalties.
+LOCATION:Complexo Desportivo Do Vigor\, Coimbra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-pombal-vigor-da-mocidade-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:VIGOR DA MOCIDADE | ตาซาเดโปรตุเกส | 
+ รอบที่สอง | ✈️ | Pombal 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal de Pom
+ bal\, Pombal
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-pombal-vigor-da-mocidade@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T140000Z
+DTEND:20221002T154500Z
+SUMMARY:Pombal 2-0 Vigor da Mocidade
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal de Pombal\, Pombal
+END:VEVENT
+END:VCALENDAR

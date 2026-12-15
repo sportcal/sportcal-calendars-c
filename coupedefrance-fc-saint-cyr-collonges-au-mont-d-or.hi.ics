@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Saint-Cyr Collonges au Mont d'Or · कूप दे फ्
+ रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-fc-saint-cyr-collonges-au-mont-d-or-grenoble-dia
+ @sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:FC SAINT-CYR COLLONGES AU MONT D'OR | कूप दे फ्रा
+ ंस | दौर 7 - ग्रुप C | 🏟️ | Grenoble 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Charles Trévoux\, Cra
+ ponne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-fc-saint-cyr-collonges-au-mont-d-or-grenoble@spo
+ rtcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T130000Z
+DTEND:20211113T144500Z
+SUMMARY:FC Saint-Cyr Collonges au Mont d'Or 1-2 Grenoble
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Charles Trévoux\, Craponne
+END:VEVENT
+END:VCALENDAR

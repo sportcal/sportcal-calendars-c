@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Berre · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-berre-bourg-peronnas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:BERRE | 法國盃 | 第7輪 | 🏟️ | Bourg-Péronnas 🇫🇷
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 法國盃\n球場: Stade Roger
+  Martin\, Berre-l'Étang
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-berre-bourg-peronnas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T150000Z
+DTEND:20151114T164500Z
+SUMMARY:Berre 1-2 Bourg-Péronnas
+DESCRIPTION:法國盃
+LOCATION:Stade Roger Martin\, Berre-l'Étang
+END:VEVENT
+END:VCALENDAR

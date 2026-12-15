@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ES Guérétoise · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-gueretoise-c-chartres-football-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211113
+DTEND;VALUE=DATE:20211114
+SUMMARY:ES GUÉRÉTOISE | กุปเดอฟร็องซ์ | รอ
+ บที่ 7 - กลุ่ม H | 🏟️ | C'Chartres Football 🇫
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Léo Lagrange\, Guére
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211113-es-gueretoise-c-chartres-football@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211113T180000Z
+DTEND:20211113T194500Z
+SUMMARY:ES Guérétoise 1-1 C'Chartres Football
+DESCRIPTION:กุปเดอฟร็องซ์\nC'Chartres Football wo
+ n 4–2 on penalties.
+LOCATION:Stade Léo Lagrange\, Guéret
+END:VEVENT
+END:VCALENDAR

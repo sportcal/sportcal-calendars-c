@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vila Pouca de Aguiar · तासा दे पुर्तग
+ ाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-pedras-salgadas-vila-pouca-de-aguiar-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:VILA POUCA DE AGUIAR | तासा दे पुर्तगाल
+  | पहला दौर | ✈️ | Pedras Salgadas 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio da Portel
+ inha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-pedras-salgadas-vila-pouca-de-aguiar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Pedras Salgadas 3-1 Vila Pouca de Aguiar
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio da Portelinha\, Pedras Salgadas
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-vila-pouca-de-aguiar-mafra-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190929
+DTEND;VALUE=DATE:20190930
+SUMMARY:VILA POUCA DE AGUIAR | तासा दे पुर्तगाल
+  | दूसरा दौर | 🏟️ | Mafra 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Complexo Desportiv
+ o de Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190929-vila-pouca-de-aguiar-mafra@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190929T140000Z
+DTEND:20190929T154500Z
+SUMMARY:Vila Pouca de Aguiar 0-4 Mafra
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Complexo Desportivo de Vila Pouca de Aguiar\, Vila Pouca de Aguiar
+END:VEVENT
+END:VCALENDAR

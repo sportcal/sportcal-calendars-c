@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Loja · कोपा डेल रे
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-albacete-loja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:LOJA | कोपा डेल रे | पहला दौर | ✈
+ ️ | Albacete 🇪🇸
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा ड
+ ेल रे\nस्टेडियम: Carlos Belmonte\, Albacete
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-albacete-loja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:Albacete 4-0 Loja
+DESCRIPTION:कोपा डेल रे
+LOCATION:Carlos Belmonte\, Albacete
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Association Saint-Laurent Billère · কুপ দে ফ্
+ রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-association-saint-laurent-billere-aviron-bayonna
+ is-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:ASSOCIATION SAINT-LAURENT BILLÈRE | কুপ দে ফ্রা
+ ন্স | Combined Nouvelle-Aquitaine and Occitanie group | 🏟️ | Av
+ iron Bayonnais FC 🇫🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Georges Hugot\, 
+ Billère
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-association-saint-laurent-billere-aviron-bayonna
+ is-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T130000Z
+DTEND:20210207T144500Z
+SUMMARY:Association Saint-Laurent Billère 0-1 Aviron Bayonnais FC
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Georges Hugot\, Billère
+END:VEVENT
+END:VCALENDAR

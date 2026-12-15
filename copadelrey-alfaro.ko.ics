@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alfaro · 코파 델 레이
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20221113-alfaro-cartagena-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:ALFARO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | FC Ca
+ rtagena 🇪🇸
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: La Molineta\, Alfaro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20221113-alfaro-cartagena@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T110000Z
+DTEND:20221113T124500Z
+SUMMARY:Alfaro 0-1 FC Cartagena
+DESCRIPTION:코파 델 레이
+LOCATION:La Molineta\, Alfaro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241031-alfaro-tenerife-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:ALFARO | 코파 델 레이 | 첫 번째 라운드 | 🏟️ | Tener
+ ife 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 델 레이\n경기
+ 장: La Molineta\, Alfaro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241031-alfaro-tenerife@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241031T200000Z
+DTEND:20241031T214500Z
+SUMMARY:Alfaro 0-2 Tenerife
+DESCRIPTION:코파 델 레이
+LOCATION:La Molineta\, Alfaro
+END:VEVENT
+END:VCALENDAR

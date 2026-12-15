@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maubeuge · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-mons-en-bar-ul-maubeuge-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:MAUBEUGE | กุปเดอฟร็องซ์ | รอบท
+ ี่ 7 | ✈️ | Mons-en-Barœul 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade de Lattre de Tassigny\
+ , Mons-en-Barœul
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-mons-en-bar-ul-maubeuge@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T130000Z
+DTEND:20151115T144500Z
+SUMMARY:Mons-en-Barœul 3-4 Maubeuge
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade de Lattre de Tassigny\, Mons-en-Barœul
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-maubeuge-ac-amiens-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:MAUBEUGE | กุปเดอฟร็องซ์ | รอบท
+ ี่ 8 | 🏟️ | AC Amiens 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Léo Lagrange\, Maubeu
+ ge
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-maubeuge-ac-amiens@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Maubeuge 0-1 AC Amiens
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Léo Lagrange\, Maubeuge
+END:VEVENT
+END:VCALENDAR

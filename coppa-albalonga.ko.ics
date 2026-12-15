@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Albalonga · 코파 이탈리아
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20180729-sudtirol-albalonga-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:ALBALONGA | 코파 이탈리아 | 첫 번째 라운드 | ✈️ | S
+ üdtirol 🇮🇹
+DESCRIPTION:킥오프: 17:30 (Europe/Madrid) · 코파 이탈리아\n경기
+ 장: Stadio Druso\, Bolzano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180729-sudtirol-albalonga@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180729T153000Z
+DTEND:20180729T171500Z
+SUMMARY:Südtirol 2-1 Albalonga
+DESCRIPTION:코파 이탈리아
+LOCATION:Stadio Druso\, Bolzano
+END:VEVENT
+END:VCALENDAR

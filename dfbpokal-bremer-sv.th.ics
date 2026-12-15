@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bremer SV · เดเอฟเบโพคาล
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbpokal-20140816-bremer-sv-eintracht-braunschweig-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140816
+DTEND;VALUE=DATE:20140817
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | Eintracht Braunschweig 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Weserstadion Platz 11\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20140816-bremer-sv-eintracht-braunschweig@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140816T133000Z
+DTEND:20140816T151500Z
+SUMMARY:Bremer SV 0-1 Eintracht Braunschweig
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Weserstadion Platz 11\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150808-bremer-sv-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150808
+DTEND;VALUE=DATE:20150809
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Sportpark am Vinnenweg\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20150808-bremer-sv-eintracht-frankfurt@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150808T133000Z
+DTEND:20150808T151500Z
+SUMMARY:Bremer SV 0-3 Eintracht Frankfurt
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Sportpark am Vinnenweg\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-bremer-sv-darmstadt-98-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160821
+DTEND;VALUE=DATE:20160822
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | Darmstadt 98 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Stadion am Panzenberg\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20160821-bremer-sv-darmstadt-98@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160821T133000Z
+DTEND:20160821T151500Z
+SUMMARY:Bremer SV 0-7 Darmstadt 98
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Stadion am Panzenberg\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210825-bremer-sv-bayern-munich-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210825
+DTEND;VALUE=DATE:20210826
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | Bayern Munich 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Wohninvest Weserstadion\, Breme
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20210825-bremer-sv-bayern-munich@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210825T181500Z
+DTEND:20210825T200000Z
+SUMMARY:Bremer SV 0-12 Bayern Munich
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Wohninvest Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220731-bremer-sv-schalke-04-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | Schalke 04 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 13:01 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Marschweg-Stadion\, Oldenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20220731-bremer-sv-schalke-04@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220731T110100Z
+DTEND:20220731T124600Z
+SUMMARY:Bremer SV 0-5 Schalke 04
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Marschweg-Stadion\, Oldenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-bremer-sv-sc-paderborn-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:BREMER SV | เดเอฟเบโพคาล | รอบแร
+ ก | 🏟️ | SC Paderborn 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาล\nสนาม: Stadion am Panzenberg\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-20240818-bremer-sv-sc-paderborn@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240818T133000Z
+DTEND:20240818T151500Z
+SUMMARY:Bremer SV 0-4 SC Paderborn
+DESCRIPTION:เดเอฟเบโพคาล
+LOCATION:Stadion am Panzenberg\, Bremen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CS Louhans-Cuiseaux · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-cs-louhans-cuiseaux-sr-colmar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:CS LOUHANS-CUISEAUX | कूप दे फ्रांस | दौ
+ र 7 | 🏟️ | SR Colmar 🇫🇷
+DESCRIPTION:कूप दे फ्रांस
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-cs-louhans-cuiseaux-sr-colmar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:CS Louhans-Cuiseaux 1-0 SR Colmar
+DESCRIPTION:कूप दे फ्रांस
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-fc-saint-louis-neuweg-cs-louhans-cuiseaux-dia@sp
+ ortcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:CS LOUHANS-CUISEAUX | कूप दे फ्रांस | दौ
+ र 8 | ✈️ | FC Saint-Louis Neuweg 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de la Frontière\, Sai
+ nt-Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-fc-saint-louis-neuweg-cs-louhans-cuiseaux@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T170000Z
+DTEND:20141206T184500Z
+SUMMARY:FC Saint-Louis Neuweg 2-1 CS Louhans-Cuiseaux
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de la Frontière\, Saint-Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sa-sezanne-cs-louhans-cuiseaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:CS LOUHANS-CUISEAUX | कूप दे फ्रांस | दौ
+ र 7 - ग्रुप D | ✈️ | SA Sézanne 🇫🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Saint Hubert\, Sézann
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sa-sezanne-cs-louhans-cuiseaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T130000Z
+DTEND:20161113T144500Z
+SUMMARY:SA Sézanne 1-3 CS Louhans-Cuiseaux
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Saint Hubert\, Sézanne
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-asf-andrezieux-cs-louhans-cuiseaux-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:CS LOUHANS-CUISEAUX | कूप दे फ्रांस | दौ
+ र 8 - ग्रुप C | ✈️ | ASF Andrézieux 🇫🇷
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: L'Envol Stadium\, Andrézieu
+ x-Bouthéon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-asf-andrezieux-cs-louhans-cuiseaux@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161203T160000Z
+DTEND:20161203T174500Z
+SUMMARY:ASF Andrézieux 1-1 CS Louhans-Cuiseaux
+DESCRIPTION:कूप दे फ्रांस\nCS Louhans-Cuiseaux won 4
+ –2 on penalties.
+LOCATION:L'Envol Stadium\, Andrézieux-Bouthéon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-cs-louhans-cuiseaux-dijon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170107
+DTEND;VALUE=DATE:20170108
+SUMMARY:CS LOUHANS-CUISEAUX | कूप दे फ्रांस | रा
+ उंड ऑफ़ 64 - ग्रुप C | 🏟️ | Dijon 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade du Bram\, Louhans
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20170107-cs-louhans-cuiseaux-dijon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170107T170000Z
+DTEND:20170107T184500Z
+SUMMARY:CS Louhans-Cuiseaux 0-2 Dijon
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade du Bram\, Louhans
+END:VEVENT
+END:VCALENDAR

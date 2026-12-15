@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gafetense · তাসা দে পোর্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-gafetense-santa-iria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:GAFETENSE | তাসা দে পোর্তুগাল | প
+ ্রথম রাউন্ড | 🏟️ | Santa Iria 🇵🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Municipal de 
+ Gáfete\, Gáfete
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-gafetense-santa-iria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180909T160000Z
+DTEND:20180909T174500Z
+SUMMARY:Gafetense 0-8 Santa Iria
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Municipal de Gáfete\, Gáfete
+END:VEVENT
+END:VCALENDAR

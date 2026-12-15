@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CA Vitry · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ca-vitry-saint-brice-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:CA VITRY | कूप दे फ्रांस | Combined Paris-Îl
+ e-de-France and Bourgogne-Franche-Comté group | 🏟️ | Saint-Brice FC 
+ 🇫🇷
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Roger Couderc\, Vitry-
+ sur-Seine
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20210207-ca-vitry-saint-brice-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210207T123000Z
+DTEND:20210207T141500Z
+SUMMARY:CA Vitry 0-4 Saint-Brice FC
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Roger Couderc\, Vitry-sur-Seine
+END:VEVENT
+END:VCALENDAR

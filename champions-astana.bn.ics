@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astana · চ্যাম্পিয়ন্স লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-20150915-benfica-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150915
+DTEND;VALUE=DATE:20150916
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা1 | ✈️ | Benfica 🇵🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150915-benfica-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150915T184500Z
+DTEND:20150915T203000Z
+SUMMARY:Benfica 2-0 Astana
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150930-astana-galatasaray-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150930
+DTEND;VALUE=DATE:20151001
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা2 | 🏟️ | Galatasaray 🇹🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20150930-astana-galatasaray@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150930T160000Z
+DTEND:20150930T174500Z
+SUMMARY:Astana 2-2 Galatasaray
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151021-atletico-madrid-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151021
+DTEND;VALUE=DATE:20151022
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা3 | ✈️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ\nস্টেডিয
+ ়াম: Riyadh Air Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151021-atletico-madrid-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151021T184500Z
+DTEND:20151021T203000Z
+SUMMARY:Atlético de Madrid 4-0 Astana
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Riyadh Air Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151103-astana-atletico-madrid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151103
+DTEND;VALUE=DATE:20151104
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা4 | 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151103-astana-atletico-madrid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151103T150000Z
+DTEND:20151103T164500Z
+SUMMARY:Astana 0-0 Atlético de Madrid
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151125-astana-benfica-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151125
+DTEND;VALUE=DATE:20151126
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা5 | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151125-astana-benfica@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151125T150000Z
+DTEND:20151125T164500Z
+SUMMARY:Astana 2-2 Benfica
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151208-galatasaray-astana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:ASTANA | চ্যাম্পিয়ন্স লিগ | ম্
+ যা6 | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ চ্যাম্পিয়ন্স লিগ\nস্টেডিয
+ ়াম: Rams Park\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20151208-galatasaray-astana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151208T194500Z
+DTEND:20151208T213000Z
+SUMMARY:Galatasaray 1-1 Astana
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Rams Park\, İstanbul
+END:VEVENT
+END:VCALENDAR

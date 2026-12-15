@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Épernay · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151114-epernay-hienghene-sport-dh-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:ÉPERNAY | कूप दे फ्रांस | दौर 7 | 🏟
+ ️ | Hienghène Sport (DH) 🇫🇷
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Paul Chandon\, Éperna
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-epernay-hienghene-sport-dh@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151114T193000Z
+DTEND:20151114T211500Z
+SUMMARY:Épernay 3-2 Hienghène Sport (DH)
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Paul Chandon\, Épernay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-epernay-fc-besancon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:ÉPERNAY | कूप दे फ्रांस | दौर 8 | 🏟
+ ️ | FC Besançon 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Paul Chandon\, Éperna
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-epernay-fc-besancon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Épernay 1-1 FC Besançon
+DESCRIPTION:कूप दे फ्रांस\nÉpernay won 6–5 on pena
+ lties.
+LOCATION:Stade Paul Chandon\, Épernay
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-epernay-montpellier-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160103
+DTEND;VALUE=DATE:20160104
+SUMMARY:ÉPERNAY | कूप दे फ्रांस | राउंड 
+ ऑफ़ 64 | 🏟️ | Montpellier 🇫🇷
+DESCRIPTION:किकऑफ़: 14:15 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade Paul Chandon\, Éperna
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160103-epernay-montpellier@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160103T131500Z
+DTEND:20160103T150000Z
+SUMMARY:Épernay 0-1 Montpellier
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade Paul Chandon\, Épernay
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,45 @@ X-WR-CALNAME:Barreiro · 葡萄牙杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:tacadeportugal-20120825-barreiro-moura-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:BARREIRO | 葡萄牙杯 | 第一轮 | 🏟️ | Moura 🇵🇹
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo do
+  SC Barreiro\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120825-barreiro-moura@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120825T150000Z
+DTEND:20120825T164500Z
+SUMMARY:Barreiro 1-0 Moura
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo do SC Barreiro\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120915-barreiro-uniao-de-lamas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:BARREIRO | 葡萄牙杯 | 第二轮 | 🏟️ | União de Lamas 
+ 🇵🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo do
+  Sport Clube Barreiro\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120915-barreiro-uniao-de-lamas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120915T140000Z
+DTEND:20120915T154500Z
+SUMMARY:Barreiro 2-3 União de Lamas
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo do Sport Clube Barreiro\, Angra do Heroísmo\, Azores
+END:VEVENT
+BEGIN:VEVENT
 UID:tacadeportugal-20260830-barreiro-madalena-dia@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:BARREIRO | 葡萄牙杯 | 第一轮 | 🏟️ | Madalena 🇵🇹
@@ -16,7 +53,7 @@ DESCRIPTION:葡萄牙杯
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20260830-barreiro-madalena@sportcal
-DTSTAMP:20261211T184357Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Barreiro 2-5 Madalena

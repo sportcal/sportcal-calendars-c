@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Los Garres · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20250927-manises-los-garres-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:LOS GARRES | โกปา เดล เรย์ | รอบเบ
+ ื้องต้น - เลกแรก | ✈️ | Manises 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Campo Vicente Martínez Catalá\
+ , Manises
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20250927-manises-los-garres@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250927T160000Z
+DTEND:20250927T174500Z
+SUMMARY:Manises 2-0 Los Garres
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Campo Vicente Martínez Catalá\, Manises
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-los-garres-manises-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251004
+DTEND;VALUE=DATE:20251005
+SUMMARY:LOS GARRES | โกปา เดล เรย์ | รอบเบ
+ ื้องต้น - เลกที่สอง | 🏟️ | Manises 
+ 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Las Tejeras\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251004-los-garres-manises@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251004T160000Z
+DTEND:20251004T174500Z
+SUMMARY:Los Garres 4-0 Manises
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Las Tejeras\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251029-los-garres-elche-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:LOS GARRES | โกปา เดล เรย์ | รอบแร
+ ก - Grup 3 | 🏟️ | Elche CF 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Estadio Nueva Condomina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251029-los-garres-elche@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251029T180000Z
+DTEND:20251029T194500Z
+SUMMARY:Los Garres 0-4 Elche CF
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Estadio Nueva Condomina\, Murcia
+END:VEVENT
+END:VCALENDAR

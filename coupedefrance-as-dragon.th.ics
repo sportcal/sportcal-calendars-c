@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS Dragon · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20181118-fc-versailles-78-as-dragon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181118
+DTEND;VALUE=DATE:20181119
+SUMMARY:AS DRAGON | กุปเดอฟร็องซ์ | รอบท
+ ี่ 7 - Ties involving overseas teams | ✈️ | FC Versailles 78 🇫
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Montbauron\, Versaille
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181118-fc-versailles-78-as-dragon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181118T130000Z
+DTEND:20181118T144500Z
+SUMMARY:FC Versailles 78 2-0 AS Dragon
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Montbauron\, Versailles
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-as-dragon-us-avranches-msm-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:AS DRAGON | กุปเดอฟร็องซ์ | รอบท
+ ี่ 7 - Overseas team hosting mainland team | 🏟️ | US Avranches MS
+ M 🇫🇷
+DESCRIPTION:กุปเดอฟร็องซ์\nสนาม: Stade Pa
+ ter Te Hono Nui\, Pirae\, Tahiti
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-as-dragon-us-avranches-msm@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:AS Dragon 2-2 US Avranches MSM
+DESCRIPTION:กุปเดอฟร็องซ์\nAS Dragon won 4–2 on
+  penalties.
+LOCATION:Stade Pater Te Hono Nui\, Pirae\, Tahiti
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241130-su-dives-cabourg-as-dragon-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:AS DRAGON | กุปเดอฟร็องซ์ | รอบท
+ ี่ 8 - Group 8E | ✈️ | SU Dives-Cabourg 🇫🇷
+DESCRIPTION:กุปเดอฟร็องซ์
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241130-su-dives-cabourg-as-dragon@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:SU Dives-Cabourg 6-1 AS Dragon
+DESCRIPTION:กุปเดอฟร็องซ์
+END:VEVENT
+END:VCALENDAR

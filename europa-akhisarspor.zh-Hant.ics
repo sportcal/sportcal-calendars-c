@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akhisarspor · 歐霸盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20180920-akhisarspor-krasnodar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第1輪 | 🏟️ | Krasnodar
+DESCRIPTION:開賽: 17:55 (Europe/Madrid) · 歐霸盃\n球場: Spor Toto A
+ khisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20180920-akhisarspor-krasnodar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180920T155500Z
+DTEND:20180920T174000Z
+SUMMARY:Akhisarspor 0-1 Krasnodar
+DESCRIPTION:歐霸盃
+LOCATION:Spor Toto Akhisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-standard-liege-akhisarspor-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181004
+DTEND;VALUE=DATE:20181005
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第2輪 | ✈️ | Standard Liège
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 歐霸盃\n球場: Stade Mauri
+ ce Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181004-standard-liege-akhisarspor@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181004T190000Z
+DTEND:20181004T204500Z
+SUMMARY:Standard Liège 2-1 Akhisarspor
+DESCRIPTION:歐霸盃
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-sevilla-fc-akhisarspor-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181025
+DTEND;VALUE=DATE:20181026
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第3輪 | ✈️ | Sevilla FC
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 歐霸盃\n球場: Estadio Ram
+ ón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181025-sevilla-fc-akhisarspor@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181025T190000Z
+DTEND:20181025T204500Z
+SUMMARY:Sevilla FC 6-0 Akhisarspor
+DESCRIPTION:歐霸盃
+LOCATION:Estadio Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-akhisarspor-sevilla-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181108
+DTEND;VALUE=DATE:20181109
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第4輪 | 🏟️ | Sevilla FC
+DESCRIPTION:開賽: 16:55 (Europe/Madrid) · 歐霸盃\n球場: Spor Toto A
+ khisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181108-akhisarspor-sevilla-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181108T155500Z
+DTEND:20181108T174000Z
+SUMMARY:Akhisarspor 2-3 Sevilla FC
+DESCRIPTION:歐霸盃
+LOCATION:Spor Toto Akhisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-krasnodar-akhisarspor-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181129
+DTEND;VALUE=DATE:20181130
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第5輪 | ✈️ | Krasnodar
+DESCRIPTION:開賽: 16:55 (Europe/Madrid) · 歐霸盃\n球場: Krasnodar S
+ tadium\, Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181129-krasnodar-akhisarspor@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181129T155500Z
+DTEND:20181129T174000Z
+SUMMARY:Krasnodar 2-1 Akhisarspor
+DESCRIPTION:歐霸盃
+LOCATION:Krasnodar Stadium\, Krasnodar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-akhisarspor-standard-liege-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181213
+DTEND;VALUE=DATE:20181214
+SUMMARY:AKHISARSPOR | 歐霸盃 | 第6輪 | 🏟️ | Standard Liège
+DESCRIPTION:開賽: 16:55 (Europe/Madrid) · 歐霸盃\n球場: Spor Toto A
+ khisar Stadium\, Akhisar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20181213-akhisarspor-standard-liege@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181213T155500Z
+DTEND:20181213T174000Z
+SUMMARY:Akhisarspor 0-0 Standard Liège
+DESCRIPTION:歐霸盃
+LOCATION:Spor Toto Akhisar Stadium\, Akhisar
+END:VEVENT
+END:VCALENDAR

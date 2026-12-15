@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yvetot · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20151115-yvetot-douai-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151115
+DTEND;VALUE=DATE:20151116
+SUMMARY:YVETOT | กุปเดอฟร็องซ์ | รอบที
+ ่ 7 | 🏟️ | Douai 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Municipal\, Yvetot
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151115-yvetot-douai@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151115T133000Z
+DTEND:20151115T151500Z
+SUMMARY:Yvetot 2-0 Douai
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Municipal\, Yvetot
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151206-yvetot-saint-omer-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:YVETOT | กุปเดอฟร็องซ์ | รอบที
+ ่ 8 | 🏟️ | Saint-Omer 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Municipal\, Yvetot
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151206-yvetot-saint-omer@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151206T133000Z
+DTEND:20151206T151500Z
+SUMMARY:Yvetot 1-2 Saint-Omer
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Municipal\, Yvetot
+END:VEVENT
+END:VCALENDAR

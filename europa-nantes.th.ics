@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nantes · ยูโรปาลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20220908-nantes-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220908
+DTEND;VALUE=DATE:20220909
+SUMMARY:NANTES | ยูโรปาลีก | นัด1 | 🏟️ | Olymp
+ iakos Piraeus 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220908-nantes-olympiakos-piraeus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220908T190000Z
+DTEND:20220908T204500Z
+SUMMARY:Nantes 2-1 Olympiakos Piraeus
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-qarabag-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:NANTES | ยูโรปาลีก | นัด2 | ✈️ | Qaraba
+ ğ
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20220915-qarabag-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220915T164500Z
+DTEND:20220915T183000Z
+SUMMARY:Qarabağ 3-0 Nantes
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-sc-freiburg-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221006
+DTEND;VALUE=DATE:20221007
+SUMMARY:NANTES | ยูโรปาลีก | นัด3 | ✈️ | SC Fre
+ iburg 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221006-sc-freiburg-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221006T190000Z
+DTEND:20221006T204500Z
+SUMMARY:SC Freiburg 2-0 Nantes
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-nantes-sc-freiburg-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221013
+DTEND;VALUE=DATE:20221014
+SUMMARY:NANTES | ยูโรปาลีก | นัด4 | 🏟️ | SC Fr
+ eiburg 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221013-nantes-sc-freiburg@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221013T164500Z
+DTEND:20221013T183000Z
+SUMMARY:Nantes 0-4 SC Freiburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-nantes-qarabag-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221027
+DTEND;VALUE=DATE:20221028
+SUMMARY:NANTES | ยูโรปาลีก | นัด5 | 🏟️ | Qarab
+ ağ
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221027-nantes-qarabag@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221027T190000Z
+DTEND:20221027T204500Z
+SUMMARY:Nantes 2-1 Qarabağ
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-olympiakos-piraeus-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221103
+DTEND;VALUE=DATE:20221104
+SUMMARY:NANTES | ยูโรปาลีก | นัด6 | ✈️ | Olympi
+ akos Piraeus 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Karaiskakis Stadium\, Pi
+ raeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20221103-olympiakos-piraeus-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221103T174500Z
+DTEND:20221103T193000Z
+SUMMARY:Olympiakos Piraeus 0-2 Nantes
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230216-juventus-nantes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230216
+DTEND;VALUE=DATE:20230217
+SUMMARY:NANTES | ยูโรปาลีก | รอบเพลย์อ
+ อฟ | ✈️ | Juventus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230216-juventus-nantes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230216T200000Z
+DTEND:20230216T214500Z
+SUMMARY:Juventus 1-1 Nantes
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230223-nantes-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230223
+DTEND;VALUE=DATE:20230224
+SUMMARY:NANTES | ยูโรปาลีก | รอบเพลย์อ
+ อฟ | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20230223-nantes-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230223T174500Z
+DTEND:20230223T193000Z
+SUMMARY:Nantes 0-3 Juventus
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+END:VEVENT
+END:VCALENDAR

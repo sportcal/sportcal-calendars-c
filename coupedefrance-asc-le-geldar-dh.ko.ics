@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASC Le Geldar (DH) · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:ASC LE GELDAR (DH) | 쿠프 드 프랑스 | 7라운드 - Ties invol
+ ving overseas teams | 🏟️ | SC Selongey 🇫🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Georges-Chaumet\, Cayenne\, French Guiana
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T200000Z
+DTEND:20161112T214500Z
+SUMMARY:ASC Le Geldar (DH) 1-3 SC Selongey
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Georges-Chaumet\, Cayenne\, French Guiana
+END:VEVENT
+END:VCALENDAR

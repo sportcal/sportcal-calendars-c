@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Algeciras · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20130904-algeciras-novelda-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:ALGECIRAS | 国王杯 | 第一轮 | 🏟️ | Novelda 🇪🇸
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 国王杯\n球场: Nuevo Mirad
+ or\, Algeciras
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20130904-algeciras-novelda@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130904T190000Z
+DTEND:20130904T204500Z
+SUMMARY:Algeciras 2-1 Novelda
+DESCRIPTION:国王杯
+LOCATION:Nuevo Mirador\, Algeciras
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131016-haro-algeciras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131016
+DTEND;VALUE=DATE:20131017
+SUMMARY:ALGECIRAS | 国王杯 | 第三轮 | ✈️ | Haro 🇪🇸
+DESCRIPTION:开赛: 20:15 (Europe/Madrid) · 国王杯\n球场: Estadio El 
+ Mazo\, Haro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131016-haro-algeciras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131016T181500Z
+DTEND:20131016T200000Z
+SUMMARY:Haro 1-1 Algeciras
+DESCRIPTION:国王杯\nAlgeciras won 3–1 on penalties.
+LOCATION:Estadio El Mazo\, Haro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131206-algeciras-real-sociedad-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131206
+DTEND;VALUE=DATE:20131207
+SUMMARY:ALGECIRAS | 国王杯 | 32强赛 - 首回合 | 🏟️ | Real Socie
+ dad 🇪🇸
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 国王杯\n球场: Estadio Nue
+ vo Mirador\, Algeciras
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131206-algeciras-real-sociedad@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131206T170000Z
+DTEND:20131206T184500Z
+SUMMARY:Algeciras 1-1 Real Sociedad
+DESCRIPTION:国王杯
+LOCATION:Estadio Nuevo Mirador\, Algeciras
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131218-real-sociedad-algeciras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:ALGECIRAS | 国王杯 | 32强赛 - 次回合 | ✈️ | Real Socied
+ ad 🇪🇸
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 国王杯\n球场: Anoeta\, Sa
+ n Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20131218-real-sociedad-algeciras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20131218T183000Z
+DTEND:20131218T201500Z
+SUMMARY:Real Sociedad 4-0 Algeciras
+DESCRIPTION:国王杯
+LOCATION:Anoeta\, San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-melilla-algeciras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150902
+DTEND;VALUE=DATE:20150903
+SUMMARY:ALGECIRAS | 国王杯 | 第一轮 | ✈️ | Melilla 🇪🇸
+DESCRIPTION:开赛: 21:30 (Europe/Madrid) · 国王杯\n球场: Álvarez Cl
+ aro\, Melilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150902-melilla-algeciras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150902T193000Z
+DTEND:20150902T211500Z
+SUMMARY:Melilla 0-1 Algeciras
+DESCRIPTION:国王杯
+LOCATION:Álvarez Claro\, Melilla
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-ucam-murcia-algeciras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150909
+DTEND;VALUE=DATE:20150910
+SUMMARY:ALGECIRAS | 国王杯 | 第二轮 | ✈️ | UCAM Murcia 🇪🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 国王杯\n球场: La Condomin
+ a\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20150909-ucam-murcia-algeciras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150909T183000Z
+DTEND:20150909T201500Z
+SUMMARY:UCAM Murcia 2-1 Algeciras
+DESCRIPTION:国王杯
+LOCATION:La Condomina\, Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-algeciras-unionistas-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:ALGECIRAS | 国王杯 | 第一轮 | 🏟️ | Unionistas 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Nuevo Mirad
+ or\, Algeciras
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-algeciras-unionistas@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T180000Z
+DTEND:20211201T194500Z
+SUMMARY:Algeciras 1-2 Unionistas
+DESCRIPTION:国王杯
+LOCATION:Nuevo Mirador\, Algeciras
+END:VEVENT
+END:VCALENDAR

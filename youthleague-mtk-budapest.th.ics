@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MTK Budapest · ยูธลีก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20230208-mtk-budapest-ajax-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:MTK BUDAPEST | ยูธลีก | รอบเพลย์ออ
+ ฟ | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูธลีก\nสนาม: Hidegkuti Nándor Stadion\, Budap
+ est
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20230208-mtk-budapest-ajax@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230208T170000Z
+DTEND:20230208T184500Z
+SUMMARY:MTK Budapest 0-1 Ajax
+DESCRIPTION:ยูฟ่า ยูธลีก
+LOCATION:Hidegkuti Nándor Stadion\, Budapest
+END:VEVENT
+END:VCALENDAR

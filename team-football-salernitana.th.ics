@@ -1,0 +1,3401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salernitana · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie A\, Serie C.
+X-SPORTCAL-COMBINED:coppa,seriea,seriecc
+BEGIN:VEVENT
+UID:coppa-20100808-salernitana-sudtirol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Südtirol 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-salernitana-sudtirol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T190000Z
+DTEND:20100808T204500Z
+SUMMARY:Salernitana 0-2 Südtirol
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-salernitana-teramo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Teramo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130804-salernitana-teramo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130804T180000Z
+DTEND:20130804T194500Z
+SUMMARY:Salernitana 0-3 Teramo
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-alessandria-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | ✈️ | Alessandria 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio A
+ rechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140810-alessandria-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140810
+DTEND;VALUE=DATE:20140811
+SUMMARY:Alessandria 1-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-salernitana-pisa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Pisa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-salernitana-pisa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T184500Z
+DTEND:20150809T203000Z
+SUMMARY:Salernitana 1-0 Pisa
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150817-chievo-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | ✈️ | Chievo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Marc'Antonio Bentegod
+ i\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150817-chievo-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150817T170000Z
+DTEND:20150817T184500Z
+SUMMARY:Chievo 0-1 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20151201-spezia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151201
+DTEND;VALUE=DATE:20151202
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สี่ | ✈️ | Spezia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Alberto Picco\, La Sp
+ ezia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20151201-spezia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151201T140000Z
+DTEND:20151201T154500Z
+SUMMARY:Spezia 2-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Alberto Picco\, La Spezia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-benevento-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160807
+DTEND;VALUE=DATE:20160808
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | ✈️ | Benevento 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160807-benevento-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160807T183000Z
+DTEND:20160807T201500Z
+SUMMARY:Benevento 0-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย\nSalernitana won 4–2 
+ on penalties.
+LOCATION:Ciro Vigorito\, Benevento
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160814-salernitana-pisa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160814
+DTEND;VALUE=DATE:20160815
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | 🏟️ | Pisa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Pietro Barbetti\, Gub
+ bio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160814-salernitana-pisa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160814T170000Z
+DTEND:20160814T184500Z
+SUMMARY:Salernitana 1-1 Pisa
+DESCRIPTION:โคปปาอิตาเลีย\nPisa won 4–3 on pena
+ lties.
+LOCATION:Stadio Pietro Barbetti\, Gubbio
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-salernitana-alessandria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Alessandria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-salernitana-alessandria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170806T183000Z
+DTEND:20170806T201500Z
+SUMMARY:Salernitana 2-1 Alessandria
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-carpi-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | ✈️ | Carpi 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio S
+ andro Cabassi\, Carpi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-carpi-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Carpi 3-3 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย\nCarpi won 4–3 on pen
+ alties.
+LOCATION:Stadio Sandro Cabassi\, Carpi
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-salernitana-rezzato-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180805
+DTEND;VALUE=DATE:20180806
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Rezzato 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-salernitana-rezzato@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180805T183000Z
+DTEND:20180805T201500Z
+SUMMARY:Salernitana 6-1 Rezzato
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-virtus-entella-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | ✈️ | Virtus Entella 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-virtus-entella-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180812T183000Z
+DTEND:20180812T201500Z
+SUMMARY:Virtus Entella 2-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Comunale\, Chiavari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-salernitana-catanzaro-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Catanzaro 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-salernitana-catanzaro@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190811T184500Z
+DTEND:20190811T203000Z
+SUMMARY:Salernitana 3-1 Catanzaro
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-lecce-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190818
+DTEND;VALUE=DATE:20190819
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | ✈️ | Lecce 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Via del Mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-lecce-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190818T184500Z
+DTEND:20190818T203000Z
+SUMMARY:Lecce 4-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Via del Mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-salernitana-sudtirol-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Südtirol 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-salernitana-sudtirol@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200930T160000Z
+DTEND:20200930T174500Z
+SUMMARY:Salernitana 3-0 Südtirol
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201027-sampdoria-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201027
+DTEND;VALUE=DATE:20201028
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สาม | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Luigi Ferraris\, Geno
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20201027-sampdoria-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201027T130000Z
+DTEND:20201027T144500Z
+SUMMARY:Sampdoria 1-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210816-salernitana-reggina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210816
+DTEND;VALUE=DATE:20210817
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Reggina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20210816-salernitana-reggina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210816T184500Z
+DTEND:20210816T203000Z
+SUMMARY:Salernitana 2-0 Reggina
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210822-bologna-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210822
+DTEND;VALUE=DATE:20210823
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Bologn
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210822-bologna-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210822T163000Z
+DTEND:20210822T181500Z
+SUMMARY:Bologna 3-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210829-salernitana-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | AS Ro
+ ma 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210829-salernitana-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210829T184500Z
+DTEND:20210829T203000Z
+SUMMARY:Salernitana 0-4 AS Roma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210912-torino-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Torino
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210912-torino-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Torino 4-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210918-salernitana-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210918
+DTEND;VALUE=DATE:20210919
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Atala
+ nta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210918-salernitana-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210918T184500Z
+DTEND:20210918T203000Z
+SUMMARY:Salernitana 0-1 Atalanta
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210922-salernitana-hellas-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Hella
+ s Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210922-salernitana-hellas-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210922T163000Z
+DTEND:20210922T181500Z
+SUMMARY:Salernitana 2-2 Hellas Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210926-us-sassuolo-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | US Sas
+ suolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Mapei Stadium (Reggio Emilia)\, Reggio Emi
+ lia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20210926-us-sassuolo-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210926T130000Z
+DTEND:20210926T144500Z
+SUMMARY:US Sassuolo 1-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Mapei Stadium (Reggio Emilia)\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211002-salernitana-fc-genoa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211002
+DTEND;VALUE=DATE:20211003
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | FC Ge
+ noa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:05 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211002-salernitana-fc-genoa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211002T130500Z
+DTEND:20211002T145000Z
+SUMMARY:Salernitana 1-0 FC Genoa
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211016-spezia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Spezia
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211016-spezia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211016T130000Z
+DTEND:20211016T144500Z
+SUMMARY:Spezia 2-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211023-salernitana-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Empol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211023-salernitana-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211023T130000Z
+DTEND:20211023T144500Z
+SUMMARY:Salernitana 2-4 Empoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211026-venezia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Venezi
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Pier Luigi Penzo\, Venice
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211026-venezia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211026T163000Z
+DTEND:20211026T181500Z
+SUMMARY:Venezia 1-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Pier Luigi Penzo\, Venice
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211031-salernitana-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211031
+DTEND;VALUE=DATE:20211101
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Napol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:05 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211031-salernitana-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211031T170500Z
+DTEND:20211031T185000Z
+SUMMARY:Salernitana 0-1 Napoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211107-s-s-lazio-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211107
+DTEND;VALUE=DATE:20211108
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | S.S. L
+ azio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211107-s-s-lazio-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211107T170000Z
+DTEND:20211107T184500Z
+SUMMARY:S.S. Lazio 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211121-salernitana-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211121
+DTEND;VALUE=DATE:20211122
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Sampd
+ oria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211121-salernitana-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211121T140000Z
+DTEND:20211121T154500Z
+SUMMARY:Salernitana 0-2 Sampdoria
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211126-cagliari-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211126
+DTEND;VALUE=DATE:20211127
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Caglia
+ ri 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211126-cagliari-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211126T194500Z
+DTEND:20211126T213000Z
+SUMMARY:Cagliari 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211130-salernitana-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Juven
+ tus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211130-salernitana-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211130T194500Z
+DTEND:20211130T213000Z
+SUMMARY:Salernitana 0-2 Juventus
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211204-ac-milan-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211204
+DTEND;VALUE=DATE:20211205
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | AC Mil
+ an 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211204-ac-milan-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211204T140000Z
+DTEND:20211204T154500Z
+SUMMARY:AC Milan 2-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211211-fiorentina-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211211
+DTEND;VALUE=DATE:20211212
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Fioren
+ tina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211211-fiorentina-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211211T140000Z
+DTEND:20211211T154500Z
+SUMMARY:Fiorentina 4-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211214-genoa-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211214
+DTEND;VALUE=DATE:20211215
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | ✈️ | FC Genoa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Luigi Ferraris\, Geno
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20211214-genoa-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211214T200000Z
+DTEND:20211214T214500Z
+SUMMARY:FC Genoa 1-0 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211217-salernitana-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211217
+DTEND;VALUE=DATE:20211218
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Inter
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20211217-salernitana-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211217T194500Z
+DTEND:20211217T213000Z
+SUMMARY:Salernitana 0-5 Inter
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220109-hellas-verona-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Hellas
+  Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220109-hellas-verona-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220109T194500Z
+DTEND:20220109T213000Z
+SUMMARY:Hellas Verona 1-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220115-salernitana-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220115
+DTEND;VALUE=DATE:20220116
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | S.S. 
+ Lazio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220115-salernitana-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220115T170000Z
+DTEND:20220115T184500Z
+SUMMARY:Salernitana 0-3 S.S. Lazio
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220123-napoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220123
+DTEND;VALUE=DATE:20220124
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Napoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220123-napoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220123T140000Z
+DTEND:20220123T154500Z
+SUMMARY:Napoli 4-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220207-salernitana-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220207
+DTEND;VALUE=DATE:20220208
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Spezi
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220207-salernitana-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220207T194500Z
+DTEND:20220207T213000Z
+SUMMARY:Salernitana 2-2 Spezia
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220213-fc-genoa-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220213
+DTEND;VALUE=DATE:20220214
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | FC Gen
+ oa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220213-fc-genoa-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220213T140000Z
+DTEND:20220213T154500Z
+SUMMARY:FC Genoa 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220219-salernitana-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | AC Mi
+ lan 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220219-salernitana-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220219T194500Z
+DTEND:20220219T213000Z
+SUMMARY:Salernitana 2-2 AC Milan
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220226-salernitana-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Bolog
+ na 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:05 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220226-salernitana-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220226T140500Z
+DTEND:20220226T155000Z
+SUMMARY:Salernitana 1-1 Bologna
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220304-inter-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220304-inter-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220304T194500Z
+DTEND:20220304T213000Z
+SUMMARY:Inter 5-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220312-salernitana-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | US Sa
+ ssuolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220312-salernitana-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220312T140000Z
+DTEND:20220312T154500Z
+SUMMARY:Salernitana 2-2 US Sassuolo
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220320-juventus-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220320
+DTEND;VALUE=DATE:20220321
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Juvent
+ us 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220320-juventus-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220320T140000Z
+DTEND:20220320T154500Z
+SUMMARY:Juventus 2-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220402-salernitana-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220402
+DTEND;VALUE=DATE:20220403
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Torin
+ o 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220402-salernitana-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220402T184500Z
+DTEND:20220402T203000Z
+SUMMARY:Salernitana 0-1 Torino
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220410-as-roma-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | AS Rom
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220410-as-roma-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220410T160000Z
+DTEND:20220410T174500Z
+SUMMARY:AS Roma 2-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220416-sampdoria-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220416
+DTEND;VALUE=DATE:20220417
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Sampdo
+ ria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220416-sampdoria-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220416T123000Z
+DTEND:20220416T141500Z
+SUMMARY:Sampdoria 1-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220420-udinese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220420
+DTEND;VALUE=DATE:20220421
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Udines
+ e 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220420-udinese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220420T164500Z
+DTEND:20220420T183000Z
+SUMMARY:Udinese 0-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220424-salernitana-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Fiore
+ ntina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220424-salernitana-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220424T103000Z
+DTEND:20220424T121500Z
+SUMMARY:Salernitana 2-1 Fiorentina
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220502-atalanta-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220502
+DTEND;VALUE=DATE:20220503
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Atalan
+ ta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220502-atalanta-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220502T184500Z
+DTEND:20220502T203000Z
+SUMMARY:Atalanta 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220505-salernitana-venezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220505
+DTEND;VALUE=DATE:20220506
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Venez
+ ia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220505-salernitana-venezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220505T160000Z
+DTEND:20220505T174500Z
+SUMMARY:Salernitana 2-1 Venezia
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220508-salernitana-cagliari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220508
+DTEND;VALUE=DATE:20220509
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Cagli
+ ari 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220508-salernitana-cagliari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220508T160000Z
+DTEND:20220508T174500Z
+SUMMARY:Salernitana 1-1 Cagliari
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220514-empoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220514
+DTEND;VALUE=DATE:20220515
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | ✈️ | Empoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220514-empoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220514T130000Z
+DTEND:20220514T144500Z
+SUMMARY:Empoli 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220522-salernitana-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220522
+DTEND;VALUE=DATE:20220523
+SUMMARY:SALERNITANA | เซเรีย อา | 2021-22 | 🏟️ | Udine
+ se 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220522-salernitana-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220522T190000Z
+DTEND:20220522T204500Z
+SUMMARY:Salernitana 0-4 Udinese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220807-salernitana-parma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220807
+DTEND;VALUE=DATE:20220808
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Parma 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20220807-salernitana-parma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220807T190000Z
+DTEND:20220807T204500Z
+SUMMARY:Salernitana 0-2 Parma
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220814-salernitana-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220814
+DTEND;VALUE=DATE:20220815
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | AS Ro
+ ma 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220814-salernitana-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220814T184500Z
+DTEND:20220814T203000Z
+SUMMARY:Salernitana 0-1 AS Roma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220820-udinese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220820
+DTEND;VALUE=DATE:20220821
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Udines
+ e 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220820-udinese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220820T163000Z
+DTEND:20220820T181500Z
+SUMMARY:Udinese 0-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220828-salernitana-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220828
+DTEND;VALUE=DATE:20220829
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Sampd
+ oria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220828-salernitana-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220828T163000Z
+DTEND:20220828T181500Z
+SUMMARY:Salernitana 4-0 Sampdoria
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220901-bologna-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Bologn
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220901-bologna-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220901T184500Z
+DTEND:20220901T203000Z
+SUMMARY:Bologna 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220905-salernitana-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220905
+DTEND;VALUE=DATE:20220906
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Empol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220905-salernitana-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220905T163000Z
+DTEND:20220905T181500Z
+SUMMARY:Salernitana 2-2 Empoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220911-juventus-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Juvent
+ us 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220911-juventus-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T184500Z
+DTEND:20220911T203000Z
+SUMMARY:Juventus 2-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220916-salernitana-lecce-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Lecce
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20220916-salernitana-lecce@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220916T184500Z
+DTEND:20220916T203000Z
+SUMMARY:Salernitana 1-2 Lecce
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221002-us-sassuolo-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | US Sas
+ suolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Mapei Stadium – Città del Tricolore\, R
+ eggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221002-us-sassuolo-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T130000Z
+DTEND:20221002T144500Z
+SUMMARY:US Sassuolo 5-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221009-salernitana-hellas-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221009
+DTEND;VALUE=DATE:20221010
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Hella
+ s Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221009-salernitana-hellas-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221009T130000Z
+DTEND:20221009T144500Z
+SUMMARY:Salernitana 2-1 Hellas Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221016-inter-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221016
+DTEND;VALUE=DATE:20221017
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221016-inter-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221016T103000Z
+DTEND:20221016T121500Z
+SUMMARY:Inter 2-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221022-salernitana-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221022
+DTEND;VALUE=DATE:20221023
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Spezi
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221022-salernitana-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221022T130000Z
+DTEND:20221022T144500Z
+SUMMARY:Salernitana 1-0 Spezia
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221030-s-s-lazio-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | S.S. L
+ azio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221030-s-s-lazio-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221030T170000Z
+DTEND:20221030T184500Z
+SUMMARY:S.S. Lazio 1-3 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221105-salernitana-cremonese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221105
+DTEND;VALUE=DATE:20221106
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Cremo
+ nese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221105-salernitana-cremonese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221105T140000Z
+DTEND:20221105T154500Z
+SUMMARY:Salernitana 2-2 Cremonese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221109-fiorentina-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Fioren
+ tina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221109-fiorentina-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221109T194500Z
+DTEND:20221109T213000Z
+SUMMARY:Fiorentina 2-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221113-ac-monza-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | AC Mon
+ za 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Brianteo\, Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20221113-ac-monza-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221113T140000Z
+DTEND:20221113T154500Z
+SUMMARY:AC Monza 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Brianteo\, Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230104-salernitana-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230104
+DTEND;VALUE=DATE:20230105
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | AC Mi
+ lan 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230104-salernitana-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230104T113000Z
+DTEND:20230104T131500Z
+SUMMARY:Salernitana 1-2 AC Milan
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230108-salernitana-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Torin
+ o 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230108-salernitana-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230108T113000Z
+DTEND:20230108T131500Z
+SUMMARY:Salernitana 1-1 Torino
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230115-atalanta-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230115
+DTEND;VALUE=DATE:20230116
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Atalan
+ ta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230115-atalanta-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230115T170000Z
+DTEND:20230115T184500Z
+SUMMARY:Atalanta 8-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Atleti Azzurri d'Italia\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230121-salernitana-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Napol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230121-salernitana-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230121T170000Z
+DTEND:20230121T184500Z
+SUMMARY:Salernitana 0-2 Napoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230127-lecce-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230127
+DTEND;VALUE=DATE:20230128
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Lecce 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Via del mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230127-lecce-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230127T194500Z
+DTEND:20230127T213000Z
+SUMMARY:Lecce 1-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Via del mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230207-salernitana-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230207
+DTEND;VALUE=DATE:20230208
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Juven
+ tus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230207-salernitana-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230207T194500Z
+DTEND:20230207T213000Z
+SUMMARY:Salernitana 0-3 Juventus
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230213-hellas-verona-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230213
+DTEND;VALUE=DATE:20230214
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Hellas
+  Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230213-hellas-verona-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230213T173000Z
+DTEND:20230213T191500Z
+SUMMARY:Hellas Verona 1-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230219-salernitana-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | S.S. 
+ Lazio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230219-salernitana-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230219T140000Z
+DTEND:20230219T154500Z
+SUMMARY:Salernitana 0-2 S.S. Lazio
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230226-salernitana-ac-monza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | AC Mo
+ nza 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230226-salernitana-ac-monza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230226T140000Z
+DTEND:20230226T154500Z
+SUMMARY:Salernitana 3-0 AC Monza
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230305-sampdoria-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Sampdo
+ ria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230305-sampdoria-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230305T140000Z
+DTEND:20230305T154500Z
+SUMMARY:Sampdoria 0-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230313-ac-milan-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230313
+DTEND;VALUE=DATE:20230314
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | AC Mil
+ an 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230313-ac-milan-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230313T194500Z
+DTEND:20230313T213000Z
+SUMMARY:AC Milan 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230318-salernitana-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Bolog
+ na 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230318-salernitana-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230318T170000Z
+DTEND:20230318T184500Z
+SUMMARY:Salernitana 2-2 Bologna
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230402-spezia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230402
+DTEND;VALUE=DATE:20230403
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Spezia
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230402-spezia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230402T130000Z
+DTEND:20230402T144500Z
+SUMMARY:Spezia 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Alberto Picco
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230407-salernitana-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230407
+DTEND;VALUE=DATE:20230408
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Inter
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230407-salernitana-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230407T150000Z
+DTEND:20230407T164500Z
+SUMMARY:Salernitana 1-1 Inter
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230416-torino-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230416
+DTEND;VALUE=DATE:20230417
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Torino
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230416-torino-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230416T130000Z
+DTEND:20230416T144500Z
+SUMMARY:Torino 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230422-salernitana-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230422
+DTEND;VALUE=DATE:20230423
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | US Sa
+ ssuolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230422-salernitana-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230422T130000Z
+DTEND:20230422T144500Z
+SUMMARY:Salernitana 3-0 US Sassuolo
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230430-napoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230430
+DTEND;VALUE=DATE:20230501
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Napoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230430-napoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230430T130000Z
+DTEND:20230430T144500Z
+SUMMARY:Napoli 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230503-salernitana-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230503
+DTEND;VALUE=DATE:20230504
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Fiore
+ ntina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230503-salernitana-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230503T160000Z
+DTEND:20230503T174500Z
+SUMMARY:Salernitana 3-3 Fiorentina
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230508-empoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230508
+DTEND;VALUE=DATE:20230509
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Empoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230508-empoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230508T163000Z
+DTEND:20230508T181500Z
+SUMMARY:Empoli 2-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230513-salernitana-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230513
+DTEND;VALUE=DATE:20230514
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Atala
+ nta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230513-salernitana-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230513T130000Z
+DTEND:20230513T144500Z
+SUMMARY:Salernitana 1-0 Atalanta
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230522-as-roma-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230522
+DTEND;VALUE=DATE:20230523
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | AS Rom
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230522-as-roma-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230522T163000Z
+DTEND:20230522T181500Z
+SUMMARY:AS Roma 2-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230527-salernitana-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230527
+DTEND;VALUE=DATE:20230528
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | 🏟️ | Udine
+ se 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230527-salernitana-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230527T130000Z
+DTEND:20230527T144500Z
+SUMMARY:Salernitana 3-2 Udinese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230603-cremonese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230603
+DTEND;VALUE=DATE:20230604
+SUMMARY:SALERNITANA | เซเรีย อา | 2022-23 | ✈️ | Cremon
+ ese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Giovanni Zini\, Bolzano
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230603-cremonese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230603T190000Z
+DTEND:20230603T204500Z
+SUMMARY:Cremonese 2-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Giovanni Zini\, Bolzano
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230813-salernitana-ternana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Ternana 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230813-salernitana-ternana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230813T154500Z
+DTEND:20230813T173000Z
+SUMMARY:Salernitana 1-0 Ternana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230820-as-roma-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230820
+DTEND;VALUE=DATE:20230821
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | AS Rom
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230820-as-roma-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230820T163000Z
+DTEND:20230820T181500Z
+SUMMARY:AS Roma 2-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230828-salernitana-udinese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230828
+DTEND;VALUE=DATE:20230829
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Udine
+ se 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230828-salernitana-udinese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230828T163000Z
+DTEND:20230828T181500Z
+SUMMARY:Salernitana 1-1 Udinese
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230903-lecce-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Lecce 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Via del mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230903-lecce-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230903T184500Z
+DTEND:20230903T203000Z
+SUMMARY:Lecce 2-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Via del mare\, Lecce
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230918-salernitana-torino-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230918
+DTEND;VALUE=DATE:20230919
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Torin
+ o 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230918-salernitana-torino@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230918T163000Z
+DTEND:20230918T181500Z
+SUMMARY:Salernitana 0-3 Torino
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230922-salernitana-frosinone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230922
+DTEND;VALUE=DATE:20230923
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Frosi
+ none 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230922-salernitana-frosinone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230922T163000Z
+DTEND:20230922T181500Z
+SUMMARY:Salernitana 1-1 Frosinone
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230927-empoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Empoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230927-empoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230927T163000Z
+DTEND:20230927T181500Z
+SUMMARY:Empoli 1-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Carlo Castellani\, Empoli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230930-salernitana-inter-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230930
+DTEND;VALUE=DATE:20231001
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Inter
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20230930-salernitana-inter@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230930T184500Z
+DTEND:20230930T203000Z
+SUMMARY:Salernitana 0-4 Inter
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231008-ac-monza-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231008
+DTEND;VALUE=DATE:20231009
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | AC Mon
+ za 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Brianteo\, Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231008-ac-monza-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231008T103000Z
+DTEND:20231008T121500Z
+SUMMARY:AC Monza 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Brianteo\, Monza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231022-salernitana-cagliari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231022
+DTEND;VALUE=DATE:20231023
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Cagli
+ ari 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231022-salernitana-cagliari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231022T130000Z
+DTEND:20231022T144500Z
+SUMMARY:Salernitana 2-2 Cagliari
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231027-fc-genoa-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231027
+DTEND;VALUE=DATE:20231028
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | FC Gen
+ oa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231027-fc-genoa-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231027T184500Z
+DTEND:20231027T203000Z
+SUMMARY:FC Genoa 1-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20231031-salernitana-sampdoria-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | 🏟️ | Sampdoria 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20231031-salernitana-sampdoria@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231031T170000Z
+DTEND:20231031T184500Z
+SUMMARY:Salernitana 4-0 Sampdoria
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231104-salernitana-napoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231104
+DTEND;VALUE=DATE:20231105
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Napol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231104-salernitana-napoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231104T140000Z
+DTEND:20231104T154500Z
+SUMMARY:Salernitana 0-2 Napoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231110-us-sassuolo-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231110
+DTEND;VALUE=DATE:20231111
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | US Sas
+ suolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Mapei Stadium – Città del Tricolore\, R
+ eggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231110-us-sassuolo-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231110T173000Z
+DTEND:20231110T191500Z
+SUMMARY:US Sassuolo 2-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Mapei Stadium – Città del Tricolore\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231125-salernitana-s-s-lazio-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | S.S. 
+ Lazio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231125-salernitana-s-s-lazio@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231125T140000Z
+DTEND:20231125T154500Z
+SUMMARY:Salernitana 2-1 S.S. Lazio
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231203-fiorentina-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231203
+DTEND;VALUE=DATE:20231204
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Fioren
+ tina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231203-fiorentina-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231203T140000Z
+DTEND:20231203T154500Z
+SUMMARY:Fiorentina 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231210-salernitana-bologna-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231210
+DTEND;VALUE=DATE:20231211
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Bolog
+ na 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231210-salernitana-bologna@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231210T170000Z
+DTEND:20231210T184500Z
+SUMMARY:Salernitana 1-2 Bologna
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231218-atalanta-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231218
+DTEND;VALUE=DATE:20231219
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Atalan
+ ta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231218-atalanta-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231218T194500Z
+DTEND:20231218T213000Z
+SUMMARY:Atalanta 4-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Gewiss Stadium\, Bergamo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231222-salernitana-ac-milan-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231222
+DTEND;VALUE=DATE:20231223
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | AC Mi
+ lan 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231222-salernitana-ac-milan@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231222T194500Z
+DTEND:20231222T213000Z
+SUMMARY:Salernitana 2-2 AC Milan
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231230-hellas-verona-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231230
+DTEND;VALUE=DATE:20231231
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Hellas
+  Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20231230-hellas-verona-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231230T170000Z
+DTEND:20231230T184500Z
+SUMMARY:Hellas Verona 0-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240104-juventus-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240104
+DTEND;VALUE=DATE:20240105
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ 1
+ 6 ทีม | ✈️ | Juventus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240104-juventus-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240104T200000Z
+DTEND:20240104T214500Z
+SUMMARY:Juventus 6-1 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240107-salernitana-juventus-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240107
+DTEND;VALUE=DATE:20240108
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Juven
+ tus 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240107-salernitana-juventus@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240107T170000Z
+DTEND:20240107T184500Z
+SUMMARY:Salernitana 1-2 Juventus
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240113-napoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240113
+DTEND;VALUE=DATE:20240114
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Napoli
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240113-napoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240113T140000Z
+DTEND:20240113T154500Z
+SUMMARY:Napoli 2-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Diego Armando Maradona\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240121-salernitana-fc-genoa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240121
+DTEND;VALUE=DATE:20240122
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | FC Ge
+ noa 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240121-salernitana-fc-genoa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240121T170000Z
+DTEND:20240121T184500Z
+SUMMARY:Salernitana 1-2 FC Genoa
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240129-salernitana-as-roma-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240129
+DTEND;VALUE=DATE:20240130
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | AS Ro
+ ma 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240129-salernitana-as-roma@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240129T194500Z
+DTEND:20240129T213000Z
+SUMMARY:Salernitana 1-2 AS Roma
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240204-torino-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240204
+DTEND;VALUE=DATE:20240205
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Torino
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240204-torino-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240204T113000Z
+DTEND:20240204T131500Z
+SUMMARY:Torino 0-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240209-salernitana-empoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240209
+DTEND;VALUE=DATE:20240210
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Empol
+ i 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240209-salernitana-empoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240209T194500Z
+DTEND:20240209T213000Z
+SUMMARY:Salernitana 1-3 Empoli
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240216-inter-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240216
+DTEND;VALUE=DATE:20240217
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Inter 
+ 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240216-inter-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240216T200000Z
+DTEND:20240216T214500Z
+SUMMARY:Inter 4-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240224-salernitana-ac-monza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | AC Mo
+ nza 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240224-salernitana-ac-monza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240224T170000Z
+DTEND:20240224T184500Z
+SUMMARY:Salernitana 0-2 AC Monza
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240302-udinese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Udines
+ e 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240302-udinese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240302T140000Z
+DTEND:20240302T154500Z
+SUMMARY:Udinese 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240309-cagliari-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Caglia
+ ri 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Unipol Domus\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240309-cagliari-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240309T140000Z
+DTEND:20240309T154500Z
+SUMMARY:Cagliari 4-2 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Unipol Domus\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240316-salernitana-lecce-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Lecce
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240316-salernitana-lecce@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240316T170000Z
+DTEND:20240316T184500Z
+SUMMARY:Salernitana 0-1 Lecce
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240401-bologna-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Bologn
+ a 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240401-bologna-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240401T103000Z
+DTEND:20240401T121500Z
+SUMMARY:Bologna 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240405-salernitana-us-sassuolo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240405
+DTEND;VALUE=DATE:20240406
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | US Sa
+ ssuolo 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240405-salernitana-us-sassuolo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240405T184500Z
+DTEND:20240405T203000Z
+SUMMARY:Salernitana 2-2 US Sassuolo
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240412-s-s-lazio-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240412
+DTEND;VALUE=DATE:20240413
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | S.S. L
+ azio 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240412-s-s-lazio-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240412T184500Z
+DTEND:20240412T203000Z
+SUMMARY:S.S. Lazio 4-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240421-salernitana-fiorentina-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Fiore
+ ntina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240421-salernitana-fiorentina@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240421T160000Z
+DTEND:20240421T174500Z
+SUMMARY:Salernitana 0-2 Fiorentina
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240426-frosinone-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240426
+DTEND;VALUE=DATE:20240427
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Frosin
+ one 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Benito Stirpe\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240426-frosinone-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240426T184500Z
+DTEND:20240426T203000Z
+SUMMARY:Frosinone 3-0 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Benito Stirpe\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240506-salernitana-atalanta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Atala
+ nta 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240506-salernitana-atalanta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240506T160000Z
+DTEND:20240506T174500Z
+SUMMARY:Salernitana 1-2 Atalanta
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240512-juventus-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | Juvent
+ us 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240512-juventus-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240512T160000Z
+DTEND:20240512T174500Z
+SUMMARY:Juventus 1-1 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:Juventus Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240520-salernitana-hellas-verona-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240520
+DTEND;VALUE=DATE:20240521
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | 🏟️ | Hella
+ s Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240520-salernitana-hellas-verona@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240520T163000Z
+DTEND:20240520T181500Z
+SUMMARY:Salernitana 1-2 Hellas Verona
+DESCRIPTION:เซเรีย อา
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240525-ac-milan-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240525
+DTEND;VALUE=DATE:20240526
+SUMMARY:SALERNITANA | เซเรีย อา | 2023-24 | ✈️ | AC Mil
+ an 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · เซเ
+ รีย อา\nสนาม: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-20240525-ac-milan-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240525T184500Z
+DTEND:20240525T203000Z
+SUMMARY:AC Milan 3-3 Salernitana
+DESCRIPTION:เซเรีย อา
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240812-salernitana-spezia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ แรก | 🏟️ | Spezia 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240812-salernitana-spezia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240812T184500Z
+DTEND:20240812T203000Z
+SUMMARY:Salernitana 3-3 Spezia
+DESCRIPTION:โคปปาอิตาเลีย\nSalernitana won 5–4 
+ on penalties.
+LOCATION:Stadio Arechi\, Salerno
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240925-udinese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:SALERNITANA | โคปปาอิตาเลีย | รอบ
+ ที่สอง | ✈️ | Udinese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20240925-udinese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240925T163000Z
+DTEND:20240925T181500Z
+SUMMARY:Udinese 3-1 Salernitana
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260824-salernitana-sorrento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด1 | 🏟️ | Sorrento
+  🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260824-salernitana-sorrento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:Salernitana 1-2 Sorrento
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260829-foggia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด2 | ✈️ | Foggia 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260829-foggia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Foggia 1-1 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260906-salernitana-cavese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด3 | 🏟️ | Cavese 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260906-salernitana-cavese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Salernitana 1-1 Cavese
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260911-salernitana-potenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด4 | 🏟️ | Potenza 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260911-salernitana-potenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Salernitana 4-2 Potenza
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260915-barletta-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด5 | ✈️ | Barletta 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Cosimo Put
+ tilli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260915-barletta-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Barletta 1-1 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Cosimo Puttilli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260919-salernitana-giugliano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด6 | 🏟️ | Giuglian
+ o 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260919-salernitana-giugliano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:Salernitana 1-0 Giugliano
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260926-crotone-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด7 | ✈️ | Crotone 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Ezi
+ o Scida
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260926-crotone-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:Crotone 2-1 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Ezio Scida
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261004-salernitana-bari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด8 | 🏟️ | Bari 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261004-salernitana-bari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Salernitana 2-1 Bari
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261011-casarano-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด9 | ✈️ | Casarano 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Giu
+ seppe Capozza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261011-casarano-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Casarano 0-0 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Giuseppe Capozza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261017-salernitana-scafatese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด10 | 🏟️ | Scafate
+ se 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261017-salernitana-scafatese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:Salernitana 2-2 Scafatese
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261026-az-picerno-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด11 | ✈️ | AZ Picer
+ no 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Alf
+ redo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261026-az-picerno-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:AZ Picerno 3-0 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Alfredo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261101-salernitana-savoia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด12 | 🏟️ | Savoia 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261101-salernitana-savoia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Salernitana 1-1 Savoia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261107-inter-u23-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด13 | ✈️ | Inter U2
+ 3 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Bri
+ anteo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261107-inter-u23-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Inter U23 1-0 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Brianteo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261115-salernitana-catania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด14 | 🏟️ | Catania
+  🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261115-salernitana-catania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Salernitana 1-0 Catania
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261120-casertana-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด15 | ✈️ | Casertan
+ a 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Alb
+ erto Pinto
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261120-casertana-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Casertana 2-2 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Alberto Pinto
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261128-salernitana-monopoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด16 | 🏟️ | Monopol
+ i 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261128-salernitana-monopoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Salernitana 1-2 Monopoli
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261206-cosenza-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด17 | ✈️ | Cosenza 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio San
+  Vito
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261206-cosenza-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Cosenza 1-1 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio San Vito
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261211-salernitana-audace-cerignola-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด18 | 🏟️ | Audace 
+ Cerignola 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Are
+ chi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261211-salernitana-audace-cerignola@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Salernitana 1-1 Audace Cerignola
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261218-altamura-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด19 | ✈️ | Altamura
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · เซเ
+ รีย ซี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261218-altamura-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261218T193000Z
+DTEND:20261218T211500Z
+SUMMARY:Altamura - Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270102-sorrento-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด20 | ✈️ | Sorrento
+  🇮🇹
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · เซเ
+ รีย ซี · Girone C\nสนาม: Donato Curcio(Picerno)Transito
+ riamente
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270102-sorrento-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20270102T133000Z
+DTEND:20270102T151500Z
+SUMMARY:Sorrento - Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270110-salernitana-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด21 | 🏟️ | Foggia 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270110-salernitana-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Salernitana - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270117-cavese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด22 | ✈️ | Cavese 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270117-cavese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Cavese - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Simonetta Lamberti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270124-potenza-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด23 | ✈️ | Potenza 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270124-potenza-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Potenza - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Alfredo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270131-salernitana-barletta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด24 | 🏟️ | Barlett
+ a 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270131-salernitana-barletta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salernitana - Barletta · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270207-giugliano-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด25 | ✈️ | Giuglian
+ o 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270207-giugliano-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Giugliano - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Alberto De Cristofaro
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270210-salernitana-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด26 | 🏟️ | Crotone
+  🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270210-salernitana-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Salernitana - Crotone · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270214-bari-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด27 | ✈️ | Bari 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270214-bari-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Bari - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:San Nicola
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270221-salernitana-casarano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด28 | 🏟️ | Casaran
+ o 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270221-salernitana-casarano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Salernitana - Casarano · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270228-scafatese-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด29 | ✈️ | Scafates
+ e 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270228-scafatese-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Scafatese - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:28 settembre 1943-Giovanni Vitiello
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270303-salernitana-az-picerno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด30 | 🏟️ | AZ Pice
+ rno 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270303-salernitana-az-picerno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Salernitana - AZ Picerno · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270307-savoia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด31 | ✈️ | Savoia 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270307-savoia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Savoia - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Alfredo Giraud
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270314-salernitana-inter-u23-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด32 | 🏟️ | Inter U
+ 23 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270314-salernitana-inter-u23@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Salernitana - Inter U23 · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270321-catania-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด33 | ✈️ | Catania 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270321-catania-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Catania - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Angelo Massimino
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270327-salernitana-casertana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด34 | 🏟️ | Caserta
+ na 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270327-salernitana-casertana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Salernitana - Casertana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270404-monopoli-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด35 | ✈️ | Monopoli
+  🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270404-monopoli-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Monopoli - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Vito Simone Veneziani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270411-salernitana-cosenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด36 | 🏟️ | Cosenza
+  🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270411-salernitana-cosenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Salernitana - Cosenza · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270418-audace-cerignola-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด37 | ✈️ | Audace C
+ erignola 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270418-audace-cerignola-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Audace Cerignola - Salernitana · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Domenico Monterisi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270425-salernitana-altamura-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:SALERNITANA | Serie C · Girone C | นัด38 | 🏟️ | Altamur
+ a 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270425-salernitana-altamura@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Salernitana - Altamura · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+END:VCALENDAR

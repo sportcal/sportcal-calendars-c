@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FR Saint Marcel · กุปเดอฟร็องซ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-montchat-lyon-fr-saint-marcel-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:FR SAINT MARCEL | กุปเดอฟร็องซ์ | รอ
+ บที่ 7 - กลุ่ม B | ✈️ | AS Montchat Lyon 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · กุป
+ เดอฟร็องซ์\nสนาม: Stade Vuillermet\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20211114-as-montchat-lyon-fr-saint-marcel@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211114T130000Z
+DTEND:20211114T144500Z
+SUMMARY:AS Montchat Lyon 1-0 FR Saint Marcel
+DESCRIPTION:กุปเดอฟร็องซ์
+LOCATION:Stade Vuillermet\, Lyon
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oeiras · 타사 드 포르투갈
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-barreirense-oeiras-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120826
+DTEND;VALUE=DATE:20120827
+SUMMARY:OEIRAS | 타사 드 포르투갈 | 첫 번째 라운드 | ✈️ | 
+ Barreirense 🇵🇹
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Campo da Verderena\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120826-barreirense-oeiras@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120826T150000Z
+DTEND:20120826T164500Z
+SUMMARY:Barreirense 2-2 Oeiras
+DESCRIPTION:타사 드 포르투갈\nOeiras won 5–4 on penalties.
+LOCATION:Campo da Verderena\, Barreiro
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-oeiras-oliveira-do-hospital-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:OEIRAS | 타사 드 포르투갈 | 두 번째 라운드 | 🏟️ |
+  Oliveira do Hospital 🇵🇹
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 타사 드 포르투갈\n
+ 경기장: Estádio Municipal de Oeiras\, Oeiras
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-oeiras-oliveira-do-hospital@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Oeiras 1-4 Oliveira do Hospital
+DESCRIPTION:타사 드 포르투갈
+LOCATION:Estádio Municipal de Oeiras\, Oeiras
+END:VEVENT
+END:VCALENDAR

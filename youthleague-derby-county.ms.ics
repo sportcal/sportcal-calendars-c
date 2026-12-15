@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County · Liga Belia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:DERBY | Liga Belia | Play-off | 🏟️ | Borussia Dortmund 🇩
+ 🇪
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Belia UEFA\nStadium: 
+ Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200211T140000Z
+DTEND:20200211T154500Z
+SUMMARY:Derby County 3-1 Borussia Dortmund
+DESCRIPTION:Liga Belia UEFA
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:DERBY | Liga Belia | Pusingan 16 | ✈️ | Red Bull Salzburg
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Belia UEFA\nStadium: 
+ Untersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200304T150000Z
+DTEND:20200304T164500Z
+SUMMARY:Red Bull Salzburg 4-1 Derby County
+DESCRIPTION:Liga Belia UEFA
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+END:VCALENDAR

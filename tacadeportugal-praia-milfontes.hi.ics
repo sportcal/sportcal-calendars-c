@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Praia Milfontes · तासा दे पुर्तगा
+ ल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-penedo-gordo-praia-milfontes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:PRAIA MILFONTES | तासा दे पुर्तगाल | 
+ पहला दौर | ✈️ | Penedo Gordo 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo de Jogos Car
+ olina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-penedo-gordo-praia-milfontes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Penedo Gordo 2-0 Praia Milfontes
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo de Jogos Carolina Almodôvar Fernandes\, Penedo Gordo\, Beja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-aljustrelense-praia-milfontes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:PRAIA MILFONTES | तासा दे पुर्तगाल | 
+ पहला दौर | ✈️ | Aljustrelense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio Municipal
+  de Aljustrel\, Aljustrel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-aljustrelense-praia-milfontes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Aljustrelense 1-0 Praia Milfontes
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal de Aljustrel\, Aljustrel
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-praia-milfontes-serpa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:PRAIA MILFONTES | तासा दे पुर्तगाल | 
+ पहला दौर | 🏟️ | Serpa 🇵🇹
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240908-praia-milfontes-serpa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:Praia Milfontes 0-5 Serpa
+DESCRIPTION:तासा दे पुर्तगाल
+END:VEVENT
+END:VCALENDAR

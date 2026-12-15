@@ -8,8 +8,846 @@ X-WR-CALNAME:Ipswich Town · बेलारूस प्रीमियर
 X-WR-CALDESC:Històric: Viquipèdia (CC BY-SA 4.0). Temporada actual: fonts
   del projecte.
 BEGIN:VEVENT
+UID:premier-hist-20240817-ipswich-town-liverpool-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै1 | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240817-ipswich-town-liverpool@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240817T113000Z
+DTEND:20240817T131500Z
+SUMMARY:Ipswich Town 0-2 Liverpool
+DESCRIPTION:परिणाम: 0 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240824-manchester-city-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै2 | ✈️ | Manchester City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: City of 
+ Manchester Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240824-manchester-city-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240824T140000Z
+DTEND:20240824T154500Z
+SUMMARY:Manchester City 4-1 Ipswich Town
+DESCRIPTION:परिणाम: 4 – 1 · स्टेडियम: City o
+ f Manchester Stadium · बेलारूस प्रीमियर ल
+ ीग
+LOCATION:City of Manchester Stadium\, Manchester
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240831-ipswich-town-fulham-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै3 | 🏟️ | Fulham 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240831-ipswich-town-fulham@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240831T140000Z
+DTEND:20240831T154500Z
+SUMMARY:Ipswich Town 1-1 Fulham
+DESCRIPTION:परिणाम: 1 – 1 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240914-brighton-hove-albion-fc-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै4 | ✈️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Falmer S
+ tadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240914-brighton-hove-albion-fc-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240914T140000Z
+DTEND:20240914T154500Z
+SUMMARY:Brighton & Hove Albion FC 0-0 Ipswich Town
+DESCRIPTION:परिणाम: 0 – 0 · स्टेडियम: Falmer
+  Stadium · बेलारूस प्रीमियर लीग
+LOCATION:Falmer Stadium\, Brighton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240921-southampton-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै5 | ✈️ | Southampton 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: St Mary'
+ s Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240921-southampton-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240921T140000Z
+DTEND:20240921T154500Z
+SUMMARY:Southampton 1-1 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 1 · स्टेडियम: St Mar
+ y's Stadium · बेलारूस प्रीमियर लीग
+LOCATION:St Mary's Stadium\, Southampton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240929-ipswich-town-aston-villa-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै6 | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20240929-ipswich-town-aston-villa@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20240929T130000Z
+DTEND:20240929T144500Z
+SUMMARY:Ipswich Town 2-2 Aston Villa
+DESCRIPTION:परिणाम: 2 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241005-west-ham-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241005
+DTEND;VALUE=DATE:20241006
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै7 | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: London S
+ tadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241005-west-ham-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241005T140000Z
+DTEND:20241005T154500Z
+SUMMARY:West Ham United 4-1 Ipswich Town
+DESCRIPTION:परिणाम: 4 – 1 · स्टेडियम: London
+  Stadium · बेलारूस प्रीमियर लीग
+LOCATION:London Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241019-ipswich-town-everton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241019
+DTEND;VALUE=DATE:20241020
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै8 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241019-ipswich-town-everton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241019T140000Z
+DTEND:20241019T154500Z
+SUMMARY:Ipswich Town 0-2 Everton
+DESCRIPTION:परिणाम: 0 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241026-brentford-fc-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै9 | ✈️ | Brentford FC 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Brentfor
+ d Community Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241026-brentford-fc-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241026T140000Z
+DTEND:20241026T154500Z
+SUMMARY:Brentford FC 4-3 Ipswich Town
+DESCRIPTION:परिणाम: 4 – 3 · स्टेडियम: Brentf
+ ord Community Stadium · बेलारूस प्रीमियर 
+ लीग
+LOCATION:Brentford Community Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241102-ipswich-town-leicester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241102
+DTEND;VALUE=DATE:20241103
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै10 | 🏟️ | Leicester City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241102-ipswich-town-leicester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241102T150000Z
+DTEND:20241102T164500Z
+SUMMARY:Ipswich Town 1-1 Leicester City
+DESCRIPTION:परिणाम: 1 – 1 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241110-tottenham-hotspur-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै11 | ✈️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Tottenha
+ m Hotspur Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241110-tottenham-hotspur-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241110T140000Z
+DTEND:20241110T154500Z
+SUMMARY:Tottenham Hotspur 1-2 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Totten
+ ham Hotspur Stadium · बेलारूस प्रीमियर ल
+ ीग
+LOCATION:Tottenham Hotspur Stadium\, Tottenham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241124-ipswich-town-manchester-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै12 | 🏟️ | Manchester United 🇬🇧
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241124-ipswich-town-manchester-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241124T163000Z
+DTEND:20241124T181500Z
+SUMMARY:Ipswich Town 1-1 Manchester United
+DESCRIPTION:परिणाम: 1 – 1 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241130-nottingham-forest-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै13 | ✈️ | Nottingham Forest 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: City Gro
+ und
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241130-nottingham-forest-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241130T150000Z
+DTEND:20241130T164500Z
+SUMMARY:Nottingham Forest 1-0 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 0 · स्टेडियम: City G
+ round · बेलारूस प्रीमियर लीग
+LOCATION:City Ground\, West Bridgford
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241203-ipswich-town-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241203
+DTEND;VALUE=DATE:20241204
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै14 | 🏟️ | Crystal Palace 🇬🇧
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241203-ipswich-town-crystal-palace@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241203T193000Z
+DTEND:20241203T211500Z
+SUMMARY:Ipswich Town 0-1 Crystal Palace
+DESCRIPTION:परिणाम: 0 – 1 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241208-ipswich-town-afc-bournemouth-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै15 | 🏟️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241208-ipswich-town-afc-bournemouth@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Ipswich Town 1-2 AFC Bournemouth
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241214-wolverhampton-wanderers-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै16 | ✈️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Molineux
+  Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241214-wolverhampton-wanderers-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241214T150000Z
+DTEND:20241214T164500Z
+SUMMARY:Wolverhampton Wanderers 1-2 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Moline
+ ux Stadium · बेलारूस प्रीमियर लीग
+LOCATION:Molineux Stadium\, Wolverhampton
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241221-ipswich-town-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै17 | 🏟️ | Newcastle United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241221-ipswich-town-newcastle-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241221T150000Z
+DTEND:20241221T164500Z
+SUMMARY:Ipswich Town 0-4 Newcastle United
+DESCRIPTION:परिणाम: 0 – 4 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241227-arsenal-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241227
+DTEND;VALUE=DATE:20241228
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै18 | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:किकऑफ़: 21:15 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Emirates
+  Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241227-arsenal-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241227T201500Z
+DTEND:20241227T220000Z
+SUMMARY:Arsenal 1-0 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 0 · स्टेडियम: Emirat
+ es Stadium · बेलारूस प्रीमियर लीग
+LOCATION:Emirates Stadium\, London
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241230-ipswich-town-chelsea-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20241230
+DTEND;VALUE=DATE:20241231
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै19 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20241230-ipswich-town-chelsea@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20241230T194500Z
+DTEND:20241230T213000Z
+SUMMARY:Ipswich Town 2-0 Chelsea
+DESCRIPTION:परिणाम: 2 – 0 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250105-fulham-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै20 | ✈️ | Fulham 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Craven C
+ ottage
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250105-fulham-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250105T140000Z
+DTEND:20250105T154500Z
+SUMMARY:Fulham 2-2 Ipswich Town
+DESCRIPTION:परिणाम: 2 – 2 · स्टेडियम: Craven
+  Cottage · बेलारूस प्रीमियर लीग
+LOCATION:Craven Cottage\, Fulham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250116-ipswich-town-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250116
+DTEND;VALUE=DATE:20250117
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै21 | 🏟️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250116-ipswich-town-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250116T193000Z
+DTEND:20250116T211500Z
+SUMMARY:Ipswich Town 0-2 Brighton & Hove Albion FC
+DESCRIPTION:परिणाम: 0 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250119-ipswich-town-manchester-city-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250119
+DTEND;VALUE=DATE:20250120
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै22 | 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250119-ipswich-town-manchester-city@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250119T163000Z
+DTEND:20250119T181500Z
+SUMMARY:Ipswich Town 0-6 Manchester City
+DESCRIPTION:परिणाम: 0 – 6 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250125-liverpool-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250125
+DTEND;VALUE=DATE:20250126
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै23 | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Anfield
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250125-liverpool-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250125T150000Z
+DTEND:20250125T164500Z
+SUMMARY:Liverpool 4-1 Ipswich Town
+DESCRIPTION:परिणाम: 4 – 1 · स्टेडियम: Anfiel
+ d · बेलारूस प्रीमियर लीग
+LOCATION:Anfield\, Liverpool
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250201-ipswich-town-southampton-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250201
+DTEND;VALUE=DATE:20250202
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै24 | 🏟️ | Southampton 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250201-ipswich-town-southampton@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250201T150000Z
+DTEND:20250201T164500Z
+SUMMARY:Ipswich Town 1-2 Southampton
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250215-aston-villa-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250215
+DTEND;VALUE=DATE:20250216
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै25 | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Villa Pa
+ rk
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250215-aston-villa-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250215T150000Z
+DTEND:20250215T164500Z
+SUMMARY:Aston Villa 1-1 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 1 · स्टेडियम: Villa 
+ Park · बेलारूस प्रीमियर लीग
+LOCATION:Villa Park\, Birmingham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250222-ipswich-town-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250222
+DTEND;VALUE=DATE:20250223
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै26 | 🏟️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250222-ipswich-town-tottenham-hotspur@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250222T150000Z
+DTEND:20250222T164500Z
+SUMMARY:Ipswich Town 1-4 Tottenham Hotspur
+DESCRIPTION:परिणाम: 1 – 4 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250226-manchester-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै27 | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Old Traf
+ ford
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250226-manchester-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250226T193000Z
+DTEND:20250226T211500Z
+SUMMARY:Manchester United 3-2 Ipswich Town
+DESCRIPTION:परिणाम: 3 – 2 · स्टेडियम: Old Tr
+ afford · बेलारूस प्रीमियर लीग
+LOCATION:Old Trafford\, Trafford
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250308-crystal-palace-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250308
+DTEND;VALUE=DATE:20250309
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै28 | ✈️ | Crystal Palace 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Selhurst
+  Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250308-crystal-palace-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250308T150000Z
+DTEND:20250308T164500Z
+SUMMARY:Crystal Palace 1-0 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 0 · स्टेडियम: Selhur
+ st Park · बेलारूस प्रीमियर लीग
+LOCATION:Selhurst Park\, Selhurst
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250315-ipswich-town-nottingham-forest-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै29 | 🏟️ | Nottingham Forest 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250315-ipswich-town-nottingham-forest@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250315T150000Z
+DTEND:20250315T164500Z
+SUMMARY:Ipswich Town 2-4 Nottingham Forest
+DESCRIPTION:परिणाम: 2 – 4 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250402-afc-bournemouth-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै30 | ✈️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Dean Cou
+ rt
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250402-afc-bournemouth-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250402T184500Z
+DTEND:20250402T203000Z
+SUMMARY:AFC Bournemouth 1-2 Ipswich Town
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Dean C
+ ourt · बेलारूस प्रीमियर लीग
+LOCATION:Dean Court\, Bournemouth
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250405-ipswich-town-wolverhampton-wanderers-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250405
+DTEND;VALUE=DATE:20250406
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै31 | 🏟️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250405-ipswich-town-wolverhampton-wanderers@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250405T140000Z
+DTEND:20250405T154500Z
+SUMMARY:Ipswich Town 1-2 Wolverhampton Wanderers
+DESCRIPTION:परिणाम: 1 – 2 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250413-chelsea-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै32 | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Stamford
+  Bridge
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250413-chelsea-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250413T130000Z
+DTEND:20250413T144500Z
+SUMMARY:Chelsea 2-2 Ipswich Town
+DESCRIPTION:परिणाम: 2 – 2 · स्टेडियम: Stamfo
+ rd Bridge · बेलारूस प्रीमियर लीग
+LOCATION:Stamford Bridge\, Fulham
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250420-ipswich-town-arsenal-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै33 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250420-ipswich-town-arsenal@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250420T130000Z
+DTEND:20250420T144500Z
+SUMMARY:Ipswich Town 0-4 Arsenal
+DESCRIPTION:परिणाम: 0 – 4 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250426-newcastle-united-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250426
+DTEND;VALUE=DATE:20250427
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै34 | ✈️ | Newcastle United 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: St James
+ ' Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250426-newcastle-united-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250426T140000Z
+DTEND:20250426T154500Z
+SUMMARY:Newcastle United 3-0 Ipswich Town
+DESCRIPTION:परिणाम: 3 – 0 · स्टेडियम: St Jam
+ es' Park · बेलारूस प्रीमियर लीग
+LOCATION:St James' Park\, Newcastle upon Tyne
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250503-everton-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250503
+DTEND;VALUE=DATE:20250504
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै35 | ✈️ | Everton 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Goodison
+  Park
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250503-everton-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250503T140000Z
+DTEND:20250503T154500Z
+SUMMARY:Everton 2-2 Ipswich Town
+DESCRIPTION:परिणाम: 2 – 2 · स्टेडियम: Goodis
+ on Park · बेलारूस प्रीमियर लीग
+LOCATION:Goodison Park\, Liverpool
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250510-ipswich-town-brentford-fc-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250510
+DTEND;VALUE=DATE:20250511
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै36 | 🏟️ | Brentford FC 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250510-ipswich-town-brentford-fc@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250510T140000Z
+DTEND:20250510T154500Z
+SUMMARY:Ipswich Town 0-1 Brentford FC
+DESCRIPTION:परिणाम: 0 – 1 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250518-leicester-city-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै37 | ✈️ | Leicester City 🇬🇧
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: King Pow
+ er Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250518-leicester-city-ipswich-town@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250518T140000Z
+DTEND:20250518T154500Z
+SUMMARY:Leicester City 2-0 Ipswich Town
+DESCRIPTION:परिणाम: 2 – 0 · स्टेडियम: King P
+ ower Stadium · बेलारूस प्रीमियर लीग
+LOCATION:King Power Stadium\, Leicester
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250525-ipswich-town-west-ham-united-dia@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART;VALUE=DATE:20250525
+DTEND;VALUE=DATE:20250526
+SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
+ | मै38 | 🏟️ | West Ham United 🇬🇧
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स प्रीमियर लीग\nस्टेडियम: Portman 
+ Road
+END:VEVENT
+BEGIN:VEVENT
+UID:premier-hist-20250525-ipswich-town-west-ham-united@sportcal
+DTSTAMP:20261215T182939Z
+DTSTART:20250525T150000Z
+DTEND:20250525T164500Z
+SUMMARY:Ipswich Town 1-3 West Ham United
+DESCRIPTION:परिणाम: 1 – 3 · स्टेडियम: Portma
+ n Road · बेलारूस प्रीमियर लीग
+LOCATION:Portman Road\, Ipswich
+X-SPORTCAL-ROUND:2024-25
+END:VEVENT
+BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -19,7 +857,7 @@ DESCRIPTION:परिणाम: 2 – 1 · बेलारूस प्र
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260822-ipswich-town-sunderland@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Ipswich Town 2-1 Sunderland
@@ -29,7 +867,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -39,7 +877,7 @@ DESCRIPTION:परिणाम: 5 – 2 · बेलारूस प्र
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260830-manchester-united-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Manchester United 5-2 Ipswich Town
@@ -49,7 +887,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -59,7 +897,7 @@ DESCRIPTION:परिणाम: 0 – 2 · बेलारूस प्र
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260904-ipswich-town-liverpool@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Ipswich Town 0-2 Liverpool
@@ -69,7 +907,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -79,7 +917,7 @@ DESCRIPTION:परिणाम: 2 – 3 · बेलारूस प्र
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260912-crystal-palace-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Crystal Palace 2-3 Ipswich Town
@@ -89,7 +927,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -99,7 +937,7 @@ DESCRIPTION:परिणाम: 1 – 0 · बेलारूस प्र
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20260919-everton-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Everton 1-0 Ipswich Town
@@ -109,7 +947,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -120,7 +958,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261010-ipswich-town-fulham@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Ipswich Town 2-1 Fulham
@@ -131,7 +969,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -142,7 +980,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261017-manchester-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Manchester City 3-2 Ipswich Town
@@ -154,7 +992,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -165,7 +1003,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261023-ipswich-town-nottingham-forest@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261023T190000Z
 DTEND:20261023T204500Z
 SUMMARY:Ipswich Town 1-1 Nottingham Forest
@@ -176,7 +1014,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -187,7 +1025,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261031-hull-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Hull City 2-2 Ipswich Town
@@ -198,7 +1036,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -209,7 +1047,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261107-ipswich-town-afc-bournemouth@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261107T150000Z
 DTEND:20261107T164500Z
 SUMMARY:Ipswich Town 1-2 AFC Bournemouth
@@ -220,7 +1058,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -231,7 +1069,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261121-tottenham-hotspur-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Tottenham Hotspur 2-0 Ipswich Town
@@ -243,7 +1081,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -254,7 +1092,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261128-ipswich-town-aston-villa@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Ipswich Town 2-2 Aston Villa
@@ -265,7 +1103,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -276,7 +1114,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261202-coventry-city-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261202T200000Z
 DTEND:20261202T214500Z
 SUMMARY:Coventry City 2-0 Ipswich Town
@@ -288,7 +1126,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -299,7 +1137,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261205-leeds-united-ipswich-town@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261205T150000Z
 DTEND:20261205T164500Z
 SUMMARY:Leeds United 2-1 Ipswich Town
@@ -310,7 +1148,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-ipswich-town-newcastle-united-dia@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -321,7 +1159,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-hist-20261212-ipswich-town-newcastle-united@sportcal
-DTSTAMP:20261215T120056Z
+DTSTAMP:20261215T182939Z
 DTSTART:20261212T150000Z
 DTEND:20261212T164500Z
 SUMMARY:Ipswich Town 0-3 Newcastle United
@@ -332,7 +1170,7 @@ X-SPORTCAL-ROUND:2026-27
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -343,7 +1181,7 @@ DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261219-brighton-hove-albion-fc-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261220T140000Z
 DTEND:20261220T154500Z
 SUMMARY:Brighton & Hove Albion FC - Ipswich Town
@@ -352,7 +1190,7 @@ LOCATION:American Express Stadium\, Brighton
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -363,7 +1201,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261226-ipswich-town-brentford-fc@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Ipswich Town - Brentford FC
@@ -372,7 +1210,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -383,7 +1221,7 @@ DESCRIPTION:किकऑफ़: 21:15 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20261230-ipswich-town-chelsea@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261230T201500Z
 DTEND:20261230T220000Z
 SUMMARY:Ipswich Town - Chelsea
@@ -392,7 +1230,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -403,7 +1241,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270102-arsenal-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Arsenal - Ipswich Town
@@ -412,7 +1250,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -423,7 +1261,7 @@ DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270106-ipswich-town-coventry-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART:20270106T193000Z
 DTEND:20270106T211500Z
 SUMMARY:Ipswich Town - Coventry City
@@ -432,7 +1270,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -442,7 +1280,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270116-afc-bournemouth-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:AFC Bournemouth - Ipswich Town · TBD
@@ -453,7 +1291,7 @@ LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -463,7 +1301,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270123-ipswich-town-hull-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Ipswich Town - Hull City · TBD
@@ -474,7 +1312,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -484,7 +1322,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270130-aston-villa-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Aston Villa - Ipswich Town · TBD
@@ -495,7 +1333,7 @@ LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -505,7 +1343,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270206-ipswich-town-tottenham-hotspur@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Ipswich Town - Tottenham Hotspur · TBD
@@ -516,7 +1354,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -526,7 +1364,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270210-ipswich-town-arsenal@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Ipswich Town - Arsenal · TBD
@@ -537,7 +1375,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -547,7 +1385,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270220-chelsea-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Chelsea - Ipswich Town · TBD
@@ -558,7 +1396,7 @@ LOCATION:Stamford Bridge\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -568,7 +1406,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270227-ipswich-town-brighton-hove-albion-fc@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Ipswich Town - Brighton & Hove Albion FC · TBD
@@ -579,7 +1417,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -589,7 +1427,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270303-brentford-fc-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Brentford FC - Ipswich Town · TBD
@@ -600,7 +1438,7 @@ LOCATION:Gtech Community Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -610,7 +1448,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270313-liverpool-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Liverpool - Ipswich Town · TBD
@@ -621,7 +1459,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -631,7 +1469,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270320-ipswich-town-crystal-palace@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ipswich Town - Crystal Palace · TBD
@@ -642,7 +1480,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -652,7 +1490,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270410-sunderland-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Sunderland - Ipswich Town · TBD
@@ -663,7 +1501,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -673,7 +1511,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270424-newcastle-united-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Newcastle United - Ipswich Town · TBD
@@ -684,7 +1522,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -694,7 +1532,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270417-ipswich-town-manchester-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Ipswich Town - Manchester United · TBD
@@ -705,7 +1543,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -715,7 +1553,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270501-ipswich-town-leeds-united@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ipswich Town - Leeds United · TBD
@@ -726,7 +1564,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -736,7 +1574,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270508-fulham-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Fulham - Ipswich Town · TBD
@@ -747,7 +1585,7 @@ LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -757,7 +1595,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270515-ipswich-town-manchester-city@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Ipswich Town - Manchester City · TBD
@@ -768,7 +1606,7 @@ LOCATION:Portman Road\, Ipswich
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -778,7 +1616,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270523-nottingham-forest-ipswich-town@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Nottingham Forest - Ipswich Town · TBD
@@ -789,7 +1627,7 @@ LOCATION:City Ground\, West Bridgford
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton-dia@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:IPSWICH | बेलारूस प्रीमियर लीग 
@@ -799,7 +1637,7 @@ DESCRIPTION:समय पुष्टि लंबित · बेलार
 END:VEVENT
 BEGIN:VEVENT
 UID:premier-20270530-ipswich-town-everton@sportcal
-DTSTAMP:20261215T115815Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:Ipswich Town - Everton · TBD

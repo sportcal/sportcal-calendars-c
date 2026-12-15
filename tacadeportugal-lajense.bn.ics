@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lajense · তাসা দে পোর্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lajense-sao-roque-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:LAJENSE | তাসা দে পোর্তুগাল | প্
+ রথম রাউন্ড | 🏟️ | São Roque 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Municip
+ al Manuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-lajense-sao-roque@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Lajense 3-2 São Roque
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo Municipal Manuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-lajense-moreirense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221001
+DTEND;VALUE=DATE:20221002
+SUMMARY:LAJENSE | তাসা দে পোর্তুগাল | দ্
+ বিতীয় রাউন্ড | 🏟️ | Moreirense 🇵🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Campo Municip
+ al Manuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221001-lajense-moreirense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221001T130000Z
+DTEND:20221001T144500Z
+SUMMARY:Lajense 1-3 Moreirense
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Campo Municipal Manuel Linhares Lima\, Praia da Vitória
+END:VEVENT
+END:VCALENDAR

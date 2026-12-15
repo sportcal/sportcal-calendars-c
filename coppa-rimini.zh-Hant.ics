@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rimini · 意大利盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20250810-pescara-rimini-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250810
+DTEND;VALUE=DATE:20250811
+SUMMARY:RIMINI | 意大利盃 | 預賽輪 | ✈️ | Pescara 🇮🇹
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 意大利盃\n球場: Stadio A
+ driatico\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20250810-pescara-rimini@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250810T183000Z
+DTEND:20250810T201500Z
+SUMMARY:Pescara 1-0 Rimini
+DESCRIPTION:意大利盃
+LOCATION:Stadio Adriatico\, Pescara
+END:VEVENT
+END:VCALENDAR

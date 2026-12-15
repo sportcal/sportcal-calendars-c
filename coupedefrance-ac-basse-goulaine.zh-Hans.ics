@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AC Basse-Goulaine · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20221030-jsc-bellevue-nantes-ac-basse-goulaine-dia@sportc
+ al
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221030
+DTEND;VALUE=DATE:20221031
+SUMMARY:AC BASSE-GOULAINE | 法国杯 | 第7轮 - Group 7E | ✈️ | JSC B
+ ellevue Nantes 🇫🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 法国杯\n球场: Stade des B
+ ernardières\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20221030-jsc-bellevue-nantes-ac-basse-goulaine@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221030T130000Z
+DTEND:20221030T144500Z
+SUMMARY:JSC Bellevue Nantes 2-0 AC Basse-Goulaine
+DESCRIPTION:法国杯
+LOCATION:Stade des Bernardières\, Nantes
+END:VEVENT
+END:VCALENDAR

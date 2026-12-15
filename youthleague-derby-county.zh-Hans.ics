@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Derby County · 青年欧冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200211
+DTEND;VALUE=DATE:20200212
+SUMMARY:DERBY | 青年欧冠 | 附加赛 | 🏟️ | Borussia Dortmund 🇩
+ 🇪
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Pr
+ ide Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200211-derby-county-borussia-dortmund@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200211T140000Z
+DTEND:20200211T154500Z
+SUMMARY:Derby County 3-1 Borussia Dortmund
+DESCRIPTION:欧洲青年联赛
+LOCATION:Pride Park Stadium\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200304
+DTEND;VALUE=DATE:20200305
+SUMMARY:DERBY | 青年欧冠 | 16强赛 | ✈️ | Red Bull Salzburg
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲青年联赛\n球场: Un
+ tersberg-Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20200304-red-bull-salzburg-derby-county@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200304T150000Z
+DTEND:20200304T164500Z
+SUMMARY:Red Bull Salzburg 4-1 Derby County
+DESCRIPTION:欧洲青年联赛
+LOCATION:Untersberg-Arena\, Grödig
+END:VEVENT
+END:VCALENDAR

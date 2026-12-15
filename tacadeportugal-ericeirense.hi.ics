@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ericeirense · तासा दे पुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20201007-ericeirense-loures-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201007
+DTEND;VALUE=DATE:20201008
+SUMMARY:ERICEIRENSE | तासा दे पुर्तगाल | पह
+ ला दौर | 🏟️ | Loures 🇵🇹
+DESCRIPTION:किकऑफ़: 22:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Campo Eng. Ministr
+ o Santos\, Ericeira
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20201007-ericeirense-loures@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201007T200000Z
+DTEND:20201007T214500Z
+SUMMARY:Ericeirense 0-3 Loures
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Campo Eng. Ministro Santos\, Ericeira
+END:VEVENT
+END:VCALENDAR

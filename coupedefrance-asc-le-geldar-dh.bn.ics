@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASC Le Geldar (DH) · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161112
+DTEND;VALUE=DATE:20161113
+SUMMARY:ASC LE GELDAR (DH) | কুপ দে ফ্রান্স | র
+ াউন্ড 7 - Ties involving overseas teams | 🏟️ | SC Selongey 
+ 🇫🇷
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Georges-Chaumet\
+ , Cayenne\, French Guiana
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161112-asc-le-geldar-dh-sc-selongey@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161112T200000Z
+DTEND:20161112T214500Z
+SUMMARY:ASC Le Geldar (DH) 1-3 SC Selongey
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Stade Georges-Chaumet\, Cayenne\, French Guiana
+END:VEVENT
+END:VCALENDAR

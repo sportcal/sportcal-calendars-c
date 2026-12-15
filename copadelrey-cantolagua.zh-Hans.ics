@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cantolagua · 国王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20201111-montanesa-cantolagua-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201111
+DTEND;VALUE=DATE:20201112
+SUMMARY:CANTOLAGUA | 国王杯 | 预赛轮 | ✈️ | Montañesa 🇪🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Municipal N
+ ou Barris\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201111-montanesa-cantolagua@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201111T180000Z
+DTEND:20201111T194500Z
+SUMMARY:Montañesa 0-1 Cantolagua
+DESCRIPTION:国王杯
+LOCATION:Municipal Nou Barris\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201215-cantolagua-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:CANTOLAGUA | 国王杯 | 第一轮 | 🏟️ | Real Valladolid 🇪
+ 🇸
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 国王杯\n球场: Merkatondoa
+ \, Estella
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201215-cantolagua-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201215T180000Z
+DTEND:20201215T194500Z
+SUMMARY:Cantolagua 0-5 Real Valladolid
+DESCRIPTION:国王杯
+LOCATION:Merkatondoa\, Estella
+END:VEVENT
+END:VCALENDAR

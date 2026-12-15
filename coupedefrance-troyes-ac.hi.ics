@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Troyes AC · कूप दे फ्रांस
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-chambly-troyes-ac-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:TROYES AC | कूप दे फ्रांस | दौर 7 | ✈
+ ️ | FC Chambly 🇫🇷
+DESCRIPTION:कूप दे फ्रांस
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-chambly-troyes-ac@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:FC Chambly 1-2 Troyes AC
+DESCRIPTION:कूप दे फ्रांस
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-troyes-ac-as-nancy-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:TROYES AC | कूप दे फ्रांस | दौर 8 | 
+ 🏟️ | AS Nancy 🇫🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · कूप दे 
+ फ्रांस\nस्टेडियम: Stade de l'Aube\, Troyes
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-troyes-ac-as-nancy@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T170000Z
+DTEND:20141206T184500Z
+SUMMARY:Troyes AC 1-3 AS Nancy
+DESCRIPTION:कूप दे फ्रांस
+LOCATION:Stade de l'Aube\, Troyes
+END:VEVENT
+END:VCALENDAR

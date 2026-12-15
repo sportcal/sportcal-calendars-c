@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gran Tarajal · コパ・デル・レイ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20191113-intercity-gran-tarajal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191113
+DTEND;VALUE=DATE:20191114
+SUMMARY:GRAN TARAJAL | コパ・デル・レイ | 予備ラウンド | ✈
+ ️ | Intercity 🇪🇸
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・デル・レ
+ イ\nスタジアム: Poliesportiu Municipal\, Sant Joan d'Alacant
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191113-intercity-gran-tarajal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191113T200000Z
+DTEND:20191113T214500Z
+SUMMARY:Intercity 3-0 Gran Tarajal
+DESCRIPTION:コパ・デル・レイ
+LOCATION:Poliesportiu Municipal\, Sant Joan d'Alacant
+END:VEVENT
+END:VCALENDAR

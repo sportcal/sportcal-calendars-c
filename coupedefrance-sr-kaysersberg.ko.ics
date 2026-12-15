@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SR Kaysersberg · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sr-kaysersberg-fc-dahlenheim-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:SR KAYSERSBERG | 쿠프 드 프랑스 | 7라운드 - E조 | 🏟️
+  | FC Dahlenheim 🇫🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade Joseph Aiolfi\, Kaysersberg
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-sr-kaysersberg-fc-dahlenheim@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:SR Kaysersberg 3-2 FC Dahlenheim
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade Joseph Aiolfi\, Kaysersberg
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-sr-kaysersberg-feignies-aulnoye-fc-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161203
+DTEND;VALUE=DATE:20161204
+SUMMARY:SR KAYSERSBERG | 쿠프 드 프랑스 | 8라운드 - F조 | 🏟️
+  | Feignies Aulnoye FC 🇫🇷
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Colmar Stadium\, Colmar
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161203-sr-kaysersberg-feignies-aulnoye-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161203T150000Z
+DTEND:20161203T164500Z
+SUMMARY:SR Kaysersberg 0-9 Feignies Aulnoye FC
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Colmar Stadium\, Colmar
+END:VEVENT
+END:VCALENDAR

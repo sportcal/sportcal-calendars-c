@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Juventude Évora · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-juventude-evora-moncarapachense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190908
+DTEND;VALUE=DATE:20190909
+SUMMARY:JUVENTUDE ÉVORA | ตาซาเดโปรตุเกส | ร
+ อบแรก | 🏟️ | Moncarapachense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Sanches de Miran
+ da\, Évora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20190908-juventude-evora-moncarapachense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190908T160000Z
+DTEND:20190908T174500Z
+SUMMARY:Juventude Évora 2-2 Moncarapachense
+DESCRIPTION:ตาซาเดโปรตุเกส\nMoncarapachense won
+  7–6 on penalties.
+LOCATION:Estádio Sanches de Miranda\, Évora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-juventude-evora-vilafranquense-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:JUVENTUDE ÉVORA | ตาซาเดโปรตุเกส | ร
+ อบที่สอง | 🏟️ | Vilafranquense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Sanches de Miran
+ da\, Évora
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-juventude-evora-vilafranquense@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221002T140000Z
+DTEND:20221002T154500Z
+SUMMARY:Juventude Évora 2-3 Vilafranquense
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Sanches de Miranda\, Évora
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fraga · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20191113-fraga-pena-azagresa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191113
+DTEND;VALUE=DATE:20191114
+SUMMARY:FRAGA | โกปา เดล เรย์ | รอบเบื้
+ องต้น | 🏟️ | Peña Azagresa 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: La Estacada\, Fraga
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191113-fraga-pena-azagresa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191113T193000Z
+DTEND:20191113T211500Z
+SUMMARY:Fraga 0-1 Peña Azagresa
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:La Estacada\, Fraga
+END:VEVENT
+END:VCALENDAR

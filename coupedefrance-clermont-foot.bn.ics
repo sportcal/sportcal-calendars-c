@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Clermont Foot · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-marssac-srdt-clermont-foot-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:CLERMONT FOOT | কুপ দে ফ্রান্স | রাউ
+ ন্ড 7 | ✈️ | Marssac SRDT 🇫🇷
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-marssac-srdt-clermont-foot@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:Marssac SRDT 0-3 Clermont Foot
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-clermont-foot-sas-epinal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141206
+DTEND;VALUE=DATE:20141207
+SUMMARY:CLERMONT FOOT | কুপ দে ফ্রান্স | রাউ
+ ন্ড 8 | 🏟️ | SAS Épinal 🇫🇷
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Stade Gabriel Montpied
+ \, Clermont-Ferrand
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141206-clermont-foot-sas-epinal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141206T140000Z
+DTEND:20141206T154500Z
+SUMMARY:Clermont Foot 1-1 SAS Épinal
+DESCRIPTION:কুপ দে ফ্রান্স\nSAS Épinal won 4–1 o
+ n penalties.
+LOCATION:Stade Gabriel Montpied\, Clermont-Ferrand
+END:VEVENT
+END:VCALENDAR

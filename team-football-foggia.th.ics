@@ -1,0 +1,980 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foggia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Serie C.
+X-SPORTCAL-COMBINED:coppa,seriecc
+BEGIN:VEVENT
+UID:coppa-20110807-foggia-trapani-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110807
+DTEND;VALUE=DATE:20110808
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบแร
+ ก | 🏟️ | Trapani 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Pino Zaccheria\, Fogg
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110807-foggia-trapani@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110807T150000Z
+DTEND:20110807T164500Z
+SUMMARY:Foggia 3-0 Trapani
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Pino Zaccheria\, Foggia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110814
+DTEND;VALUE=DATE:20110815
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สอง | ✈️ | Nocerina 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio San Francesco\, Nocer
+ a Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110814-nocerina-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110814T184500Z
+DTEND:20110814T203000Z
+SUMMARY:Nocerina 2-0 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio San Francesco\, Nocera Inferiore
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-foggia-lucchese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบแร
+ ก | 🏟️ | Lucchese 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Pino Zaccheria\, Fogg
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150802-foggia-lucchese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150802T183000Z
+DTEND:20150802T201500Z
+SUMMARY:Foggia 2-1 Lucchese
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Pino Zaccheria\, Foggia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-bari-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150809
+DTEND;VALUE=DATE:20150810
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สอง | ✈️ | Bari 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150809-bari-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150809T190000Z
+DTEND:20150809T204500Z
+SUMMARY:Bari 1-2 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio San Nicola\, Bari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150815-hellas-verona-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สาม | ✈️ | Hellas Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Marc'Antonio Bentegod
+ i\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150815-hellas-verona-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150815T183000Z
+DTEND:20150815T201500Z
+SUMMARY:Hellas Verona 3-1 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160731-foggia-pontedera-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบแร
+ ก | 🏟️ | Pontedera 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Pino Zaccheria\, Foggia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160731-foggia-pontedera@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160731T183000Z
+DTEND:20160731T201500Z
+SUMMARY:Foggia 3-1 Pontedera
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Pino Zaccheria\, Foggia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160805-hellas-verona-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160805
+DTEND;VALUE=DATE:20160806
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สอง | ✈️ | Hellas Verona 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Marcantonio Bentegodi\, Vero
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160805-hellas-verona-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160805T190000Z
+DTEND:20160805T204500Z
+SUMMARY:Hellas Verona 2-1 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-vicenza-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สอง | ✈️ | Vicenza 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio R
+ omeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170806-vicenza-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170806
+DTEND;VALUE=DATE:20170807
+SUMMARY:Vicenza 1-3 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-sampdoria-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สาม | ✈️ | Sampdoria 🇮🇹
+DESCRIPTION:โคปปาอิตาเลีย\nสนาม: Stadio L
+ uigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-sampdoria-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Sampdoria 3-0 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-foggia-catania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180805
+DTEND;VALUE=DATE:20180806
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบที
+ ่สอง | 🏟️ | Catania 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Pino Zaccheria\, Fogg
+ ia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180805-foggia-catania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180805T183000Z
+DTEND:20180805T201500Z
+SUMMARY:Foggia 1-3 Catania
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Pino Zaccheria\, Foggia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230805-catanzaro-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230805
+DTEND;VALUE=DATE:20230806
+SUMMARY:FOGGIA | โคปปาอิตาเลีย | รอบเบ
+ ื้องต้น | ✈️ | Catanzaro 🇮🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · โคป
+ ปาอิตาเลีย\nสนาม: Stadio Luigi Razza\, Vibo Va
+ lentia
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20230805-catanzaro-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230805T160000Z
+DTEND:20230805T174500Z
+SUMMARY:Catanzaro 1-0 Foggia
+DESCRIPTION:โคปปาอิตาเลีย
+LOCATION:Stadio Luigi Razza\, Vibo Valentia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260824-crotone-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:FOGGIA | Serie C · Girone C | นัด1 | ✈️ | Crotone 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Ezi
+ o Scida
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260824-crotone-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260825
+SUMMARY:Crotone 0-1 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Ezio Scida
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260829-foggia-salernitana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:FOGGIA | Serie C · Girone C | นัด2 | 🏟️ | Salernitana 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260829-foggia-salernitana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:Foggia 1-1 Salernitana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260906-foggia-audace-cerignola-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:FOGGIA | Serie C · Girone C | นัด3 | 🏟️ | Audace Cerign
+ ola 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260906-foggia-audace-cerignola@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:Foggia 0-2 Audace Cerignola
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260912-monopoli-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:FOGGIA | Serie C · Girone C | นัด4 | ✈️ | Monopoli 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Vito Simon
+ e Veneziani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260912-monopoli-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:Monopoli 1-0 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Vito Simone Veneziani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260915-foggia-savoia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:FOGGIA | Serie C · Girone C | นัด5 | 🏟️ | Savoia 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260915-foggia-savoia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Foggia 0-0 Savoia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260920-inter-u23-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:FOGGIA | Serie C · Girone C | นัด6 | ✈️ | Inter U23 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Bri
+ anteo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260920-inter-u23-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:Inter U23 3-2 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Brianteo
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260927-foggia-sorrento-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:FOGGIA | Serie C · Girone C | นัด7 | 🏟️ | Sorrento 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20260927-foggia-sorrento@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Foggia 2-0 Sorrento
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261004-cosenza-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:FOGGIA | Serie C · Girone C | นัด8 | ✈️ | Cosenza 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio San
+  Vito
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261004-cosenza-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:Cosenza 0-2 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio San Vito
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261011-foggia-potenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:FOGGIA | Serie C · Girone C | นัด9 | 🏟️ | Potenza 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261011-foggia-potenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Foggia 1-3 Potenza
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261019-giugliano-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:FOGGIA | Serie C · Girone C | นัด10 | ✈️ | Giugliano 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Alberto De
+  Cristofaro
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261019-giugliano-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Giugliano 3-1 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Alberto De Cristofaro
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261025-foggia-cavese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:FOGGIA | Serie C · Girone C | นัด11 | 🏟️ | Cavese 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261025-foggia-cavese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Foggia 1-0 Cavese
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261102-casarano-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:FOGGIA | Serie C · Girone C | นัด12 | ✈️ | Casarano 🇮
+ 🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Giu
+ seppe Capozza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261102-casarano-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Casarano 2-2 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Giuseppe Capozza
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261109-foggia-barletta-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:FOGGIA | Serie C · Girone C | นัด13 | 🏟️ | Barletta 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261109-foggia-barletta@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Foggia 0-1 Barletta
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261114-bari-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:FOGGIA | Serie C · Girone C | นัด14 | ✈️ | Bari 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: San Nicola
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261114-bari-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Bari 3-2 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:San Nicola
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261122-scafatese-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:FOGGIA | Serie C · Girone C | นัด15 | ✈️ | Scafatese 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: 28 settemb
+ re 1943-Giovanni Vitiello
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261122-scafatese-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Scafatese 2-1 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:28 settembre 1943-Giovanni Vitiello
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261127-foggia-casertana-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:FOGGIA | Serie C · Girone C | นัด16 | 🏟️ | Casertana 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261127-foggia-casertana@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Foggia 0-3 Casertana
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261206-az-picerno-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:FOGGIA | Serie C · Girone C | นัด17 | ✈️ | AZ Picerno 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Stadio Alf
+ redo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261206-az-picerno-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:AZ Picerno 2-0 Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Alfredo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261212-foggia-altamura-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:FOGGIA | Serie C · Girone C | นัด18 | 🏟️ | Altamura 
+ 🇮🇹
+DESCRIPTION:เซเรีย ซี · Girone C\nสนาม: Pino Zacch
+ eria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261212-foggia-altamura@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Foggia 2-0 Altamura
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261220-catania-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:FOGGIA | Serie C · Girone C | นัด19 | ✈️ | Catania 🇮
+ 🇹
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · เซเ
+ รีย ซี · Girone C\nสนาม: Stadio Angelo Massimino
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20261220-catania-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20261220T133000Z
+DTEND:20261220T151500Z
+SUMMARY:Catania - Foggia
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Stadio Angelo Massimino
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270103-foggia-crotone-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:FOGGIA | Serie C · Girone C | นัด20 | 🏟️ | Crotone 🇮
+ 🇹
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เซเ
+ รีย ซี · Girone C\nสนาม: Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270103-foggia-crotone@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20270103T113000Z
+DTEND:20270103T131500Z
+SUMMARY:Foggia - Crotone
+DESCRIPTION:เซเรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270110-salernitana-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:FOGGIA | Serie C · Girone C | นัด21 | ✈️ | Salernitana 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270110-salernitana-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Salernitana - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Arechi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270117-audace-cerignola-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:FOGGIA | Serie C · Girone C | นัด22 | ✈️ | Audace Cerign
+ ola 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270117-audace-cerignola-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Audace Cerignola - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Domenico Monterisi
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270124-foggia-monopoli-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:FOGGIA | Serie C · Girone C | นัด23 | 🏟️ | Monopoli 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270124-foggia-monopoli@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Foggia - Monopoli · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270131-savoia-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FOGGIA | Serie C · Girone C | นัด24 | ✈️ | Savoia 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270131-savoia-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Savoia - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Alfredo Giraud
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270207-foggia-inter-u23-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:FOGGIA | Serie C · Girone C | นัด25 | 🏟️ | Inter U23 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270207-foggia-inter-u23@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Foggia - Inter U23 · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270210-sorrento-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:FOGGIA | Serie C · Girone C | นัด26 | ✈️ | Sorrento 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270210-sorrento-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Sorrento - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Donato Curcio(Picerno)Transitoriamente
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270214-foggia-cosenza-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:FOGGIA | Serie C · Girone C | นัด27 | 🏟️ | Cosenza 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270214-foggia-cosenza@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Foggia - Cosenza · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270221-potenza-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:FOGGIA | Serie C · Girone C | นัด28 | ✈️ | Potenza 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270221-potenza-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Potenza - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Alfredo Viviani
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270228-foggia-giugliano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FOGGIA | Serie C · Girone C | นัด29 | 🏟️ | Giugliano 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270228-foggia-giugliano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Foggia - Giugliano · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270303-cavese-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:FOGGIA | Serie C · Girone C | นัด30 | ✈️ | Cavese 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270303-cavese-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Cavese - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Simonetta Lamberti
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270307-foggia-casarano-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FOGGIA | Serie C · Girone C | นัด31 | 🏟️ | Casarano 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270307-foggia-casarano@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Foggia - Casarano · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270314-barletta-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FOGGIA | Serie C · Girone C | นัด32 | ✈️ | Barletta 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270314-barletta-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Barletta - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Cosimo Puttilli
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270321-foggia-bari-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:FOGGIA | Serie C · Girone C | นัด33 | 🏟️ | Bari 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270321-foggia-bari@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Foggia - Bari · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270327-foggia-scafatese-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:FOGGIA | Serie C · Girone C | นัด34 | 🏟️ | Scafatese 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270327-foggia-scafatese@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Foggia - Scafatese · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270404-casertana-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:FOGGIA | Serie C · Girone C | นัด35 | ✈️ | Casertana 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270404-casertana-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Casertana - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Stadio Alberto Pinto
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270411-foggia-az-picerno-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:FOGGIA | Serie C · Girone C | นัด36 | 🏟️ | AZ Picerno 
+ 🇮🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270411-foggia-az-picerno@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Foggia - AZ Picerno · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270418-altamura-foggia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:FOGGIA | Serie C · Girone C | นัด37 | ✈️ | Altamura 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270418-altamura-foggia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Altamura - Foggia · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270425-foggia-catania-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:FOGGIA | Serie C · Girone C | นัด38 | 🏟️ | Catania 🇮
+ 🇹
+DESCRIPTION:รอยืนยันเวลา · เซเรีย ซ
+ ี · Girone C
+END:VEVENT
+BEGIN:VEVENT
+UID:seriecc-20270425-foggia-catania@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Foggia - Catania · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เซ
+ เรีย ซี · Girone C
+LOCATION:Pino Zaccheria
+END:VEVENT
+END:VCALENDAR

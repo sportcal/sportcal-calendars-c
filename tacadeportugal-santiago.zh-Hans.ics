@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Santiago · 葡萄牙杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120825-santiago-bustelo-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:SANTIAGO | 葡萄牙杯 | 第一轮 | 🏟️ | Bustelo 🇵🇹
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 葡萄牙杯\n球场: Campo de
+  Jogos José Mestre Leste\, Lagoa\, Azores
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120825-santiago-bustelo@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120825T150000Z
+DTEND:20120825T164500Z
+SUMMARY:Santiago 0-2 Bustelo
+DESCRIPTION:葡萄牙杯
+LOCATION:Campo de Jogos José Mestre Leste\, Lagoa\, Azores
+END:VEVENT
+END:VCALENDAR

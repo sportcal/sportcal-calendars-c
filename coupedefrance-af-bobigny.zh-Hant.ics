@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AF Bobigny · 法國盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-saint-mihiel-af-bobigny-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:AF BOBIGNY | 法國盃 | 第7輪 | ✈️ | FC Saint Mihiel 🇫
+ 🇷
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-fc-saint-mihiel-af-bobigny@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:FC Saint Mihiel 0-4 AF Bobigny
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141207-af-bobigny-olympique-noisy-le-sec-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:AF BOBIGNY | 法國盃 | 第8輪 | 🏟️ | Olympique Noisy-le-Sec
+  🇫🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141207-af-bobigny-olympique-noisy-le-sec@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20141207T130000Z
+DTEND:20141207T144500Z
+SUMMARY:AF Bobigny 1-0 Olympique Noisy-le-Sec
+DESCRIPTION:法國盃
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20150103-af-bobigny-evian-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150103
+DTEND;VALUE=DATE:20150104
+SUMMARY:AF BOBIGNY | 法國盃 | 64強賽 | 🏟️ | Evian 🇫🇷
+DESCRIPTION:開賽: 15:15 (Europe/Madrid) · 法國盃\n球場: Stade Augus
+ te Delaune\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20150103-af-bobigny-evian@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150103T141500Z
+DTEND:20150103T160000Z
+SUMMARY:AF Bobigny 0-3 Evian
+DESCRIPTION:法國盃
+LOCATION:Stade Auguste Delaune\, Saint-Denis
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-af-bobigny-us-quevilly-rouen-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:AF BOBIGNY | 法國盃 | 第7輪 - H組 | 🏟️ | US Quevilly-Rou
+ en 🇫🇷
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 法國盃\n球場: Stade Augus
+ te Delaune\, Bobigny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-af-bobigny-us-quevilly-rouen@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T130000Z
+DTEND:20161113T144500Z
+SUMMARY:AF Bobigny 1-2 US Quevilly-Rouen
+DESCRIPTION:法國盃
+LOCATION:Stade Auguste Delaune\, Bobigny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-magenta-af-bobigny-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:AF BOBIGNY | 法國盃 | 第7輪 - Ties involving overseas teams | 
+ ✈️ | AS Magenta 🇫🇷
+DESCRIPTION:開賽: 06:00 (Europe/Madrid) · 法國盃\n球場: Stade Numa-
+ Daly\, Nouméa\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181117-as-magenta-af-bobigny@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181117T050000Z
+DTEND:20181117T064500Z
+SUMMARY:AS Magenta 0-1 AF Bobigny
+DESCRIPTION:法國盃
+LOCATION:Stade Numa-Daly\, Nouméa\, New Caledonia
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181208-af-bobigny-clermont-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181208
+DTEND;VALUE=DATE:20181209
+SUMMARY:AF BOBIGNY | 法國盃 | 第8輪 - Group 8E | 🏟️ | Clermont 
+ 🇫🇷
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 法國盃\n球場: Stade Augus
+ te Delaune\, Bobigny
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20181208-af-bobigny-clermont@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181208T160000Z
+DTEND:20181208T174500Z
+SUMMARY:AF Bobigny 0-2 Clermont
+DESCRIPTION:法國盃
+LOCATION:Stade Auguste Delaune\, Bobigny
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marítimo Graciosa · 葡萄牙杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180908-angrense-maritimo-graciosa-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:MARÍTIMO GRACIOSA | 葡萄牙杯 | 第一轮 | ✈️ | Angrense 
+ 🇵🇹
+DESCRIPTION:葡萄牙杯\n球场: Municipal de Angra do Heróismo\, Angra d
+ o Heroísmo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180908-angrense-maritimo-graciosa@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Angrense 3-0 Marítimo Graciosa
+DESCRIPTION:葡萄牙杯
+LOCATION:Municipal de Angra do Heróismo\, Angra do Heroísmo
+END:VEVENT
+END:VCALENDAR

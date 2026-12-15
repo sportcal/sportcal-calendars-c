@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AN Jeunesse Évolution · 쿠프 드 프랑스
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20191107-cs-moulien-an-jeunesse-evolution-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191107
+DTEND;VALUE=DATE:20191108
+SUMMARY:AN JEUNESSE ÉVOLUTION | 쿠프 드 프랑스 | 7라운드 - Overse
+ as playoff ties | ✈️ | CS Moulien 🇫🇷
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade René Serge Nabajoth\, Les Abymes\, Guadeloupe
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191107-cs-moulien-an-jeunesse-evolution@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191107T000000Z
+DTEND:20191107T014500Z
+SUMMARY:CS Moulien 0-2 AN Jeunesse Évolution
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade René Serge Nabajoth\, Les Abymes\, Guadeloupe
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-an-jeunesse-evolution-asm-belfort-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191207
+DTEND;VALUE=DATE:20191208
+SUMMARY:AN JEUNESSE ÉVOLUTION | 쿠프 드 프랑스 | 8라운드 - Overse
+ as ties | 🏟️ | ASM Belfort 🇫🇷
+DESCRIPTION:킥오프: 23:00 (Europe/Madrid) · 쿠프 드 프랑스\n경
+ 기장: Stade René Serge Nabajoth\, Les Abymes\, Guadeloupe
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20191207-an-jeunesse-evolution-asm-belfort@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191207T220000Z
+DTEND:20191207T234500Z
+SUMMARY:AN Jeunesse Évolution 0-2 ASM Belfort
+DESCRIPTION:쿠프 드 프랑스
+LOCATION:Stade René Serge Nabajoth\, Les Abymes\, Guadeloupe
+END:VEVENT
+END:VCALENDAR

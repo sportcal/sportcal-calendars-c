@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AS St Pantaleon · 法国杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20161113-as-st-pantaleon-bergerac-perigord-fc-dia@sportca
+ l
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20161113
+DTEND;VALUE=DATE:20161114
+SUMMARY:AS ST PANTALEON | 法国杯 | 第7轮 - A组 | 🏟️ | Bergerac P
+ érigord FC 🇫🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 法国杯\n球场: Stade Andr
+ é Pestourie\, Brive-la-Gaillarde
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20161113-as-st-pantaleon-bergerac-perigord-fc@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20161113T140000Z
+DTEND:20161113T154500Z
+SUMMARY:AS St Pantaleon 0-1 Bergerac Périgord FC
+DESCRIPTION:法国杯
+LOCATION:Stade André Pestourie\, Brive-la-Gaillarde
+END:VEVENT
+END:VCALENDAR

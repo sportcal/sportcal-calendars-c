@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lusitano Ginásio Clube de Évora · तासा दे प
+ ुर्तगाल
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-olhanense-lusitano-ginasio-clube-de-evora-dia@s
+ portcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:LUSITANO GINÁSIO CLUBE DE ÉVORA | तासा दे पुर
+ ्तगाल | पहला दौर | ✈️ | Olhanense 🇵🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
+ े पुर्तगाल\nस्टेडियम: Estádio José Arc
+ anjo\, Olhão
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-olhanense-lusitano-ginasio-clube-de-evora@sport
+ cal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Olhanense 0-2 Lusitano Ginásio Clube de Évora
+DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio José Arcanjo\, Olhão
+END:VEVENT
+END:VCALENDAR

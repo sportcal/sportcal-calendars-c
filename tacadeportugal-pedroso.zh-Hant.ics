@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pedroso · 葡萄牙盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-pedroso-paredes-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:PEDROSO | 葡萄牙盃 | 第一輪 | 🏟️ | Paredes 🇵🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 葡萄牙盃\n球場: Complexo
+  Desportivo Pedroso\, Pedroso e Seixezelo
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-pedroso-paredes@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Pedroso 0-2 Paredes
+DESCRIPTION:葡萄牙盃
+LOCATION:Complexo Desportivo Pedroso\, Pedroso e Seixezelo
+END:VEVENT
+END:VCALENDAR

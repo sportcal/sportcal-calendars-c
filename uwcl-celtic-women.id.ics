@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celtic Women · LIGA CHAMPIONS WANITA
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20241008-celtic-women-fc-twente-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P1 | 🏟️ | FC Twente Wom
+ en
+DESCRIPTION:Waktu mulai: 22:00 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241008-celtic-women-fc-twente-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241008T200000Z
+DTEND:20241008T214500Z
+SUMMARY:Celtic Women 0-2 FC Twente Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241017-real-madrid-women-celtic-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241017
+DTEND;VALUE=DATE:20241018
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P2 | ✈️ | Real Madrid Wo
+ men
+DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: Estadio Alfredo Di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241017-real-madrid-women-celtic-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241017T164500Z
+DTEND:20241017T183000Z
+SUMMARY:Real Madrid Women 4-0 Celtic Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:Estadio Alfredo Di Stéfano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241113-celtic-women-chelsea-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241113
+DTEND;VALUE=DATE:20241114
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P3 | 🏟️ | Chelsea Women
+DESCRIPTION:Waktu mulai: 22:00 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241113-celtic-women-chelsea-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241113T210000Z
+DTEND:20241113T224500Z
+SUMMARY:Celtic Women 1-2 Chelsea Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241120-chelsea-women-celtic-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P4 | ✈️ | Chelsea Women
+DESCRIPTION:Waktu mulai: 22:00 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241120-chelsea-women-celtic-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241120T210000Z
+DTEND:20241120T224500Z
+SUMMARY:Chelsea Women 3-0 Celtic Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:Stamford Bridge\, Fulham
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241211-celtic-women-real-madrid-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P5 | 🏟️ | Real Madrid W
+ omen
+DESCRIPTION:Waktu mulai: 22:00 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241211-celtic-women-real-madrid-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241211T210000Z
+DTEND:20241211T224500Z
+SUMMARY:Celtic Women 0-3 Real Madrid Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241217-fc-twente-women-celtic-women-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241217
+DTEND;VALUE=DATE:20241218
+SUMMARY:CELTIC WOMEN | LIGA CHAMPIONS WANITA | P6 | ✈️ | FC Twente Wome
+ n
+DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Champions Wanita UEF
+ A\nStadion: De Grolsch Veste\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20241217-fc-twente-women-celtic-women@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241217T174500Z
+DTEND:20241217T193000Z
+SUMMARY:FC Twente Women 3-0 Celtic Women
+DESCRIPTION:Liga Champions Wanita UEFA
+LOCATION:De Grolsch Veste\, Enschede
+END:VEVENT
+END:VCALENDAR

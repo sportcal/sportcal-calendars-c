@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Estarreja · তাসা দে পোর্তুগাল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-desportivo-das-aves-sl-estarreja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:ESTARREJA | তাসা দে পোর্তুগাল | দ
+ ্বিতীয় রাউন্ড | ✈️ | Desportivo das Aves (S
+ L) 🇵🇹
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Estádio do C
+ lube Desportivo das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-desportivo-das-aves-sl-estarreja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Desportivo das Aves (SL) 2-0 Estarreja
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Estádio do Clube Desportivo das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-estarreja-aguias-do-moradal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:ESTARREJA | তাসা দে পোর্তুগাল | প
+ ্রথম রাউন্ড | 🏟️ | Águias do Moradal 🇵🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · তাসা দে 
+ পোর্তুগাল\nস্টেডিয়াম: Estadio Do Cl
+ ube Desportivo De Estarreja\, Estarreja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-estarreja-aguias-do-moradal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Estarreja 1-2 Águias do Moradal
+DESCRIPTION:তাসা দে পোর্তুগাল
+LOCATION:Estadio Do Clube Desportivo De Estarreja\, Estarreja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-guarda-estarreja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:ESTARREJA | তাসা দে পোর্তুগাল | প
+ ্রথম রাউন্ড | ✈️ | Guarda 🇵🇹
+DESCRIPTION:তাসা দে পোর্তুগাল
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-guarda-estarreja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Guarda 5-4 Estarreja
+DESCRIPTION:তাসা দে পোর্তুগাল\nঅতির
+ িক্ত সময়ের পর।
+END:VEVENT
+END:VCALENDAR

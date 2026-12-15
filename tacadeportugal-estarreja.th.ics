@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Estarreja · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-desportivo-das-aves-sl-estarreja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120916
+DTEND;VALUE=DATE:20120917
+SUMMARY:ESTARREJA | ตาซาเดโปรตุเกส | รอบ
+ ที่สอง | ✈️ | Desportivo das Aves (SL) 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio do Clube Desport
+ ivo das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20120916-desportivo-das-aves-sl-estarreja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120916T140000Z
+DTEND:20120916T154500Z
+SUMMARY:Desportivo das Aves (SL) 2-0 Estarreja
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio do Clube Desportivo das Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-estarreja-aguias-do-moradal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:ESTARREJA | ตาซาเดโปรตุเกส | รอบ
+ แรก | 🏟️ | Águias do Moradal 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estadio Do Clube Desporti
+ vo De Estarreja\, Estarreja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-estarreja-aguias-do-moradal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T160000Z
+DTEND:20210911T174500Z
+SUMMARY:Estarreja 1-2 Águias do Moradal
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estadio Do Clube Desportivo De Estarreja\, Estarreja
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-guarda-estarreja-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:ESTARREJA | ตาซาเดโปรตุเกส | รอบ
+ แรก | ✈️ | Guarda 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20240907-guarda-estarreja@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Guarda 5-4 Estarreja
+DESCRIPTION:ตาซาเดโปรตุเกส\nหลังต่
+ อเวลาพิเศษ
+END:VEVENT
+END:VCALENDAR

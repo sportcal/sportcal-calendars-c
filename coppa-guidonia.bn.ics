@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guidonia · কোপ্পা ইতালিয়া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppa-20100808-como-guidonia-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20100808
+DTEND;VALUE=DATE:20100809
+SUMMARY:GUIDONIA | কোপ্পা ইতালিয়া | প্র
+ থম রাউন্ড | ✈️ | Como 🇮🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Giuseppe 
+ Sinigaglia\, Como
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20100808-como-guidonia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20100808T150000Z
+DTEND:20100808T164500Z
+SUMMARY:Como 3-1 Guidonia
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Giuseppe Sinigaglia\, Como
+END:VEVENT
+END:VCALENDAR

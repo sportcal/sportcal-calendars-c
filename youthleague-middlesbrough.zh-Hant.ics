@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Middlesbrough · 青年歐冠
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:youthleague-20160209-middlesbrough-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160209
+DTEND;VALUE=DATE:20160210
+SUMMARY:MIDDLESBROUGH | 青年歐冠 | 附加賽 | 🏟️ | Dynamo Kyiv
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: Ri
+ verside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160209-middlesbrough-dynamo-kyiv@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160209T190000Z
+DTEND:20160209T204500Z
+SUMMARY:Middlesbrough 5-0 Dynamo Kyiv
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160224-paris-saint-germain-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160224
+DTEND;VALUE=DATE:20160225
+SUMMARY:MIDDLESBROUGH | 青年歐冠 | 16強賽 | ✈️ | Paris Saint-Germ
+ ain 🇫🇷
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 歐洲青年聯賽\n球場: St
+ ade Municipal Georges Lefèvre\, Saint-Germain-en-Laye
+END:VEVENT
+BEGIN:VEVENT
+UID:youthleague-20160224-paris-saint-germain-middlesbrough@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160224T150000Z
+DTEND:20160224T164500Z
+SUMMARY:Paris Saint-Germain 1-0 Middlesbrough
+DESCRIPTION:歐洲青年聯賽
+LOCATION:Stade Municipal Georges Lefèvre\, Saint-Germain-en-Laye
+END:VEVENT
+END:VCALENDAR

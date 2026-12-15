@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sp. Ideal · ตาซาเดโปรตุเกส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-sp-ideal-real-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:SP. IDEAL | ตาซาเดโปรตุเกส | รอบ
+ แรก | 🏟️ | Real 🇵🇹
+DESCRIPTION:ตาซาเดโปรตุเกส\nสนาม: Munic
+ ipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180909-sp-ideal-real@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180909
+DTEND;VALUE=DATE:20180910
+SUMMARY:Sp. Ideal 0-2 Real
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Municipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-fafe-sp-ideal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180930
+DTEND;VALUE=DATE:20181001
+SUMMARY:SP. IDEAL | ตาซาเดโปรตุเกส | รอบ
+ ที่สอง | ✈️ | Fafe 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal de Faf
+ e\, Fafe
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20180930-fafe-sp-ideal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180930T140000Z
+DTEND:20180930T154500Z
+SUMMARY:Fafe 1-0 Sp. Ideal
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal de Fafe\, Fafe
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-sp-ideal-f-c-vale-formoso-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200927
+DTEND;VALUE=DATE:20200928
+SUMMARY:SP. IDEAL | ตาซาเดโปรตุเกส | รอบ
+ แรก | 🏟️ | F.C. Vale Formoso 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal da Rib
+ eira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20200927-sp-ideal-f-c-vale-formoso@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200927T140000Z
+DTEND:20200927T154500Z
+SUMMARY:Sp. Ideal 4-0 F.C. Vale Formoso
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-praiense-sp-ideal-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210911
+DTEND;VALUE=DATE:20210912
+SUMMARY:SP. IDEAL | ตาซาเดโปรตุเกส | รอบ
+ แรก | ✈️ | Praiense 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estadio Municipal Praia V
+ itoria\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210911-praiense-sp-ideal@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210911T140000Z
+DTEND:20210911T154500Z
+SUMMARY:Praiense 0-1 Sp. Ideal
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estadio Municipal Praia Vitoria\, Praia da Vitória
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210926-sp-ideal-valadares-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:SP. IDEAL | ตาซาเดโปรตุเกส | รอบ
+ ที่สอง | 🏟️ | Valadares 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ตาซ
+ าเดโปรตุเกส\nสนาม: Estádio Municipal da Rib
+ eira Grande\, Ribeira Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20210926-sp-ideal-valadares@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210926T100000Z
+DTEND:20210926T114500Z
+SUMMARY:Sp. Ideal 0-3 Valadares
+DESCRIPTION:ตาซาเดโปรตุเกส
+LOCATION:Estádio Municipal da Ribeira Grande\, Ribeira Grande
+END:VEVENT
+END:VCALENDAR

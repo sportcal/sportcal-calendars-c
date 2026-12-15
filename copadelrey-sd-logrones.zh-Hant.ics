@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SD Logroñés · 國王盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第一輪 | 🏟️ | UD Logroñés 
+ 🇪🇸
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 國王盃\n球場: Nuevo Las G
+ aunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120829-sd-logrones-ud-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120829T180000Z
+DTEND:20120829T194500Z
+SUMMARY:SD Logroñés 2-1 UD Logroñés
+DESCRIPTION:國王盃
+LOCATION:Nuevo Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120912
+DTEND;VALUE=DATE:20120913
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第二輪 | ✈️ | Lucena 🇪🇸
+DESCRIPTION:開賽: 21:00 (Europe/Madrid) · 國王盃\n球場: Ciudad Depo
+ rtiva\, Lucena (Córdoba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20120912-lucena-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120912T190000Z
+DTEND:20120912T204500Z
+SUMMARY:Lucena 4-1 SD Logroñés
+DESCRIPTION:國王盃
+LOCATION:Ciudad Deportiva\, Lucena (Córdoba)
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20191217
+DTEND;VALUE=DATE:20191218
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第一輪 | 🏟️ | SD Eibar 🇪🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Las Gaunas\
+ , Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20191217-sd-logrones-eibar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20191217T180000Z
+DTEND:20191217T194500Z
+SUMMARY:SD Logroñés 0-5 SD Eibar
+DESCRIPTION:國王盃
+LOCATION:Las Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20201223
+DTEND;VALUE=DATE:20201224
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第一輪 | ✈️ | Zamora CF 🇪🇸
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 國王盃\n球場: Ruta de la 
+ Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20201223-zamora-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20201223T180000Z
+DTEND:20201223T194500Z
+SUMMARY:Zamora CF 2-1 SD Logroñés
+DESCRIPTION:國王盃
+LOCATION:Ruta de la Plata\, Zamora
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第一輪 | ✈️ | Arenteiro 🇪🇸
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 國王盃\n球場: Espiñedo\,
+  O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20211201-arenteiro-sd-logrones@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20211201T193000Z
+DTEND:20211201T211500Z
+SUMMARY:Arenteiro 2-1 SD Logroñés
+DESCRIPTION:國王盃
+LOCATION:Espiñedo\, O Carballiño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:SD LOGROÑÉS | 國王盃 | 第一輪 - Grup 1 | 🏟️ | Racing d
+ e Santander 🇪🇸
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 國王盃\n球場: Estadio Las
+  Gaunas\, Logroño
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20251028-sd-logrones-racing-santander@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251028T183000Z
+DTEND:20251028T201500Z
+SUMMARY:SD Logroñés 0-4 Racing de Santander
+DESCRIPTION:國王盃
+LOCATION:Estadio Las Gaunas\, Logroño
+END:VEVENT
+END:VCALENDAR

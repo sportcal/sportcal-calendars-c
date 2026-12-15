@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SR Colmar · কুপ দে ফ্রান্স
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrance-20141116-cs-louhans-cuiseaux-sr-colmar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:SR COLMAR | কুপ দে ফ্রান্স | রাউন
+ ্ড 7 | ✈️ | CS Louhans-Cuiseaux 🇫🇷
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20141116-cs-louhans-cuiseaux-sr-colmar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20141116
+DTEND;VALUE=DATE:20141117
+SUMMARY:CS Louhans-Cuiseaux 1-0 SR Colmar
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-sr-colmar-ca-pontarlier-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
+SUMMARY:SR COLMAR | কুপ দে ফ্রান্স | রাউন
+ ্ড 7 - Group 7E | 🏟️ | CA Pontarlier 🇫🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কুপ দে ফ
+ ্রান্স\nস্টেডিয়াম: Parc des Sports Stadiu
+ m\, Colmar
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20231118-sr-colmar-ca-pontarlier@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20231118T170000Z
+DTEND:20231118T184500Z
+SUMMARY:SR Colmar 0-1 CA Pontarlier
+DESCRIPTION:কুপ দে ফ্রান্স
+LOCATION:Parc des Sports Stadium\, Colmar
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-us-nousseviller-sr-colmar-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:SR COLMAR | কুপ দে ফ্রান্স | রাউন
+ ্ড 7 - Group 7A | ✈️ | US Nousseviller 🇫🇷
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241116-us-nousseviller-sr-colmar@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241116
+DTEND;VALUE=DATE:20241117
+SUMMARY:US Nousseviller 0-3 SR Colmar
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241130-sr-colmar-fcsr-haguenau-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:SR COLMAR | কুপ দে ফ্রান্স | রাউন
+ ্ড 8 - Group 8A | 🏟️ | FCSR Haguenau 🇫🇷
+DESCRIPTION:কুপ দে ফ্রান্স
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20241130-sr-colmar-fcsr-haguenau@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:SR Colmar 1-1 FCSR Haguenau
+DESCRIPTION:কুপ দে ফ্রান্স\nFCSR Haguenau won 4–3
+  on penalties.
+END:VEVENT
+END:VCALENDAR

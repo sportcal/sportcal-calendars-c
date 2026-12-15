@@ -7,8 +7,711 @@ X-WR-CALNAME:Crystal Palace · ลีกคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:leaguecup-20110823-crystal-palace-crawley-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:PALACE | ลีกคัพ | รอบแรก - โซนใต
+ ้ | 🏟️ | Crawley Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110823-crystal-palace-crawley-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110823T183000Z
+DTEND:20110823T201500Z
+SUMMARY:Crystal Palace 2-0 Crawley Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110913-crystal-palace-wigan-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110913
+DTEND;VALUE=DATE:20110914
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | 🏟️
+  | Wigan Athletic 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110913-crystal-palace-wigan-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110913T190000Z
+DTEND:20110913T204500Z
+SUMMARY:Crystal Palace 2-1 Wigan Athletic
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110920-crystal-palace-middlesbrough-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
+  | Middlesbrough 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20110920-crystal-palace-middlesbrough@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20110920T190000Z
+DTEND:20110920T204500Z
+SUMMARY:Crystal Palace 2-1 Middlesbrough
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-crystal-palace-southampton-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | 🏟️
+  | Southampton 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111025-crystal-palace-southampton@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111025T184500Z
+DTEND:20111025T203000Z
+SUMMARY:Crystal Palace 2-0 Southampton
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111130-manchester-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20111130
+DTEND;VALUE=DATE:20111201
+SUMMARY:PALACE | ลีกคัพ | รอบก่อนรองชน
+ ะเลิศ | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20111130-manchester-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20111130T194500Z
+DTEND:20111130T213000Z
+SUMMARY:Manchester United 1-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120110-crystal-palace-cardiff-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120110
+DTEND;VALUE=DATE:20120111
+SUMMARY:PALACE | ลีกคัพ | รอบรองชนะเลิ
+ ศ - เลกแรก | 🏟️ | Cardiff City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120110-crystal-palace-cardiff-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120110T200000Z
+DTEND:20120110T214500Z
+SUMMARY:Crystal Palace 1-0 Cardiff City
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120124-cardiff-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120124
+DTEND;VALUE=DATE:20120125
+SUMMARY:PALACE | ลีกคัพ | รอบรองชนะเลิ
+ ศ - เลกที่สอง | ✈️ | Cardiff City 🇬🇧
+DESCRIPTION:ลีกคัพ\nสนาม: Cardiff City Stadium\, Cardif
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120124-cardiff-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120124
+DTEND;VALUE=DATE:20120125
+SUMMARY:Cardiff City 1-0 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120814-exeter-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120814
+DTEND;VALUE=DATE:20120815
+SUMMARY:PALACE | ลีกคัพ | รอบแรก - โซนใต
+ ้ | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120814-exeter-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120814T184500Z
+DTEND:20120814T203000Z
+SUMMARY:Exeter City 1-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120828-preston-north-end-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20120828
+DTEND;VALUE=DATE:20120829
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | ✈️ 
+ | Preston North End FC 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20120828-preston-north-end-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20120828T184500Z
+DTEND:20120828T203000Z
+SUMMARY:Preston North End FC 4-1 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Deepdale\, Preston
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-bristol-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | ✈️ 
+ | Bristol City FC 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20130827-bristol-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Bristol City FC 2-1 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-walsall-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | ✈️ 
+ | Walsall 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140826-walsall-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Walsall 0-3 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Bescot Stadium\, Walsall
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140924-crystal-palace-newcastle-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
+  | Newcastle United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20140924-crystal-palace-newcastle-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20140924T190000Z
+DTEND:20140924T204500Z
+SUMMARY:Crystal Palace 2-3 Newcastle United
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150825-crystal-palace-shrewsbury-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150825
+DTEND;VALUE=DATE:20150826
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | 🏟️
+  | Shrewsbury Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150825-crystal-palace-shrewsbury-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150825T184500Z
+DTEND:20150825T203000Z
+SUMMARY:Crystal Palace 4-1 Shrewsbury Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150923-crystal-palace-charlton-athletic-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
+  | Charlton Athletic 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20150923-crystal-palace-charlton-athletic@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20150923T184500Z
+DTEND:20150923T203000Z
+SUMMARY:Crystal Palace 4-1 Charlton Athletic
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20151028-manchester-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
+ | Manchester City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20151028-manchester-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20151028T194500Z
+DTEND:20151028T213000Z
+SUMMARY:Manchester City 5-1 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160823-crystal-palace-blackpool-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง | 🏟️
+  | Blackpool 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160823-crystal-palace-blackpool@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160823T183000Z
+DTEND:20160823T201500Z
+SUMMARY:Crystal Palace 2-0 Blackpool
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160921-southampton-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | ✈️ 
+ | Southampton 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: St Mary's Stadium\, Southampton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20160921-southampton-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20160921T184500Z
+DTEND:20160921T203000Z
+SUMMARY:Southampton 2-0 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:St Mary's Stadium\, Southampton
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170822-crystal-palace-ipswich-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170822
+DTEND;VALUE=DATE:20170823
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | 🏟️ | Ipswich Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170822-crystal-palace-ipswich-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170822T183000Z
+DTEND:20170822T201500Z
+SUMMARY:Crystal Palace 2-1 Ipswich Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170919-crystal-palace-huddersfield-town-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
+  | Huddersfield Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20170919-crystal-palace-huddersfield-town@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20170919T184500Z
+DTEND:20170919T203000Z
+SUMMARY:Crystal Palace 1-0 Huddersfield Town
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171024-bristol-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
+ | Bristol City FC 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20171024-bristol-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20171024T184500Z
+DTEND:20171024T203000Z
+SUMMARY:Bristol City FC 4-1 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Ashton Gate Stadium\, Bristol
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180828-swansea-city-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180828
+DTEND;VALUE=DATE:20180829
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | Swansea City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Liberty Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180828-swansea-city-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180828T184500Z
+DTEND:20180828T203000Z
+SUMMARY:Swansea City 0-1 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Liberty Stadium\, Swansea
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180925-west-bromwich-albion-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | ✈️ 
+ | West Bromwich Albion 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: The Hawthorns\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20180925-west-bromwich-albion-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20180925T190000Z
+DTEND:20180925T204500Z
+SUMMARY:West Bromwich Albion 0-3 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:The Hawthorns\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20181031-middlesbrough-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
+ | Middlesbrough 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20181031-middlesbrough-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20181031T200000Z
+DTEND:20181031T214500Z
+SUMMARY:Middlesbrough 1-0 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Riverside Stadium\, Middlesbrough
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190827-crystal-palace-colchester-united-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20190827
+DTEND;VALUE=DATE:20190828
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | 🏟️ | Colchester United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20190827-crystal-palace-colchester-united@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20190827T184500Z
+DTEND:20190827T203000Z
+SUMMARY:Crystal Palace 0-0 Colchester United
+DESCRIPTION:ลีกคัพ\nColchester United won 5–4 on penalties.
+LOCATION:Selhurst Park\, Selhurst\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200915-bournemouth-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20200915
+DTEND;VALUE=DATE:20200916
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | AFC Bournemouth 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Dean Court\, Boscombe\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20200915-bournemouth-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20200915T184500Z
+DTEND:20200915T203000Z
+SUMMARY:AFC Bournemouth 0-0 Crystal Palace
+DESCRIPTION:ลีกคัพ\nAFC Bournemouth won 11–10 on penalties.
+LOCATION:Dean Court\, Boscombe\, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210824-watford-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | Watford FC 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20210824-watford-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20210824T184500Z
+DTEND:20210824T203000Z
+SUMMARY:Watford FC 1-0 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Vicarage Road\, Watford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-oxford-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20220823
+DTEND;VALUE=DATE:20220824
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | Oxford United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20220823-oxford-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20220823T184500Z
+DTEND:20220823T203000Z
+SUMMARY:Oxford United 0-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Kassam Stadium\, Oxford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221109-newcastle-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | ✈️ 
+ | Newcastle United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20221109-newcastle-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20221109T194500Z
+DTEND:20221109T213000Z
+SUMMARY:Newcastle United 0-0 Crystal Palace
+DESCRIPTION:ลีกคัพ\nNewcastle United won 3–2 on penalties.
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-plymouth-argyle-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | ✈️ | Plymouth Argyle 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230829-plymouth-argyle-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230829T184500Z
+DTEND:20230829T203000Z
+SUMMARY:Plymouth Argyle 2-4 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Home Park\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-manchester-united-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | ✈️ 
+ | Manchester United 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20230926-manchester-united-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20230926T190000Z
+DTEND:20230926T204500Z
+SUMMARY:Manchester United 3-0 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Old Trafford\, Trafford
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240827-crystal-palace-norwich-city-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240827
+DTEND;VALUE=DATE:20240828
+SUMMARY:PALACE | ลีกคัพ | รอบที่สอง - โซ
+ นใต้ | 🏟️ | Norwich City 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240827-crystal-palace-norwich-city@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240827T190000Z
+DTEND:20240827T204500Z
+SUMMARY:Crystal Palace 4-0 Norwich City
+DESCRIPTION:ลีกคัพ
+LOCATION:Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240917-queens-park-rangers-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20240917
+DTEND;VALUE=DATE:20240918
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | ✈️ 
+ | Queens Park Rangers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Loftus Road\, Shepherd's Bush
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20240917-queens-park-rangers-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20240917T184500Z
+DTEND:20240917T203000Z
+SUMMARY:Queens Park Rangers 1-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Loftus Road\, Shepherd's Bush
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241030-aston-villa-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
+ | Aston Villa 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241030-aston-villa-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241030T194500Z
+DTEND:20241030T213000Z
+SUMMARY:Aston Villa 1-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241218-arsenal-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:PALACE | ลีกคัพ | รอบก่อนรองชน
+ ะเลิศ | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20241218-arsenal-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241218T193000Z
+DTEND:20241218T211500Z
+SUMMARY:Arsenal 3-2 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250916-crystal-palace-millwall-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
+  | Millwall FC 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20250916-crystal-palace-millwall@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20250916T190000Z
+DTEND:20250916T204500Z
+SUMMARY:Crystal Palace 1-1 Millwall FC
+DESCRIPTION:ลีกคัพ\nCrystal Palace won 4–2 on penalties.
+LOCATION:Selhurst Park\, Selhurst
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251029-liverpool-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
+ | Liverpool 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251029-liverpool-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251029T194500Z
+DTEND:20251029T213000Z
+SUMMARY:Liverpool 0-3 Crystal Palace
+DESCRIPTION:ลีกคัพ
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251223-arsenal-crystal-palace-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20251223
+DTEND;VALUE=DATE:20251224
+SUMMARY:PALACE | ลีกคัพ | รอบก่อนรองชน
+ ะเลิศ | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ลีก
+ คัพ\nสนาม: Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
+UID:leaguecup-20251223-arsenal-crystal-palace@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20251223T200000Z
+DTEND:20251223T214500Z
+SUMMARY:Arsenal 1-1 Crystal Palace
+DESCRIPTION:ลีกคัพ\nArsenal won 8–7 on penalties.
+LOCATION:Emirates Stadium\, Holloway
+END:VEVENT
+BEGIN:VEVENT
 UID:leaguecup-20260908-crystal-palace-middlesbrough-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:PALACE | ลีกคัพ | รอบที่สาม | 🏟️
@@ -18,7 +721,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20260908-crystal-palace-middlesbrough@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20260908T184500Z
 DTEND:20260908T203000Z
 SUMMARY:Crystal Palace 3-0 Middlesbrough
@@ -27,7 +730,7 @@ LOCATION:Selhurst Park\, Selhurst
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-fulham-crystal-palace-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:PALACE | ลีกคัพ | รอบที่สี่ | ✈️ 
@@ -37,7 +740,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261028-fulham-crystal-palace@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
 SUMMARY:Fulham 0-1 Crystal Palace
@@ -46,7 +749,7 @@ LOCATION:Craven Cottage\, Fulham
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-crystal-palace-sunderland-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:PALACE | ลีกคัพ | รอบก่อนรองชน
@@ -56,7 +759,7 @@ DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:leaguecup-20261216-crystal-palace-sunderland@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261215T182745Z
 DTSTART:20261216T193000Z
 DTEND:20261216T211500Z
 SUMMARY:Crystal Palace - Sunderland

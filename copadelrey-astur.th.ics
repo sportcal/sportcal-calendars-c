@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astur · โกปา เดล เรย์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelrey-20241009-astur-promesas-edf-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:ASTUR | โกปา เดล เรย์ | รอบเบื้
+ องต้น | 🏟️ | Promesas EDF 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Hermanos Llana\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241009-astur-promesas-edf@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241009T170000Z
+DTEND:20241009T184500Z
+SUMMARY:Astur 2-0 Promesas EDF
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Hermanos Llana\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-astur-valladolid-dia@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:ASTUR | โกปา เดล เรย์ | รอบแรก | 
+ 🏟️ | Real Valladolid 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า เดล เรย์\nสนาม: Hermanos Llana\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-20241029-astur-valladolid@sportcal
+DTSTAMP:20261215T182745Z
+DTSTART:20241029T200000Z
+DTEND:20241029T214500Z
+SUMMARY:Astur 1-4 Real Valladolid
+DESCRIPTION:โกปา เดล เรย์
+LOCATION:Hermanos Llana\, Oviedo
+END:VEVENT
+END:VCALENDAR
