@@ -10,7 +10,7 @@ X-SPORTCAL-COMBINED:bundesliga,dfbpokal,europa,visitmaltaweekender
 BEGIN:VEVENT
 UID:visitmaltaweekender-20260815-newcastle-united-bayer-leverkusen-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:LEVERKUSEN | VisitMalta Weekender | ✈️ | Newcastle United 🇬
@@ -20,7 +20,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · VisitMalta Weekend
 END:VEVENT
 BEGIN:VEVENT
 UID:visitmaltaweekender-20260815-newcastle-united-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Newcastle United 1-2 Bayer Leverkusen
@@ -29,7 +29,7 @@ LOCATION:St James' Park\, Newcastle upon Tyne
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-sv-wehen-wiesbaden-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LEVERKUSEN | डीएफबी-पोकाल | दौर 1 | ✈
@@ -39,7 +39,7 @@ DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · डीएफबी
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20260822-sv-wehen-wiesbaden-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260822T110000Z
 DTEND:20260822T124500Z
 SUMMARY:SV Wehen Wiesbaden 0-4 Bayer Leverkusen
@@ -48,45 +48,46 @@ LOCATION:BRITA-Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-sv-elversberg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै1 | ✈️ | SV
   Elversberg 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: Waldstadion an der Kaiserlinde
+ लीगा\nस्टेडियम: Waldstadion an der Kaiserlinde\, S
+ piesen-Elversberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260829-sv-elversberg-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260829T133000Z
 DTEND:20260829T151500Z
 SUMMARY:SV Elversberg 3-2 Bayer Leverkusen
 DESCRIPTION:बुंडेसलीगा
-LOCATION:Waldstadion an der Kaiserlinde
+LOCATION:Waldstadion an der Kaiserlinde\, Spiesen-Elversberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-bayer-leverkusen-1-fc-union-berlin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै2 | 🏟️ | 1
  . FC Union Berlin 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260905-bayer-leverkusen-1-fc-union-berlin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260905T133000Z
 DTEND:20260905T151500Z
 SUMMARY:Bayer Leverkusen 4-0 1. FC Union Berlin
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-fc-augsburg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै3 | ✈️ | FC
@@ -96,7 +97,7 @@ DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260912-fc-augsburg-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260912T133000Z
 DTEND:20260912T151500Z
 SUMMARY:FC Augsburg 2-2 Bayer Leverkusen
@@ -105,45 +106,46 @@ LOCATION:WWK Arena\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-bayer-leverkusen-celje-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै1 | 🏟️ | Cel
  je 🇸🇮
 DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
-  यूरोपा लीग\nस्टेडियम: BayArena
+  यूरोपा लीग\nस्टेडियम: BayArena\, Leverk
+ usen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-bayer-leverkusen-celje@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260916T190000Z
 DTEND:20260916T204500Z
 SUMMARY:Bayer Leverkusen 2-0 Celje
 DESCRIPTION:यूईएफए यूरोपा लीग
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260920-bayer-leverkusen-rb-leipzig-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै4 | 🏟️ | R
  B Leipzig 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20260920-bayer-leverkusen-rb-leipzig@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20260920T133000Z
 DTEND:20260920T151500Z
 SUMMARY:Bayer Leverkusen 2-0 RB Leipzig
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-fsv-mainz-05-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै5 | ✈️ | FS
@@ -153,7 +155,7 @@ DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261010-fsv-mainz-05-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261010T133000Z
 DTEND:20261010T151500Z
 SUMMARY:FSV Mainz 05 3-4 Bayer Leverkusen
@@ -162,7 +164,7 @@ LOCATION:MEWA Arena\, Mainz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै2 | ✈️ | Lech
@@ -173,7 +175,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-lech-poznan-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261015T164500Z
 DTEND:20261015T183000Z
 SUMMARY:Lech Poznań 0-4 Bayer Leverkusen
@@ -182,26 +184,26 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-bayer-leverkusen-sc-freiburg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै6 | 🏟️ | S
  C Freiburg 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261018-bayer-leverkusen-sc-freiburg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261018T133000Z
 DTEND:20261018T151500Z
 SUMMARY:Bayer Leverkusen 2-1 SC Freiburg
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ofi-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै3 | ✈️ | OFI 
@@ -212,7 +214,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-ofi-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:OFI 0-2 Bayer Leverkusen
@@ -221,26 +223,26 @@ LOCATION:Pankritio Stadium\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-1899-hoffenheim-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै7 | ✈️ | 18
  99 Hoffenheim 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: PreZero Arena
+ लीगा\nस्टेडियम: PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261025-1899-hoffenheim-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261025T143000Z
 DTEND:20261025T161500Z
 SUMMARY:1899 Hoffenheim 3-0 Bayer Leverkusen
 DESCRIPTION:बुंडेसलीगा
-LOCATION:PreZero Arena
+LOCATION:PreZero Arena\, Sinsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayer-leverkusen-1-fc-nurnberg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LEVERKUSEN | डीएफबी-पोकाल | दौर 2 | 
@@ -250,7 +252,7 @@ DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · डीएफबी
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261028-bayer-leverkusen-1-fc-nurnberg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261028T194500Z
 DTEND:20261028T213000Z
 SUMMARY:Bayer Leverkusen 5-2 1. FC Nürnberg
@@ -259,45 +261,46 @@ LOCATION:BayArena
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayer-leverkusen-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै8 | 🏟️ | V
  fB Stuttgart 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261031-bayer-leverkusen-vfb-stuttgart@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Bayer Leverkusen 2-4 VfB Stuttgart
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-bayer-leverkusen-olympique-marseille-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै4 | 🏟️ | Oly
  mpique Marseille 🇫🇷
 DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
-  यूरोपा लीग\nस्टेडियम: BayArena
+  यूरोपा लीग\nस्टेडियम: BayArena\, Leverk
+ usen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-bayer-leverkusen-olympique-marseille@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Bayer Leverkusen 0-1 Olympique Marseille
 DESCRIPTION:यूईएफए यूरोपा लीग
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261108-1-fc-koln-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै9 | ✈️ | 1.
@@ -307,7 +310,7 @@ DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261108-1-fc-koln-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261108T143000Z
 DTEND:20261108T161500Z
 SUMMARY:1.FC Köln 1-2 Bayer Leverkusen
@@ -316,26 +319,26 @@ LOCATION:RheinEnergieStadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-bayer-leverkusen-sc-paderborn-07-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै10 | 🏟️ | 
  SC Paderborn 07 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261121-bayer-leverkusen-sc-paderborn-07@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261121T143000Z
 DTEND:20261121T161500Z
 SUMMARY:Bayer Leverkusen 4-0 SC Paderborn 07
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-dinamo-zagreb-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै5 | ✈️ | Dina
@@ -346,7 +349,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-dinamo-zagreb-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Dinamo Zagreb 0-2 Bayer Leverkusen
@@ -355,7 +358,7 @@ LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै11 | ✈️ | B
@@ -365,7 +368,7 @@ DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261129-borussia-dortmund-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261129T183000Z
 DTEND:20261129T201500Z
 SUMMARY:Borussia Dortmund 1-2 Bayer Leverkusen
@@ -374,7 +377,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261202-bayer-leverkusen-leipzig-dfb-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:LEVERKUSEN | डीएफबी-पोकाल | राउंड 
@@ -384,7 +387,7 @@ DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · डीएफबी
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20261202-bayer-leverkusen-leipzig-dfb@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261202T170000Z
 DTEND:20261202T184500Z
 SUMMARY:Bayer Leverkusen 4-5 RB Leipzig
@@ -394,45 +397,46 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै12 | 🏟️ | 
  Borussia Mönchengladbach 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261205-bayer-leverkusen-borussia-monchengladbach@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261205T143000Z
 DTEND:20261205T161500Z
 SUMMARY:Bayer Leverkusen 3-1 Borussia Mönchengladbach
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-bayer-leverkusen-besiktas-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै6 | 🏟️ | Be
  şiktaş 🇹🇷
 DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
-  यूरोपा लीग\nस्टेडियम: BayArena
+  यूरोपा लीग\nस्टेडियम: BayArena\, Leverk
+ usen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-bayer-leverkusen-besiktas@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Bayer Leverkusen 4-0 Beşiktaş
 DESCRIPTION:यूईएफए यूरोपा लीग
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-werder-bremen-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै13 | ✈️ | W
@@ -442,7 +446,7 @@ DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261212-werder-bremen-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261213T183000Z
 DTEND:20261213T201500Z
 SUMMARY:Werder Bremen 0-3 Bayer Leverkusen
@@ -451,45 +455,45 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-bayer-leverkusen-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै14 | 🏟️ | 
  Eintracht Frankfurt 🇩🇪
 DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20261219-bayer-leverkusen-eintracht-frankfurt@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20261219T143000Z
 DTEND:20261219T161500Z
 SUMMARY:Bayer Leverkusen - Eintracht Frankfurt
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-hamburger-sv-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै15 | ✈️ | H
  amburger SV 🇩🇪
 DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: Volksparkstadion
+ लीगा\nस्टेडियम: Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270109-hamburger-sv-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270110T163000Z
 DTEND:20270110T181500Z
 SUMMARY:Hamburger SV - Bayer Leverkusen
 DESCRIPTION:बुंडेसलीगा
-LOCATION:Volksparkstadion
+LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-bayern-munchen-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै16 | ✈️ | B
@@ -499,7 +503,7 @@ DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270113-bayern-munchen-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270113T193000Z
 DTEND:20270113T211500Z
 SUMMARY:Bayern München - Bayer Leverkusen
@@ -508,83 +512,85 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-bayer-leverkusen-fc-schalke-04-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै17 | 🏟️ | 
  FC Schalke 04 🇩🇪
 DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270116-bayer-leverkusen-fc-schalke-04@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270117T163000Z
 DTEND:20270117T181500Z
 SUMMARY:Bayer Leverkusen - FC Schalke 04
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-bayer-leverkusen-rb-salzburg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै7 | 🏟️ | RB 
  Salzburg 🇦🇹
 DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
-  यूरोपा लीग\nस्टेडियम: BayArena
+  यूरोपा लीग\nस्टेडियम: BayArena\, Leverk
+ usen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-bayer-leverkusen-rb-salzburg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:Bayer Leverkusen - RB Salzburg
 DESCRIPTION:यूईएफए यूरोपा लीग
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-bayer-leverkusen-sv-elversberg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै18 | 🏟️ | 
  SV Elversberg 🇩🇪
 DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बुंडेस
- लीगा\nस्टेडियम: BayArena
+ लीगा\nस्टेडियम: BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270123-bayer-leverkusen-sv-elversberg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270124T163000Z
 DTEND:20270124T181500Z
 SUMMARY:Bayer Leverkusen - SV Elversberg
 DESCRIPTION:बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-olympique-lyonnais-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LEVERKUSEN | यूरोपा लीग | मै8 | ✈️ | Olym
  pique Lyonnais 🇫🇷
 DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
-  यूरोपा लीग\nस्टेडियम: Groupama Stadium
+  यूरोपा लीग\nस्टेडियम: Groupama Stadium\
+ , Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-olympique-lyonnais-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Olympique Lyonnais - Bayer Leverkusen
 DESCRIPTION:यूईएफए यूरोपा लीग
-LOCATION:Groupama Stadium
+LOCATION:Groupama Stadium\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-1-fc-union-berlin-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै19 | ✈️ | 1
@@ -594,18 +600,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270130-1-fc-union-berlin-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:1. FC Union Berlin - Bayer Leverkusen · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:Stadion An der Alten Försterei
+LOCATION:Stadion An der Alten Försterei\, Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-bayer-leverkusen-fc-augsburg-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै20 | 🏟️ | 
@@ -615,18 +621,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270206-bayer-leverkusen-fc-augsburg@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bayer Leverkusen - FC Augsburg · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-rb-leipzig-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै21 | ✈️ | R
@@ -636,7 +642,7 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270213-rb-leipzig-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:RB Leipzig - Bayer Leverkusen · TBD
@@ -647,7 +653,7 @@ LOCATION:Red Bull Arena\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-bayer-leverkusen-fsv-mainz-05-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै22 | 🏟️ | 
@@ -657,18 +663,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270220-bayer-leverkusen-fsv-mainz-05@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Bayer Leverkusen - FSV Mainz 05 · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-sc-freiburg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै23 | ✈️ | S
@@ -678,7 +684,7 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270227-sc-freiburg-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SC Freiburg - Bayer Leverkusen · TBD
@@ -689,7 +695,7 @@ LOCATION:Europa-Park Stadion\, Freiburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayer-leverkusen-1899-hoffenheim-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै24 | 🏟️ | 
@@ -699,18 +705,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270303-bayer-leverkusen-1899-hoffenheim@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Bayer Leverkusen - 1899 Hoffenheim · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-vfb-stuttgart-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै25 | ✈️ | V
@@ -720,7 +726,7 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270306-vfb-stuttgart-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:VfB Stuttgart - Bayer Leverkusen · TBD
@@ -731,7 +737,7 @@ LOCATION:MHPArena\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-bayer-leverkusen-1-fc-koln-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै26 | 🏟️ | 
@@ -741,18 +747,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270313-bayer-leverkusen-1-fc-koln@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bayer Leverkusen - 1.FC Köln · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-sc-paderborn-07-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै27 | ✈️ | S
@@ -762,18 +768,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270320-sc-paderborn-07-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SC Paderborn 07 - Bayer Leverkusen · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:Home Deluxe Arena
+LOCATION:Home Deluxe Arena\, Paderborn
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै28 | 🏟️ | 
@@ -783,19 +789,19 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270403-bayer-leverkusen-borussia-dortmund@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bayer Leverkusen - Borussia Dortmund · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen-dia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै29 | ✈️ | B
@@ -805,18 +811,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270410-borussia-monchengladbach-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Borussia Mönchengladbach - Bayer Leverkusen · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:Borussia-Park
+LOCATION:Borussia-Park\, Mönchengladbach
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayer-leverkusen-werder-bremen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै30 | 🏟️ | 
@@ -826,18 +832,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270417-bayer-leverkusen-werder-bremen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Bayer Leverkusen - Werder Bremen · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-eintracht-frankfurt-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै31 | ✈️ | E
@@ -847,18 +853,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270424-eintracht-frankfurt-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Eintracht Frankfurt - Bayer Leverkusen · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:Deutsche Bank Park
+LOCATION:Deutsche Bank Park\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayer-leverkusen-hamburger-sv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै32 | 🏟️ | 
@@ -868,18 +874,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270508-bayer-leverkusen-hamburger-sv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bayer Leverkusen - Hamburger SV · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-bayer-leverkusen-bayern-munchen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै33 | 🏟️ | 
@@ -889,18 +895,18 @@ DESCRIPTION:समय पुष्टि लंबित · बुंडे
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270515-bayer-leverkusen-bayern-munchen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Bayer Leverkusen - Bayern München · TBD
 DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
  का समय अभी आधिकारिक नहीं है।
   · बुंडेसलीगा
-LOCATION:BayArena
+LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-fc-schalke-04-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:LEVERKUSEN | बुंडेसलीगा | मै34 | ✈️ | F
@@ -910,7 +916,7 @@ DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · बुंडेस
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-20270522-fc-schalke-04-bayer-leverkusen@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261215T130945Z
 DTSTART:20270522T133000Z
 DTEND:20270522T151500Z
 SUMMARY:FC Schalke 04 - Bayer Leverkusen
