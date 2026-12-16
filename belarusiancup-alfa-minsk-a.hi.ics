@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alfa Minsk (A) · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20200516-osipovichi-alfa-minsk-a-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200516
+DTEND;VALUE=DATE:20200517
+SUMMARY:ALFA MINSK (A) | बेलारूस कप | पहला दौ
+ र | ✈️ | Osipovichi 🇧🇾
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Yunost Stadium\, Osipovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-osipovichi-alfa-minsk-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200516T100000Z
+DTEND:20200516T114500Z
+SUMMARY:Osipovichi 3-1 Alfa Minsk (A)
+DESCRIPTION:बेलारूस कप
+LOCATION:Yunost Stadium\, Osipovichi
+END:VEVENT
+END:VCALENDAR

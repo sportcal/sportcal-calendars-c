@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Killester United · আয়ারল্যান্ড ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120401-douglas-hall-killester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:KILLESTER UNITED | আয়ারল্যান্ড কাপ |
+  প্রথম রাউন্ড | ✈️ | Douglas Hall 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ\nস্টেড
+ িয়াম: Moneygourney
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120401-douglas-hall-killester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:Douglas Hall 2-1 Killester United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Moneygourney
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-killester-united-cherry-orchard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170403
+DTEND;VALUE=DATE:20170404
+SUMMARY:KILLESTER UNITED | আয়ারল্যান্ড কাপ |
+  প্রথম রাউন্ড | 🏟️ | Cherry Orchard 🇮🇪
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Hadden Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-killester-united-cherry-orchard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170403T140000Z
+DTEND:20170403T154500Z
+SUMMARY:Killester United 1-1 Cherry Orchard
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Hadden Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170424-cherry-orchard-killester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170424
+DTEND;VALUE=DATE:20170425
+SUMMARY:KILLESTER UNITED | আয়ারল্যান্ড কাপ |
+  First round Replays | ✈️ | Cherry Orchard 🇮🇪
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Elmdale Crescen
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170424-cherry-orchard-killester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170424T100000Z
+DTEND:20170424T114500Z
+SUMMARY:Cherry Orchard 1-0 Killester United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Elmdale Crescent
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-ballymun-united-killester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:KILLESTER UNITED | আয়ারল্যান্ড কাপ |
+  প্রাথমিক পর্ব | ✈️ | Ballymun United 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-ballymun-united-killester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Ballymun United 1-1 Killester United
+DESCRIPTION:আয়ারল্যান্ড কাপ\nKillester Unite
+ d won 5–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170813-killester-united-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:KILLESTER UNITED | আয়ারল্যান্ড কাপ |
+  প্রথম রাউন্ড | 🏟️ | Galway United 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170813-killester-united-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:Killester United 3-3 Galway United
+DESCRIPTION:আয়ারল্যান্ড কাপ\nGalway United w
+ on 7–6 on penalties.
+END:VEVENT
+END:VCALENDAR

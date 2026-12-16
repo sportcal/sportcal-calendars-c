@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ballymun United · আয়ারল্যান্ড কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120401-ballymun-united-mayfield-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:BALLYMUN UNITED | আয়ারল্যান্ড কাপ | 
+ প্রথম রাউন্ড | 🏟️ | Mayfield United 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ\nস্টেড
+ িয়াম: Ballymun United Soccer Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120401-ballymun-united-mayfield-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:Ballymun United 1-2 Mayfield United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Ballymun United Soccer Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-ballymun-united-killester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:BALLYMUN UNITED | আয়ারল্যান্ড কাপ | 
+ প্রাথমিক পর্ব | 🏟️ | Killester United 🇮
+ 🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-ballymun-united-killester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Ballymun United 1-1 Killester United
+DESCRIPTION:আয়ারল্যান্ড কাপ\nKillester Unite
+ d won 5–3 on penalties.
+END:VEVENT
+END:VCALENDAR

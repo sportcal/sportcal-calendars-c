@@ -8,8 +8,108 @@ X-WR-CALNAME:Akademik Svishtov · বুলগেরিয়ান কা
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bulgariancup-20121031-beroe-stara-zagora-akademik-svishtov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | First legs
+  | ✈️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Beroe\, Stara Zago
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121031-beroe-stara-zagora-akademik-svishtov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T160000Z
+DTEND:20121031T174500Z
+SUMMARY:Beroe Stara Zagora 1-0 Akademik Svishtov
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Beroe\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121123-akademik-svishtov-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121123
+DTEND;VALUE=DATE:20121124
+SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | Second leg
+ s | 🏟️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Akademik\, Svishto
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121123-akademik-svishtov-beroe-stara-zagora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121123T110000Z
+DTEND:20121123T124500Z
+SUMMARY:Akademik Svishtov 1-3 Beroe Stara Zagora
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Akademik\, Svishtov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-akademik-svishtov-sozopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130918
+DTEND;VALUE=DATE:20130919
+SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | First legs
+  | 🏟️ | Sozopol 🇧🇬
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Akademik\, Svishto
+ v
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130918-akademik-svishtov-sozopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130918T140000Z
+DTEND:20130918T154500Z
+SUMMARY:Akademik Svishtov 0-2 Sozopol
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Akademik\, Svishtov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131023-sozopol-akademik-svishtov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | Second leg
+ s | ✈️ | Sozopol 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Gradski\, Sozopol
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131023-sozopol-akademik-svishtov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Sozopol 1-1 Akademik Svishtov
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Gradski\, Sozopol
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241013-akademik-svishtov-montana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | প্র
+ াথমিক পর্ব | 🏟️ | Montana 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Akademik\,
+  Svishtov
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241013-akademik-svishtov-montana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241013T120000Z
+DTEND:20241013T134500Z
+SUMMARY:Akademik Svishtov 1-1 Montana
+DESCRIPTION:বুলগেরিয়ান কাপ\nMontana won 3–2 
+ on penalties.
+LOCATION:Stadion Akademik\, Svishtov
+END:VEVENT
+BEGIN:VEVENT
 UID:bulgariancup-20261004-benkovski-isperih-akademik-svishtov-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
 SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | প্র
@@ -20,7 +120,7 @@ DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261004-benkovski-isperih-akademik-svishtov@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261004T120000Z
 DTEND:20261004T134500Z
 SUMMARY:Benkovski Isperih 0-3 Akademik Svishtov
@@ -29,7 +129,7 @@ LOCATION:Gradski stadion\, Isperih
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-akademik-svishtov-slavia-sofia-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SVISHTOV | বুলগেরিয়ান কাপ | রাউ
@@ -40,7 +140,7 @@ DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-akademik-svishtov-slavia-sofia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T120000Z
 DTEND:20261017T134500Z
 SUMMARY:Akademik Svishtov 0-3 Slavia Sofia

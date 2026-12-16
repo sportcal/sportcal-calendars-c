@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Club Latino Español · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150214-club-latino-espanol-jfc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:CLUB LATINO ESPAÑOL | 핀란드 컵 | 두 번째 라운드 | 🏟
+ ️ | JFC 🇫🇮
+DESCRIPTION:킥오프: 10:00 (Europe/Madrid) · 핀란드 컵\n경기장: T
+ ali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150214-club-latino-espanol-jfc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150214T090000Z
+DTEND:20150214T104500Z
+SUMMARY:Club Latino Español 2-2 JFC
+DESCRIPTION:핀란드 컵\nJFC won 3–2 on penalties.
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

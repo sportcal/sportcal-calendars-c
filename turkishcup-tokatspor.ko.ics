@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tokatspor · 튀르키예컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170919-tokatspor-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:TOKATSPOR | 튀르키예컵 | 세 번째 라운드 | 🏟️ | Kahr
+ amanmaraşspor 🇹🇷
+DESCRIPTION:튀르키예컵
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-tokatspor-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Tokatspor 0-1 Kahramanmaraşspor
+DESCRIPTION:튀르키예컵\n연장전 끝에.
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-nazilli-belediyespor-tokatspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:TOKATSPOR | 튀르키예컵 | 세 번째 라운드 | ✈️ | Nazil
+ li Belediyespor 🇹🇷
+DESCRIPTION:튀르키예컵
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-nazilli-belediyespor-tokatspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Nazilli Belediyespor 5-0 Tokatspor
+DESCRIPTION:튀르키예컵
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201015-tokatspor-erbaaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201015
+DTEND;VALUE=DATE:20201016
+SUMMARY:TOKATSPOR | 튀르키예컵 | 첫 번째 라운드 | 🏟️ | Erba
+ aspor 🇹🇷
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Tokat Gaziosmanpaşa\, Tokat
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201015-tokatspor-erbaaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201015T113000Z
+DTEND:20201015T131500Z
+SUMMARY:Tokatspor 1-2 Erbaaspor
+DESCRIPTION:튀르키예컵
+LOCATION:Tokat Gaziosmanpaşa\, Tokat
+END:VEVENT
+END:VCALENDAR

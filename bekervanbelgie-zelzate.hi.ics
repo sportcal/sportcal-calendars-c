@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zelzate · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-lommel-zelzate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:ZELZATE | बेल्जियन कप | पाँचवाँ 
+ दौर | ✈️ | Lommel 🇧🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Soevereinstadion\, Lommel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-lommel-zelzate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:Lommel 3-2 Zelzate
+DESCRIPTION:बेल्जियन कप
+LOCATION:Soevereinstadion\, Lommel
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokomotiv 1929 Mezdra · বুলগেরিয়ান ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20121031-lokomotiv-1929-mezdra-kaliakra-kavarna-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:LOKOMOTIV 1929 MEZDRA | বুলগেরিয়ান কাপ
+  | First legs | 🏟️ | Kaliakra Kavarna 🇧🇬
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121031-lokomotiv-1929-mezdra-kaliakra-kavarna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T130000Z
+DTEND:20121031T144500Z
+SUMMARY:Lokomotiv 1929 Mezdra 4-0 Kaliakra Kavarna
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121124-kaliakra-kavarna-lokomotiv-1929-mezdra-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121124
+DTEND;VALUE=DATE:20121125
+SUMMARY:LOKOMOTIV 1929 MEZDRA | বুলগেরিয়ান কাপ
+  | Second legs | ✈️ | Kaliakra Kavarna 🇧🇬
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Kavarna\, Kavarna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121124-kaliakra-kavarna-lokomotiv-1929-mezdra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121124T110000Z
+DTEND:20121124T124500Z
+SUMMARY:Kaliakra Kavarna 4-1 Lokomotiv 1929 Mezdra
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Kavarna\, Kavarna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121202-beroe-stara-zagora-lokomotiv-1929-mezdra-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121202
+DTEND;VALUE=DATE:20121203
+SUMMARY:LOKOMOTIV 1929 MEZDRA | বুলগেরিয়ান কাপ
+  | First legs | ✈️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Beroe\, Stara Zago
+ ra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121202-beroe-stara-zagora-lokomotiv-1929-mezdra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121202T120000Z
+DTEND:20121202T134500Z
+SUMMARY:Beroe Stara Zagora 4-0 Lokomotiv 1929 Mezdra
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Beroe\, Stara Zagora
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121215-lokomotiv-1929-mezdra-beroe-stara-zagora-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121215
+DTEND;VALUE=DATE:20121216
+SUMMARY:LOKOMOTIV 1929 MEZDRA | বুলগেরিয়ান কাপ
+  | Second legs | 🏟️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20121215-lokomotiv-1929-mezdra-beroe-stara-zagora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121215T110000Z
+DTEND:20121215T124500Z
+SUMMARY:Lokomotiv 1929 Mezdra 1-4 Beroe Stara Zagora
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150923-lokomotiv-1929-mezdra-ludogorets-razgrad-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:LOKOMOTIV 1929 MEZDRA | বুলগেরিয়ান কাপ
+  | প্রথম রাউন্ড | 🏟️ | Ludogorets Razgrad 🇧
+ 🇬
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · বুলগেরি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Lokomotiv\
+ , Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150923-lokomotiv-1929-mezdra-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T130000Z
+DTEND:20150923T144500Z
+SUMMARY:Lokomotiv 1929 Mezdra 0-5 Ludogorets Razgrad
+DESCRIPTION:বুলগেরিয়ান কাপ
+LOCATION:Stadion Lokomotiv\, Mezdra
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,43 @@ X-WR-CALNAME:Pentwynmawr Athletic · Wales 컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20210710-pentwynmawr-athletic-abertillery-excelsiors-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:PENTWYNMAWR ATHLETIC | Wales 컵 | South | 🏟️ | Abertillery Ex
+ celsiors 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210710-pentwynmawr-athletic-abertillery-excelsiors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210710
+DTEND;VALUE=DATE:20210711
+SUMMARY:Pentwynmawr Athletic 1-8 Abertillery Excelsiors
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-machen-pentwynmawr-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:PENTWYNMAWR ATHLETIC | Wales 컵 | South East | ✈️ | Machen 
+ 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-machen-pentwynmawr-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Machen 3-2 Pentwynmawr Athletic
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-monmouth-town-pentwynmawr-athletic-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:PENTWYNMAWR ATHLETIC | Wales 컵 | 첫 번째 예선 라운드 | 
@@ -17,7 +52,7 @@ DESCRIPTION:Wales 컵\n경기장: Chippenham Park\, Monmouth\, Monmouth
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-monmouth-town-pentwynmawr-athletic@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Monmouth Town 1-0 Pentwynmawr Athletic

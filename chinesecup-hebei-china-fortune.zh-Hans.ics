@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hebei China Fortune · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150708
+DTEND;VALUE=DATE:20150709
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第四轮 | 🏟️ | Jiangsu Guo
+ xin-Sainty 🇨🇳
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 中国足协杯\n球场: Qinhu
+ angdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20150708-hebei-china-fortune-jiangsu-guoxin-sainty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150708T120000Z
+DTEND:20150708T134500Z
+SUMMARY:Hebei China Fortune 1-2 Jiangsu Guoxin-Sainty
+DESCRIPTION:中国足协杯
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第二轮 | ✈️ | Guangxi Long
+ guida 🇨🇳
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 中国足协杯\n球场: Guang
+ xi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T120000Z
+DTEND:20160415T134500Z
+SUMMARY:Guangxi Longguida 0-2 Hebei China Fortune
+DESCRIPTION:中国足协杯
+LOCATION:Guangxi Sports Center\, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第三轮 | 🏟️ | Shanghai Sh
+ enxin 🇨🇳
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 中国足协杯\n球场: Qinhu
+ angdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-hebei-china-fortune-shanghai-shenxin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160513T120000Z
+DTEND:20160513T134500Z
+SUMMARY:Hebei China Fortune 0-0 Shanghai Shenxin
+DESCRIPTION:中国足协杯\nHebei China Fortune won 2–1 on penalties.
+LOCATION:Qinhuangdao Olympic Sports Center Stadium\, Qinhuangdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第三轮 | ✈️ | Shenzhen FC 
+ 🇨🇳
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 中国足协杯\n球场: Shenz
+ hen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-shenzhen-fc-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T113000Z
+DTEND:20170502T131500Z
+SUMMARY:Shenzhen FC 0-1 Hebei China Fortune
+DESCRIPTION:中国足协杯
+LOCATION:Shenzhen Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170621
+DTEND;VALUE=DATE:20170622
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第四轮 | ✈️ | Guangzhou Ev
+ ergrande Taobao 🇨🇳
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 中国足协杯\n球场: Tianh
+ e Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170621-guangzhou-evergrande-taobao-hebei-china-fortune@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170621T120000Z
+DTEND:20170621T134500Z
+SUMMARY:Guangzhou Evergrande Taobao 1-0 Hebei China Fortune
+DESCRIPTION:中国足协杯
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:HEBEI CHINA FORTUNE | 足总杯 | 第一轮 | ✈️ | Wuhan Zall 
+ 🇨🇳
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 中国足协杯\n球场: Suzho
+ u Olympic Sports Centre\, Suzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20200919-wuhan-zall-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T100000Z
+DTEND:20200919T114500Z
+SUMMARY:Wuhan Zall 1-1 Hebei China Fortune
+DESCRIPTION:中国足协杯\nWuhan Zall won 4–3 on penalties.
+LOCATION:Suzhou Olympic Sports Centre\, Suzhou
+END:VEVENT
+END:VCALENDAR

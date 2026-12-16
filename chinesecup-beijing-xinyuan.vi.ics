@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beijing Xinyuan · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20160415-dalian-transcendence-beijing-xinyuan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:BEIJING XINYUAN | Cúp FA | Vòng thứ hai | ✈️ | Dalian Trans
+ cendence 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 09:00 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-dalian-transcendence-beijing-xinyuan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T070000Z
+DTEND:20160415T084500Z
+SUMMARY:Dalian Transcendence 1-1 Beijing Xinyuan
+DESCRIPTION:Cúp FA Trung Quốc\nDalian Transcendence won 5–3 on penalti
+ es.
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+END:VCALENDAR

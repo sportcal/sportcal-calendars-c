@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sobradinho · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20130418-sobradinho-botafogo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130418
+DTEND;VALUE=DATE:20130419
+SUMMARY:SOBRADINHO | โกปา ดู บราซิล | รอบแ
+ รก - เลกแรก | 🏟️ | Botafogo 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Bezerrão\, Gama
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130418-sobradinho-botafogo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T223000Z
+DTEND:20130418T001500Z
+SUMMARY:Sobradinho 0-0 Botafogo
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Bezerrão\, Gama
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130425-botafogo-sobradinho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130425
+DTEND;VALUE=DATE:20130426
+SUMMARY:SOBRADINHO | โกปา ดู บราซิล | รอบแ
+ รก - เลกที่สอง | ✈️ | Botafogo 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Raulino de Oliveira\
+ , Volta Redonda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130425-botafogo-sobradinho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130424T223000Z
+DTEND:20130425T001500Z
+SUMMARY:Botafogo 2-0 Sobradinho
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Raulino de Oliveira\, Volta Redonda
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-sobradinho-america-de-natal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:SOBRADINHO | โกปา ดู บราซิล | First Stage |
+  🏟️ | América de Natal 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Augustinho Lima\, So
+ bradinho
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-sobradinho-america-de-natal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190206T233000Z
+DTEND:20190207T011500Z
+SUMMARY:Sobradinho 0-0 América de Natal
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Augustinho Lima\, Sobradinho
+END:VEVENT
+END:VCALENDAR

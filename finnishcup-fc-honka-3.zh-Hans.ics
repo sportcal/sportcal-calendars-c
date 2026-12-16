@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Honka/3 · 芬兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150214-fc-honka-3-allianssi-vantaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:FC HONKA/3 | 芬兰杯 | 第二轮 | 🏟️ | Allianssi Vantaa 
+ 🇫🇮
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 芬兰杯\n球场: Tapiola 1 T
+ N\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150214-fc-honka-3-allianssi-vantaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150214T120000Z
+DTEND:20150214T134500Z
+SUMMARY:FC Honka/3 0-2 Allianssi Vantaa
+DESCRIPTION:芬兰杯
+LOCATION:Tapiola 1 TN\, Espoo
+END:VEVENT
+END:VCALENDAR

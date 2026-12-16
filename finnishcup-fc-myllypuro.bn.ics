@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Myllypuro · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:FC MYLLYPURO | ফিনল্যান্ড কাপ | তৃত
+ ীয় রাউন্ড | ✈️ | FC Kontu 🇫🇮
+DESCRIPTION:কিকঅফ: 09:45 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tali halli TN\, Helsi
+ nki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150307T084500Z
+DTEND:20150307T103000Z
+SUMMARY:FC Kontu 1-6 FC Myllypuro
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-fc-myllypuro-pk-keski-uusimaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:FC MYLLYPURO | ফিনল্যান্ড কাপ | চতু
+ র্থ রাউন্ড | 🏟️ | PK Keski-Uusimaa 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kartano TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-fc-myllypuro-pk-keski-uusimaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150314T160000Z
+DTEND:20150314T174500Z
+SUMMARY:FC Myllypuro 0-1 PK Keski-Uusimaa
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kartano TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

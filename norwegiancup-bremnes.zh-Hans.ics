@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bremnes · 挪威杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20220518-bremnes-ygarden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:BREMNES | 挪威杯 | 第一轮 | 🏟️ | Øygarden 🇳🇴
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 挪威杯\n球场: Sentralidre
+ ttsanlegget\, Svortland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-bremnes-ygarden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Bremnes 2-5 Øygarden
+DESCRIPTION:挪威杯
+LOCATION:Sentralidrettsanlegget\, Svortland
+END:VEVENT
+END:VCALENDAR

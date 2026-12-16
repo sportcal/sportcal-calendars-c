@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nurmijärven Jalkapalloseura · Piala Finland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220409-nurmijarven-jalkapalloseura-jarvenpaan-palloseura-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:NURMIJÄRVEN JALKAPALLOSEURA | Piala Finland | Pusingan ketiga - Gr
+ up 4 | 🏟️ | Järvenpään Palloseura 🇫🇮
+DESCRIPTION:Sepak mula: 15:30 (Europe/Madrid) · Piala Finland\nStadium: Kl
+ aukkalan urheilualue TN\, Klaukkala\, Nurmijärvi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-nurmijarven-jalkapalloseura-jarvenpaan-palloseura@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220409T133000Z
+DTEND:20220409T151500Z
+SUMMARY:Nurmijärven Jalkapalloseura 1-4 Järvenpään Palloseura
+DESCRIPTION:Piala Finland
+LOCATION:Klaukkalan urheilualue TN\, Klaukkala\, Nurmijärvi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-fc-futura-nurmijarven-jalkapalloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:NURMIJÄRVEN JALKAPALLOSEURA | Piala Finland | Pusingan 3 - Grup 1 
+ | ✈️ | FC Futura 🇫🇮
+DESCRIPTION:Piala Finland\nStadium: Borgå Bollplan\, Porvoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230428-fc-futura-nurmijarven-jalkapalloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:FC Futura 3-2 Nurmijärven Jalkapalloseura
+DESCRIPTION:Piala Finland
+LOCATION:Borgå Bollplan\, Porvoo
+END:VEVENT
+END:VCALENDAR

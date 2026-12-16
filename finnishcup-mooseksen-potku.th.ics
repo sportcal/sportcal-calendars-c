@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mooseksen Potku · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220305-mooseksen-potku-vjs-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:MOOSEKSEN POTKU | ถ้วย ฟินแลนด์ | รอบ
+ แรก - Grup 3 | 🏟️ | VJS/2 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Töölön Pallokenttä 1\, Hel
+ sinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-mooseksen-potku-vjs-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T170000Z
+DTEND:20220305T184500Z
+SUMMARY:Mooseksen Potku 0-12 VJS/2
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Töölön Pallokenttä 1\, Helsinki
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,344 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kahramanmaraşspor · 土耳其盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170919-tokatspor-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第三輪 | ✈️ | Tokatspor 
+ 🇹🇷
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-tokatspor-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Tokatspor 0-1 Kahramanmaraşspor
+DESCRIPTION:土耳其盃\n加時賽後。
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-kahramanmarasspor-caykur-rizespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第四輪 | 🏟️ | Çaykur R
+ izespor 🇹🇷
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171024-kahramanmarasspor-caykur-rizespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:Kahramanmaraşspor 1-0 Çaykur Rizespor
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-kahramanmarasspor-istanbul-basaksehir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171130
+DTEND;VALUE=DATE:20171201
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第五輪 - 首回合 | 🏟️
+  | İstanbul Başakşehir 🇹🇷
+DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 土耳其盃\n球場: 12 Şuba
+ t\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171130-kahramanmarasspor-istanbul-basaksehir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171130T133000Z
+DTEND:20171130T151500Z
+SUMMARY:Kahramanmaraşspor 1-3 İstanbul Başakşehir
+DESCRIPTION:土耳其盃
+LOCATION:12 Şubat\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-istanbul-basaksehir-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第五輪 - 次回合 | ✈️ 
+ | İstanbul Başakşehir 🇹🇷
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 土耳其盃\n球場: Başakş
+ ehir Fatih Terim\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-istanbul-basaksehir-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171214T170000Z
+DTEND:20171214T184500Z
+SUMMARY:İstanbul Başakşehir 1-0 Kahramanmaraşspor
+DESCRIPTION:土耳其盃
+LOCATION:Başakşehir Fatih Terim\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-kahramanmarasspor-kemerspor-2003-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第三輪 | 🏟️ | Kemerspor
+  2003 🇹🇷
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-kahramanmarasspor-kemerspor-2003@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Kahramanmaraşspor 2-0 Kemerspor 2003
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-kahramanmarasspor-atiker-konyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第四輪 | 🏟️ | Atiker Ko
+ nyaspor 🇹🇷
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181031-kahramanmarasspor-atiker-konyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:Kahramanmaraşspor 3-0 Atiker Konyaspor
+DESCRIPTION:土耳其盃
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-alanyaspor-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第五輪 - 首回合 | ✈️ 
+ | Alanyaspor 🇹🇷
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 土耳其盃\n球場: Bahçeş
+ ehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181204-alanyaspor-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T153000Z
+DTEND:20181204T171500Z
+SUMMARY:Alanyaspor 7-2 Kahramanmaraşspor
+DESCRIPTION:土耳其盃
+LOCATION:Bahçeşehir Okulları\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kahramanmarasspor-alanyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第五輪 - 次回合 | 🏟️
+  | Alanyaspor 🇹🇷
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 土耳其盃\n球場: 12 Şuba
+ t\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kahramanmarasspor-alanyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T120000Z
+DTEND:20181219T134500Z
+SUMMARY:Kahramanmaraşspor 2-1 Alanyaspor
+DESCRIPTION:土耳其盃
+LOCATION:12 Şubat\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-kahramanmarasspor-somaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第三輪 | 🏟️ | Somaspor 
+ 🇹🇷
+DESCRIPTION:開賽: 11:00 (Europe/Madrid) · 土耳其盃\n球場: 12 Şuba
+ t\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-kahramanmarasspor-somaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201105T100000Z
+DTEND:20201105T114500Z
+SUMMARY:Kahramanmaraşspor 2-0 Somaspor
+DESCRIPTION:土耳其盃
+LOCATION:12 Şubat\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-boluspor-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第四輪 | ✈️ | Boluspor 
+ 🇹🇷
+DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 土耳其盃\n球場: Bolu Ata
+ türk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-boluspor-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201124T113000Z
+DTEND:20201124T131500Z
+SUMMARY:Boluspor 2-1 Kahramanmaraşspor
+DESCRIPTION:土耳其盃
+LOCATION:Bolu Atatürk\, Bolu
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211028-umraniyespor-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第三輪 | ✈️ | Ümraniyes
+ por 🇹🇷
+DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 土耳其盃\n球場: Ümraniy
+ e Belediyesi İlçe\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211028-umraniyespor-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211028T100000Z
+DTEND:20211028T114500Z
+SUMMARY:Ümraniyespor 3-1 Kahramanmaraşspor
+DESCRIPTION:土耳其盃
+LOCATION:Ümraniye Belediyesi İlçe\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220915-nigde-anadolu-fk-kahramanmarasspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220915
+DTEND;VALUE=DATE:20220916
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第一輪 | ✈️ | Niğde Ana
+ dolu FK 🇹🇷
+DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 土耳其盃\n球場: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220915-nigde-anadolu-fk-kahramanmarasspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220915T100000Z
+DTEND:20220915T114500Z
+SUMMARY:Niğde Anadolu FK 3-2 Kahramanmaraşspor
+DESCRIPTION:土耳其盃
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240911-kahramanmarasspor-nevsehir-belediyespor-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240911
+DTEND;VALUE=DATE:20240912
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第一輪 | 🏟️ | Nevşehir
+  Belediyespor 🇹🇷
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 土耳其盃\n球場: Batıpar
+ k Adem Şahan\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240911-kahramanmarasspor-nevsehir-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240911T110000Z
+DTEND:20240911T124500Z
+SUMMARY:Kahramanmaraşspor 1-0 Nevşehir Belediyespor
+DESCRIPTION:土耳其盃
+LOCATION:Batıpark Adem Şahan\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-kahramanmarasspor-corluspor-1947-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第二輪 | 🏟️ | Çorluspo
+ r 1947 🇹🇷
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 土耳其盃\n球場: Batıpar
+ k Adem Şahan\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-kahramanmarasspor-corluspor-1947@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Kahramanmaraşspor 0-3 Çorluspor 1947
+DESCRIPTION:土耳其盃
+LOCATION:Batıpark Adem Şahan\, Kahramanmaras
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250904-kahramanmarasspor-osmaniyespor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250904
+DTEND;VALUE=DATE:20250905
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第一輪 | 🏟️ | Osmaniyes
+ por FK 🇹🇷
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 土耳其盃\n球場: Merkez 1
+  Nolu Sentetik\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250904-kahramanmarasspor-osmaniyespor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250904T110000Z
+DTEND:20250904T124500Z
+SUMMARY:Kahramanmaraşspor 1-0 Osmaniyespor FK
+DESCRIPTION:土耳其盃
+LOCATION:Merkez 1 Nolu Sentetik\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kahramanmarasspor-karaman-futbol-kulubu-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第二輪 | 🏟️ | Karaman F
+ utbol Kulübü 🇹🇷
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 土耳其盃\n球場: Merkez 1
+  Nolu\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kahramanmarasspor-karaman-futbol-kulubu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T113000Z
+DTEND:20250917T131500Z
+SUMMARY:Kahramanmaraşspor 1-0 Karaman Futbol Kulübü
+DESCRIPTION:土耳其盃
+LOCATION:Merkez 1 Nolu\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251028-kahramanmarasspor-umraniyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第三輪 | 🏟️ | Ümraniye
+ spor 🇹🇷
+DESCRIPTION:開賽: 11:30 (Europe/Madrid) · 土耳其盃\n球場: Batıpar
+ k Adem Şahan Stadium\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251028-kahramanmarasspor-umraniyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T103000Z
+DTEND:20251028T121500Z
+SUMMARY:Kahramanmaraşspor 4-0 Ümraniyespor
+DESCRIPTION:土耳其盃
+LOCATION:Batıpark Adem Şahan Stadium\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-kahramanmarasspor-erzurumspor-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:KAHRAMANMARAŞSPOR | 土耳其盃 | 第四輪 | 🏟️ | Erzurumsp
+ or FK 🇹🇷
+DESCRIPTION:開賽: 11:30 (Europe/Madrid) · 土耳其盃\n球場: Batıpar
+ k Adem Şahan Stadium\, Kahramanmaraş
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-kahramanmarasspor-erzurumspor-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T103000Z
+DTEND:20251203T121500Z
+SUMMARY:Kahramanmaraşspor 1-3 Erzurumspor FK
+DESCRIPTION:土耳其盃
+LOCATION:Batıpark Adem Şahan Stadium\, Kahramanmaraş
+END:VEVENT
+END:VCALENDAR

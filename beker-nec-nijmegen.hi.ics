@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NEC Nijmegen · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20131029-fc-eindhoven-nec-nijmegen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131029
+DTEND;VALUE=DATE:20131030
+SUMMARY:NEC NIJMEGEN | केएनवीबी बेकर | तीसर
+ ा दौर | ✈️ | FC Eindhoven 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Jan Louwers Stadion\, Eindh
+ oven
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131029-fc-eindhoven-nec-nijmegen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131029T190000Z
+DTEND:20131029T204500Z
+SUMMARY:FC Eindhoven 0-1 NEC Nijmegen
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Jan Louwers Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210121-nec-nijmegen-1-fortuna-sittard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210121
+DTEND;VALUE=DATE:20210122
+SUMMARY:NEC NIJMEGEN | केएनवीबी बेकर | राउं
+ ड ऑफ़ 16 | 🏟️ | Fortuna Sittard 🇳🇱
+DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Stadion de Goffert\, Nijmeg
+ en
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210121-nec-nijmegen-1-fortuna-sittard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210121T174500Z
+DTEND:20210121T193000Z
+SUMMARY:NEC Nijmegen 3-2 Fortuna Sittard
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Stadion de Goffert\, Nijmegen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210217-nec-nijmegen-vvv-venlo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210217
+DTEND;VALUE=DATE:20210218
+SUMMARY:NEC NIJMEGEN | केएनवीबी बेकर | क्वा
+ र्टर फाइनल | 🏟️ | VVV-Venlo 🇳🇱
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Erve Asito\, Almelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210217-nec-nijmegen-vvv-venlo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210217T153000Z
+DTEND:20210217T171500Z
+SUMMARY:NEC Nijmegen 1-2 VVV-Venlo
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Erve Asito\, Almelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240117-nec-nijmegen-1-go-ahead-eagles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240117
+DTEND;VALUE=DATE:20240118
+SUMMARY:NEC NIJMEGEN | केएनवीबी बेकर | राउं
+ ड ऑफ़ 16 | 🏟️ | Go Ahead Eagles 🇳🇱
+DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Goffertstadion\, Nijmegen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240117-nec-nijmegen-1-go-ahead-eagles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240117T174500Z
+DTEND:20240117T193000Z
+SUMMARY:NEC Nijmegen 2-1 Go Ahead Eagles
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Goffertstadion\, Nijmegen
+END:VEVENT
+END:VCALENDAR

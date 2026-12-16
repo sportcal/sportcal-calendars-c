@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kırıkkale FK · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20250916-k-r-kkale-fk-manisa-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250916
+DTEND;VALUE=DATE:20250917
+SUMMARY:KIRIKKALE FK | তুর্কি কাপ | দ্বিতীয
+ ় রাউন্ড | 🏟️ | Manisa FK 🇹🇷
+DESCRIPTION:কিকঅফ: 14:30 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Başpınar Stadium\, Kırıkkal
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250916-k-r-kkale-fk-manisa-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250916T123000Z
+DTEND:20250916T141500Z
+SUMMARY:Kırıkkale FK 0-2 Manisa FK
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Başpınar Stadium\, Kırıkkale
+END:VEVENT
+END:VCALENDAR

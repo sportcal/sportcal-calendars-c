@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lechia Tomaszów Mazowiecki · 波蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20130713-lechia-tomaszow-mazowiecki-mks-kluczbork-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:LECHIA TOMASZÓW MAZOWIECKI | 波蘭盃 | Extra preliminary round |
+  🏟️ | MKS Kluczbork 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130713-lechia-tomaszow-mazowiecki-mks-kluczbork@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130713
+DTEND;VALUE=DATE:20130714
+SUMMARY:Lechia Tomaszów Mazowiecki 2-1 MKS Kluczbork
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130717-lechia-tomaszow-mazowiecki-chrobry-g-ogow-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:LECHIA TOMASZÓW MAZOWIECKI | 波蘭盃 | 預賽輪 | 🏟️ | Chr
+ obry Głogów 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130717-lechia-tomaszow-mazowiecki-chrobry-g-ogow@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130717
+DTEND;VALUE=DATE:20130718
+SUMMARY:Lechia Tomaszów Mazowiecki 2-1 Chrobry Głogów
+DESCRIPTION:波蘭盃\n加時賽後。
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-lechia-tomaszow-mazowiecki-gks-tychy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:LECHIA TOMASZÓW MAZOWIECKI | 波蘭盃 | 第一輪 | 🏟️ | GKS
+  Tychy 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130724-lechia-tomaszow-mazowiecki-gks-tychy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130724
+DTEND;VALUE=DATE:20130725
+SUMMARY:Lechia Tomaszów Mazowiecki 1-2 GKS Tychy
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-pelikan-owicz-lechia-tomaszow-mazowiecki-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:LECHIA TOMASZÓW MAZOWIECKI | 波蘭盃 | 第一預賽輪 | ✈️ 
+ | Pelikan Łowicz 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-pelikan-owicz-lechia-tomaszow-mazowiecki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:Pelikan Łowicz 0-0 Lechia Tomaszów Mazowiecki
+DESCRIPTION:波蘭盃\nPelikan Łowicz won 7–6 on penalties. After extra 
+ time.
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160716-lechia-tomaszow-mazowiecki-stal-mielec-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:LECHIA TOMASZÓW MAZOWIECKI | 波蘭盃 | 預賽輪 | 🏟️ | Sta
+ l Mielec 🇵🇱
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Tomaszów Mazowiecki
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160716-lechia-tomaszow-mazowiecki-stal-mielec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160716T150000Z
+DTEND:20160716T164500Z
+SUMMARY:Lechia Tomaszów Mazowiecki 0-2 Stal Mielec
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Tomaszów Mazowiecki
+END:VEVENT
+END:VCALENDAR

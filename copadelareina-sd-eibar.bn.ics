@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SD Eibar · কোপা দে লা রেইনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20251221-madrid-cff-sd-eibar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:SD EIBAR | কোপা দে লা রেইনা | রাউ
+ ন্ড অব 16 | ✈️ | Madrid CFF 🇪🇸
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Estadio Fernando T
+ orres\, Fuenlabrada
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251221-madrid-cff-sd-eibar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T110000Z
+DTEND:20251221T124500Z
+SUMMARY:Madrid CFF 3-2 SD Eibar
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Estadio Fernando Torres\, Fuenlabrada
+END:VEVENT
+END:VCALENDAR

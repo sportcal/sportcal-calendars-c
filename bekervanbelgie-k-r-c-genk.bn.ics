@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:K.R.C. Genk · বেলজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-sint-eloois-winkel-k-r-c-genk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:K.R.C. GENK | বেলজিয়ান কাপ | ষষ্ঠ 
+ রাউন্ড | ✈️ | Sint-Eloois-Winkel 🇧🇪
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Sportpark Terschueren\, 
+ Sint-Eloois-Winkel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211027-sint-eloois-winkel-k-r-c-genk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T180000Z
+DTEND:20211027T194500Z
+SUMMARY:Sint-Eloois-Winkel 0-6 K.R.C. Genk
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Sportpark Terschueren\, Sint-Eloois-Winkel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211201-k-r-c-genk-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:K.R.C. GENK | বেলজিয়ান কাপ | সপ্ত
+ ম রাউন্ড | 🏟️ | Club Brugge 🇧🇪
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · বেলজিয়
+ ান কাপ\nস্টেডিয়াম: Cegeka Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20211201-k-r-c-genk-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T194500Z
+DTEND:20211201T213000Z
+SUMMARY:K.R.C. Genk 3-3 Club Brugge
+DESCRIPTION:বেলজিয়ান কাপ\nClub Brugge won 5–3 on
+  penalties.
+LOCATION:Cegeka Arena\, Genk
+END:VEVENT
+END:VCALENDAR

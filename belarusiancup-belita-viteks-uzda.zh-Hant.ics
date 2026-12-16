@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belita-Viteks Uzda · 白俄羅斯盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20140525-osipovichi-belita-viteks-uzda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140525
+DTEND;VALUE=DATE:20140526
+SUMMARY:BELITA-VITEKS UZDA | 白俄羅斯盃 | 第一輪 | ✈️ | Osipovi
+ chi 🇧🇾
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 白俄羅斯盃\n球場: Yunos
+ t Stadium\, Osipovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-osipovichi-belita-viteks-uzda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140525T130000Z
+DTEND:20140525T144500Z
+SUMMARY:Osipovichi 1-2 Belita-Viteks Uzda
+DESCRIPTION:白俄羅斯盃
+LOCATION:Yunost Stadium\, Osipovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-belita-viteks-uzda-zvezda-bgu-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140611
+DTEND;VALUE=DATE:20140612
+SUMMARY:BELITA-VITEKS UZDA | 白俄羅斯盃 | 第二輪 | 🏟️ | Zvezda
+ -BGU Minsk 🇧🇾
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 白俄羅斯盃\n球場: City 
+ Stadium\, Uzda
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-belita-viteks-uzda-zvezda-bgu-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140611T150000Z
+DTEND:20140611T164500Z
+SUMMARY:Belita-Viteks Uzda 0-5 Zvezda-BGU Minsk
+DESCRIPTION:白俄羅斯盃
+LOCATION:City Stadium\, Uzda
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-spartak-shklov-belita-viteks-uzda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:BELITA-VITEKS UZDA | 白俄羅斯盃 | 第二輪 | ✈️ | Spartak
+  Shklov 🇧🇾
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 白俄羅斯盃\n球場: Spart
+ ak Stadium\, Shklov
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-spartak-shklov-belita-viteks-uzda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150610T143000Z
+DTEND:20150610T161500Z
+SUMMARY:Spartak Shklov 2-1 Belita-Viteks Uzda
+DESCRIPTION:白俄羅斯盃
+LOCATION:Spartak Stadium\, Shklov
+END:VEVENT
+END:VCALENDAR

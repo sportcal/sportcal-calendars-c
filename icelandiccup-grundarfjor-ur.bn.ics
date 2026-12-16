@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grundarfjörður · আইসল্যান্ড কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20120504-ih-grundarfjor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120504
+DTEND;VALUE=DATE:20120505
+SUMMARY:GRUNDARFJÖRÐUR | আইসল্যান্ড কাপ | প
+ ্রথম রাউন্ড | ✈️ | ÍH 🇮🇸
+DESCRIPTION:আইসল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120504-ih-grundarfjor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120504
+DTEND;VALUE=DATE:20120505
+SUMMARY:ÍH 2-1 Grundarfjörður
+DESCRIPTION:আইসল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130504
+DTEND;VALUE=DATE:20130505
+SUMMARY:GRUNDARFJÖRÐUR | আইসল্যান্ড কাপ | প
+ ্রথম রাউন্ড | ✈️ | Kóngarnir 🇮🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Framvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130504-kongarnir-grundarfjor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130504T140000Z
+DTEND:20130504T154500Z
+SUMMARY:Kóngarnir 1-4 Grundarfjörður
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Framvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-reynir-s-grundarfjor-ur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130514
+DTEND;VALUE=DATE:20130515
+SUMMARY:GRUNDARFJÖRÐUR | আইসল্যান্ড কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | Reynir S. 🇮🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Sandgerðisvöllur\, 
+ Sandgerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130514-reynir-s-grundarfjor-ur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130514T190000Z
+DTEND:20130514T204500Z
+SUMMARY:Reynir S. 7-0 Grundarfjörður
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Sandgerðisvöllur\, Sandgerði
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-grundarfjor-ur-vatnaliljur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:GRUNDARFJÖRÐUR | আইসল্যান্ড কাপ | প
+ ্রথম রাউন্ড | 🏟️ | Vatnaliljur 🇮🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Akraneshöllin\, Akra
+ nes
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-grundarfjor-ur-vatnaliljur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T180000Z
+DTEND:20140503T194500Z
+SUMMARY:Grundarfjörður 5-1 Vatnaliljur
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Akraneshöllin\, Akranes
+END:VEVENT
+END:VCALENDAR

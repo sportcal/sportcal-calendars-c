@@ -7,8 +7,43 @@ X-WR-CALNAME:Houtvenne · 比利時盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20240908-lierse-kempenzonen-houtvenne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:HOUTVENNE | 比利時盃 | 第六輪 | ✈️ | Lierse Kempenzonen 
+ 🇧🇪
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 比利時盃
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-lierse-kempenzonen-houtvenne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T140000Z
+DTEND:20240908T154500Z
+SUMMARY:Lierse Kempenzonen 3-2 Houtvenne
+DESCRIPTION:比利時盃
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-houtvenne-seraing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250905
+DTEND;VALUE=DATE:20250906
+SUMMARY:HOUTVENNE | 比利時盃 | 第六輪 | 🏟️ | Seraing 🇧🇪
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 比利時盃\n球場: Camp Wes
+ tel Terrain 1\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-houtvenne-seraing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250905T183000Z
+DTEND:20250905T201500Z
+SUMMARY:Houtvenne 0-2 Seraing
+DESCRIPTION:比利時盃
+LOCATION:Camp Westel Terrain 1\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-lokeren-houtvenne-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:HOUTVENNE | 比利時盃 | 第六輪 | ✈️ | Lokeren 🇧🇪
@@ -17,7 +52,7 @@ DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 比利時盃\n球場: Daknamst
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-lokeren-houtvenne@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Lokeren 5-0 Houtvenne

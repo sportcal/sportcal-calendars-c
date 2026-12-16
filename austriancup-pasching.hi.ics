@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pasching · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110724-lask-juniors-pasching-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110724
+DTEND;VALUE=DATE:20110725
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | प्रार
+ ंभिक दौर | ✈️ | LASK Juniors 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110724-lask-juniors-pasching@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110724
+DTEND;VALUE=DATE:20110725
+SUMMARY:LASK Juniors 1-1 Pasching
+DESCRIPTION:ऑस्ट्रियाई कप\nLASK Juniors won 6–5 o
+ n penalties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-pasching-austria-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | पहला द
+ ौर | 🏟️ | Austria Salzburg 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-pasching-austria-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Pasching 2-1 Austria Salzburg
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-pasching-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | दूसरा 
+ दौर | 🏟️ | Austria Lustenau 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120925-pasching-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120925
+DTEND;VALUE=DATE:20120926
+SUMMARY:Pasching 3-2 Austria Lustenau
+DESCRIPTION:ऑस्ट्रियाई कप\nअतिरिक्त
+  समय के बाद।
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20121030-pasching-austria-klagenfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121030
+DTEND;VALUE=DATE:20121031
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | तीसरा 
+ दौर | 🏟️ | Austria Klagenfurt 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20121030-pasching-austria-klagenfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121030
+DTEND;VALUE=DATE:20121031
+SUMMARY:Pasching 2-1 Austria Klagenfurt
+DESCRIPTION:ऑस्ट्रियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130416-rapid-wien-pasching-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130416
+DTEND;VALUE=DATE:20130417
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | क्वार
+ ्टर फाइनल | ✈️ | Rapid Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Gerhard-Hanappi-Stadion\, V
+ ienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130416-rapid-wien-pasching@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130416T160000Z
+DTEND:20130416T174500Z
+SUMMARY:Rapid Wien 0-1 Pasching
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Gerhard-Hanappi-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130507-rb-salzburg-pasching-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130507
+DTEND;VALUE=DATE:20130508
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | सेमीफ
+ ाइनल | ✈️ | RB Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Red Bull Arena\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130507-rb-salzburg-pasching@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130507T160000Z
+DTEND:20130507T174500Z
+SUMMARY:RB Salzburg 1-2 Pasching
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Red Bull Arena\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130530-austria-wien-pasching-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+SUMMARY:PASCHING | ऑस्ट्रियाई कप | फाइनल 
+ | ✈️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Ernst-Happel-Stadion\, Vien
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20130530-austria-wien-pasching@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130530T143000Z
+DTEND:20130530T161500Z
+SUMMARY:Austria Wien 0-1 Pasching
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Ernst-Happel-Stadion\, Vienna
+END:VEVENT
+END:VCALENDAR

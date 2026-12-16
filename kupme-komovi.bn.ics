@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Komovi · মন্টিনিগ্রো কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20180829-komovi-zeta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:KOMOVI | মন্টিনিগ্রো কাপ | প্রথ
+ ম রাউন্ড | 🏟️ | Zeta 🇲🇪
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মন্টিনি
+ গ্রো কাপ\nস্টেডিয়াম: Stadion Prljanije\
+ , Andrijevica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20180829-komovi-zeta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180829T140000Z
+DTEND:20180829T154500Z
+SUMMARY:Komovi 0-6 Zeta
+DESCRIPTION:মন্টিনিগ্রো কাপ
+LOCATION:Stadion Prljanije\, Andrijevica
+END:VEVENT
+END:VCALENDAR

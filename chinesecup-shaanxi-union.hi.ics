@@ -7,8 +7,68 @@ X-WR-CALNAME:Shaanxi Union · एफए कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:chinesecup-20250419-shenzhen-2028-shaanxi-union-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:SHAANXI UNION | एफए कप | दूसरा दौर | ✈
+ ️ | Shenzhen 2028 🇨🇳
+DESCRIPTION:किकऑफ़: 10:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Shenzhen Youth Football Training 
+ Base Centre Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-shenzhen-2028-shaanxi-union@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250419T080000Z
+DTEND:20250419T094500Z
+SUMMARY:Shenzhen 2028 0-4 Shaanxi Union
+DESCRIPTION:चीनी एफए कप
+LOCATION:Shenzhen Youth Football Training Base Centre Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250520-shaanxi-union-wuhan-three-towns-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250520
+DTEND;VALUE=DATE:20250521
+SUMMARY:SHAANXI UNION | एफए कप | तीसरा दौर | 🏟
+ ️ | Wuhan Three Towns 🇨🇳
+DESCRIPTION:किकऑफ़: 09:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Weinan Sports Center Stadium\, We
+ inan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250520-shaanxi-union-wuhan-three-towns@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250520T073000Z
+DTEND:20250520T091500Z
+SUMMARY:Shaanxi Union 2-1 Wuhan Three Towns
+DESCRIPTION:चीनी एफए कप
+LOCATION:Weinan Sports Center Stadium\, Weinan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250621-shaanxi-union-yunnan-yukun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:SHAANXI UNION | एफए कप | चौथा दौर | 🏟️
+  | Yunnan Yukun 🇨🇳
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Weinan Sports Center Stadium\, We
+ inan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250621-shaanxi-union-yunnan-yukun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250621T110000Z
+DTEND:20250621T124500Z
+SUMMARY:Shaanxi Union 1-2 Yunnan Yukun
+DESCRIPTION:चीनी एफए कप
+LOCATION:Weinan Sports Center Stadium\, Weinan
+END:VEVENT
+BEGIN:VEVENT
 UID:chinesecup-20260515-shenzhen-2028-shaanxi-union-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:SHAANXI UNION | एफए कप | तीसरा दौर | ✈
@@ -19,7 +79,7 @@ DESCRIPTION:किकऑफ़: 10:00 (Europe/Madrid) · चीनी ए
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260515-shenzhen-2028-shaanxi-union@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260515T080000Z
 DTEND:20260515T094500Z
 SUMMARY:Shenzhen 2028 0-2 Shaanxi Union
@@ -28,7 +88,7 @@ LOCATION:Shenzhen Youth Football Training Base Centre Stadium\, Shenzhen
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260619-shaanxi-union-zhejiang-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260619
 DTEND;VALUE=DATE:20260620
 SUMMARY:SHAANXI UNION | एफए कप | चौथा दौर | 🏟️
@@ -39,7 +99,7 @@ DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · चीनी ए
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260619-shaanxi-union-zhejiang@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260619T110000Z
 DTEND:20260619T124500Z
 SUMMARY:Shaanxi Union 1-1 Zhejiang
@@ -49,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260722-lanzhou-longyuan-athletic-shaanxi-union-dia@sportca
  l
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260722
 DTEND;VALUE=DATE:20260723
 SUMMARY:SHAANXI UNION | एफए कप | पाँचवाँ दौर 
@@ -60,7 +120,7 @@ DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · चीनी ए
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260722-lanzhou-longyuan-athletic-shaanxi-union@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260722T120000Z
 DTEND:20260722T134500Z
 SUMMARY:Lanzhou Longyuan Athletic 2-0 Shaanxi Union

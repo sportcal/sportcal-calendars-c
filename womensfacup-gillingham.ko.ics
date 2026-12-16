@@ -1,0 +1,463 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gillingham · 여자 FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20130106-gillingham-milton-keynes-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | 🏟️ | Milton 
+ Keynes Dons 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-gillingham-milton-keynes-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Gillingham 6-1 Milton Keynes Dons
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | ✈️ | Swindon T
+ own 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-swindon-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Swindon Town 0-1 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Cinder Lane\, Fairford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-gillingham-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:GILLINGHAM | 여자 FA컵 | Fourth round proper | 🏟️ | Notting
+ ham Forest 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-gillingham-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:Gillingham 2-3 Nottingham Forest
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-queens-park-rangers-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Queens P
+ ark Rangers 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Avenue Park\, Greenford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-queens-park-rangers-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:Queens Park Rangers 1-2 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Avenue Park\, Greenford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140216-nottingham-forest-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140216
+DTEND;VALUE=DATE:20140217
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | ✈️ | Nottingha
+ m Forest 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Engine Rooms\, Hucknall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140216-nottingham-forest-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140216
+DTEND;VALUE=DATE:20140217
+SUMMARY:Nottingham Forest 0-1 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:The Engine Rooms\, Hucknall
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140316-gillingham-preston-north-end-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140316
+DTEND;VALUE=DATE:20140317
+SUMMARY:GILLINGHAM | 여자 FA컵 | Fourth round proper | 🏟️ | Preston
+  North End FC 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140316-gillingham-preston-north-end-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140316
+DTEND;VALUE=DATE:20140317
+SUMMARY:Gillingham 1-0 Preston North End FC
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140413-arsenal-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140413
+DTEND;VALUE=DATE:20140414
+SUMMARY:GILLINGHAM | 여자 FA컵 | Fifth round proper | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140413-arsenal-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140413
+DTEND;VALUE=DATE:20140414
+SUMMARY:Arsenal 2-0 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-gillingham-portsmouth-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | 🏟️ | Portsmo
+ uth FC 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Sports Ground\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-gillingham-portsmouth-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Gillingham 0-5 Portsmouth FC
+DESCRIPTION:여자 FA컵
+LOCATION:The Sports Ground\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-london-corinthians-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:GILLINGHAM | 여자 FA컵 | First round proper | ✈️ | London Co
+ rinthians 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Badgers Sports Ground\, Eltham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-london-corinthians-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:London Corinthians 3-4 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Badgers Sports Ground\, Eltham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160117-forest-green-rovers-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160117
+DTEND;VALUE=DATE:20160118
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Forest G
+ reen Rovers 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160117-forest-green-rovers-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160117
+DTEND;VALUE=DATE:20160118
+SUMMARY:Forest Green Rovers 1-1 Gillingham
+DESCRIPTION:여자 FA컵\nGillingham won 3–1 on penalties.
+LOCATION:Thornhill Park\, Cambridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160207-gillingham-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160207
+DTEND;VALUE=DATE:20160208
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | 🏟️ | Tottenha
+ m Hotspur 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160207-gillingham-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160207
+DTEND;VALUE=DATE:20160208
+SUMMARY:Gillingham 0-1 Tottenham Hotspur
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-gillingham-southampton-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:GILLINGHAM | 여자 FA컵 | First round proper | 🏟️ | Southamp
+ ton Saints 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-gillingham-southampton-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Gillingham 7-1 Southampton Saints
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-tottenham-hotspur-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Tottenha
+ m Hotspur 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Theobalds Lane\, Cheshunt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20170108-tottenham-hotspur-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170108
+DTEND;VALUE=DATE:20170109
+SUMMARY:Tottenham Hotspur 3-0 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Theobalds Lane\, Cheshunt
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-gillingham-plymouth-argyle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | 🏟️ | Plymout
+ h Argyle 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-gillingham-plymouth-argyle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Gillingham 1-3 Plymouth Argyle
+DESCRIPTION:여자 FA컵
+LOCATION:The Bauvill Stadium\, Chatham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-loughborough-foxes-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Loughbor
+ ough Foxes 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Loughborough University Stadium\, Loug
+ hborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-loughborough-foxes-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Loughborough Foxes 3-1 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Loughborough University Stadium\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-billericay-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Billeric
+ ay Town 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20191201-billericay-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191201
+DTEND;VALUE=DATE:20191202
+SUMMARY:Billericay Town 2-1 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Parkside\, Aveley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-crawley-wasps-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Crawley 
+ Wasps 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The New Defence\, Horley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-crawley-wasps-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Crawley Wasps 2-3 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:The New Defence\, Horley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-cheltenham-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | ✈️ | Cheltenha
+ m Town 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-cheltenham-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:Cheltenham Town 1-2 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Whaddon Road\, Cheltenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210418-arsenal-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210418
+DTEND;VALUE=DATE:20210419
+SUMMARY:GILLINGHAM | 여자 FA컵 | Fourth round proper | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Me
+ adow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210418-arsenal-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210418T130000Z
+DTEND:20210418T144500Z
+SUMMARY:Arsenal 10-0 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-abingdon-town-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:GILLINGHAM | 여자 FA컵 | First round proper | ✈️ | Abingdon 
+ Town 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Wallingford Sports Park\, Wallingford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-abingdon-town-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Abingdon Town 1-4 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Wallingford Sports Park\, Wallingford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-gillingham-actonians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | 🏟️ | Actonia
+ ns 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Rochester United Sports Ground\, Stroo
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-gillingham-actonians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Gillingham 2-0 Actonians
+DESCRIPTION:여자 FA컵
+LOCATION:Rochester United Sports Ground\, Strood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211219-gillingham-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | 🏟️ | Charlton
+  Athletic 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Rochester United Sports Ground\, Stroo
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211219-gillingham-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211219
+DTEND;VALUE=DATE:20211220
+SUMMARY:Gillingham 0-1 Charlton Athletic
+DESCRIPTION:여자 FA컵
+LOCATION:Rochester United Sports Ground\, Strood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-millwall-lionesses-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:GILLINGHAM | 여자 FA컵 | First round proper | ✈️ | Millwall 
+ Lionesses 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: St. Paul's Sports Ground\, Rotherhithe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-millwall-lionesses-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Millwall Lionesses 2-2 Gillingham
+DESCRIPTION:여자 FA컵\nMillwall Lionesses won 5–4 on penalties.
+LOCATION:St. Paul's Sports Ground\, Rotherhithe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-dulwich-hamlet-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:GILLINGHAM | 여자 FA컵 | Second round proper | ✈️ | Dulwich 
+ Hamlet 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-dulwich-hamlet-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Dulwich Hamlet 1-2 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Champion Hill\, East Dulwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-afc-wimbledon-gillingham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:GILLINGHAM | 여자 FA컵 | Third round proper | ✈️ | AFC Wimbl
+ edon 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Plough Lane\, Wimbledon
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-afc-wimbledon-gillingham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:AFC Wimbledon 1-0 Gillingham
+DESCRIPTION:여자 FA컵
+LOCATION:Plough Lane\, Wimbledon
+END:VEVENT
+END:VCALENDAR

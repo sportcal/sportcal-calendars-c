@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bashkimi (GJ) · ถ้วย มาซิโดเนีย
+ เหนือ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BASHKIMI (GJ) | ถ้วย มาซิโดเนียเห
+ นือ | รอบแรก | 🏟️ | Detonit Plachkovica 🇲🇰
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย มาซิโดเนียเหนือ\nสนาม: Stadion Z
+ oran Paunov\, Veles
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250826T140000Z
+DTEND:20250826T154500Z
+SUMMARY:Bashkimi (GJ) 1-4 Detonit Plachkovica
+DESCRIPTION:ถ้วย มาซิโดเนียเหนือ
+LOCATION:Stadion Zoran Paunov\, Veles
+END:VEVENT
+END:VCALENDAR

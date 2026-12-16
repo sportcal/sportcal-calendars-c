@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ararat Yerevan · आर्मेनिया सुपर क
+ प
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniansupercup-20210924-alashkert-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:ARARAT YEREVAN | आर्मेनिया सुपर कप | 
+ फाइनल | ✈️ | Alashkert 🇦🇲
+DESCRIPTION:आर्मेनिया सुपर कप\nस्टे
+ डियम: Yerevan Football Academy Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20210924-alashkert-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:Alashkert 1-0 Ararat Yerevan
+DESCRIPTION:आर्मेनिया सुपर कप
+LOCATION:Yerevan Football Academy Stadium
+END:VEVENT
+END:VCALENDAR

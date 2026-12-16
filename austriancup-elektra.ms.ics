@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elektra · Piala Austria
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:ELEKTRA | Piala Austria | Pusingan pertama | 🏟️ | Traiskirchen
+  🇦🇹
+DESCRIPTION:Sepak mula: 09:00 (Europe/Madrid) · Piala Austria\nStadium: Sp
+ ortplatz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170716T070000Z
+DTEND:20170716T084500Z
+SUMMARY:Elektra 2-1 Traiskirchen
+DESCRIPTION:Piala Austria
+LOCATION:Sportplatz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ELEKTRA | Piala Austria | Pusingan kedua | 🏟️ | Rapid Wien 
+ 🇦🇹
+DESCRIPTION:Sepak mula: 13:30 (Europe/Madrid) · Piala Austria\nStadium: Sp
+ ortclub-Platz\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T113000Z
+DTEND:20170920T131500Z
+SUMMARY:Elektra 0-4 Rapid Wien
+DESCRIPTION:Piala Austria
+LOCATION:Sportclub-Platz\, Vienna
+END:VEVENT
+END:VCALENDAR

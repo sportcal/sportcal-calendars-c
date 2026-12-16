@@ -7,8 +7,102 @@ X-WR-CALNAME:Probiy Horodenka · 烏克蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20240804-probiy-horodenka-khust-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+SUMMARY:PROBIY | 烏克蘭盃 | First preliminary round (1/64) | 🏟️ | 
+ Khust 🇺🇦
+DESCRIPTION:烏克蘭盃\n球場: Kolos\, Horodenka\, Ivano-Frankivsk Oblas
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240804-probiy-horodenka-khust@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240804
+DTEND;VALUE=DATE:20240805
+SUMMARY:Probiy Horodenka 4-0 Khust
+DESCRIPTION:烏克蘭盃
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+SUMMARY:PROBIY | 烏克蘭盃 | Second preliminary round (1/32) | 🏟️ |
+  Kulykiv 🇺🇦
+DESCRIPTION:開賽: 11:00 (Europe/Madrid) · 烏克蘭盃\n球場: Kolos\, 
+ Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240812-probiy-horodenka-kulykiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240812T090000Z
+DTEND:20240812T104500Z
+SUMMARY:Probiy Horodenka 2-2 Kulykiv
+DESCRIPTION:烏克蘭盃\nProbiy Horodenka won 4–3 on penalties.
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-probiy-horodenka-inhulets-petrove-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:PROBIY | 烏克蘭盃 | Third preliminary round (1/16) | 🏟️ | 
+ Inhulets Petrove 🇺🇦
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 烏克蘭盃\n球場: Kolos\, 
+ Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-probiy-horodenka-inhulets-petrove@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T120000Z
+DTEND:20240821T134500Z
+SUMMARY:Probiy Horodenka 2-2 Inhulets Petrove
+DESCRIPTION:烏克蘭盃\nProbiy Horodenka won 4–2 on penalties.
+LOCATION:Kolos\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-probiy-horodenka-bukovyna-chernivtsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:PROBIY | 烏克蘭盃 | 16強賽 | 🏟️ | Bukovyna Chernivtsi 
+ 🇺🇦
+DESCRIPTION:開賽: 11:00 (Europe/Madrid) · 烏克蘭盃\n球場: Probiy A
+ rena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-probiy-horodenka-bukovyna-chernivtsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T100000Z
+DTEND:20241030T114500Z
+SUMMARY:Probiy Horodenka 0-1 Bukovyna Chernivtsi
+DESCRIPTION:烏克蘭盃
+LOCATION:Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-probiy-horodenka-lnz-cherkasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:PROBIY | 烏克蘭盃 | 64強賽 | 🏟️ | LNZ Cherkasy 🇺🇦
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 烏克蘭盃\n球場: Probiy A
+ rena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-probiy-horodenka-lnz-cherkasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T110000Z
+DTEND:20250823T124500Z
+SUMMARY:Probiy Horodenka 0-1 LNZ Cherkasy
+DESCRIPTION:烏克蘭盃
+LOCATION:Probiy Arena\, Horodenka\, Ivano-Frankivsk Oblast
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260821-lokomotyv-kyiv-probiy-horodenka-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:PROBIY | 烏克蘭盃 | 64強賽 | ✈️ | Lokomotyv Kyiv 🇺🇦
@@ -17,7 +111,7 @@ DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 烏克蘭盃\n球場: imeni Ba
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260821-lokomotyv-kyiv-probiy-horodenka@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260821T110000Z
 DTEND:20260821T124500Z
 SUMMARY:Lokomotyv Kyiv 1-3 Probiy Horodenka
@@ -26,7 +120,7 @@ LOCATION:imeni Bannikova\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-probiy-horodenka-oleksandriya-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:PROBIY | 烏克蘭盃 | 32強賽 | 🏟️ | Oleksandriya 🇺🇦
@@ -35,7 +129,7 @@ DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 烏克蘭盃\n球場: Probiy A
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-probiy-horodenka-oleksandriya@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T100000Z
 DTEND:20260909T114500Z
 SUMMARY:Probiy Horodenka 1-1 Oleksandriya

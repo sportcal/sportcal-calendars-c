@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kidderminster Harriers · Piala FA Wanita
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20181111-kidderminster-harriers-wolverhampton-wanderers-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | First round proper | 🏟️ | Wo
+ lverhampton Wanderers 🇬🇧
+DESCRIPTION:Piala FA Wanita\nStadium: Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-kidderminster-harriers-wolverhampton-wanderers@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:Kidderminster Harriers 1-6 Wolverhampton Wanderers
+DESCRIPTION:Piala FA Wanita
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-kidderminster-harriers-port-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | First round proper | 🏟️ | Po
+ rt Vale 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala FA Wanita\nStadium: 
+ Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-kidderminster-harriers-port-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Kidderminster Harriers 3-1 Port Vale
+DESCRIPTION:Piala FA Wanita
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241127-kidderminster-harriers-stourbridge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | Second round proper | 🏟️ | S
+ tourbridge 🇬🇧
+DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Piala FA Wanita\nStadium: 
+ Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241127-kidderminster-harriers-stourbridge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241127T193000Z
+DTEND:20241127T211500Z
+SUMMARY:Kidderminster Harriers 1-1 Stourbridge
+DESCRIPTION:Piala FA Wanita\nKidderminster Harriers won 4–2 on penalties.
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241215-kidderminster-harriers-blackburn-rovers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | Third round proper | 🏟️ | Bl
+ ackburn Rovers 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala FA Wanita\nStadium: 
+ Walshes Meadow\, Stourport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241215-kidderminster-harriers-blackburn-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241215T140000Z
+DTEND:20241215T154500Z
+SUMMARY:Kidderminster Harriers 0-4 Blackburn Rovers
+DESCRIPTION:Piala FA Wanita
+LOCATION:Walshes Meadow\, Stourport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-kidderminster-harriers-redditch-borough-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | First round proper | 🏟️ | Re
+ dditch Borough 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala FA Wanita\nStadium: 
+ King George V Ground\, Droitwich Spa
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-kidderminster-harriers-redditch-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Kidderminster Harriers 1-0 Redditch Borough
+DESCRIPTION:Piala FA Wanita
+LOCATION:King George V Ground\, Droitwich Spa
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-afc-fylde-kidderminster-harriers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:KIDDERMINSTER | Piala FA Wanita | Second round proper | ✈️ | AF
+ C Fylde 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala FA Wanita\nStadium: 
+ Kellamergh Park\, Bryning-with-Warton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-afc-fylde-kidderminster-harriers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T140000Z
+DTEND:20251123T154500Z
+SUMMARY:AFC Fylde 4-0 Kidderminster Harriers
+DESCRIPTION:Piala FA Wanita
+LOCATION:Kellamergh Park\, Bryning-with-Warton
+END:VEVENT
+END:VCALENDAR

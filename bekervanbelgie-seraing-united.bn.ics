@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Seraing United · বেলজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SERAING UNITED | বেলজিয়ান কাপ | পঞ্
+ চম রাউন্ড | ✈️ | Antwerp 🇧🇪
+DESCRIPTION:বেলজিয়ান কাপ\nস্টেডিয়
+ াম: Bosuilstadion\, Deurne
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-antwerp-seraing-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Antwerp 2-1 Seraing United
+DESCRIPTION:বেলজিয়ান কাপ
+LOCATION:Bosuilstadion\, Deurne
+END:VEVENT
+END:VCALENDAR

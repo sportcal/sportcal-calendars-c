@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cambrian & Clydach Vale · Wales盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20190126-cambrian-clydach-vale-rhyl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:CAMBRIAN & CLYDACH VALE | Wales盃 | 第四輪 | 🏟️ | Rhyl 
+ 🇬🇧
+DESCRIPTION:Wales盃
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-cambrian-clydach-vale-rhyl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Cambrian & Clydach Vale 1-1 Rhyl
+DESCRIPTION:Wales盃
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190302-barry-town-united-cambrian-clydach-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190302
+DTEND;VALUE=DATE:20190303
+SUMMARY:CAMBRIAN & CLYDACH VALE | Wales盃 | 八強賽 | ✈️ | Barry Tow
+ n United 🇬🇧
+DESCRIPTION:Wales盃\n球場: Jenner Park Stadium\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190302-barry-town-united-cambrian-clydach-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190302
+DTEND;VALUE=DATE:20190303
+SUMMARY:Barry Town United 3-2 Cambrian & Clydach Vale
+DESCRIPTION:Wales盃
+LOCATION:Jenner Park Stadium\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-pontardawe-town-cambrian-clydach-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:CAMBRIAN & CLYDACH VALE | Wales盃 | North | ✈️ | Pontardawe To
+ wn 🇬🇧
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · Wales盃\n球場: Parc Ynysder
+ w\, Pontardawe
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-pontardawe-town-cambrian-clydach-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T133000Z
+DTEND:20221008T151500Z
+SUMMARY:Pontardawe Town 0-0 Cambrian & Clydach Vale
+DESCRIPTION:Wales盃\nPontardawe Town won 5–4 on penalties.
+LOCATION:Parc Ynysderw\, Pontardawe
+END:VEVENT
+END:VCALENDAR

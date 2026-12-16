@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayburt Özel İdarespor · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20201103-tuzlaspor-bayburt-ozel-idarespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201103
+DTEND;VALUE=DATE:20201104
+SUMMARY:BAYBURT ÖZEL İDARESPOR | তুর্কি কাপ | তৃত
+ ীয় রাউন্ড | ✈️ | Tuzlaspor 🇹🇷
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Tuzla Belediye\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201103-tuzlaspor-bayburt-ozel-idarespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201103T100000Z
+DTEND:20201103T114500Z
+SUMMARY:Tuzlaspor 2-1 Bayburt Özel İdarespor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Tuzla Belediye\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-kocaelispor-bayburt-ozel-idarespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:BAYBURT ÖZEL İDARESPOR | তুর্কি কাপ | তৃত
+ ীয় রাউন্ড | ✈️ | Kocaelispor 🇹🇷
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Kocaeli\, Kocaeli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-kocaelispor-bayburt-ozel-idarespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T100000Z
+DTEND:20211027T114500Z
+SUMMARY:Kocaelispor 2-0 Bayburt Özel İdarespor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Kocaeli\, Kocaeli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240911-bayburt-ozel-idarespor-serhat-ardahanspor-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240911
+DTEND;VALUE=DATE:20240912
+SUMMARY:BAYBURT ÖZEL İDARESPOR | তুর্কি কাপ | প্র
+ থম রাউন্ড | 🏟️ | Serhat Ardahanspor 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240911-bayburt-ozel-idarespor-serhat-ardahanspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240911T110000Z
+DTEND:20240911T124500Z
+SUMMARY:Bayburt Özel İdarespor 2-0 Serhat Ardahanspor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-bayburt-ozel-idarespor-izmir-coruhlu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:BAYBURT ÖZEL İDARESPOR | তুর্কি কাপ | দ্ব
+ িতীয় রাউন্ড | 🏟️ | İzmir Çoruhlu 🇹🇷
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-bayburt-ozel-idarespor-izmir-coruhlu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Bayburt Özel İdarespor 2-0 İzmir Çoruhlu
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bayburt-ozel-idarespor-samsunspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:BAYBURT ÖZEL İDARESPOR | তুর্কি কাপ | তৃত
+ ীয় রাউন্ড | 🏟️ | Samsunspor 🇹🇷
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Bayburt Genç Osman\, Bayburt
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-bayburt-ozel-idarespor-samsunspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T100000Z
+DTEND:20241031T114500Z
+SUMMARY:Bayburt Özel İdarespor 0-0 Samsunspor
+DESCRIPTION:তুর্কি কাপ\nSamsunspor won 4–2 on penalties
+ .
+LOCATION:Bayburt Genç Osman\, Bayburt
+END:VEVENT
+END:VCALENDAR

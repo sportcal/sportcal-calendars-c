@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:São José-RS · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20250227-oratorio-sao-jose-rs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:SÃO JOSÉ-RS | 巴西杯 | 第一轮 | ✈️ | Oratório 🇧🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 巴西杯\n球场: Zerão\, Ma
+ capá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250227-oratorio-sao-jose-rs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T230000Z
+DTEND:20250227T004500Z
+SUMMARY:Oratório 1-3 São José-RS
+DESCRIPTION:巴西杯
+LOCATION:Zerão\, Macapá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-red-bull-bragantino-sao-jose-rs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:SÃO JOSÉ-RS | 巴西杯 | 第二轮 | ✈️ | Red Bull Bragantin
+ o 🇧🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 巴西杯\n球场: Nabi Abi Ch
+ edid\, Bragança Paulista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-red-bull-bragantino-sao-jose-rs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250312T003000Z
+DTEND:20250312T021500Z
+SUMMARY:Red Bull Bragantino 1-1 São José-RS
+DESCRIPTION:巴西杯\nRed Bull Bragantino won 4–2 on penalties.
+LOCATION:Nabi Abi Chedid\, Bragança Paulista
+END:VEVENT
+END:VCALENDAR

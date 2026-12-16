@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kommunalnik Slonim · 벨라루스 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-gazovik-vitebsk-a-kommunalnik-slonim-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:KOMMUNALNIK SLONIM | 벨라루스 컵 | 첫 번째 라운드 | ✈
+ ️ | Gazovik Vitebsk (A) 🇧🇾
+DESCRIPTION:벨라루스 컵\n경기장: Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-gazovik-vitebsk-a-kommunalnik-slonim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Gazovik Vitebsk (A) 2-3 Kommunalnik Slonim
+DESCRIPTION:벨라루스 컵
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-kommunalnik-slonim-torpedo-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:KOMMUNALNIK SLONIM | 벨라루스 컵 | 32강전 | 🏟️ | Torped
+ o Zhodino 🇧🇾
+DESCRIPTION:벨라루스 컵\n경기장: Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-kommunalnik-slonim-torpedo-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:Kommunalnik Slonim 2-0 Torpedo Zhodino
+DESCRIPTION:벨라루스 컵
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-belshina-bobruisk-kommunalnik-slonim-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:KOMMUNALNIK SLONIM | 벨라루스 컵 | 16강전 | ✈️ | Belshin
+ a Bobruisk 🇧🇾
+DESCRIPTION:벨라루스 컵\n경기장: Spartak Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-belshina-bobruisk-kommunalnik-slonim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Belshina Bobruisk 2-1 Kommunalnik Slonim
+DESCRIPTION:벨라루스 컵
+LOCATION:Spartak Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-kommunalnik-slonim-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:KOMMUNALNIK SLONIM | 벨라루스 컵 | 첫 번째 라운드 | 🏟
+ ️ | Gorodeya 🇧🇾
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-kommunalnik-slonim-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T150000Z
+DTEND:20110615T164500Z
+SUMMARY:Kommunalnik Slonim 0-3 Gorodeya
+DESCRIPTION:벨라루스 컵
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:KOMMUNALNIK SLONIM | 벨라루스 컵 | 첫 번째 라운드 | 🏟
+ ️ | Polotsk 🇧🇾
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Kommunalnik Slonim 0-0 Polotsk
+DESCRIPTION:벨라루스 컵\nPolotsk won 5–3 on penalties.
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+END:VCALENDAR

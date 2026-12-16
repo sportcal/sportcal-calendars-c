@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gran · 挪威盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:GRAN | 挪威盃 | 第一輪 | 🏟️ | Vålerenga 🇳🇴
+DESCRIPTION:開賽: 19:15 (Europe/Madrid) · 挪威盃\n球場: Sparebank1b
+ anen\, Gran
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-gran-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T171500Z
+DTEND:20170426T190000Z
+SUMMARY:Gran 0-8 Vålerenga
+DESCRIPTION:挪威盃
+LOCATION:Sparebank1banen\, Gran
+END:VEVENT
+END:VCALENDAR

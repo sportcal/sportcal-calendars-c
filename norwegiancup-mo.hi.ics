@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mo · नॉर्वेजियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120502-namsos-mo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120502
+DTEND;VALUE=DATE:20120503
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | ✈️ | Namsos 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Kleppen Arena\, Namsos
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120502-namsos-mo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120502T160000Z
+DTEND:20120502T174500Z
+SUMMARY:Namsos 2-5 Mo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Kleppen Arena\, Namsos
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-mo-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:MO | नॉर्वेजियन कप | दूसरा दौ
+ र | 🏟️ | Alta 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Sagbakken kunstgress\, Mo i
+  Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-mo-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120510T160000Z
+DTEND:20120510T174500Z
+SUMMARY:Mo 0-1 Alta
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Sagbakken kunstgress\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130418-levanger-mo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130418
+DTEND;VALUE=DATE:20130419
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | ✈️ | Levanger 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Moan Fritidspark\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130418-levanger-mo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130418T160000Z
+DTEND:20130418T174500Z
+SUMMARY:Levanger 1-0 Mo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Moan Fritidspark\, Levanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-mo-sandnessj-en-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | 🏟️ | Sandnessjøen 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Nye Sagbakken Stadion\, Mo 
+ i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-mo-sandnessj-en@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Mo 2-1 Sandnessjøen
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Nye Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-mo-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:MO | नॉर्वेजियन कप | दूसरा दौ
+ र | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Moheia Kunstgress\, Mo i Ra
+ na
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-mo-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Mo 1-3 Bodø/Glimt
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Moheia Kunstgress\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-mo-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | 🏟️ | Tromsø 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: New Sagbakken stadium\, Mo 
+ i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-mo-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Mo 1-2 Tromsø
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:New Sagbakken stadium\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-sandnessj-en-mo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | ✈️ | Sandnessjøen 🇳🇴
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Stamnes kunstgress\, Sandne
+ ssjøen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-sandnessj-en-mo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T170000Z
+DTEND:20160413T184500Z
+SUMMARY:Sandnessjøen 0-1 Mo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Stamnes kunstgress\, Sandnessjøen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-mo-mosj-en-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | 🏟️ | Mosjøen 🇳🇴
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Nye Sagbakken Stadion\, Mo 
+ i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-mo-mosj-en@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Mo 2-3 Mosjøen
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Nye Sagbakken Stadion\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-junkeren-mo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:MO | नॉर्वेजियन कप | पहला दौर
+  | ✈️ | Junkeren 🇳🇴
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · नॉर्वे
+ जियन कप\nस्टेडियम: Nordland Hall\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-junkeren-mo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T170000Z
+DTEND:20180418T184500Z
+SUMMARY:Junkeren 1-0 Mo
+DESCRIPTION:नॉर्वेजियन कप
+LOCATION:Nordland Hall\, Bodø
+END:VEVENT
+END:VCALENDAR

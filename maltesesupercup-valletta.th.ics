@@ -7,8 +7,68 @@ X-WR-CALNAME:Valletta · ซูเปอร์คัพ มอลตา
 X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
   CC0 compilation)
 BEGIN:VEVENT
+UID:maltesesupercup-20140808-birkirkara-valletta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140808
+DTEND;VALUE=DATE:20140809
+SUMMARY:VALLETTA | ซูเปอร์คัพ มอลตา | Match |
+  ✈️ | Birkirkara 🇲🇹
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ซูเ
+ ปอร์คัพ มอลตา\nสนาม: Ta' Qali National Sta
+ dium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20140808-birkirkara-valletta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140808T183000Z
+DTEND:20140808T201500Z
+SUMMARY:Birkirkara 2-1 Valletta
+DESCRIPTION:ซูเปอร์คัพ มอลตา
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20181213-valletta-balzan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181213
+DTEND;VALUE=DATE:20181214
+SUMMARY:VALLETTA | ซูเปอร์คัพ มอลตา | Match |
+  🏟️ | Balzan 🇲🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ มอลตา\nสนาม: Ta' Qali National Sta
+ dium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20181213-valletta-balzan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181213T140000Z
+DTEND:20181213T154500Z
+SUMMARY:Valletta 2-1 Balzan
+DESCRIPTION:ซูเปอร์คัพ มอลตา
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20191221-valletta-balzan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191221
+DTEND;VALUE=DATE:20191222
+SUMMARY:VALLETTA | ซูเปอร์คัพ มอลตา | Match |
+  🏟️ | Balzan 🇲🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ มอลตา\nสนาม: Ta' Qali National Sta
+ dium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesesupercup-20191221-valletta-balzan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191221T170000Z
+DTEND:20191221T184500Z
+SUMMARY:Valletta 2-1 Balzan
+DESCRIPTION:ซูเปอร์คัพ มอลตา
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
 UID:maltesesupercup-20260907-floriana-valletta-dia@sportcal
-DTSTAMP:20261212T025332Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260907
 DTEND;VALUE=DATE:20260908
 SUMMARY:VALLETTA | ซูเปอร์คัพ มอลตา | Super C
@@ -19,7 +79,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ซูเ
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesesupercup-20260907-floriana-valletta@sportcal
-DTSTAMP:20261212T025332Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260907T170000Z
 DTEND:20260907T184500Z
 SUMMARY:Floriana 0-2 Valletta

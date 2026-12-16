@@ -7,8 +7,105 @@ X-WR-CALNAME:Fratria Varna · บัลแกเรียนคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bulgariancup-20230908-spartak-varna-fratria-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230908
+DTEND;VALUE=DATE:20230909
+SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
+ เบื้องต้น | ✈️ | Spartak Varna 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20230908-spartak-varna-fratria-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230908T170000Z
+DTEND:20230908T184500Z
+SUMMARY:Spartak Varna 3-1 Fratria Varna
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241013-botev-novi-pazar-fratria-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
+ เบื้องต้น | ✈️ | Botev Novi Pazar 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Gradski stadion\, Novi Pazar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241013-botev-novi-pazar-fratria-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241013T100000Z
+DTEND:20241013T114500Z
+SUMMARY:Botev Novi Pazar 0-2 Fratria Varna
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Gradski stadion\, Novi Pazar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241114-fratria-varna-beroe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241114
+DTEND;VALUE=DATE:20241115
+SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
+  32 ทีม | 🏟️ | Beroe 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Albena 1\, Albena
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241114-fratria-varna-beroe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241114T113000Z
+DTEND:20241114T131500Z
+SUMMARY:Fratria Varna 3-3 Beroe
+DESCRIPTION:บัลแกเรียนคัพ\nBeroe won 4–2 on pen
+ alties.
+LOCATION:Stadion Albena 1\, Albena
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-germanea-fratria-varna-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
+ เบื้องต้น | ✈️ | Germanea 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Gradski stadion\, Sapareva B
+ anya
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-germanea-fratria-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251012T120000Z
+DTEND:20251012T134500Z
+SUMMARY:Germanea 0-4 Fratria Varna
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Gradski stadion\, Sapareva Banya
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251028-fratria-varna-arda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
+  32 ทีม | 🏟️ | Arda 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:45 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251028-fratria-varna-arda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T134500Z
+DTEND:20251028T153000Z
+SUMMARY:Fratria Varna 1-2 Arda
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Spartak\, Varna
+END:VEVENT
+BEGIN:VEVENT
 UID:bulgariancup-20261003-balkan-botevgrad-fratria-varna-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
@@ -19,7 +116,7 @@ DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · บัล
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261003-balkan-botevgrad-fratria-varna@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261003T110000Z
 DTEND:20261003T124500Z
 SUMMARY:Balkan Botevgrad 0-3 Fratria Varna
@@ -28,7 +125,7 @@ LOCATION:Stadion Hristo Botev\, Botevgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-fratria-varna-botev-vratsa-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:FRATRIA VARNA | บัลแกเรียนคัพ | รอบ
@@ -38,7 +135,7 @@ DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-fratria-varna-botev-vratsa@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261018T120000Z
 DTEND:20261018T134500Z
 SUMMARY:Fratria Varna 1-2 Botev Vratsa

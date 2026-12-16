@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Purha · 芬兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220305-askolan-urheilijat-purha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220305
+DTEND;VALUE=DATE:20220306
+SUMMARY:PURHA | 芬兰杯 | 第一轮 - Grup 4 | ✈️ | Askolan Urheilija
+ t 🇫🇮
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 芬兰杯\n球场: Lehtomäki\
+ , Kouvola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220305-askolan-urheilijat-purha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220305T110000Z
+DTEND:20220305T124500Z
+SUMMARY:Askolan Urheilijat 3-2 Purha
+DESCRIPTION:芬兰杯
+LOCATION:Lehtomäki\, Kouvola
+END:VEVENT
+END:VCALENDAR

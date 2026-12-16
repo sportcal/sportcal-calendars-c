@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cosmo Taverny · 法国女子杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrancefem-20251123-fcf-rouen-pe-cosmo-taverny-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:COSMO TAVERNY | 法国女子杯 | First federal round | ✈️ | FC
+ F Rouen PE 🇫🇷
+DESCRIPTION:开赛: 14:30 (Europe/Madrid) · 法国女子杯\n球场: Stade
+  du SIVOM 1\, Le Mesnil-Esnard
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20251123-fcf-rouen-pe-cosmo-taverny@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T133000Z
+DTEND:20251123T151500Z
+SUMMARY:FCF Rouen PE 2-0 Cosmo Taverny
+DESCRIPTION:法国女子杯
+LOCATION:Stade du SIVOM 1\, Le Mesnil-Esnard
+END:VEVENT
+END:VCALENDAR

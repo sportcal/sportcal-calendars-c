@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yassi · ถ้วย คาซัคสถาน
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:YASSI | ถ้วย คาซัคสถาน | รอบเบ
+ ื้องต้นแรก | 🏟️ | Khan-Tengri 🇰🇿
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย คาซัคสถาน\nสนาม: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T100000Z
+DTEND:20220406T114500Z
+SUMMARY:Yassi 0-0 Khan-Tengri
+DESCRIPTION:ถ้วย คาซัคสถาน\nYassi won 2–1 on pe
+ nalties.
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:YASSI | ถ้วย คาซัคสถาน | รอบเบ
+ ื้องต้นที่สอง | 🏟️ | Zhas Kyran 🇰🇿
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย คาซัคสถาน\nสนาม: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T100000Z
+DTEND:20220412T114500Z
+SUMMARY:Yassi 2-0 Zhas Kyran
+DESCRIPTION:ถ้วย คาซัคสถาน
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:YASSI | ถ้วย คาซัคสถาน | รอบเบ
+ ื้องต้นที่สาม | ✈️ | Kaisar 🇰🇿
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย คาซัคสถาน\nสนาม: Gani Muratbayev Stadium\, K
+ yzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T120000Z
+DTEND:20220504T134500Z
+SUMMARY:Kaisar 3-0 Yassi
+DESCRIPTION:ถ้วย คาซัคสถาน
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+END:VCALENDAR

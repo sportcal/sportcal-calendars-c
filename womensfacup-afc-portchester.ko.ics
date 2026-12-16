@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Portchester · 여자 FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20231112-bromley-afc-portchester-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | First round proper | ✈️ | Brom
+ ley 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-bromley-afc-portchester@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Bromley 3-2 AFC Portchester
+DESCRIPTION:여자 FA컵
+LOCATION:Hayes Lane\, Bromley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-winchester-city-flyers-afc-portchester-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | First round proper | ✈️ | Winc
+ hester City Flyers 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Ch
+ arters Community Stadium\, Winchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-winchester-city-flyers-afc-portchester@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Winchester City Flyers 1-4 AFC Portchester
+DESCRIPTION:여자 FA컵
+LOCATION:Charters Community Stadium\, Winchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-afc-portchester-afc-bournemouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | Second round proper | 🏟️ | AF
+ C Bournemouth 🇬🇧
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 여자 FA컵\n경기장: Th
+ e OnSite Group Stadium\, Fareham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-afc-portchester-afc-bournemouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T130000Z
+DTEND:20241124T144500Z
+SUMMARY:AFC Portchester 0-4 AFC Bournemouth
+DESCRIPTION:여자 FA컵
+LOCATION:The OnSite Group Stadium\, Fareham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-afc-portchester-gloucester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | First round proper | 🏟️ | Glo
+ ucester City 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: On
+ site Group Stadium\, Portchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-afc-portchester-gloucester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:AFC Portchester 6-2 Gloucester City
+DESCRIPTION:여자 FA컵
+LOCATION:Onsite Group Stadium\, Portchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-afc-portchester-worthing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | Second round proper | 🏟️ | Wo
+ rthing 🇬🇧
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 여자 FA컵\n경기장: On
+ Site Group Stadium\, Portchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-afc-portchester-worthing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251130T130000Z
+DTEND:20251130T144500Z
+SUMMARY:AFC Portchester 4-1 Worthing
+DESCRIPTION:여자 FA컵
+LOCATION:OnSite Group Stadium\, Portchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-afc-portchester-ipswich-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:AFC PORTCHESTER | 여자 FA컵 | Third round proper | 🏟️ | Ips
+ wich Town 🇬🇧
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 여자 FA컵\n경기장: On
+ Site Group Stadium\, Portchester
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-afc-portchester-ipswich-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T130000Z
+DTEND:20251214T144500Z
+SUMMARY:AFC Portchester 0-5 Ipswich Town
+DESCRIPTION:여자 FA컵
+LOCATION:OnSite Group Stadium\, Portchester
+END:VEVENT
+END:VCALENDAR

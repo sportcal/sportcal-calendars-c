@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yanbian Funde · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170502-suzhou-dongwu-yanbian-funde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:YANBIAN FUNDE | एफए कप | तीसरा दौर | ✈
+ ️ | Suzhou Dongwu 🇨🇳
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Kunshan Stadium\, Kunshan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170502-suzhou-dongwu-yanbian-funde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T113000Z
+DTEND:20170502T131500Z
+SUMMARY:Suzhou Dongwu 1-1 Yanbian Funde
+DESCRIPTION:चीनी एफए कप\nSuzhou Dongwu won 3–2 on penal
+ ties.
+LOCATION:Kunshan Stadium\, Kunshan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-lijiang-jiayunhao-yanbian-funde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:YANBIAN FUNDE | एफए कप | तीसरा दौर | ✈
+ ️ | Lijiang Jiayunhao 🇨🇳
+DESCRIPTION:किकऑफ़: 09:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Lijiang Sports Development Centre
+  Stadium\, Lijiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-lijiang-jiayunhao-yanbian-funde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170511T070000Z
+DTEND:20170511T084500Z
+SUMMARY:Lijiang Jiayunhao 1-1 Yanbian Funde
+DESCRIPTION:चीनी एफए कप\nLijiang Jiayunhao won 5–4 on p
+ enalties.
+LOCATION:Lijiang Sports Development Centre Stadium\, Lijiang
+END:VEVENT
+END:VCALENDAR

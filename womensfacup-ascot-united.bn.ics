@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ascot United · মহিলা এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-ascot-united-chichester-selsey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:ASCOT UNITED | মহিলা এফএ কাপ | First round pr
+ oper | 🏟️ | Chichester & Selsey 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: The Racecourse Ground\, Ascot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-ascot-united-chichester-selsey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Ascot United 0-4 Chichester & Selsey
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:The Racecourse Ground\, Ascot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-dartford-ascot-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:ASCOT UNITED | মহিলা এফএ কাপ | First round pr
+ oper | ✈️ | Dartford 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Princes Park\, Dartford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-dartford-ascot-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Dartford 2-2 Ascot United
+DESCRIPTION:মহিলা এফএ কাপ\nDartford won 8–7 on pena
+ lties.
+LOCATION:Princes Park\, Dartford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-brentford-fc-ascot-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:ASCOT UNITED | মহিলা এফএ কাপ | First round pr
+ oper | ✈️ | Brentford FC 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Bedfont Sports Club\, Be
+ dfont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-brentford-fc-ascot-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T150000Z
+DTEND:20241103T164500Z
+SUMMARY:Brentford FC 4-2 Ascot United
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Bedfont Sports Club\, Bedfont
+END:VEVENT
+END:VCALENDAR

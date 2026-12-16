@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Penrith · 女子FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20241103-sheffield-penrith-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:PENRITH | 女子FAカップ | First round proper | ✈️ | Sheffie
+ ld 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · 女子FAカップ\n
+ スタジアム: Home of Football Ground\, Dronfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-sheffield-penrith@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Sheffield 2-1 Penrith
+DESCRIPTION:女子FAカップ
+LOCATION:Home of Football Ground\, Dronfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-penrith-altrincham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:PENRITH | 女子FAカップ | First round proper | 🏟️ | Altrin
+ cham 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · 女子FAカップ\n
+ スタジアム: Frenchfield Park\, Penrith
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-penrith-altrincham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Penrith 2-3 Altrincham
+DESCRIPTION:女子FAカップ
+LOCATION:Frenchfield Park\, Penrith
+END:VEVENT
+END:VCALENDAR

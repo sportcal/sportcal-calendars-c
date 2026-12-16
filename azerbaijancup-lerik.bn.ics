@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lerik · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20231118-fuzuli-lerik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231118
+DTEND;VALUE=DATE:20231119
+SUMMARY:LERIK | আজারবাইজান কাপ | প্রথম 
+ রাউন্ড | ✈️ | Füzuli 🇦🇿
+DESCRIPTION:কিকঅফ: 10:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231118-fuzuli-lerik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231118T090000Z
+DTEND:20231118T104500Z
+SUMMARY:Füzuli 0-1 Lerik
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-lerik-sumgayit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231129
+DTEND;VALUE=DATE:20231130
+SUMMARY:LERIK | আজারবাইজান কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Sumgayit 🇦🇿
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Kapital Bank Arena\, 
+ Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231129-lerik-sumgayit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231129T140000Z
+DTEND:20231129T154500Z
+SUMMARY:Lerik 0-6 Sumgayit
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Kapital Bank Arena\, Sumgait
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241013-lerik-agdas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:LERIK | আজারবাইজান কাপ | প্রথম 
+ রাউন্ড | 🏟️ | Ağdaş 🇦🇿
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Lankaran OİK Stadium
+ \, Lankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241013-lerik-agdas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241013T100000Z
+DTEND:20241013T114500Z
+SUMMARY:Lerik 0-4 Ağdaş
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Lankaran OİK Stadium\, Lankaran
+END:VEVENT
+END:VCALENDAR

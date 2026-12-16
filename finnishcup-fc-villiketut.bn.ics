@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Villiketut · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160110-sc-riverball-fc-villiketut-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:FC VILLIKETUT | ফিনল্যান্ড কাপ | দ্
+ বিতীয় রাউন্ড | ✈️ | SC Riverball 🇫🇮
+DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Joensuu Areena\, Joen
+ suu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160110-sc-riverball-fc-villiketut@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160110T191500Z
+DTEND:20160110T210000Z
+SUMMARY:SC Riverball 2-2 FC Villiketut
+DESCRIPTION:ফিনল্যান্ড কাপ\nSC Riverball won 7–
+ 6 on penalties.
+LOCATION:Joensuu Areena\, Joensuu
+END:VEVENT
+END:VCALENDAR

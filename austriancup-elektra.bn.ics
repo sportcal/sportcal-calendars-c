@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elektra · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:ELEKTRA | অস্ট্রিয়ান কাপ | প্র
+ থম রাউন্ড | 🏟️ | Traiskirchen 🇦🇹
+DESCRIPTION:কিকঅফ: 09:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sportplatz Elektra
+ \, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170716T070000Z
+DTEND:20170716T084500Z
+SUMMARY:Elektra 2-1 Traiskirchen
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportplatz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ELEKTRA | অস্ট্রিয়ান কাপ | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Rapid Wien 🇦🇹
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sportclub-Platz\, 
+ Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T113000Z
+DTEND:20170920T131500Z
+SUMMARY:Elektra 0-4 Rapid Wien
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportclub-Platz\, Vienna
+END:VEVENT
+END:VCALENDAR

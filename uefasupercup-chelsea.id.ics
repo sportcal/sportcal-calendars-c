@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chelsea · Piala Super UEFA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-20120831-chelsea-atletico-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120831
+DTEND;VALUE=DATE:20120901
+SUMMARY:CHELSEA | Piala Super UEFA | Final | 🏟️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Piala Super UEFA\nStadion
+ : Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20120831-chelsea-atletico-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120831T184500Z
+DTEND:20120831T203000Z
+SUMMARY:Chelsea 1-4 Atlético de Madrid
+DESCRIPTION:Piala Super UEFA
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130830
+DTEND;VALUE=DATE:20130831
+SUMMARY:CHELSEA | Piala Super UEFA | Final | ✈️ | Bayern Munich 🇩
+ 🇪
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Piala Super UEFA\nStadion
+ : Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130830T184500Z
+DTEND:20130830T203000Z
+SUMMARY:Bayern Munich 2-2 Chelsea
+DESCRIPTION:Piala Super UEFA\nBayern Munich won 5–4 on penalties.
+LOCATION:Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20190814-liverpool-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190814
+DTEND;VALUE=DATE:20190815
+SUMMARY:CHELSEA | Piala Super UEFA | Final | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Piala Super UEFA\nStadion
+ : Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20190814-liverpool-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190814T190000Z
+DTEND:20190814T204500Z
+SUMMARY:Liverpool 2-2 Chelsea
+DESCRIPTION:Piala Super UEFA\nLiverpool won 5–4 on penalties.
+LOCATION:Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20210811-chelsea-villarreal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210811
+DTEND;VALUE=DATE:20210812
+SUMMARY:CHELSEA | Piala Super UEFA | Final | 🏟️ | Villarreal 🇪🇸
+DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Piala Super UEFA\nStadion
+ : Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20210811-chelsea-villarreal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210811T190000Z
+DTEND:20210811T204500Z
+SUMMARY:Chelsea 1-1 Villarreal
+DESCRIPTION:Piala Super UEFA\nChelsea won 6–5 on penalties.
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+END:VCALENDAR

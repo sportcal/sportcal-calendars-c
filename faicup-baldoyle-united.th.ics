@@ -7,8 +7,28 @@ X-WR-CALNAME:Baldoyle United · ถ้วย ไอร์แลนด์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20250517-fairview-rangers-baldoyle-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:BALDOYLE UNITED | ถ้วย ไอร์แลนด์ | รอ
+ บแรก | ✈️ | Fairview Rangers 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: Singland Park\, Garryowen\,
+  County Limerick
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250517-fairview-rangers-baldoyle-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250517T140000Z
+DTEND:20250517T154500Z
+SUMMARY:Fairview Rangers 4-0 Baldoyle United
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:Singland Park\, Garryowen\, County Limerick
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260517-baldoyle-united-leicester-celtic-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:BALDOYLE UNITED | ถ้วย ไอร์แลนด์ | รอ
@@ -19,7 +39,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260517-baldoyle-united-leicester-celtic@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260517T130000Z
 DTEND:20260517T144500Z
 SUMMARY:Baldoyle United 2-0 Leicester Celtic
@@ -28,7 +48,7 @@ LOCATION:Brookstone Road\, Baldoyle\, Dublin 13
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260718-baldoyle-united-longford-town-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:BALDOYLE UNITED | ถ้วย ไอร์แลนด์ | รอ
@@ -39,7 +59,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260718-baldoyle-united-longford-town@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T160000Z
 DTEND:20260718T174500Z
 SUMMARY:Baldoyle United 0-8 Longford Town

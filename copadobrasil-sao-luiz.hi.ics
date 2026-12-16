@@ -7,8 +7,68 @@ X-WR-CALNAME:São Luiz · कोपा दो ब्रासील
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20140313-sao-luiz-nacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:SÃO LUIZ | कोपा दो ब्रासील | पहल
+ ा दौर | 🏟️ | Nacional 🇺🇾
+DESCRIPTION:किकऑफ़: 00:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Estádio 19 de Outubr
+ o\, Ijuí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140313-sao-luiz-nacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140312T233000Z
+DTEND:20140313T011500Z
+SUMMARY:São Luiz 2-2 Nacional
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Estádio 19 de Outubro\, Ijuí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140410-nacional-sao-luiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:SÃO LUIZ | कोपा दो ब्रासील | पहल
+ ा दौर | ✈️ | Nacional 🇺🇾
+DESCRIPTION:किकऑफ़: 02:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Arena da Amazônia\, 
+ Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140410-nacional-sao-luiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140410T003000Z
+DTEND:20140410T021500Z
+SUMMARY:Nacional 2-1 São Luiz
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Arena da Amazônia\, Manaus
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-sao-luiz-america-de-natal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:SÃO LUIZ | कोपा दो ब्रासील | First Stage
+  | 🏟️ | América de Natal 🇧🇷
+DESCRIPTION:किकऑफ़: 00:30 (Europe/Madrid) · कोपा द
+ ो ब्रासील\nस्टेडियम: Estádio 19 de Outubr
+ o\, Ijuí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-sao-luiz-america-de-natal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200205T233000Z
+DTEND:20200206T011500Z
+SUMMARY:São Luiz 0-0 América de Natal
+DESCRIPTION:कोपा दो ब्रासील
+LOCATION:Estádio 19 de Outubro\, Ijuí
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260225-sao-luiz-maranhao-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:SÃO LUIZ | कोपा दो ब्रासील | दूस
@@ -18,7 +78,7 @@ DESCRIPTION:किकऑफ़: 23:00 (Europe/Madrid) · कोपा द
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260225-sao-luiz-maranhao@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T220000Z
 DTEND:20260225T234500Z
 SUMMARY:São Luiz 0-1 Maranhão

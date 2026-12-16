@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Nieuwkoop · KNVB 베이커
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20230812-sv-nieuwkoop-3-rkav-volendam-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:SV NIEUWKOOP | KNVB 베이커 | 첫 번째 예비 라운드 | 🏟
+ ️ | RKAV Volendam 🇳🇱
+DESCRIPTION:킥오프: 14:30 (Europe/Madrid) · KNVB 베이커\n경기장: 
+ Sportpark De Dulen\, Nieuwkoop
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20230812-sv-nieuwkoop-3-rkav-volendam@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230812T123000Z
+DTEND:20230812T141500Z
+SUMMARY:SV Nieuwkoop 0-2 RKAV Volendam
+DESCRIPTION:KNVB 베이커
+LOCATION:Sportpark De Dulen\, Nieuwkoop
+END:VEVENT
+END:VCALENDAR

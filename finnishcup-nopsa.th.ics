@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nopsa · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220228-nopsa-japs-u23-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220228
+DTEND;VALUE=DATE:20220301
+SUMMARY:NOPSA | ถ้วย ฟินแลนด์ | รอบแรก 
+ - Grup 4 | 🏟️ | JäPS/U23 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Pajulahti halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220228-nopsa-japs-u23@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220228T170000Z
+DTEND:20220228T184500Z
+SUMMARY:Nopsa 2-2 JäPS/U23
+DESCRIPTION:ถ้วย ฟินแลนด์\nNopsa won 5–3 on penal
+ ties.
+LOCATION:Pajulahti halli\, Nastola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240218-nopsa-kypa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240218
+DTEND;VALUE=DATE:20240219
+SUMMARY:NOPSA | ถ้วย ฟินแลนด์ | Ronda 0 - Grup 6 | 
+ 🏟️ | KyPa 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240218-nopsa-kypa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240218T173000Z
+DTEND:20240218T191500Z
+SUMMARY:Nopsa 3-1 KyPa
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Mukkula Halli\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:NOPSA | ถ้วย ฟินแลนด์ | รอบที่ 
+ 1 - Grup 6 | 🏟️ | Jäntevä 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Kisapuisto Stadion\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-nopsa-janteva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T163000Z
+DTEND:20240310T181500Z
+SUMMARY:Nopsa 2-4 Jäntevä
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kisapuisto Stadion\, Lahti
+END:VEVENT
+END:VCALENDAR

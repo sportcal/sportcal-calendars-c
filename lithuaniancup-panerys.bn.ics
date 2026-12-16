@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panerys · লিথুয়ানিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panerys-nevezis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:PANERYS | লিথুয়ানিয়া কাপ | রা
+ উন্ড অব 32 | 🏟️ | Nevėžis 🇱🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: LFF Stadium\, V
+ ilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-panerys-nevezis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T170000Z
+DTEND:20170527T184500Z
+SUMMARY:Panerys 2-1 Nevėžis
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170623
+DTEND;VALUE=DATE:20170624
+SUMMARY:PANERYS | লিথুয়ানিয়া কাপ | রা
+ উন্ড অব 16 | 🏟️ | Palanga 🇱🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Senvagė Stadiu
+ m\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170623-panerys-palanga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170623T170000Z
+DTEND:20170623T184500Z
+SUMMARY:Panerys 3-2 Palanga
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:PANERYS | লিথুয়ানিয়া কাপ | কো
+ য়ার্টার-ফাইনাল | 🏟️ | Žalgiris 🇱🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Senvagė Stadiu
+ m\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170826T150000Z
+DTEND:20170826T164500Z
+SUMMARY:Panerys 0-8 Žalgiris
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+END:VCALENDAR

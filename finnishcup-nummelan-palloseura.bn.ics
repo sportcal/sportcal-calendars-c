@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nummelan Palloseura · ফিনল্যান্ড কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220304-nummelan-palloseura-bk-46-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ প্রথম রাউন্ড - Grup 1 | 🏟️ | BK-46 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Certos Areena Halli\,
+  Nummela
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-nummelan-palloseura-bk-46@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220304T170000Z
+DTEND:20220304T184500Z
+SUMMARY:Nummelan Palloseura 2-0 BK-46
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Certos Areena Halli\, Nummela
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220326-nummelan-palloseura-turun-pallokerho-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220326
+DTEND;VALUE=DATE:20220327
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ দ্বিতীয় রাউন্ড - Grup 1 | 🏟️ | Turun Pal
+ lokerho 🇫🇮
+DESCRIPTION:কিকঅফ: 17:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Certos Areena\, Numme
+ la\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220326-nummelan-palloseura-turun-pallokerho@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220326T161500Z
+DTEND:20220326T180000Z
+SUMMARY:Nummelan Palloseura 0-2 Turun Pallokerho
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Certos Areena\, Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-kellokosken-alku-nummelan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ রাউন্ড 1 - Grup 5 | ✈️ | Kellokosken Alku 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-kellokosken-alku-nummelan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:Kellokosken Alku 0-6 Nummelan Palloseura
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-if-sibbo-vargarna-nummelan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ রাউন্ড 2 - Grup 4 | ✈️ | IF Sibbo-Vargarna 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Söderkulla\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-if-sibbo-vargarna-nummelan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:IF Sibbo-Vargarna 2-7 Nummelan Palloseura
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Söderkulla\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230507-nummelan-palloseura-etela-espoon-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ রাউন্ড 3 - Grup 1 | 🏟️ | Etelä-Espoon Pallo 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Ojamart areena\, Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230507-nummelan-palloseura-etela-espoon-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:Nummelan Palloseura 2-1 Etelä-Espoon Pallo
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Ojamart areena\, Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-nummelan-palloseura-jarvenpaan-palloseura-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:NUMMELAN PALLOSEURA | ফিনল্যান্ড কাপ | 
+ রাউন্ড 4 - Grup 1 | 🏟️ | Järvenpään Palloseura 🇫
+ 🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Ojamart Areena\, Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-nummelan-palloseura-jarvenpaan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Nummelan Palloseura 1-1 Järvenpään Palloseura
+DESCRIPTION:ফিনল্যান্ড কাপ\nJärvenpään Pallose
+ ura won 3–1 on penalties.
+LOCATION:Ojamart Areena\, Nummela\, Vihti
+END:VEVENT
+END:VCALENDAR

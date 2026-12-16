@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STPS Edustus · फ़िनलैंड कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240309-stps-edustus-union-plaani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240309
+DTEND;VALUE=DATE:20240310
+SUMMARY:STPS EDUSTUS | फ़िनलैंड कप | दौर 1 - Grup
+  6 | 🏟️ | Union Plaani 🇫🇮
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Tanhuvaara Halli\, Savonlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240309-stps-edustus-union-plaani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240309T143000Z
+DTEND:20240309T161500Z
+SUMMARY:STPS Edustus 2-5 Union Plaani
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Tanhuvaara Halli\, Savonlinna
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lincoln United · মহিলা এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LINCOLN UNITED | মহিলা এফএ কাপ | First round 
+ proper | ✈️ | Shifnal Town 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Acoustafoam Stadium\, Shifnal
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shifnal Town 0-4 Lincoln United
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Acoustafoam Stadium\, Shifnal
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:LINCOLN UNITED | মহিলা এফএ কাপ | Second round
+  proper | ✈️ | West Bromwich Albion 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:West Bromwich Albion 4-1 Lincoln United
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LINCOLN UNITED | মহিলা এফএ কাপ | First round 
+ proper | 🏟️ | Loughborough Lightning 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Lincoln United 1-2 Loughborough Lightning
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LINCOLN UNITED | মহিলা এফএ কাপ | First round 
+ proper | 🏟️ | Stourbridge 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Lincoln United 1-3 Stourbridge
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+END:VCALENDAR

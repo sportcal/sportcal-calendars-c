@@ -7,9 +7,119 @@ X-WR-CALNAME:Roeselare · Piala Belgia
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20101027-westerlo-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:ROESELARE | Piala Belgia | Putaran 6 | ✈️ | Westerlo 🇧🇪
+DESCRIPTION:Waktu mulai: 21:30 (Europe/Madrid) · Piala Belgia\nStadion: He
+ t Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-westerlo-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Westerlo 2-0 Roeselare
+DESCRIPTION:Piala Belgia
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ROESELARE | Piala Belgia | Putaran 6 | ✈️ | Gent 🇧🇪
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Piala Belgia\nStadion: Ju
+ les Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T183000Z
+DTEND:20110921T201500Z
+SUMMARY:Gent 4-0 Roeselare
+DESCRIPTION:Piala Belgia
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-roeselare-waasland-beveren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:ROESELARE | Piala Belgia | Putaran 6 | 🏟️ | Waasland-Beveren 
+ 🇧🇪
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Piala Belgia\nStadion: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-roeselare-waasland-beveren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Roeselare 1-5 Waasland-Beveren
+DESCRIPTION:Piala Belgia
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-roeselare-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:ROESELARE | Piala Belgia | Babak keenam | 🏟️ | Eupen 🇧🇪
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Piala Belgia\nStadion: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-roeselare-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T180000Z
+DTEND:20160921T194500Z
+SUMMARY:Roeselare 2-3 Eupen
+DESCRIPTION:Piala Belgia
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-roeselare-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ROESELARE | Piala Belgia | Babak keenam | 🏟️ | Club Brugge 
+ 🇧🇪
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Piala Belgia\nStadion: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-roeselare-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T183000Z
+DTEND:20170920T201500Z
+SUMMARY:Roeselare 1-5 Club Brugge
+DESCRIPTION:Piala Belgia
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-seraing-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:ROESELARE | Piala Belgia | Babak kelima | ✈️ | Seraing 🇧🇪
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Piala Belgia\nStadion: St
+ ade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-seraing-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T180000Z
+DTEND:20190824T194500Z
+SUMMARY:Seraing 1-0 Roeselare
+DESCRIPTION:Piala Belgia
+LOCATION:Stade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-roeselare-patro-eisden-maasmechelen-dia@sportca
  l
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:ROESELARE | Piala Belgia | Babak keenam | 🏟️ | Patro Eisden Ma
@@ -19,7 +129,7 @@ DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Piala Belgia\nStadion: Sc
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-roeselare-patro-eisden-maasmechelen@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Roeselare 1-2 Patro Eisden Maasmechelen

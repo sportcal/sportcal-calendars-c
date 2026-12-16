@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Huracán de Goya · 阿根廷杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-de-goya-ex-alumnos-escuela-n-185-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:HURACÁN DE GOYA | 阿根廷杯 | Regional Preliminary Round II | 
+ 🏟️ | Ex Alumnos Escuela N°185 🇦🇷
+DESCRIPTION:阿根廷杯\n球场: Ramón Oviedo\, Goya\, Pcia. de Corriente
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-de-goya-ex-alumnos-escuela-n-185@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Huracán de Goya 1-1 Ex Alumnos Escuela N°185
+DESCRIPTION:阿根廷杯\nHuracán de Goya won 4–2 on penalties.
+LOCATION:Ramón Oviedo\, Goya\, Pcia. de Corrientes
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-de-goya-textil-mandiyu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:HURACÁN DE GOYA | 阿根廷杯 | Regional Preliminary Round III | 
+ 🏟️ | Textil Mandiyú 🇦🇷
+DESCRIPTION:阿根廷杯\n球场: Ramón Oviedo\, Goya\, Pcia. de Corriente
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-de-goya-textil-mandiyu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Huracán de Goya 1-1 Textil Mandiyú
+DESCRIPTION:阿根廷杯\nTextil Mandiyú won 4–2 on penalties.
+LOCATION:Ramón Oviedo\, Goya\, Pcia. de Corrientes
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-ferroviario-c-huracan-de-goya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:HURACÁN DE GOYA | 阿根廷杯 | Round II | ✈️ | Ferroviario (
+ C) 🇦🇷
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 阿根廷杯\n球场: Juan Car
+ los Vallejos\, Corrientes\, Pcia. de Corrientes
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-ferroviario-c-huracan-de-goya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T193000Z
+DTEND:20141030T211500Z
+SUMMARY:Ferroviario (C) 2-2 Huracán de Goya
+DESCRIPTION:阿根廷杯\nFerroviario (C) won 6–5 on penalties.
+LOCATION:Juan Carlos Vallejos\, Corrientes\, Pcia. de Corrientes
+END:VEVENT
+END:VCALENDAR

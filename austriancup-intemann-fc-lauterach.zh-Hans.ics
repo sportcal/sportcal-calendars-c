@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intemann FC Lauterach · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20210716-intemann-fc-lauterach-st-polten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:INTEMANN FC LAUTERACH | 奥地利杯 | 第一轮 | 🏟️ | St. P
+ ölten 🇦🇹
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 奥地利杯\n球场: Sportanl
+ age Ried
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-intemann-fc-lauterach-st-polten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T150000Z
+DTEND:20210716T164500Z
+SUMMARY:Intemann FC Lauterach 0-5 St. Pölten
+DESCRIPTION:奥地利杯
+LOCATION:Sportanlage Ried
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:INTEMANN FC LAUTERACH | 奥地利杯 | 第一轮 | 🏟️ | SC Sch
+ waz 🇦🇹
+DESCRIPTION:奥地利杯\n球场: Bruno Pezzey Stadium\, Lauterach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-intemann-fc-lauterach-sc-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:Intemann FC Lauterach 0-5 SC Schwaz
+DESCRIPTION:奥地利杯
+LOCATION:Bruno Pezzey Stadium\, Lauterach
+END:VEVENT
+END:VCALENDAR

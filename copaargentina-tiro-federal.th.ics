@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tiro Federal · โกปา อาร์เจนตินา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110914-tiro-federal-douglas-haig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:TIRO FEDERAL | โกปา อาร์เจนตินา | ร
+ อบที่สาม | 🏟️ | Douglas Haig 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-tiro-federal-douglas-haig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Tiro Federal 2-2 Douglas Haig
+DESCRIPTION:โกปา อาร์เจนตินา\nDouglas Haig wo
+ n 3–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-libertad-s-tiro-federal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:TIRO FEDERAL | โกปา อาร์เจนตินา | Tor
+ neo Argentino A Zone | ✈️ | Libertad (S) 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: D
+ octor Plácido Tita\, Sunchales\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-libertad-s-tiro-federal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Libertad (S) 2-0 Tiro Federal
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Doctor Plácido Tita\, Sunchales\, Pcia. de Santa Fe
+END:VEVENT
+END:VCALENDAR

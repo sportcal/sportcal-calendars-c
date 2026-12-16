@@ -7,8 +7,61 @@ X-WR-CALNAME:Blo Waiss Itzig · 룩셈부르크 컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20240907-brouch-blo-waiss-itzig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:BLO WAISS ITZIG | 룩셈부르크 컵 | 첫 번째 라운드 | ✈
+ ️ | Brouch 🇱🇺
+DESCRIPTION:룩셈부르크 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240907-brouch-blo-waiss-itzig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Brouch 3-5 Blo Waiss Itzig
+DESCRIPTION:룩셈부르크 컵\n연장전 끝에.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-blo-waiss-itzig-wiltz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:BLO WAISS ITZIG | 룩셈부르크 컵 | 두 번째 라운드 | 🏟
+ ️ | Wiltz 🇱🇺
+DESCRIPTION:룩셈부르크 컵\n경기장: [[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-blo-waiss-itzig-wiltz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Blo Waiss Itzig 0-4 Wiltz
+DESCRIPTION:룩셈부르크 컵
+LOCATION:[[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:BLO WAISS ITZIG | 룩셈부르크 컵 | 첫 번째 라운드 | 🏟
+ ️ | Avenir Beggen 🇱🇺
+DESCRIPTION:룩셈부르크 컵\n경기장: [[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Blo Waiss Itzig 1-2 Avenir Beggen
+DESCRIPTION:룩셈부르크 컵\n연장전 끝에.
+LOCATION:[[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260903-blo-waiss-itzig-minerva-lintgen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:BLO WAISS ITZIG | 룩셈부르크 컵 | 첫 번째 라운드 | 🏟
@@ -17,7 +70,7 @@ DESCRIPTION:룩셈부르크 컵\n경기장: [[Stade Municipal
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260903-blo-waiss-itzig-minerva-lintgen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Blo Waiss Itzig 0-2 Minerva Lintgen

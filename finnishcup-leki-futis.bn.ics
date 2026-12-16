@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LeKi-futis · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220220-leki-futis-tampere-united-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220220
+DTEND;VALUE=DATE:20220221
+SUMMARY:LEKI-FUTIS | ফিনল্যান্ড কাপ | Ronda 0 | 
+ 🏟️ | Tampere United/2 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Pirkkahalli C\, Tampe
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220220-leki-futis-tampere-united-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220220T180000Z
+DTEND:20220220T194500Z
+SUMMARY:LeKi-futis 0-4 Tampere United/2
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Pirkkahalli C\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-leki-futis-tapa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:LEKI-FUTIS | ফিনল্যান্ড কাপ | রাউ
+ ন্ড 1 - Grup 4 | 🏟️ | TaPa 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Palloiluhalli\, Valke
+ akoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-leki-futis-tapa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240317T180000Z
+DTEND:20240317T194500Z
+SUMMARY:LeKi-futis 7-2 TaPa
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Palloiluhalli\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240327-fish-united-leki-futis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240327
+DTEND;VALUE=DATE:20240328
+SUMMARY:LEKI-FUTIS | ফিনল্যান্ড কাপ | রাউ
+ ন্ড 2 - Grup 3 | ✈️ | Fish United 🇫🇮
+DESCRIPTION:কিকঅফ: 18:45 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kauppi 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240327-fish-united-leki-futis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240327T174500Z
+DTEND:20240327T193000Z
+SUMMARY:Fish United 4-1 LeKi-futis
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kauppi 3\, Tampere
+END:VEVENT
+END:VCALENDAR

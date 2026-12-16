@@ -1,0 +1,223 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maktaaral · कज़ाखस्तान कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20140423-astana-1964-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | पहला 
+ दौर | ✈️ | Astana-1964 🇰🇿
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Kazhimukan Munaitpasov Stad
+ ium\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-astana-1964-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T120000Z
+DTEND:20140423T134500Z
+SUMMARY:Astana-1964 4-0 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Kazhimukan Munaitpasov Stadium\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150329-maktaaral-akzhayik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150329
+DTEND;VALUE=DATE:20150330
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | प्रार
+ ंभिक दौर | 🏟️ | Akzhayik 🇰🇿
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Alpamys batyr stadium\, Ata
+ kent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150329-maktaaral-akzhayik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150329T090000Z
+DTEND:20150329T104500Z
+SUMMARY:Maktaaral 0-1 Akzhayik
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Alpamys batyr stadium\, Atakent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-maktaaral-aktobe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220709
+DTEND;VALUE=DATE:20220710
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | 🏟️ | Aktobe 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220709-maktaaral-aktobe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220709T150000Z
+DTEND:20220709T164500Z
+SUMMARY:Maktaaral 3-2 Aktobe
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-taraz-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220716
+DTEND;VALUE=DATE:20220717
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | ✈️ | Taraz 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220716-taraz-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220716T150000Z
+DTEND:20220716T164500Z
+SUMMARY:Taraz 4-2 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Central Stadium\, Taraz
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220724-tobol-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220724
+DTEND;VALUE=DATE:20220725
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | ✈️ | Tobol 🇰🇿
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220724-tobol-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220724T130000Z
+DTEND:20220724T144500Z
+SUMMARY:Tobol 1-4 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Central Stadium\, Kostanay
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220731-maktaaral-tobol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220731
+DTEND;VALUE=DATE:20220801
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | 🏟️ | Tobol 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220731-maktaaral-tobol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220731T150000Z
+DTEND:20220731T164500Z
+SUMMARY:Maktaaral 1-0 Tobol
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-aktobe-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220806
+DTEND;VALUE=DATE:20220807
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | ✈️ | Aktobe 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Koblandy Batyr Stadium\, Ak
+ tobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220806-aktobe-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220806T150000Z
+DTEND:20220806T164500Z
+SUMMARY:Aktobe 1-0 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Koblandy Batyr Stadium\, Aktobe
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220813-maktaaral-taraz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220813
+DTEND;VALUE=DATE:20220814
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | ग्रुप
+  चरण - ग्रुप C | 🏟️ | Taraz 🇰🇿
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220813-maktaaral-taraz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220813T130000Z
+DTEND:20220813T144500Z
+SUMMARY:Maktaaral 1-1 Taraz
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Turkistan Arena\, Turkistan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220831-astana-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | क्वार
+ ्टर फाइनल | ✈️ | Astana 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220831-astana-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220831T150000Z
+DTEND:20220831T164500Z
+SUMMARY:Astana 1-0 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Astana Arena\, Nur-Sultan
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-ordabasy-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | राउंड
+  ऑफ़ 16 | ✈️ | Ordabasy 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Kazhymukan Munaitpasov Stad
+ ium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230419-ordabasy-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230419T150000Z
+DTEND:20230419T164500Z
+SUMMARY:Ordabasy 1-2 Maktaaral
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-maktaaral-ordabasy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:MAKTAARAL | कज़ाखस्तान कप | राउंड
+  ऑफ़ 16 | 🏟️ | Ordabasy 🇰🇿
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कज़ाखस
+ ्तान कप\nस्टेडियम: Kazhymukan Munaitpasov Stad
+ ium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20230429-maktaaral-ordabasy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230429T150000Z
+DTEND:20230429T164500Z
+SUMMARY:Maktaaral 1-4 Ordabasy
+DESCRIPTION:कज़ाखस्तान कप
+LOCATION:Kazhymukan Munaitpasov Stadium\, Shymkent
+END:VEVENT
+END:VCALENDAR

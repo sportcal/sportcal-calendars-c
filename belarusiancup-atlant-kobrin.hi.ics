@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlant Kobrin · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20210509-atlant-kobrin-pruzhany-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210509
+DTEND;VALUE=DATE:20210510
+SUMMARY:ATLANT KOBRIN | बेलारूस कप | प्रारं
+ भिक दौर | 🏟️ | Pruzhany 🇧🇾
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · बेलारू
+ स कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-atlant-kobrin-pruzhany@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210509T110000Z
+DTEND:20210509T124500Z
+SUMMARY:Atlant Kobrin 5-1 Pruzhany
+DESCRIPTION:बेलारूस कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-atlant-kobrin-krechet-bereza-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210522
+DTEND;VALUE=DATE:20210523
+SUMMARY:ATLANT KOBRIN | बेलारूस कप | पहला दौ
+ र | 🏟️ | Krechet Bereza 🇧🇾
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · बेलारू
+ स कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-atlant-kobrin-krechet-bereza@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210522T110000Z
+DTEND:20210522T124500Z
+SUMMARY:Atlant Kobrin 3-2 Krechet Bereza
+DESCRIPTION:बेलारूस कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-atlant-kobrin-belshina-bobruisk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:ATLANT KOBRIN | बेलारूस कप | दूसरा द
+ ौर | 🏟️ | Belshina Bobruisk 🇧🇾
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Yunost Stadium\, Kobrin
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-atlant-kobrin-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T130000Z
+DTEND:20210529T144500Z
+SUMMARY:Atlant Kobrin 0-3 Belshina Bobruisk
+DESCRIPTION:बेलारूस कप
+LOCATION:Yunost Stadium\, Kobrin
+END:VEVENT
+END:VCALENDAR

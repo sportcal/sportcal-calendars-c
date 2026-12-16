@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Denizli İY Güreller · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20250903-denizli-iy-gureller-nazilli-belediyespor-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:DENIZLI İY GÜRELLER | তুর্কি কাপ | প্রথ
+ ম রাউন্ড | 🏟️ | Nazilli Belediyespor 🇹🇷
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Denizli Atatürk Stadium\, Deni
+ zli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-denizli-iy-gureller-nazilli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T160000Z
+DTEND:20250903T174500Z
+SUMMARY:Denizli İY Güreller 2-0 Nazilli Belediyespor
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Denizli Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kepezspor-fas-denizli-iy-gureller-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:DENIZLI İY GÜRELLER | তুর্কি কাপ | দ্বি
+ তীয় রাউন্ড | ✈️ | Kepezspor FAŞ 🇹🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Kepez Hasan Doğan Stadium\, An
+ talya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-kepezspor-fas-denizli-iy-gureller@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T120000Z
+DTEND:20250917T134500Z
+SUMMARY:Kepezspor FAŞ 0-0 Denizli İY Güreller
+DESCRIPTION:তুর্কি কাপ\nKepezspor FAŞ won 4–2 on penal
+ ties.
+LOCATION:Kepez Hasan Doğan Stadium\, Antalya
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Corumbaense · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20180208-corumbaense-asa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180208
+DTEND;VALUE=DATE:20180209
+SUMMARY:CORUMBAENSE | 코파 두 브라질 | First Stage | 🏟️ | ASA 
+ 🇧🇷
+DESCRIPTION:킥오프: 01:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Estádio Arthur Marinho\, Corumbá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180208-corumbaense-asa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180208T003000Z
+DTEND:20180208T021500Z
+SUMMARY:Corumbaense 1-0 ASA
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Arthur Marinho\, Corumbá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180215-vitoria-corumbaense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:CORUMBAENSE | 코파 두 브라질 | Second Stage | ✈️ | Vitór
+ ia 🇧🇷
+DESCRIPTION:킥오프: 23:15 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Barradão\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180215-vitoria-corumbaense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180215T221500Z
+DTEND:20180216T000000Z
+SUMMARY:Vitória 3-0 Corumbaense
+DESCRIPTION:코파 두 브라질
+LOCATION:Barradão\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-corumbaense-luverdense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:CORUMBAENSE | 코파 두 브라질 | First Stage | 🏟️ | Luverd
+ ense 🇧🇷
+DESCRIPTION:킥오프: 01:30 (Europe/Madrid) · 코파 두 브라질\n경
+ 기장: Estádio Arthur Marinho\, Corumbá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-corumbaense-luverdense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190207T003000Z
+DTEND:20190207T021500Z
+SUMMARY:Corumbaense 0-0 Luverdense
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Arthur Marinho\, Corumbá
+END:VEVENT
+END:VCALENDAR

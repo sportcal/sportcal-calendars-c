@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barnet · 女子足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20110227-leeds-city-vixens-barnet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110227
+DTEND;VALUE=DATE:20110228
+SUMMARY:BARNET | 女子足總盃 | Fourth round proper | ✈️ | Leeds Cit
+ y Vixens 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Bracken Edge\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110227-leeds-city-vixens-barnet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110227
+DTEND;VALUE=DATE:20110228
+SUMMARY:Leeds City Vixens 0-1 Barnet
+DESCRIPTION:女子足總盃
+LOCATION:Bracken Edge\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110313-birmingham-city-barnet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110313
+DTEND;VALUE=DATE:20110314
+SUMMARY:BARNET | 女子足總盃 | Fifth round proper | ✈️ | Birmingham
+  City 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Knights Lane\, Tiddington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110313-birmingham-city-barnet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110313
+DTEND;VALUE=DATE:20110314
+SUMMARY:Birmingham City 1-2 Barnet
+DESCRIPTION:女子足總盃
+LOCATION:Knights Lane\, Tiddington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110327-barnet-west-ham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:BARNET | 女子足總盃 | 八強賽 | 🏟️ | West Ham United 
+ 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Reynolds Field\, Perivale
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110327-barnet-west-ham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:Barnet 3-2 West Ham United
+DESCRIPTION:女子足總盃
+LOCATION:Reynolds Field\, Perivale
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110424-barnet-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110424
+DTEND;VALUE=DATE:20110425
+SUMMARY:BARNET | 女子足總盃 | 準決賽 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子足總盃\n球場: Honey
+ croft\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110424-barnet-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110424T130000Z
+DTEND:20110424T144500Z
+SUMMARY:Barnet 0-5 Arsenal
+DESCRIPTION:女子足總盃
+LOCATION:Honeycroft\, Uxbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120226-barnet-sporting-club-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:BARNET | 女子足總盃 | Fourth round proper | 🏟️ | Sporting
+  Club Albion 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Underhill Stadium\, Chipping Barnet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120226-barnet-sporting-club-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:Barnet 3-0 Sporting Club Albion
+DESCRIPTION:女子足總盃
+LOCATION:Underhill Stadium\, Chipping Barnet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120311-barnet-doncaster-rovers-belles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120311
+DTEND;VALUE=DATE:20120312
+SUMMARY:BARNET | 女子足總盃 | Fifth round proper | 🏟️ | Doncaster
+  Rovers Belles 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Underhill Stadium\, Chipping Barnet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120311-barnet-doncaster-rovers-belles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120311
+DTEND;VALUE=DATE:20120312
+SUMMARY:Barnet 1-2 Doncaster Rovers Belles
+DESCRIPTION:女子足總盃
+LOCATION:Underhill Stadium\, Chipping Barnet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-barnet-yeovil-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:BARNET | 女子足總盃 | Third round proper | 🏟️ | Yeovil To
+ wn 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Underhill Stadium\, Chipping Barnet
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-barnet-yeovil-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Barnet 0-3 Yeovil Town
+DESCRIPTION:女子足總盃
+LOCATION:Underhill Stadium\, Chipping Barnet
+END:VEVENT
+END:VCALENDAR

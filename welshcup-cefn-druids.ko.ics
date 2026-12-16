@@ -1,0 +1,150 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cefn Druids · Wales 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:welshcup-20161210-cefn-druids-llantwit-major-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161210
+DTEND;VALUE=DATE:20161211
+SUMMARY:CEFN DRUIDS | Wales 컵 | 세 번째 라운드 | 🏟️ | Llantwit
+  Major 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20161210-cefn-druids-llantwit-major@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161210
+DTEND;VALUE=DATE:20161211
+SUMMARY:Cefn Druids 2-0 Llantwit Major
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20170128-llanfair-united-cefn-druids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:CEFN DRUIDS | Wales 컵 | 네 번째 라운드 | ✈️ | Llanfair 
+ United 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20170128-llanfair-united-cefn-druids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:Llanfair United 4-1 Cefn Druids
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-barry-town-united-cefn-druids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:CEFN DRUIDS | Wales 컵 | 네 번째 라운드 | ✈️ | Barry Tow
+ n United 🇬🇧
+DESCRIPTION:Wales 컵\n경기장: Jenner Park Stadium\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-barry-town-united-cefn-druids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Barry Town United 3-2 Cefn Druids
+DESCRIPTION:Wales 컵
+LOCATION:Jenner Park Stadium\, Barry
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-ynysddu-welfare-cefn-druids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:CEFN DRUIDS | Wales 컵 | 세 번째 라운드 | ✈️ | Ynysddu W
+ elfare 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20190126-ynysddu-welfare-cefn-druids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190126
+DTEND;VALUE=DATE:20190127
+SUMMARY:Ynysddu Welfare 1-3 Cefn Druids
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-cefn-druids-holyhead-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:CEFN DRUIDS | Wales 컵 | Northern | 🏟️ | Holyhead Hotspur 
+ 🇬🇧
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-cefn-druids-holyhead-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:Cefn Druids 0-0 Holyhead Hotspur
+DESCRIPTION:Wales 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210925-aberystwyth-town-cefn-druids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:CEFN DRUIDS | Wales 컵 | 세 번째 라운드 | ✈️ | Aberystwy
+ th Town 🇬🇧
+DESCRIPTION:Wales 컵\n경기장: Park Avenue\, Aberystwyth
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210925-aberystwyth-town-cefn-druids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:Aberystwyth Town 4-1 Cefn Druids
+DESCRIPTION:Wales 컵
+LOCATION:Park Avenue\, Aberystwyth
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-glantraeth-cefn-druids-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:CEFN DRUIDS | Wales 컵 | South | ✈️ | Glantraeth 🇬🇧
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · Wales 컵\n경기장: Trefd
+ raeth\, Bodorgan
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-glantraeth-cefn-druids@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T133000Z
+DTEND:20221008T151500Z
+SUMMARY:Glantraeth 0-5 Cefn Druids
+DESCRIPTION:Wales 컵
+LOCATION:Trefdraeth\, Bodorgan
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-cefn-druids-llanelli-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:CEFN DRUIDS | Wales 컵 | 세 번째 라운드 | 🏟️ | Llanelli
+  Town 🇬🇧
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · Wales 컵\n경기장: The R
+ ock\, Cefn Mawr
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-cefn-druids-llanelli-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221112T143000Z
+DTEND:20221112T161500Z
+SUMMARY:Cefn Druids 3-4 Llanelli Town
+DESCRIPTION:Wales 컵
+LOCATION:The Rock\, Cefn Mawr
+END:VEVENT
+END:VCALENDAR

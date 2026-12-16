@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concepción (BRS) · 코파 아르헨티나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110908-sarmiento-sde-concepcion-brs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110908
+DTEND;VALUE=DATE:20110909
+SUMMARY:CONCEPCIÓN (BRS) | 코파 아르헨티나 | Interior Zone | ✈️
+  | Sarmiento (SdE) 🇦🇷
+DESCRIPTION:킥오프: 03:00 (Europe/Madrid) · 코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110908-sarmiento-sde-concepcion-brs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110908T010000Z
+DTEND:20110908T024500Z
+SUMMARY:Sarmiento (SdE) 1-0 Concepción (BRS)
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-famailla-concepcion-brs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CONCEPCIÓN (BRS) | 코파 아르헨티나 | 세 번째 라운드 |
+  ✈️ | Famaillá 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-famailla-concepcion-brs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Famaillá 1-1 Concepción (BRS)
+DESCRIPTION:코파 아르헨티나\nFamaillá won 4–3 on penalties.
+END:VEVENT
+END:VCALENDAR

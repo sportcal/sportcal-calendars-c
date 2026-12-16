@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flora IV · এস্তোনিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20230802-arukula-vigri-flora-iv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:FLORA IV | এস্তোনিয়া কাপ | রাউন
+ ্ড অব 64 | ✈️ | Aruküla Vigri 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Lilleküla Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230802-arukula-vigri-flora-iv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230802
+DTEND;VALUE=DATE:20230803
+SUMMARY:Aruküla Vigri 3-2 Flora IV
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Lilleküla Stadium
+END:VEVENT
+END:VCALENDAR

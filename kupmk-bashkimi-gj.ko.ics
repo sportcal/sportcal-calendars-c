@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bashkimi (GJ) · 북마케도니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BASHKIMI (GJ) | 북마케도니아 컵 | 첫 번째 라운드 | 
+ 🏟️ | Detonit Plachkovica 🇲🇰
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 북마케도니아 컵\n경
+ 기장: Stadion Zoran Paunov\, Veles
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250826T140000Z
+DTEND:20250826T154500Z
+SUMMARY:Bashkimi (GJ) 1-4 Detonit Plachkovica
+DESCRIPTION:북마케도니아 컵
+LOCATION:Stadion Zoran Paunov\, Veles
+END:VEVENT
+END:VCALENDAR

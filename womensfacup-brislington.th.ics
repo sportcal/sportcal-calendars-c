@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brislington · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-exeter-city-brislington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:BRISLINGTON | เอฟเอคัพหญิง | First round pr
+ oper | ✈️ | Exeter City 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: St James Pa
+ rk\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-exeter-city-brislington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Exeter City 7-0 Brislington
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-lewes-brislington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:BRISLINGTON | เอฟเอคัพหญิง | First round pr
+ oper | ✈️ | Lewes 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20161204-lewes-brislington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161204
+DTEND;VALUE=DATE:20161205
+SUMMARY:Lewes 5-0 Brislington
+DESCRIPTION:เอฟเอคัพหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-buckland-athletic-brislington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:BRISLINGTON | เอฟเอคัพหญิง | First round pr
+ oper | ✈️ | Buckland Athletic 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Homers Heat
+ h\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-buckland-athletic-brislington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Buckland Athletic 1-4 Brislington
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Homers Heath\, Newton Abbot
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:BRISLINGTON | เอฟเอคัพหญิง | Second round p
+ roper | 🏟️ | Swindon Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Brislington
+  Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171203-brislington-swindon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171203
+DTEND;VALUE=DATE:20171204
+SUMMARY:Brislington 3-2 Swindon Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Brislington Stadium\, Brislington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-keynsham-town-brislington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:BRISLINGTON | เอฟเอคัพหญิง | Third round pr
+ oper | ✈️ | Keynsham Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Crown Field
+ \, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20180107-keynsham-town-brislington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180107
+DTEND;VALUE=DATE:20180108
+SUMMARY:Keynsham Town 8-1 Brislington
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Crown Field\, Keynsham
+END:VEVENT
+END:VCALENDAR

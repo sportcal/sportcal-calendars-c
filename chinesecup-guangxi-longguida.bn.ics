@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guangxi Longguida · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20160321-changchun-subway-a-guangxi-longguida-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160321
+DTEND;VALUE=DATE:20160322
+SUMMARY:GUANGXI LONGGUIDA | এফএ কাপ | প্রথম রাউ
+ ন্ড | ✈️ | Changchun Subway (A) 🇨🇳
+DESCRIPTION:কিকঅফ: 07:00 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Development Area Stadium\, 
+ Changchun
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160321-changchun-subway-a-guangxi-longguida@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160321T060000Z
+DTEND:20160321T074500Z
+SUMMARY:Changchun Subway (A) 0-1 Guangxi Longguida
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Development Area Stadium\, Changchun
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:GUANGXI LONGGUIDA | এফএ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | Hebei China Fortune 🇨🇳
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Guangxi Sports Center\, Nan
+ ning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-guangxi-longguida-hebei-china-fortune@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T120000Z
+DTEND:20160415T134500Z
+SUMMARY:Guangxi Longguida 0-2 Hebei China Fortune
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Guangxi Sports Center\, Nanning
+END:VEVENT
+END:VCALENDAR

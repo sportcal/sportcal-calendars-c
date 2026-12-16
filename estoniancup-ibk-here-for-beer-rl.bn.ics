@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IBK Here For Beer (RL) · এস্তোনিয়া ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20200729-tallinna-jk-legion-ibk-here-for-beer-rl-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200729
+DTEND;VALUE=DATE:20200730
+SUMMARY:IBK HERE FOR BEER (RL) | এস্তোনিয়া কাপ |
+  First Round (1/64) | ✈️ | Tallinna JK Legion 🇪🇪
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · এস্তোনি
+ য়া কাপ\nস্টেডিয়াম: Kadriorg Stadium\, Ta
+ llinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20200729-tallinna-jk-legion-ibk-here-for-beer-rl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200729T160000Z
+DTEND:20200729T174500Z
+SUMMARY:Tallinna JK Legion 9-0 IBK Here For Beer (RL)
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Kadriorg Stadium\, Tallinn
+END:VEVENT
+END:VCALENDAR

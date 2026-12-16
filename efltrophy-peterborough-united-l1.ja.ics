@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Peterborough United (L1) · EFLトロフィー
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20181204-exeter-city-l2-peterborough-united-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:PETERBOROUGH UNITED (L1) | EFLトロフィー | 南部地区 | ✈
+ ️ | Exeter City (L2) 🇬🇧
+DESCRIPTION:キックオフ: 20:15 (Europe/Madrid) · EFLトロフィー\n
+ スタジアム: St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181204-exeter-city-l2-peterborough-united-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T191500Z
+DTEND:20181204T210000Z
+SUMMARY:Exeter City (L2) 0-2 Peterborough United (L1)
+DESCRIPTION:EFLトロフィー
+LOCATION:St James Park\, Exeter
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190109-chelsea-u21-aca-peterborough-united-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190109
+DTEND;VALUE=DATE:20190110
+SUMMARY:PETERBOROUGH UNITED (L1) | EFLトロフィー | 南部地区 | ✈
+ ️ | Chelsea U21 (ACA) 🇬🇧
+DESCRIPTION:EFLトロフィー\nスタジアム: Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190109-chelsea-u21-aca-peterborough-united-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190109
+DTEND;VALUE=DATE:20190110
+SUMMARY:Chelsea U21 (ACA) 1-3 Peterborough United (L1)
+DESCRIPTION:EFLトロフィー
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-portsmouth-l1-peterborough-united-l1-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190122
+DTEND;VALUE=DATE:20190123
+SUMMARY:PETERBOROUGH UNITED (L1) | EFLトロフィー | Round 4 / Quarter-f
+ inals | ✈️ | Portsmouth (L1) 🇬🇧
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · EFLトロフィー\n
+ スタジアム: Fratton Park\, Portsmouth
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-portsmouth-l1-peterborough-united-l1@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190122T190000Z
+DTEND:20190122T204500Z
+SUMMARY:Portsmouth (L1) 1-0 Peterborough United (L1)
+DESCRIPTION:EFLトロフィー
+LOCATION:Fratton Park\, Portsmouth
+END:VEVENT
+END:VCALENDAR

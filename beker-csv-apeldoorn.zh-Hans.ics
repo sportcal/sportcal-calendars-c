@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CSV Apeldoorn · 荷兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20170920-csv-apeldoorn-1-willem-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:CSV APELDOORN | 荷兰杯 | 第一轮 | 🏟️ | Willem II 🇳
+ 🇱
+DESCRIPTION:开赛: 19:45 (Europe/Madrid) · 荷兰杯\n球场: Sportpark O
+ rderbos\, Apeldoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20170920-csv-apeldoorn-1-willem-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T174500Z
+DTEND:20170920T193000Z
+SUMMARY:CSV Apeldoorn 2-4 Willem II
+DESCRIPTION:荷兰杯
+LOCATION:Sportpark Orderbos\, Apeldoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20230812-csv-apeldoorn-odin-59-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:CSV APELDOORN | 荷兰杯 | 第一预赛轮 | 🏟️ | ODIN '59 
+ 🇳🇱
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 荷兰杯\n球场: Sportpark O
+ rderbos\, Apeldoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20230812-csv-apeldoorn-odin-59@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230812T130000Z
+DTEND:20230812T144500Z
+SUMMARY:CSV Apeldoorn 1-0 ODIN '59
+DESCRIPTION:荷兰杯
+LOCATION:Sportpark Orderbos\, Apeldoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20230919-csv-apeldoorn-ojc-rosmalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230919
+DTEND;VALUE=DATE:20230920
+SUMMARY:CSV APELDOORN | 荷兰杯 | 第二预赛轮 | 🏟️ | OJC Rosmale
+ n 🇳🇱
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 荷兰杯\n球场: Sportpark O
+ rderbos\, Apeldoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20230919-csv-apeldoorn-ojc-rosmalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230919T180000Z
+DTEND:20230919T194500Z
+SUMMARY:CSV Apeldoorn 1-3 OJC Rosmalen
+DESCRIPTION:荷兰杯
+LOCATION:Sportpark Orderbos\, Apeldoorn
+END:VEVENT
+END:VCALENDAR

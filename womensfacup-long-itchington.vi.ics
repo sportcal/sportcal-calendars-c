@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Long Itchington · Cúp FA nữ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20241103-river-city-long-itchington-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:LONG ITCHINGTON | Cúp FA nữ | First round proper | ✈️ | Rive
+ r City 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp FA nữ\nSân
+  vận động: Riverside Football Ground\, Braunstone Town
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-river-city-long-itchington@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:River City 2-3 Long Itchington
+DESCRIPTION:Cúp FA nữ
+LOCATION:Riverside Football Ground\, Braunstone Town
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-long-itchington-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:LONG ITCHINGTON | Cúp FA nữ | Second round proper | 🏟️ | No
+ ttingham Forest 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp FA nữ\nSân
+  vận động: Kenilworth Sporting Ground\, Kenilworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-long-itchington-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241201T130000Z
+DTEND:20241201T144500Z
+SUMMARY:Long Itchington 0-19 Nottingham Forest
+DESCRIPTION:Cúp FA nữ
+LOCATION:Kenilworth Sporting Ground\, Kenilworth
+END:VEVENT
+END:VCALENDAR

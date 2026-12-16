@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dongguan Nancheng · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-dongguan-nancheng-zibo-sunday-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:DONGGUAN NANCHENG | एफए कप | पहला दौर | 
+ 🏟️ | Zibo Sunday 🇨🇳
+DESCRIPTION:किकऑफ़: 10:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Dongguan Nancheng Sports Park\, D
+ ongguan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-dongguan-nancheng-zibo-sunday@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T080000Z
+DTEND:20130526T094500Z
+SUMMARY:Dongguan Nancheng 3-0 Zibo Sunday
+DESCRIPTION:चीनी एफए कप
+LOCATION:Dongguan Nancheng Sports Park\, Dongguan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-tianjin-songjiang-dongguan-nancheng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130602
+DTEND;VALUE=DATE:20130603
+SUMMARY:DONGGUAN NANCHENG | एफए कप | दूसरा दौर | 
+ ✈️ | Tianjin Songjiang 🇨🇳
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Tianjin Tuanbo Soccer Stadium\, T
+ ianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-tianjin-songjiang-dongguan-nancheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130602T113000Z
+DTEND:20130602T131500Z
+SUMMARY:Tianjin Songjiang 0-1 Dongguan Nancheng
+DESCRIPTION:चीनी एफए कप
+LOCATION:Tianjin Tuanbo Soccer Stadium\, Tianjin
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-shandong-luneng-taishan-dongguan-nancheng-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130627
+DTEND;VALUE=DATE:20130628
+SUMMARY:DONGGUAN NANCHENG | एफए कप | तीसरा दौर | 
+ ✈️ | Shandong Luneng Taishan 🇨🇳
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Shandong Provincial Stadium\, Jin
+ an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-shandong-luneng-taishan-dongguan-nancheng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130627T113000Z
+DTEND:20130627T131500Z
+SUMMARY:Shandong Luneng Taishan 4-0 Dongguan Nancheng
+DESCRIPTION:चीनी एफए कप
+LOCATION:Shandong Provincial Stadium\, Jinan
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hunan Billows Baishijiao · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20110504-yanbian-baekdu-tigers-hunan-billows-baishijiao-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110504
+DTEND;VALUE=DATE:20110505
+SUMMARY:HUNAN BILLOWS BAISHIJIAO | এফএ কাপ | প্রথম 
+ রাউন্ড | ✈️ | Yanbian Baekdu Tigers 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Yanji People's Stadium\, Ya
+ nji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20110504-yanbian-baekdu-tigers-hunan-billows-baishijiao@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110504T073000Z
+DTEND:20110504T091500Z
+SUMMARY:Yanbian Baekdu Tigers 1-0 Hunan Billows Baishijiao
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Yanji People's Stadium\, Yanji
+END:VEVENT
+END:VCALENDAR

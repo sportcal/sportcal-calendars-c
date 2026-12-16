@@ -7,8 +7,119 @@ X-WR-CALNAME:Novorizontino · 巴西盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20200206-novorizontino-figueirense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:NOVORIZONTINO | 巴西盃 | First Stage | 🏟️ | Figueirense 
+ 🇧🇷
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 巴西盃\n球場: Estádio Dr
+ . Jorge Ismael de Biasi\, Novo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-novorizontino-figueirense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200206T193000Z
+DTEND:20200206T211500Z
+SUMMARY:Novorizontino 1-2 Figueirense
+DESCRIPTION:巴西盃
+LOCATION:Estádio Dr. Jorge Ismael de Biasi\, Novo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-tuna-luso-novorizontino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:NOVORIZONTINO | 巴西盃 | Matches | ✈️ | Tuna Luso 🇧🇷
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 巴西盃\n球場: Baenão\, B
+ elém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-tuna-luso-novorizontino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T183000Z
+DTEND:20220302T201500Z
+SUMMARY:Tuna Luso 1-0 Novorizontino
+DESCRIPTION:巴西盃
+LOCATION:Baenão\, Belém
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250228-rio-branco-es-novorizontino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:NOVORIZONTINO | 巴西盃 | 第一輪 | ✈️ | Rio Branco-ES 🇧
+ 🇷
+DESCRIPTION:開賽: 00:00 (Europe/Madrid) · 巴西盃\n球場: Kleber Andr
+ ade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250228-rio-branco-es-novorizontino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T230000Z
+DTEND:20250228T004500Z
+SUMMARY:Rio Branco-ES 1-3 Novorizontino
+DESCRIPTION:巴西盃
+LOCATION:Kleber Andrade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250311-ceov-novorizontino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:NOVORIZONTINO | 巴西盃 | 第二輪 | ✈️ | CEOV 🇧🇷
+DESCRIPTION:巴西盃\n球場: Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250311-ceov-novorizontino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:CEOV 0-1 Novorizontino
+DESCRIPTION:巴西盃
+LOCATION:Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250501-novorizontino-corinthians-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250502
+SUMMARY:NOVORIZONTINO | 巴西盃 | 第三輪 - 首回合 | 🏟️ | Corin
+ thians 🇧🇷
+DESCRIPTION:開賽: 02:30 (Europe/Madrid) · 巴西盃\n球場: Jorge Ismae
+ l de Biasi\, Novo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250501-novorizontino-corinthians@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250501T003000Z
+DTEND:20250501T021500Z
+SUMMARY:Novorizontino 0-1 Corinthians
+DESCRIPTION:巴西盃
+LOCATION:Jorge Ismael de Biasi\, Novo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-corinthians-novorizontino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20250523
+SUMMARY:NOVORIZONTINO | 巴西盃 | 第三輪 - 次回合 | ✈️ | Corint
+ hians 🇧🇷
+DESCRIPTION:開賽: 02:30 (Europe/Madrid) · 巴西盃\n球場: Arena Corin
+ thians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-corinthians-novorizontino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250522T003000Z
+DTEND:20250522T021500Z
+SUMMARY:Corinthians 1-0 Novorizontino
+DESCRIPTION:巴西盃
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260225-novorizontino-nacional-am-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:NOVORIZONTINO | 巴西盃 | 第二輪 | 🏟️ | Nacional-AM 🇧
@@ -18,7 +129,7 @@ DESCRIPTION:開賽: 22:00 (Europe/Madrid) · 巴西盃\n球場: Jorge de Bi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260225-novorizontino-nacional-am@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T210000Z
 DTEND:20260225T224500Z
 SUMMARY:Novorizontino 4-0 Nacional-AM
@@ -27,7 +138,7 @@ LOCATION:Jorge de Biasi\, Novo Horizonte
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260313-mixto-novorizontino-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:NOVORIZONTINO | 巴西盃 | 第三輪 | ✈️ | Mixto 🇧🇷
@@ -36,7 +147,7 @@ DESCRIPTION:開賽: 00:30 (Europe/Madrid) · 巴西盃\n球場: Dutrinha\,
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260313-mixto-novorizontino@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260312T233000Z
 DTEND:20260313T011500Z
 SUMMARY:Mixto 0-3 Novorizontino
@@ -45,7 +156,7 @@ LOCATION:Dutrinha\, Cuiabá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260319-jacuipense-novorizontino-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:NOVORIZONTINO | 巴西盃 | 第四輪 | ✈️ | Jacuipense 🇧
@@ -55,7 +166,7 @@ DESCRIPTION:開賽: 01:30 (Europe/Madrid) · 巴西盃\n球場: Pituaçu\,
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260319-jacuipense-novorizontino@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260319T003000Z
 DTEND:20260319T021500Z
 SUMMARY:Jacuipense 0-0 Novorizontino

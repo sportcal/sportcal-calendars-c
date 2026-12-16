@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ferrocarril Midland · 阿根廷盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110915-almagro-ferrocarril-midland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | Metropolitan Zone | ✈️ | A
+ lmagro 🇦🇷
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110915-almagro-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:Almagro 0-0 Ferrocarril Midland
+DESCRIPTION:阿根廷盃\nAlmagro won 5–4 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121106-barracas-central-ferrocarril-midland-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121106
+DTEND;VALUE=DATE:20121107
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | 第二輪 | ✈️ | Barracas 
+ Central 🇦🇷
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121106-barracas-central-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121106
+DTEND;VALUE=DATE:20121107
+SUMMARY:Barracas Central 1-2 Ferrocarril Midland
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121121-san-telmo-ferrocarril-midland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121121
+DTEND;VALUE=DATE:20121122
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | 第四輪 | ✈️ | San Telmo
+  🇦🇷
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121121-san-telmo-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121121
+DTEND;VALUE=DATE:20121122
+SUMMARY:San Telmo 1-1 Ferrocarril Midland
+DESCRIPTION:阿根廷盃\nFerrocarril Midland won 3–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20130305-quilmes-ferrocarril-midland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130305
+DTEND;VALUE=DATE:20130306
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | Zone 2 | ✈️ | Quilmes 🇦
+ 🇷
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20130305-quilmes-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130305
+DTEND;VALUE=DATE:20130306
+SUMMARY:Quilmes 3-1 Ferrocarril Midland
+DESCRIPTION:阿根廷盃
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-san-miguel-ferrocarril-midland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | Primera C/D Zone | ✈️ | Sa
+ n Miguel 🇦🇷
+DESCRIPTION:阿根廷盃\n球場: Franco Muggeri\, Muñíz\, Pcia. de Bueno
+ s Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-san-miguel-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:San Miguel 1-0 Ferrocarril Midland
+DESCRIPTION:阿根廷盃
+LOCATION:Franco Muggeri\, Muñíz\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150312-j-j-de-urquiza-ferrocarril-midland-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150312
+DTEND;VALUE=DATE:20150313
+SUMMARY:FERROCARRIL MIDLAND | 阿根廷盃 | Round II | ✈️ | J. J. de U
+ rquiza 🇦🇷
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 阿根廷盃\n球場: Ramón R
+ oque Martín\, Loma Hermosa\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150312-j-j-de-urquiza-ferrocarril-midland@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150312T190000Z
+DTEND:20150312T204500Z
+SUMMARY:J. J. de Urquiza 4-1 Ferrocarril Midland
+DESCRIPTION:阿根廷盃
+LOCATION:Ramón Roque Martín\, Loma Hermosa\, Greater Buenos Aires
+END:VEVENT
+END:VCALENDAR

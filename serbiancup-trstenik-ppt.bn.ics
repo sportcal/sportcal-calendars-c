@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trstenik PPT · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:TRSTENIK PPT | সার্বিয়ান কাপ | প্র
+ াথমিক পর্ব | 🏟️ | Timok 🇷🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Gradski stadion\, Trs
+ tenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130904T140000Z
+DTEND:20130904T154500Z
+SUMMARY:Trstenik PPT 1-0 Timok
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Gradski stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-trstenik-ppt-novi-pazar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:TRSTENIK PPT | সার্বিয়ান কাপ | রাউ
+ ন্ড অব 32 | 🏟️ | Novi Pazar 🇷🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Gradski stadion\, Trs
+ tenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-trstenik-ppt-novi-pazar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Trstenik PPT 0-2 Novi Pazar
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Gradski stadion\, Trstenik
+END:VEVENT
+END:VCALENDAR

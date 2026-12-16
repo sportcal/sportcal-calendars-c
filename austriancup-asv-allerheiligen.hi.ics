@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASV Allerheiligen · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20200829-fc-dornbirn-asv-allerheiligen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:ASV ALLERHEILIGEN | ऑस्ट्रियाई कप | पह
+ ला दौर | ✈️ | FC Dornbirn 🇦🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Stadion Birkenwiese\, Dornb
+ irn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200829-fc-dornbirn-asv-allerheiligen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T150000Z
+DTEND:20200829T164500Z
+SUMMARY:FC Dornbirn 1-3 ASV Allerheiligen
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Stadion Birkenwiese\, Dornbirn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201114-asv-allerheiligen-sku-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201114
+DTEND;VALUE=DATE:20201115
+SUMMARY:ASV ALLERHEILIGEN | ऑस्ट्रियाई कप | दू
+ सरा दौर | 🏟️ | SKU Amstetten 🇦🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Sportplatz\, Allerheiligen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201114-asv-allerheiligen-sku-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201114T140000Z
+DTEND:20201114T154500Z
+SUMMARY:ASV Allerheiligen 0-1 SKU Amstetten
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Sportplatz\, Allerheiligen
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,99 @@ X-WR-CALNAME:Llandudno Amateurs · Wales কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20180908-amlwch-town-llandudno-amateurs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | প্রথম বাছা
+ ই পর্ব | ✈️ | Amlwch Town 🇬🇧
+DESCRIPTION:Wales কাপ\nস্টেডিয়াম: Lôn Bach\, Am
+ lwch
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180908-amlwch-town-llandudno-amateurs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180908
+DTEND;VALUE=DATE:20180909
+SUMMARY:Amlwch Town 0-6 Llandudno Amateurs
+DESCRIPTION:Wales কাপ
+LOCATION:Lôn Bach\, Amlwch
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-greenfield-llandudno-amateurs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | দ্বিতীয় ব
+ াছাই পর্ব | ✈️ | Greenfield 🇬🇧
+DESCRIPTION:Wales কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20180929-greenfield-llandudno-amateurs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180929
+DTEND;VALUE=DATE:20180930
+SUMMARY:Greenfield 2-5 Llandudno Amateurs
+DESCRIPTION:Wales কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-llandudno-amateurs-dyffryn-nantlle-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | প্রথম রাউন
+ ্ড | 🏟️ | Dyffryn Nantlle Vale 🇬🇧
+DESCRIPTION:Wales কাপ\nস্টেডিয়াম: Maesdu Park[[L
+ landudno\, Wales|Llandudno]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181020-llandudno-amateurs-dyffryn-nantlle-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:Llandudno Amateurs 2-4 Dyffryn Nantlle Vale
+DESCRIPTION:Wales কাপ
+LOCATION:Maesdu Park[[Llandudno\, Wales|Llandudno]]
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-llandudno-amateurs-llanrug-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | North | 🏟️ | Llanrug Un
+ ited 🇬🇧
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · Wales কাপ\nস
+ ্টেডিয়াম: The Oval\, Llandudno
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220916-llandudno-amateurs-llanrug-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220916T183000Z
+DTEND:20220916T201500Z
+SUMMARY:Llandudno Amateurs 1-7 Llanrug United
+DESCRIPTION:Wales কাপ
+LOCATION:The Oval\, Llandudno
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-cerrigydrudion-llandudno-amateurs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | North Central | ✈️ | Cer
+ rigydrudion 🇬🇧
+DESCRIPTION:Wales কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230729-cerrigydrudion-llandudno-amateurs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Cerrigydrudion 3-3 Llandudno Amateurs
+DESCRIPTION:Wales কাপ\nCerrigydrudion won 3–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20260725-llandudno-amateurs-waterloo-rovers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LLANDUDNO AMATEURS | Wales কাপ | প্রথম বাছা
@@ -18,7 +109,7 @@ DESCRIPTION:Wales কাপ\nস্টেডিয়াম: Maesdu Park[[L
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llandudno-amateurs-waterloo-rovers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Llandudno Amateurs 1-2 Waterloo Rovers

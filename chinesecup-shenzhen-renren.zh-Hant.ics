@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shenzhen Renren · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170327-shenzhen-renren-yinchuan-helanshan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170327
+DTEND;VALUE=DATE:20170328
+SUMMARY:SHENZHEN RENREN | 足總盃 | 第一輪 | 🏟️ | Yinchuan Helans
+ han 🇨🇳
+DESCRIPTION:開賽: 09:30 (Europe/Madrid) · 中國足協盃\n球場: Bao'a
+ n Stadium\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170327-shenzhen-renren-yinchuan-helanshan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170327T073000Z
+DTEND:20170327T091500Z
+SUMMARY:Shenzhen Renren 1-2 Yinchuan Helanshan
+DESCRIPTION:中國足協盃
+LOCATION:Bao'an Stadium\, Shenzhen
+END:VEVENT
+END:VCALENDAR

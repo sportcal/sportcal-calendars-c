@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comercio (SS) · কোপা আর্জেন্টিন
+ া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20141030-juventud-unida-ch-comercio-ss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:COMERCIO (SS) | কোপা আর্জেন্টিনা | Ro
+ und II | ✈️ | Juventud Unida (Ch) 🇦🇷
+DESCRIPTION:কিকঅফ: 02:00 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Coliseo\, Cha
+ rata\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-juventud-unida-ch-comercio-ss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T010000Z
+DTEND:20141030T024500Z
+SUMMARY:Juventud Unida (Ch) 1-1 Comercio (SS)
+DESCRIPTION:কোপা আর্জেন্টিনা\nComercio (SS) w
+ on 6–5 on penalties.
+LOCATION:Coliseo\, Charata\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-comercio-ss-independiente-fo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:COMERCIO (SS) | কোপা আর্জেন্টিনা | Ro
+ und III | 🏟️ | Independiente (Fo) 🇦🇷
+DESCRIPTION:কিকঅফ: 00:30 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Santa Sylvina
+ \, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-comercio-ss-independiente-fo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141112T233000Z
+DTEND:20141113T011500Z
+SUMMARY:Comercio (SS) 0-0 Independiente (Fo)
+DESCRIPTION:কোপা আর্জেন্টিনা\nComercio (SS) w
+ on 5–4 on penalties.
+LOCATION:Santa Sylvina\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-ocampo-fabrica-comercio-ss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:COMERCIO (SS) | কোপা আর্জেন্টিনা | Ro
+ und IV | ✈️ | Ocampo Fábrica 🇦🇷
+DESCRIPTION:কিকঅফ: 01:30 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Atlético Oca
+ mpo Fábrica\, Villa Ocampo\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-ocampo-fabrica-comercio-ss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141127T003000Z
+DTEND:20141127T021500Z
+SUMMARY:Ocampo Fábrica 1-1 Comercio (SS)
+DESCRIPTION:কোপা আর্জেন্টিনা\nOcampo Fábrica
+  won 6–5 on penalties.
+LOCATION:Atlético Ocampo Fábrica\, Villa Ocampo\, Pcia. de Santa Fe
+END:VEVENT
+END:VCALENDAR

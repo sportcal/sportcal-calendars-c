@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panargiakos · 希腊杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190828-ypato-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190828
+DTEND;VALUE=DATE:20190829
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | ✈️ | Ypato 🇬
+ 🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 希腊杯\n球场: Thebes Muni
+ cipal Stadium\, Thebes
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190828-ypato-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190828T140000Z
+DTEND:20190828T154500Z
+SUMMARY:Ypato 5-0 Panargiakos
+DESCRIPTION:希腊杯
+LOCATION:Thebes Municipal Stadium\, Thebes
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-a-o-ypato-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | ✈️ | A.O. Ypato 
+ 🇬🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 希腊杯\n球场: Thebes Muni
+ cipal Stadium\, Thebes
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-a-o-ypato-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230903T140000Z
+DTEND:20230903T154500Z
+SUMMARY:A.O. Ypato 1-1 Panargiakos
+DESCRIPTION:希腊杯\nPanargiakos won 5–4 on penalties.
+LOCATION:Thebes Municipal Stadium\, Thebes
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230913-panargiakos-pao-varda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230913
+DTEND;VALUE=DATE:20230914
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | 🏟️ | PAO Varda 
+ 🇬🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 希腊杯\n球场: Argos Munic
+ ipal Stadium\, Argos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230913-panargiakos-pao-varda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230913T130000Z
+DTEND:20230913T144500Z
+SUMMARY:Panargiakos 1-1 PAO Varda
+DESCRIPTION:希腊杯\nPAO Varda won 4–3 on penalties.
+LOCATION:Argos Municipal Stadium\, Argos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-nea-artaki-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | ✈️ | Nea Artaki 
+ 🇬🇷
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 希腊杯\n球场: Nea Artaki 
+ Municipal Stadium\, Nea Artaki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240908-nea-artaki-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T133000Z
+DTEND:20240908T151500Z
+SUMMARY:Nea Artaki 2-3 Panargiakos
+DESCRIPTION:希腊杯
+LOCATION:Nea Artaki Municipal Stadium\, Nea Artaki
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-trikala-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | ✈️ | Trikala 🇬
+ 🇷
+DESCRIPTION:开赛: 15:30 (Europe/Madrid) · 希腊杯\n球场: Trikala Mun
+ icipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240915-trikala-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240915T133000Z
+DTEND:20240915T151500Z
+SUMMARY:Trikala 1-3 Panargiakos
+DESCRIPTION:希腊杯
+LOCATION:Trikala Municipal Stadium\, Trikala
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240926-zakynthos-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:PANARGIAKOS | 希腊杯 | Qualifying rounds | ✈️ | Zakynthos 
+ 🇬🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 希腊杯\n球场: Zakynthos M
+ unicipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20240926-zakynthos-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240926T120000Z
+DTEND:20240926T134500Z
+SUMMARY:Zakynthos 2-0 Panargiakos
+DESCRIPTION:希腊杯
+LOCATION:Zakynthos Municipal Stadium\, Zakynthos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250819-egaleo-panargiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250819
+DTEND;VALUE=DATE:20250820
+SUMMARY:PANARGIAKOS | 希腊杯 | 资格赛轮 | ✈️ | Egaleo 🇬🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 希腊杯\n球场: Stavros Mav
+ rothalassitis Stadium\, Aigaleo
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20250819-egaleo-panargiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250819T140000Z
+DTEND:20250819T154500Z
+SUMMARY:Egaleo 1-1 Panargiakos
+DESCRIPTION:希腊杯\nEgaleo won 6–5 on penalties.
+LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
+END:VEVENT
+END:VCALENDAR

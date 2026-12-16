@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al-Ittihad · 클럽 월드컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20231212-al-ittihad-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231212
+DTEND;VALUE=DATE:20231213
+SUMMARY:AL-ITTIHAD | 클럽 월드컵 | 첫 번째 라운드 | 🏟️ | Au
+ ckland City
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · FIFA 클럽 월드컵\n경
+ 기장: King Abdullah Sports City Stadium\, Jeddah
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20231212-al-ittihad-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231212T180000Z
+DTEND:20231212T194500Z
+SUMMARY:Al-Ittihad 3-0 Auckland City
+DESCRIPTION:FIFA 클럽 월드컵
+LOCATION:King Abdullah Sports City Stadium\, Jeddah
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20231215-al-ahly-al-ittihad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231215
+DTEND;VALUE=DATE:20231216
+SUMMARY:AL-ITTIHAD | 클럽 월드컵 | 두 번째 라운드 | ✈️ | Al 
+ Ahly
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · FIFA 클럽 월드컵\n경
+ 기장: King Abdullah Sports City Stadium\, Jeddah
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20231215-al-ahly-al-ittihad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231215T180000Z
+DTEND:20231215T194500Z
+SUMMARY:Al Ahly 3-1 Al-Ittihad
+DESCRIPTION:FIFA 클럽 월드컵
+LOCATION:King Abdullah Sports City Stadium\, Jeddah
+END:VEVENT
+END:VCALENDAR

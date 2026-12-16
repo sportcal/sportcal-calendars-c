@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TaPa · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240317-leki-futis-tapa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240317
+DTEND;VALUE=DATE:20240318
+SUMMARY:TAPA | ফিনল্যান্ড কাপ | রাউন্
+ ড 1 - Grup 4 | ✈️ | LeKi-futis 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Palloiluhalli\, Valke
+ akoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240317-leki-futis-tapa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240317T180000Z
+DTEND:20240317T194500Z
+SUMMARY:LeKi-futis 7-2 TaPa
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Palloiluhalli\, Valkeakoski
+END:VEVENT
+END:VCALENDAR

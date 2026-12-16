@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coxyde · Piala Belgium
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20141202-cercle-brugge-coxyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141202
+DTEND;VALUE=DATE:20141203
+SUMMARY:COXYDE | Piala Belgium | Pusingan ketujuh | ✈️ | Cercle Brugge 
+ 🇧🇪
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Belgium\nStadium: Ja
+ n Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20141202-cercle-brugge-coxyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141202T190000Z
+DTEND:20141202T204500Z
+SUMMARY:Cercle Brugge 3-0 Coxyde
+DESCRIPTION:Piala Belgium
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:COXYDE | Piala Belgium | Pusingan kelima | 🏟️ | Merelbeke 🇧
+ 🇪
+DESCRIPTION:Piala Belgium\nStadium: Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Coxyde 1-0 Merelbeke
+DESCRIPTION:Piala Belgium
+LOCATION:Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-coxyde-standard-liege-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:COXYDE | Piala Belgium | 6th Round | 🏟️ | Standard Liège 🇧
+ 🇪
+DESCRIPTION:Sepak mula: 20:30 (Europe/Madrid) · Piala Belgium\nStadium: He
+ nri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-coxyde-standard-liege@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Coxyde 2-3 Standard Liège
+DESCRIPTION:Piala Belgium
+LOCATION:Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+END:VCALENDAR

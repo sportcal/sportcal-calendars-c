@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Veras Nesvizh · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-torpedo-maz-minsk-a-veras-nesvizh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:VERAS NESVIZH | बेलारूस कप | पहला दौ
+ र | ✈️ | Torpedo-MAZ Minsk (A) 🇧🇾
+DESCRIPTION:बेलारूस कप\nस्टेडियम: KFP Min
+ sk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-torpedo-maz-minsk-a-veras-nesvizh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Torpedo-MAZ Minsk (A) 0-7 Veras Nesvizh
+DESCRIPTION:बेलारूस कप
+LOCATION:KFP Minsk\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-veras-nesvizh-shakhtyor-soligorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:VERAS NESVIZH | बेलारूस कप | राउंड ऑ
+ फ़ 32 | 🏟️ | Shakhtyor Soligorsk 🇧🇾
+DESCRIPTION:बेलारूस कप\nस्टेडियम: Urozhai
+  Stadium\, Nesvizh
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-veras-nesvizh-shakhtyor-soligorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:Veras Nesvizh 0-3 Shakhtyor Soligorsk
+DESCRIPTION:बेलारूस कप
+LOCATION:Urozhai Stadium\, Nesvizh
+END:VEVENT
+END:VCALENDAR

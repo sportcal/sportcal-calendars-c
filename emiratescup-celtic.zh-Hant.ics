@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Celtic · 酋長盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:emiratescup-20100731-celtic-lyon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100731
+DTEND;VALUE=DATE:20100801
+SUMMARY:CELTIC | 酋長盃 | Emirates Cup | 🏟️ | Lyon 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 酋長盃\n球場: Emirates St
+ adium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20100731-celtic-lyon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100731T130000Z
+DTEND:20100731T144500Z
+SUMMARY:Celtic 2-2 Lyon
+DESCRIPTION:酋長盃
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20100801-arsenal-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100801
+DTEND;VALUE=DATE:20100802
+SUMMARY:CELTIC | 酋長盃 | Emirates Cup | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:開賽: 17:20 (Europe/Madrid) · 酋長盃\n球場: Emirates St
+ adium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20100801-arsenal-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100801T152000Z
+DTEND:20100801T170500Z
+SUMMARY:Arsenal 3-2 Celtic
+DESCRIPTION:酋長盃
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

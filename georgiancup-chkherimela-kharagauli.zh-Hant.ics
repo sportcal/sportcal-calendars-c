@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chkherimela Kharagauli · 喬治亞盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20110817-baia-zugdidi-chkherimela-kharagauli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | First Legs | ✈️ | Baia 
+ Zugdidi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Gulia Tutberidze Stadium\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110817-baia-zugdidi-chkherimela-kharagauli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Baia Zugdidi 0-1 Chkherimela Kharagauli
+DESCRIPTION:喬治亞盃
+LOCATION:Gulia Tutberidze Stadium\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110914-chkherimela-kharagauli-baia-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | Second Legs | 🏟️ | Bai
+ a Zugdidi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Soso Abashidze Stadium\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20110914-chkherimela-kharagauli-baia-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Chkherimela Kharagauli 1-3 Baia Zugdidi
+DESCRIPTION:喬治亞盃
+LOCATION:Soso Abashidze Stadium\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-chkherimela-kharagauli-dinamo-batumi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120829
+DTEND;VALUE=DATE:20120830
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | First Legs | 🏟️ | Dina
+ mo Batumi 🇬🇪
+DESCRIPTION:開賽: 11:45 (Europe/Madrid) · 喬治亞盃\n球場: Stadioni
+  Soso Abashidze\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120829-chkherimela-kharagauli-dinamo-batumi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120829T094500Z
+DTEND:20120829T113000Z
+SUMMARY:Chkherimela Kharagauli 4-2 Dinamo Batumi
+DESCRIPTION:喬治亞盃
+LOCATION:Stadioni Soso Abashidze\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-dinamo-batumi-chkherimela-kharagauli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120918
+DTEND;VALUE=DATE:20120919
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | Second Legs | ✈️ | Dina
+ mo Batumi 🇬🇪
+DESCRIPTION:開賽: 10:30 (Europe/Madrid) · 喬治亞盃\n球場: Tsentral
+ uri Stadioni\, Kobuleti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20120918-dinamo-batumi-chkherimela-kharagauli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120918T083000Z
+DTEND:20120918T101500Z
+SUMMARY:Dinamo Batumi 3-0 Chkherimela Kharagauli
+DESCRIPTION:喬治亞盃
+LOCATION:Tsentraluri Stadioni\, Kobuleti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-chkherimela-kharagauli-torpedo-kutaisi-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | First legs | 🏟️ | Torp
+ edo Kutaisi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Soso Abashidze Stadium\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150818-chkherimela-kharagauli-torpedo-kutaisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150818
+DTEND;VALUE=DATE:20150819
+SUMMARY:Chkherimela Kharagauli 1-2 Torpedo Kutaisi
+DESCRIPTION:喬治亞盃
+LOCATION:Soso Abashidze Stadium\, Kharagauli
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-torpedo-kutaisi-chkherimela-kharagauli-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | Second legs | ✈️ | Torp
+ edo Kutaisi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20150826-torpedo-kutaisi-chkherimela-kharagauli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150826
+DTEND;VALUE=DATE:20150827
+SUMMARY:Torpedo Kutaisi 4-0 Chkherimela Kharagauli
+DESCRIPTION:喬治亞盃
+LOCATION:Tsentraluri Stadioni\, Kutaisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chkherimela-kharagauli-saburtalo-tbilisi-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | 第一輪 | 🏟️ | Sabur
+ talo Tbilisi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Stadioni Erosi Manjgaladze\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-chkherimela-kharagauli-saburtalo-tbilisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Chkherimela Kharagauli 2-1 Saburtalo Tbilisi
+DESCRIPTION:喬治亞盃
+LOCATION:Stadioni Erosi Manjgaladze\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-chkherimela-kharagauli-samtredia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:CHKHERIMELA KHARAGAULI | 喬治亞盃 | 第二輪 | 🏟️ | Samtr
+ edia 🇬🇪
+DESCRIPTION:喬治亞盃
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-chkherimela-kharagauli-samtredia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:Chkherimela Kharagauli 0-3 Samtredia
+DESCRIPTION:喬治亞盃
+END:VEVENT
+END:VCALENDAR

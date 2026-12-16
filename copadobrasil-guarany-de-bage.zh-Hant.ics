@@ -7,8 +7,45 @@ X-WR-CALNAME:Guarany de Bagé · 巴西盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20250226-guarany-de-bage-altos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250226
+DTEND;VALUE=DATE:20250227
+SUMMARY:GUARANY DE BAGÉ | 巴西盃 | 第一輪 | 🏟️ | Altos 🇧🇷
+DESCRIPTION:開賽: 23:00 (Europe/Madrid) · 巴西盃\n球場: Estrela D'A
+ lva\, Bagé
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250226-guarany-de-bage-altos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T220000Z
+DTEND:20250226T234500Z
+SUMMARY:Guarany de Bagé 2-1 Altos
+DESCRIPTION:巴西盃
+LOCATION:Estrela D'Alva\, Bagé
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250313-athletico-paranaense-guarany-de-bage-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:GUARANY DE BAGÉ | 巴西盃 | 第二輪 | ✈️ | Athletico Paran
+ aense 🇧🇷
+DESCRIPTION:開賽: 23:30 (Europe/Madrid) · 巴西盃\n球場: Arena da Ba
+ ixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250313-athletico-paranaense-guarany-de-bage@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250313T223000Z
+DTEND:20250314T001500Z
+SUMMARY:Athletico Paranaense 3-1 Guarany de Bagé
+DESCRIPTION:巴西盃
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260226-caxias-guarany-de-bage-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:GUARANY DE BAGÉ | 巴西盃 | 第二輪 | ✈️ | Caxias 🇧🇷
@@ -17,7 +54,7 @@ DESCRIPTION:開賽: 00:00 (Europe/Madrid) · 巴西盃\n球場: Centenário
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260226-caxias-guarany-de-bage@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T230000Z
 DTEND:20260226T004500Z
 SUMMARY:Caxias 0-1 Guarany de Bagé
@@ -26,7 +63,7 @@ LOCATION:Centenário\, Caxias do Sul
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260311-ponte-preta-guarany-de-bage-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:GUARANY DE BAGÉ | 巴西盃 | 第三輪 | ✈️ | Ponte Preta 
@@ -36,7 +73,7 @@ DESCRIPTION:開賽: 01:30 (Europe/Madrid) · 巴西盃\n球場: Moisés Luc
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260311-ponte-preta-guarany-de-bage@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260311T003000Z
 DTEND:20260311T021500Z
 SUMMARY:Ponte Preta 1-0 Guarany de Bagé

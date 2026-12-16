@@ -8,8 +8,83 @@ X-WR-CALNAME:Avenir Beggen · ถ้วย ลักเซมเบิร
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-alss-luxembourg-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | ✈️ | ALSS Luxembourg 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-alss-luxembourg-avenir-beggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:ALSS Luxembourg 2-1 Avenir Beggen
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-union-kayl-tetange-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | ✈️ | Union Kayl-Tétange 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Victor Marchal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-union-kayl-tetange-avenir-beggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Union Kayl-Tétange 2-0 Avenir Beggen
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Victor Marchal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
+  รอบแรก | ✈️ | Blo Waiss Itzig 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : [[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Blo Waiss Itzig 1-2 Avenir Beggen
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nหลัง
+ ต่อเวลาพิเศษ
+LOCATION:[[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-avenir-beggen-rumelange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | 🏟️ | Rumelange 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade rue Henri Dunant
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-avenir-beggen-rumelange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Avenir Beggen 2-3 Rumelange
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade rue Henri Dunant
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
@@ -19,7 +94,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-les-ardoisiers-perle-avenir-beggen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Les Ardoisiers Perlé 0-7 Avenir Beggen
@@ -28,7 +103,7 @@ LOCATION:Stade Jos Becker
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
@@ -38,7 +113,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-avenir-beggen-una-strassen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Avenir Beggen 3-0 UNA Strassen
@@ -47,7 +122,7 @@ LOCATION:Stade rue Henri Dunant
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AVENIR BEGGEN | ถ้วย ลักเซมเบิร์ก |
@@ -57,7 +132,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-avenir-beggen-union-titus-petange@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Avenir Beggen 1-3 Union Titus Pétange

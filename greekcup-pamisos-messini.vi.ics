@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pamisos Messini · Cúp Hy Lạp
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20230827-panagriniakos-pamisos-messini-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:PAMISOS MESSINI | Cúp Hy Lạp | Qualifying rounds | ✈️ | Pana
+ griniakos 🇬🇷
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Hy Lạp\nSâ
+ n vận động: Municipal Stadium of Agios Konstantinos\, Agios Konstanti
+ nos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-panagriniakos-pamisos-messini@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Panagriniakos 1-2 Pamisos Messini
+DESCRIPTION:Cúp Hy Lạp
+LOCATION:Municipal Stadium of Agios Konstantinos\, Agios Konstantinos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-pamisos-messini-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:PAMISOS MESSINI | Cúp Hy Lạp | Qualifying rounds | 🏟️ | Zak
+ ynthos 🇬🇷
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Hy Lạp\nSâ
+ n vận động: Messini Ground\, Messini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-pamisos-messini-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230903T130000Z
+DTEND:20230903T144500Z
+SUMMARY:Pamisos Messini 0-1 Zakynthos
+DESCRIPTION:Cúp Hy Lạp
+LOCATION:Messini Ground\, Messini
+END:VEVENT
+END:VCALENDAR

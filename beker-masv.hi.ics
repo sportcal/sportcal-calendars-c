@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MASV · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20180818-aswh-masv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180818
+DTEND;VALUE=DATE:20180819
+SUMMARY:MASV | केएनवीबी बेकर | पहला प्
+ रारंभिक दौर | ✈️ | ASWH 🇳🇱
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Schildman\, Hendr
+ ik-Ido-Ambacht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180818-aswh-masv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180818T123000Z
+DTEND:20180818T141500Z
+SUMMARY:ASWH 5-0 MASV
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Schildman\, Hendrik-Ido-Ambacht
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Azot Grodno (A) · 벨라루스 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20120613-azot-grodno-a-khimik-svetlogorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:AZOT GRODNO (A) | 벨라루스 컵 | 첫 번째 라운드 | 🏟️
+  | Khimik Svetlogorsk 🇧🇾
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-azot-grodno-a-khimik-svetlogorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Azot Grodno (A) 0-5 Khimik Svetlogorsk
+DESCRIPTION:벨라루스 컵
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+END:VCALENDAR

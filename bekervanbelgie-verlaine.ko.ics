@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verlaine · 벨기에컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:VERLAINE | 벨기에컵 | 다섯 번째 라운드 | 🏟️ | Bambr
+ ugge 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: St
+ ade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T180000Z
+DTEND:20190823T194500Z
+SUMMARY:Verlaine 1-1 Bambrugge
+DESCRIPTION:벨기에컵\nVerlaine won 4–2 on penalties.
+LOCATION:Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:VERLAINE | 벨기에컵 | 여섯 번째 라운드 | ✈️ | Union 
+ SG 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: St
+ ade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Union SG 3-0 Verlaine
+DESCRIPTION:벨기에컵
+LOCATION:Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+END:VCALENDAR

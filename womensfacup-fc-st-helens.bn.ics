@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC St Helens · মহিলা এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20241103-fc-st-helens-doncaster-rovers-belles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:FC ST HELENS | মহিলা এফএ কাপ | First round pr
+ oper | 🏟️ | Doncaster Rovers Belles 🇬🇧
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Windleshaw Sports\, St H
+ elens
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-fc-st-helens-doncaster-rovers-belles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T130000Z
+DTEND:20241103T144500Z
+SUMMARY:FC St Helens 2-1 Doncaster Rovers Belles
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Windleshaw Sports\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-fc-st-helens-cheadle-town-stingers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241201
+DTEND;VALUE=DATE:20241202
+SUMMARY:FC ST HELENS | মহিলা এফএ কাপ | Second round p
+ roper | 🏟️ | Cheadle Town Stingers 🇬🇧
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Windleshaw Sports\, St H
+ elens
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241201-fc-st-helens-cheadle-town-stingers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241201T130000Z
+DTEND:20241201T144500Z
+SUMMARY:FC St Helens 0-4 Cheadle Town Stingers
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Windleshaw Sports\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-leeds-united-fc-st-helens-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:FC ST HELENS | মহিলা এফএ কাপ | First round pr
+ oper | ✈️ | Leeds United 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Bannister Prentice Stadi
+ um\, Garforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-leeds-united-fc-st-helens@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Leeds United 5-1 FC St Helens
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Bannister Prentice Stadium\, Garforth
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bitnje · স্লোভেনিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220824-bitnje-kranjska-gora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:BITNJE | স্লোভেনিয়ান কাপ | MNZ Goren
+ jske Kranj | 🏟️ | Kranjska Gora 🇸🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · স্লোভেন
+ িয়ান কাপ\nস্টেডিয়াম: Bitnje Field\, 
+ Bitnje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-bitnje-kranjska-gora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T153000Z
+DTEND:20220824T171500Z
+SUMMARY:Bitnje 2-2 Kranjska Gora
+DESCRIPTION:স্লোভেনিয়ান কাপ\nKranjska Gora w
+ on 4–2 on penalties.
+LOCATION:Bitnje Field\, Bitnje
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230823-bitnje-visoko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:BITNJE | স্লোভেনিয়ান কাপ | প্র
+ াথমিক পর্ব | 🏟️ | Visoko 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230823-bitnje-visoko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:Bitnje 1-2 Visoko
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240825-bitnje-jezero-medvode-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:BITNJE | স্লোভেনিয়ান কাপ | প্র
+ াথমিক পর্ব | 🏟️ | Jezero Medvode 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240825-bitnje-jezero-medvode@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240825
+DTEND;VALUE=DATE:20240826
+SUMMARY:Bitnje 3-3 Jezero Medvode
+DESCRIPTION:স্লোভেনিয়ান কাপ\nJezero Medvode 
+ won 5–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250826-bitnje-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BITNJE | স্লোভেনিয়ান কাপ | MNZ Goren
+ jske Kranj | 🏟️ | Triglav Kranj 🇸🇮
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250826-bitnje-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:Bitnje 1-4 Triglav Kranj
+DESCRIPTION:স্লোভেনিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

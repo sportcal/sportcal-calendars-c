@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Montazhnik Mozyr · 白俄羅斯盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20160611-montazhnik-mozyr-smolevichi-sti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160611
+DTEND;VALUE=DATE:20160612
+SUMMARY:MONTAZHNIK MOZYR | 白俄羅斯盃 | 第一輪 | 🏟️ | Smolevic
+ hi-STI 🇧🇾
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 白俄羅斯盃\n球場: Poles
+ ye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160611-montazhnik-mozyr-smolevichi-sti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160611T110000Z
+DTEND:20160611T124500Z
+SUMMARY:Montazhnik Mozyr 2-3 Smolevichi-STI
+DESCRIPTION:白俄羅斯盃
+LOCATION:Polesye Stadium\, Kozenki
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-montazhnik-mozyr-bumprom-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:MONTAZHNIK MOZYR | 白俄羅斯盃 | 預賽輪 | 🏟️ | Bumprom 
+ Gomel 🇧🇾
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 白俄羅斯盃
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-montazhnik-mozyr-bumprom-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Montazhnik Mozyr 2-1 Bumprom Gomel
+DESCRIPTION:白俄羅斯盃
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-leskhoz-gomel-montazhnik-mozyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:MONTAZHNIK MOZYR | 白俄羅斯盃 | 第一輪 | ✈️ | Leskhoz G
+ omel 🇧🇾
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 白俄羅斯盃
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-leskhoz-gomel-montazhnik-mozyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T120000Z
+DTEND:20210523T134500Z
+SUMMARY:Leskhoz Gomel 4-1 Montazhnik Mozyr
+DESCRIPTION:白俄羅斯盃
+END:VEVENT
+END:VCALENDAR

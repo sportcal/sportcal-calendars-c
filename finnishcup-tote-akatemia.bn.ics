@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ToTe/Akatemia · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240310-tote-akatemia-peto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:TOTE/AKATEMIA | ফিনল্যান্ড কাপ | রা
+ উন্ড 1 - Grup 2 | 🏟️ | PETO 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Töölö PK 6\, Helsi
+ nki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-tote-akatemia-peto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T170000Z
+DTEND:20240310T184500Z
+SUMMARY:ToTe/Akatemia 3-0 PETO
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-tote-akatemia-toolon-taisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:TOTE/AKATEMIA | ফিনল্যান্ড কাপ | রা
+ উন্ড 2 - Grup 1 | 🏟️ | Töölön Taisto 🇫🇮
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-tote-akatemia-toolon-taisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240406T140000Z
+DTEND:20240406T154500Z
+SUMMARY:ToTe/Akatemia 0-3 Töölön Taisto
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+END:VCALENDAR

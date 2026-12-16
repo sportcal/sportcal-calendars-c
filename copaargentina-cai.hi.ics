@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAI · कोपा अर्जेंटीना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110914-cai-huracan-cr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CAI | कोपा अर्जेंटीना | तीसरा
+  दौर | 🏟️ | Huracán (CR) 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-cai-huracan-cr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CAI 1-1 Huracán (CR)
+DESCRIPTION:कोपा अर्जेंटीना\nHuracán (CR) won 
+ 5–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-cai-deportivo-madryn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CAI | कोपा अर्जेंटीना | तीसरा
+  दौर | 🏟️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-cai-deportivo-madryn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CAI 5-2 Deportivo Madryn
+DESCRIPTION:कोपा अर्जेंटीना
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:CAI | कोपा अर्जेंटीना | Torneo Argentin
+ o A Zone | ✈️ | Guillermo Brown 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना\nस्टेडि
+ यम: Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Guillermo Brown 1-2 CAI
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:CAI | कोपा अर्जेंटीना | Torneo Argentin
+ o A Zone | ✈️ | Cipolletti 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना\nस्टेडि
+ यम: La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140202-cipolletti-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140202
+DTEND;VALUE=DATE:20140203
+SUMMARY:Cipolletti 3-0 CAI
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:CAI | कोपा अर्जेंटीना | Round I | 🏟
+ ️ | Cruz del Sur 🇦🇷
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Municipal de Comodo
+ ro Rivadavia\, Comodoro Rivadavia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T190000Z
+DTEND:20141022T204500Z
+SUMMARY:CAI 5-2 Cruz del Sur
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Municipal de Comodoro Rivadavia\, Comodoro Rivadavia\, Pcia. de Ch
+ ubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141105
+DTEND;VALUE=DATE:20141106
+SUMMARY:CAI | कोपा अर्जेंटीना | Round II | ✈
+ ️ | Guillermo Brown 🇦🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Raúl Conti\, Puert
+ o Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141105T180000Z
+DTEND:20141105T194500Z
+SUMMARY:Guillermo Brown 0-1 CAI
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141211-cai-liniers-bb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:CAI | कोपा अर्जेंटीना | Regional Final 
+ Stage | 🏟️ | Liniers (BB) 🇦🇷
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Municipal de Comodo
+ ro Rivadavia\, Comodoro Rivadavia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141211-cai-liniers-bb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141211T200000Z
+DTEND:20141211T214500Z
+SUMMARY:CAI 0-2 Liniers (BB)
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Municipal de Comodoro Rivadavia\, Comodoro Rivadavia\, Pcia. de Ch
+ ubut
+END:VEVENT
+END:VCALENDAR

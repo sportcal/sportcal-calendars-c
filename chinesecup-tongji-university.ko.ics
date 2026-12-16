@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tongji University · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-hebei-zhongji-tongji-university-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:TONGJI UNIVERSITY | FA컵 | 첫 번째 라운드 | ✈️ | Hebei Z
+ hongji 🇨🇳
+DESCRIPTION:킥오프: 09:00 (Europe/Madrid) · 중국 FA컵\n경기장: Yu
+ tong International Sports Center\, Shijiazhuang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-hebei-zhongji-tongji-university@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T070000Z
+DTEND:20130526T084500Z
+SUMMARY:Hebei Zhongji 2-1 Tongji University
+DESCRIPTION:중국 FA컵
+LOCATION:Yutong International Sports Center\, Shijiazhuang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140407-tongji-university-hohhot-dongjin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140407
+DTEND;VALUE=DATE:20140408
+SUMMARY:TONGJI UNIVERSITY | FA컵 | 첫 번째 라운드 | 🏟️ | Hohhot
+  Dongjin 🇨🇳
+DESCRIPTION:킥오프: 09:00 (Europe/Madrid) · 중국 FA컵\n경기장: Ce
+ ntury Park Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140407-tongji-university-hohhot-dongjin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140407T070000Z
+DTEND:20140407T084500Z
+SUMMARY:Tongji University 2-5 Hohhot Dongjin
+DESCRIPTION:중국 FA컵
+LOCATION:Century Park Stadium\, Shanghai
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,174 @@ X-WR-CALNAME:SK Treibach · 奥地利杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20100727-sk-treibach-sak-klagenfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:TREIBACH | 奥地利杯 | 预赛轮 | 🏟️ | SAK Klagenfurt 🇦
+ 🇹
+DESCRIPTION:奥地利杯
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100727-sk-treibach-sak-klagenfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:SK Treibach 0-1 SAK Klagenfurt
+DESCRIPTION:奥地利杯
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160715-first-vienna-fc-sk-treibach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160715
+DTEND;VALUE=DATE:20160716
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | ✈️ | First Vienna FC 🇦
+ 🇹
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 奥地利杯\n球场: Hohe War
+ te\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160715-first-vienna-fc-sk-treibach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160715T170000Z
+DTEND:20160715T184500Z
+SUMMARY:First Vienna FC 6-0 SK Treibach
+DESCRIPTION:奥地利杯
+LOCATION:Hohe Warte\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-sk-treibach-wsg-swarovski-tirol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | WSG Swarovski Tirol
+  🇦🇹
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
+ ld-Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-sk-treibach-wsg-swarovski-tirol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190719T173000Z
+DTEND:20190719T191500Z
+SUMMARY:SK Treibach 1-2 WSG Swarovski Tirol
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald-Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200828-sk-treibach-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200828
+DTEND;VALUE=DATE:20200829
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | SV Horn 🇦🇹
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
+ ld-Stadion\, Treibach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200828-sk-treibach-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200828T170000Z
+DTEND:20200828T184500Z
+SUMMARY:SK Treibach 1-2 SV Horn
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald-Stadion\, Treibach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sk-treibach-asv-dra-burg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | ASV Draßburg 🇦
+ 🇹
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
+ ld-Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sk-treibach-asv-dra-burg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T163000Z
+DTEND:20210716T181500Z
+SUMMARY:SK Treibach 1-0 ASV Draßburg
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald-Stadion
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sk-treibach-floridsdorfer-ac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210921
+DTEND;VALUE=DATE:20210922
+SUMMARY:TREIBACH | 奥地利杯 | 第二轮 | 🏟️ | Floridsdorfer AC 
+ 🇦🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
+ ld-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sk-treibach-floridsdorfer-ac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210921T160000Z
+DTEND:20210921T174500Z
+SUMMARY:SK Treibach 1-5 Floridsdorfer AC
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-sk-treibach-sk-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | SK Rapid Wien 🇦
+ 🇹
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
+ ld-Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-sk-treibach-sk-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220715T163000Z
+DTEND:20220715T181500Z
+SUMMARY:SK Treibach 0-1 SK Rapid Wien
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald-Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-sk-treibach-kapfenberger-sv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | Kapfenberger SV 
+ 🇦🇹
+DESCRIPTION:奥地利杯\n球场: Turnerwald Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-sk-treibach-kapfenberger-sv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:SK Treibach 1-6 Kapfenberger SV
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sk-treibach-blau-wei-linz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | Blau-Weiß Linz 
+ 🇦🇹
+DESCRIPTION:奥地利杯\n球场: Turnerwald Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sk-treibach-blau-wei-linz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SK Treibach 0-3 Blau-Weiß Linz
+DESCRIPTION:奥地利杯
+LOCATION:Turnerwald Stadion\, Althofen
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260725-sk-treibach-kapfenberger-sv-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:TREIBACH | 奥地利杯 | 第一轮 | 🏟️ | Kapfenberger SV 
@@ -18,7 +184,7 @@ DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 奥地利杯\n球场: Turnerwa
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260725-sk-treibach-kapfenberger-sv@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T170000Z
 DTEND:20260725T184500Z
 SUMMARY:SK Treibach 1-4 Kapfenberger SV

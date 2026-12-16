@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TuS Immendorf · महिला डीएफबी-पोक
+ ाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20210821-sportfreunde-siegen-tus-immendorf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210821
+DTEND;VALUE=DATE:20210822
+SUMMARY:TUS IMMENDORF | महिला डीएफबी-पोकाल 
+ | पहला दौर | ✈️ | Sportfreunde Siegen 🇩🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Leimbachstad
+ ion\, Siegen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210821-sportfreunde-siegen-tus-immendorf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210821T140000Z
+DTEND:20210821T154500Z
+SUMMARY:Sportfreunde Siegen 17-0 TuS Immendorf
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Leimbachstadion\, Siegen
+END:VEVENT
+END:VCALENDAR

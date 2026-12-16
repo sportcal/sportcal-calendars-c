@@ -7,8 +7,103 @@ X-WR-CALNAME:Yanbian Longding · 足总杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:chinesecup-20221117-yanbian-longding-cangzhou-mighty-lions-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221117
+DTEND;VALUE=DATE:20221118
+SUMMARY:YANBIAN LONGDING | 足总杯 | 第二轮 | 🏟️ | Cangzhou Might
+ y Lions 🇨🇳
+DESCRIPTION:开赛: 07:00 (Europe/Madrid) · 中国足协杯\n球场: Jiang
+ ning Football Training Base Field No.2\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221117-yanbian-longding-cangzhou-mighty-lions@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221117T060000Z
+DTEND:20221117T074500Z
+SUMMARY:Yanbian Longding 1-5 Cangzhou Mighty Lions
+DESCRIPTION:中国足协杯
+LOCATION:Jiangning Football Training Base Field No.2\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230530-quanzhou-yassin-yanbian-longding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:YANBIAN LONGDING | 足总杯 | 第二轮 | ✈️ | Quanzhou Yassin
+  🇨🇳
+DESCRIPTION:开赛: 09:30 (Europe/Madrid) · 中国足协杯\n球场: Jinji
+ ang Football Training Center Stadium\, Jinjiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230530-quanzhou-yassin-yanbian-longding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230530T073000Z
+DTEND:20230530T091500Z
+SUMMARY:Quanzhou Yassin 1-2 Yanbian Longding
+DESCRIPTION:中国足协杯
+LOCATION:Jinjiang Football Training Center Stadium\, Jinjiang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-yanbian-longding-dalian-pro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:YANBIAN LONGDING | 足总杯 | 第三轮 | 🏟️ | Dalian Pro 
+ 🇨🇳
+DESCRIPTION:开赛: 09:30 (Europe/Madrid) · 中国足协杯\n球场: Yanji
+  Nationwide Fitness Centre Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-yanbian-longding-dalian-pro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230622T073000Z
+DTEND:20230622T091500Z
+SUMMARY:Yanbian Longding 0-2 Dalian Pro
+DESCRIPTION:中国足协杯
+LOCATION:Yanji Nationwide Fitness Centre Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-shenzhen-jixiang-a-yanbian-longding-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:YANBIAN LONGDING | 足总杯 | 第二轮 | ✈️ | Shenzhen Jixian
+ g (A) 🇨🇳
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 中国足协杯\n球场: Shenz
+ hen Youth Football Training Base Field No.1\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-shenzhen-jixiang-a-yanbian-longding@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250419T113000Z
+DTEND:20250419T131500Z
+SUMMARY:Shenzhen Jixiang (A) 0-0 Yanbian Longding
+DESCRIPTION:中国足协杯\nYanbian Longding won 8–7 on penalties.
+LOCATION:Shenzhen Youth Football Training Base Field No.1\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-yanbian-longding-qingdao-west-coast-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:YANBIAN LONGDING | 足总杯 | 第三轮 | 🏟️ | Qingdao West C
+ oast 🇨🇳
+DESCRIPTION:开赛: 09:00 (Europe/Madrid) · 中国足协杯\n球场: Yanji
+  Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250521-yanbian-longding-qingdao-west-coast@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250521T070000Z
+DTEND:20250521T084500Z
+SUMMARY:Yanbian Longding 0-2 Qingdao West Coast
+DESCRIPTION:中国足协杯
+LOCATION:Yanji Stadium\, Yanji
+END:VEVENT
+BEGIN:VEVENT
 UID:chinesecup-20260516-shanghai-second-yanbian-longding-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:YANBIAN LONGDING | 足总杯 | 第三轮 | ✈️ | Shanghai Second
@@ -18,7 +113,7 @@ DESCRIPTION:开赛: 09:30 (Europe/Madrid) · 中国足协杯\n球场: Linga
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260516-shanghai-second-yanbian-longding@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T073000Z
 DTEND:20260516T091500Z
 SUMMARY:Shanghai Second 1-0 Yanbian Longding

@@ -8,8 +8,28 @@ X-WR-CALNAME:Derry City · ซูเปอร์คัพ ไอร์แ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:presidentscup-20230210-derry-city-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:DERRY CITY | ซูเปอร์คัพ ไอร์แลน
+ ด์ | รอบชิงชนะเลิศ | 🏟️ | Shamrock Rove
+ rs 🇮🇪
+DESCRIPTION:ซูเปอร์คัพ ไอร์แลนด์\nส
+ นาม: Ryan McBride Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20230210-derry-city-shamrock-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230210
+DTEND;VALUE=DATE:20230211
+SUMMARY:Derry City 2-0 Shamrock Rovers
+DESCRIPTION:ซูเปอร์คัพ ไอร์แลนด์
+LOCATION:Ryan McBride Brandywell Stadium\, Derry
+END:VEVENT
+BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city-dia@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260131
 DTEND;VALUE=DATE:20260201
 SUMMARY:DERRY CITY | ซูเปอร์คัพ ไอร์แลน
@@ -21,7 +41,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ซูเ
 END:VEVENT
 BEGIN:VEVENT
 UID:presidentscup-20260131-shamrock-rovers-derry-city@sportcal
-DTSTAMP:20261212T025214Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260131T170000Z
 DTEND:20260131T184500Z
 SUMMARY:Shamrock Rovers 0-1 Derry City

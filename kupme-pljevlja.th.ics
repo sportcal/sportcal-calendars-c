@@ -1,0 +1,209 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pljevlja · ถ้วย มอนเตเนโกร
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20100915-berane-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | รอบ
+ แรก | ✈️ | Berane 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Gradski stadion\, Berane
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20100915-berane-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T143000Z
+DTEND:20100915T161500Z
+SUMMARY:Berane 2-2 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร\nPljevlja won 4–3
+  on penalties.
+LOCATION:Gradski stadion\, Berane
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101020-zeta-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | First legs
+  | ✈️ | Zeta 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Stadion Trešnjica\, Gol
+ ubovci
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101020-zeta-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101020T130000Z
+DTEND:20101020T144500Z
+SUMMARY:Zeta 1-0 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Stadion Trešnjica\, Golubovci
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101103-pljevlja-zeta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101103
+DTEND;VALUE=DATE:20101104
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | Second leg
+ s | 🏟️ | Zeta 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Gradski stadion\, Pljevl
+ ja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20101103-pljevlja-zeta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101103T130000Z
+DTEND:20101103T144500Z
+SUMMARY:Pljevlja 0-3 Zeta
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Gradski stadion\, Pljevlja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20120919-sloga-radovici-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120919
+DTEND;VALUE=DATE:20120920
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | รอบ
+ แรก | ✈️ | Sloga Radovići 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Stadion Krtoli\, Radovi
+ ći
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20120919-sloga-radovici-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120919T140000Z
+DTEND:20120919T154500Z
+SUMMARY:Sloga Radovići 1-3 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Stadion Krtoli\, Radovići
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20121002-pljevlja-mladost-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121002
+DTEND;VALUE=DATE:20121003
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | First legs
+  | 🏟️ | Mladost 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Gradski stadion\, Pljevl
+ ja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20121002-pljevlja-mladost@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121002T130000Z
+DTEND:20121002T144500Z
+SUMMARY:Pljevlja 1-2 Mladost
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Gradski stadion\, Pljevlja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20121024-mladost-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | Second leg
+ s | ✈️ | Mladost 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Mladost Stadium\, Podgor
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20121024-mladost-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T120000Z
+DTEND:20121024T134500Z
+SUMMARY:Mladost 10-1 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20140925-graficar-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140925
+DTEND;VALUE=DATE:20140926
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | รอบ
+ แรก | ✈️ | Grafičar 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Zabjelo Stadium\, Podgor
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20140925-graficar-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140925T130000Z
+DTEND:20140925T144500Z
+SUMMARY:Grafičar 0-1 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Zabjelo Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20141001-pljevlja-buducnost-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141001
+DTEND;VALUE=DATE:20141002
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | First legs
+  | 🏟️ | Budućnost 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Gradski stadion\, Pljevl
+ ja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20141001-pljevlja-buducnost@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141001T130000Z
+DTEND:20141001T144500Z
+SUMMARY:Pljevlja 0-4 Budućnost
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Gradski stadion\, Pljevlja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20141022-buducnost-pljevlja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | Second leg
+ s | ✈️ | Budućnost 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Podgorica City Stadium\,
+  Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20141022-buducnost-pljevlja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T120000Z
+DTEND:20141022T134500Z
+SUMMARY:Budućnost 9-0 Pljevlja
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Podgorica City Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20170823-pljevlja-otrant-olympic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170823
+DTEND;VALUE=DATE:20170824
+SUMMARY:PLJEVLJA | ถ้วย มอนเตเนโกร | รอบ
+ แรก | 🏟️ | Otrant-Olympic 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Gradski stadion\, Pljevl
+ ja
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20170823-pljevlja-otrant-olympic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170823T150000Z
+DTEND:20170823T164500Z
+SUMMARY:Pljevlja 1-3 Otrant-Olympic
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Gradski stadion\, Pljevlja
+END:VEVENT
+END:VCALENDAR

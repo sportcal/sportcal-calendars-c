@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Needham Market · महिला एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-bowers-pitsea-needham-market-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:NEEDHAM MARKET | महिला एफए कप | First round pro
+ per | ✈️ | Bowers & Pitsea 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Cro
+ wn Avenue\, Pitsea
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-bowers-pitsea-needham-market@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Bowers & Pitsea 2-0 Needham Market
+DESCRIPTION:महिला एफए कप
+LOCATION:Crown Avenue\, Pitsea
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dussindale-hellesdon-rovers-needham-market-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:NEEDHAM MARKET | महिला एफए कप | First round pro
+ per | ✈️ | Dussindale & Hellesdon Rovers 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: The
+  Nest (3G)\, Horsford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-dussindale-hellesdon-rovers-needham-market@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Dussindale & Hellesdon Rovers 3-4 Needham Market
+DESCRIPTION:महिला एफए कप
+LOCATION:The Nest (3G)\, Horsford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-west-bromwich-albion-needham-market-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:NEEDHAM MARKET | महिला एफए कप | Second round pr
+ oper | ✈️ | West Bromwich Albion 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Ray
+  Hall Lane\, Great Barr
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-west-bromwich-albion-needham-market@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:West Bromwich Albion 3-0 Needham Market
+DESCRIPTION:महिला एफए कप
+LOCATION:Ray Hall Lane\, Great Barr
+END:VEVENT
+END:VCALENDAR

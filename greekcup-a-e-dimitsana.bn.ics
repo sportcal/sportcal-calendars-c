@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:A.E. Dimitsana · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20230827-pangytheatikos-a-e-dimitsana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:A.E. DIMITSANA | গ্রিক কাপ | Qualifying rounds | 
+ ✈️ | Pangytheatikos 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: New Gytheio Municipal Stadium\, Gy
+ theio
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-pangytheatikos-a-e-dimitsana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Pangytheatikos 1-0 A.E. Dimitsana
+DESCRIPTION:গ্রিক কাপ
+LOCATION:New Gytheio Municipal Stadium\, Gytheio
+END:VEVENT
+END:VCALENDAR

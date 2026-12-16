@@ -7,8 +7,121 @@ X-WR-CALNAME:Kasiysi · Cúp Phần Lan
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20160124-kasiysi-hoogee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160124
+DTEND;VALUE=DATE:20160125
+SUMMARY:KASIYSI | Cúp Phần Lan | Vòng thứ hai | 🏟️ | HooGee 🇫
+ 🇮
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160124-kasiysi-hoogee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160124T120000Z
+DTEND:20160124T134500Z
+SUMMARY:Kasiysi 0-3 HooGee
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Laaksolahti TN\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220311-fc-honka-leopardit-kasiysi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220311
+DTEND;VALUE=DATE:20220312
+SUMMARY:KASIYSI | Cúp Phần Lan | Vòng thứ nhất - Grup 3 | ✈️ | 
+ FC Honka/Leopardit 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Laaksolahden tekonurmi\, Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220311-fc-honka-leopardit-kasiysi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220311T170000Z
+DTEND:20220311T184500Z
+SUMMARY:FC Honka/Leopardit 1-3 Kasiysi
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Laaksolahden tekonurmi\, Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-gnistan-m35-35-kasiysi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220330
+DTEND;VALUE=DATE:20220331
+SUMMARY:KASIYSI | Cúp Phần Lan | Vòng thứ hai - Grup 2 | ✈️ | Gni
+ stan/M35 (+35) 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 19:10 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Oulunkylän liikuntapuisto 1\, Oulunkylä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220330-gnistan-m35-35-kasiysi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220330T171000Z
+DTEND:20220330T185500Z
+SUMMARY:Gnistan/M35 (+35) 6-0 Kasiysi
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Oulunkylän liikuntapuisto 1\, Oulunkylä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230321-kasiysi-pakkalan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230321
+DTEND;VALUE=DATE:20230322
+SUMMARY:KASIYSI | Cúp Phần Lan | Vòng 1 - Grup 2 | 🏟️ | Pakkalan P
+ alloseura 🇫🇮
+DESCRIPTION:Cúp Phần Lan\nSân vận động: Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230321-kasiysi-pakkalan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230321
+DTEND;VALUE=DATE:20230322
+SUMMARY:Kasiysi 1-1 Pakkalan Palloseura
+DESCRIPTION:Cúp Phần Lan\nPakkalan Palloseura won 4–3 on penalties.
+LOCATION:Laaksolahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240216-pessoas-boas-kasiysi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240216
+DTEND;VALUE=DATE:20240217
+SUMMARY:KASIYSI | Cúp Phần Lan | Ronda 0 - Grup 1 | ✈️ | Pessoas Boa
+ s 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240216-pessoas-boas-kasiysi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240216T180000Z
+DTEND:20240216T194500Z
+SUMMARY:Pessoas Boas 2-2 Kasiysi
+DESCRIPTION:Cúp Phần Lan\nKasiysi won 4–1 on penalties.
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-kasiysi-kilo-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:KASIYSI | Cúp Phần Lan | Vòng 1 - Grup 1 | 🏟️ | Kilo IF 
+ 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Keski-Espoo 2\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-kasiysi-kilo-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240316T143000Z
+DTEND:20240316T161500Z
+SUMMARY:Kasiysi 0-3 Kilo IF
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Keski-Espoo 2\, Espoo
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260313-kasiysi-lepa-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260313
 DTEND;VALUE=DATE:20260314
 SUMMARY:KASIYSI | Cúp Phần Lan | Group 1 (Capital region) | 🏟️ | Le
@@ -18,7 +131,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Phần Lan\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260313-kasiysi-lepa@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260313T180000Z
 DTEND:20260313T194500Z
 SUMMARY:Kasiysi 0-6 LePa

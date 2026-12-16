@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:União · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20110216-uniao-guarani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110216
+DTEND;VALUE=DATE:20110217
+SUMMARY:UNIÃO | 코파 두 브라질 | First phase - Grup 3 | 🏟️ | Gu
+ arani 🇧🇷
+DESCRIPTION:코파 두 브라질\n경기장: Estádio Engenheiro Luthero Lo
+ pes (Caldeirão)\, Rondonópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110216-uniao-guarani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110216
+DTEND;VALUE=DATE:20110217
+SUMMARY:União 4-4 Guarani
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Engenheiro Luthero Lopes (Caldeirão)\, Rondonópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110223-guarani-uniao-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:UNIÃO | 코파 두 브라질 | First phase - Grup 3 | ✈️ | Gua
+ rani 🇧🇷
+DESCRIPTION:코파 두 브라질\n경기장: Estádio Brinco de Ouro\, Camp
+ inas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110223-guarani-uniao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:Guarani 0-0 União
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Brinco de Ouro\, Campinas
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Ulvila · 芬蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230311-fc-helmi-jatka-fc-ulvila-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:FC ULVILA | 芬蘭盃 | Ronda 0 - Grup 4 | ✈️ | FC Helmi Jätk
+ ä 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230311-fc-helmi-jatka-fc-ulvila@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230311
+DTEND;VALUE=DATE:20230312
+SUMMARY:FC Helmi Jätkä 1-2 FC Ulvila
+DESCRIPTION:芬蘭盃
+LOCATION:Kauppi 1\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-fc-ulvila-valkeakosken-koskenpojat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:FC ULVILA | 芬蘭盃 | 第1輪 - Grup 4 | 🏟️ | Valkeakosken K
+ oskenpojat 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Liikuntakeskus\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-fc-ulvila-valkeakosken-koskenpojat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:FC Ulvila 2-1 Valkeakosken Koskenpojat
+DESCRIPTION:芬蘭盃
+LOCATION:Liikuntakeskus\, Nakkila
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-fish-united-fc-ulvila-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:FC ULVILA | 芬蘭盃 | 第2輪 - Grup 3 | ✈️ | Fish United 
+ 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-fish-united-fc-ulvila@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:Fish United 2-1 FC Ulvila
+DESCRIPTION:芬蘭盃
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+END:VCALENDAR

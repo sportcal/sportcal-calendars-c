@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Röthis · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20250727-fc-pinzgau-saalfelden-sc-rothis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250727
+DTEND;VALUE=DATE:20250728
+SUMMARY:SC RÖTHIS | ऑस्ट्रियाई कप | पहला 
+ दौर | ✈️ | FC Pinzgau Saalfelden 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप\nस्टेडियम
+ : SaalfeldenArena\, Saalfelden am Steinernen Meer
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250727-fc-pinzgau-saalfelden-sc-rothis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250727
+DTEND;VALUE=DATE:20250728
+SUMMARY:FC Pinzgau Saalfelden 1-2 SC Röthis
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:SaalfeldenArena\, Saalfelden am Steinernen Meer
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250917-sc-rothis-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:SC RÖTHIS | ऑस्ट्रियाई कप | दूसर
+ ा दौर | 🏟️ | Sturm Graz 🇦🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Sportplatz an der Ratz\, R
+ öthis
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250917-sc-rothis-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T150000Z
+DTEND:20250917T164500Z
+SUMMARY:SC Röthis 0-2 Sturm Graz
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Sportplatz an der Ratz\, Röthis
+END:VEVENT
+END:VCALENDAR

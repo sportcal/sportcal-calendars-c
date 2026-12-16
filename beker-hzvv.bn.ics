@@ -7,8 +7,47 @@ X-WR-CALNAME:HZVV · কেএনভিবি বেকার
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20250902-fc-aalsmeer-hzvv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:HZVV | কেএনভিবি বেকার | প্রথম 
+ প্রাথমিক পর্ব | ✈️ | FC Aalsmeer 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Aalsmeer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250902-fc-aalsmeer-hzvv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250902T180000Z
+DTEND:20250902T194500Z
+SUMMARY:FC Aalsmeer 2-4 HZVV
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Aalsmeer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250923-hzvv-4-excelsior-maassluis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:HZVV | কেএনভিবি বেকার | দ্বিত
+ ীয় প্রাথমিক পর্ব | 🏟️ | Excelsior Maas
+ sluis 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Hoogeveen
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250923-hzvv-4-excelsior-maassluis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250923T180000Z
+DTEND:20250923T194500Z
+SUMMARY:HZVV 1-5 Excelsior Maassluis
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Hoogeveen
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20260901-hzvv-5-lac-frisia-1883-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:HZVV | কেএনভিবি বেকার | প্রথম 
@@ -18,7 +57,7 @@ DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260901-hzvv-5-lac-frisia-1883@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260901T180000Z
 DTEND:20260901T194500Z
 SUMMARY:HZVV 0-4 LAC Frisia 1883

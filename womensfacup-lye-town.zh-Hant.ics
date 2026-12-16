@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lye Town · 女子足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LYE TOWN | 女子足總盃 | First round proper | ✈️ | Shrewsbu
+ ry Town 🇬🇧
+DESCRIPTION:女子足總盃\n球場: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shrewsbury Town 1-2 Lye Town
+DESCRIPTION:女子足總盃
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-lye-town-northampton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:LYE TOWN | 女子足總盃 | Second round proper | 🏟️ | Northa
+ mpton Town 🇬🇧
+DESCRIPTION:女子足總盃\n球場: Grove Recreation Ground\, Halesowen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-lye-town-northampton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:Lye Town 1-2 Northampton Town
+DESCRIPTION:女子足總盃
+LOCATION:Grove Recreation Ground\, Halesowen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-lye-town-wem-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:LYE TOWN | 女子足總盃 | First round proper | 🏟️ | Wem Tow
+ n 🇬🇧
+DESCRIPTION:女子足總盃\n球場: The Sports Ground\, Lye
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-lye-town-wem-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Lye Town 1-4 Wem Town
+DESCRIPTION:女子足總盃
+LOCATION:The Sports Ground\, Lye
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-west-bromwich-albion-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LYE TOWN | 女子足總盃 | First round proper | ✈️ | West Bro
+ mwich Albion 🇬🇧
+DESCRIPTION:女子足總盃\n球場: West Bromwich Albion Academy\, West Br
+ omwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-west-bromwich-albion-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:West Bromwich Albion 8-2 Lye Town
+DESCRIPTION:女子足總盃
+LOCATION:West Bromwich Albion Academy\, West Bromwich
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-wroxham-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LYE TOWN | 女子足總盃 | First round proper | ✈️ | Wroxham 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子足總盃\n球場: Traff
+ ord Park\, Wroxham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-wroxham-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Wroxham 3-0 Lye Town
+DESCRIPTION:女子足總盃
+LOCATION:Trafford Park\, Wroxham
+END:VEVENT
+END:VCALENDAR

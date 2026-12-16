@@ -1,0 +1,604 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:East Stirlingshire · Totes les competicions
+X-WR-CALDESC:Totes les competicions: League Cup\, Scottish Cup.
+X-SPORTCAL-COMBINED:scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-stirlingshire-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:EAST STIRLING | Piala Liga | Pusingan pertama | 🏟️ | Ayr Unite
+ d 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Liga Scotland\nStadi
+ um: Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-east-stirlingshire-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:East Stirlingshire 0-3 Ayr United
+DESCRIPTION:Piala Liga Scotland
+LOCATION:Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111023-east-stirlingshire-buckie-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111023
+DTEND;VALUE=DATE:20111024
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | 🏟️ | Buckie 
+ Thistle 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: O
+ chilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111023-east-stirlingshire-buckie-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111023T140000Z
+DTEND:20111023T154500Z
+SUMMARY:East Stirlingshire 1-1 Buckie Thistle
+DESCRIPTION:Piala Scotland
+LOCATION:Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111029-buckie-thistle-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111029
+DTEND;VALUE=DATE:20111030
+SUMMARY:EAST STIRLING | Piala Scotland | Second round replays | ✈️ | Bu
+ ckie Thistle 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: V
+ ictoria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111029-buckie-thistle-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111029T140000Z
+DTEND:20111029T154500Z
+SUMMARY:Buckie Thistle 2-4 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Victoria Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-east-fife-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111119
+DTEND;VALUE=DATE:20111120
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan ketiga | ✈️ | East Fi
+ fe 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: B
+ ayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111119-east-fife-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111119T150000Z
+DTEND:20111119T164500Z
+SUMMARY:East Fife 5-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Bayview Stadium\, Methil
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120805-east-stirlingshire-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120805
+DTEND;VALUE=DATE:20120806
+SUMMARY:EAST STIRLING | Piala Liga | Pusingan pertama | 🏟️ | Greenock 
+ Morton 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Liga Scotland\nStadi
+ um: Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120805-east-stirlingshire-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120805T140000Z
+DTEND:20120805T154500Z
+SUMMARY:East Stirlingshire 1-5 Greenock Morton
+DESCRIPTION:Piala Liga Scotland
+LOCATION:Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-fraserburgh-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120929
+DTEND;VALUE=DATE:20120930
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Fraserbu
+ rgh 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: B
+ ellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120929-fraserburgh-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120929T140000Z
+DTEND:20120929T154500Z
+SUMMARY:Fraserburgh 1-2 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Bellslea Park\, Fraserburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-dumbarton-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan ketiga | ✈️ | Dumbart
+ on 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: D
+ umbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-dumbarton-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Dumbarton 4-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-east-stirlingshire-dunfermline-athletic-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:EAST STIRLING | Piala Liga | Pusingan pertama | 🏟️ | Dunfermli
+ ne Athletic 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Liga Scotland\nStadi
+ um: Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-east-stirlingshire-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:East Stirlingshire 0-2 Dunfermline Athletic
+DESCRIPTION:Piala Liga Scotland
+LOCATION:Ochilview Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131006-east-stirlingshire-threave-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131006
+DTEND;VALUE=DATE:20131007
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | 🏟️ | Threave
+  Rovers 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: O
+ chilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131006-east-stirlingshire-threave-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131006T140000Z
+DTEND:20131006T154500Z
+SUMMARY:East Stirlingshire 6-0 Threave Rovers
+DESCRIPTION:Piala Scotland
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131103-east-stirlingshire-raith-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131103
+DTEND;VALUE=DATE:20131104
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan ketiga | 🏟️ | Raith 
+ Rovers 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: O
+ chilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131103-east-stirlingshire-raith-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131103T150000Z
+DTEND:20131103T164500Z
+SUMMARY:East Stirlingshire 0-2 Raith Rovers
+DESCRIPTION:Piala Scotland
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-east-stirlingshire-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:EAST STIRLING | Piala Liga | Pusingan pertama | 🏟️ | Ayr Unite
+ d 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Liga Scotland\nStadi
+ um: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-east-stirlingshire-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:East Stirlingshire 0-4 Ayr United
+DESCRIPTION:Piala Liga Scotland
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-whitehill-welfare-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Whitehil
+ l Welfare 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ erguson Park\, Rosewell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-whitehill-welfare-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:Whitehill Welfare 0-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Ferguson Park\, Rosewell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141102-east-stirlingshire-dunfermline-athletic-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141102
+DTEND;VALUE=DATE:20141103
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan ketiga | 🏟️ | Dunfer
+ mline Athletic 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: O
+ chilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141102-east-stirlingshire-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141102T150000Z
+DTEND:20141102T164500Z
+SUMMARY:East Stirlingshire 1-4 Dunfermline Athletic
+DESCRIPTION:Piala Scotland
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150731-falkirk-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150731
+DTEND;VALUE=DATE:20150801
+SUMMARY:EAST STIRLING | Piala Liga | Pusingan pertama | ✈️ | Falkirk 
+ 🇬🇧
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Piala Liga Scotland\nStadi
+ um: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150731-falkirk-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150731T184500Z
+DTEND:20150731T203000Z
+SUMMARY:Falkirk 5-0 East Stirlingshire
+DESCRIPTION:Piala Liga Scotland
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-huntly-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Huntly 
+ 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: C
+ hristie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-huntly-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151024T140000Z
+DTEND:20151024T154500Z
+SUMMARY:Huntly 2-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Christie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-annan-athletic-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Annan At
+ hletic 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: G
+ alabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-annan-athletic-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Annan Athletic 0-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Galabank\, Annan
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161029-east-stirlingshire-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161029
+DTEND;VALUE=DATE:20161030
+SUMMARY:EAST STIRLING | Piala Scotland | Replays | 🏟️ | Annan Athletic
+  🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: O
+ chilview\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161029-east-stirlingshire-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161029T140000Z
+DTEND:20161029T154500Z
+SUMMARY:East Stirlingshire 1-2 Annan Athletic
+DESCRIPTION:Piala Scotland
+LOCATION:Ochilview\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-formartine-united-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Formarti
+ ne United 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: N
+ orth Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-formartine-united-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T140000Z
+DTEND:20171014T154500Z
+SUMMARY:Formartine United 4-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180922-huntly-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180922
+DTEND;VALUE=DATE:20180923
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Huntly
+  🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: C
+ hristie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180922-huntly-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180922T140000Z
+DTEND:20180922T154500Z
+SUMMARY:Huntly 1-4 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Christie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-gala-fairydean-rovers-east-stirlingshire-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Gala Fai
+ rydean Rovers 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: N
+ etherdale\, Galashiels
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-gala-fairydean-rovers-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:Gala Fairydean Rovers 2-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Netherdale\, Galashiels
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190921-broxburn-athletic-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190921
+DTEND;VALUE=DATE:20190922
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Broxbu
+ rn Athletic 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: A
+ lbyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190921-broxburn-athletic-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190921T140000Z
+DTEND:20190921T154500Z
+SUMMARY:Broxburn Athletic 3-2 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Albyn Park\, Broxburn
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201212-east-stirlingshire-inverurie-loco-works-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:EAST STIRLING | Piala Scotland | Preliminary rounds | 🏟️ | Inv
+ erurie Loco Works 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ alkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201212-east-stirlingshire-inverurie-loco-works@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201212T150000Z
+DTEND:20201212T164500Z
+SUMMARY:East Stirlingshire 5-0 Inverurie Loco Works
+DESCRIPTION:Piala Scotland
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-tranent-juniors-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201226
+DTEND;VALUE=DATE:20201227
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Tranen
+ t Juniors 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ oresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-tranent-juniors-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201226T150000Z
+DTEND:20201226T164500Z
+SUMMARY:Tranent Juniors 4-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Foresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210917-east-stirlingshire-fort-william-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210917
+DTEND;VALUE=DATE:20210918
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | 🏟️ | Fort 
+ William 🇬🇧
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Piala Scotland\nStadium: F
+ alkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210917-east-stirlingshire-fort-william@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210917T184500Z
+DTEND:20210917T203000Z
+SUMMARY:East Stirlingshire 3-0 Fort William
+DESCRIPTION:Piala Scotland
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-east-stirlingshire-bonnyrigg-rose-athletic-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | 🏟️ | Bonnyri
+ gg Rose Athletic 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ alkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-east-stirlingshire-bonnyrigg-rose-athletic@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20211023T140000Z
+DTEND:20211023T154500Z
+SUMMARY:East Stirlingshire 0-3 Bonnyrigg Rose Athletic
+DESCRIPTION:Piala Scotland
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-formartine-united-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220917
+DTEND;VALUE=DATE:20220918
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Formar
+ tine United 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: N
+ orth Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220917-formartine-united-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220917T140000Z
+DTEND:20220917T154500Z
+SUMMARY:Formartine United 3-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:North Lodge Park\, Pitmedden
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-east-stirlingshire-huntly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | 🏟️ | Huntl
+ y 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ alkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-east-stirlingshire-huntly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230923T140000Z
+DTEND:20230923T154500Z
+SUMMARY:East Stirlingshire 0-1 Huntly
+DESCRIPTION:Piala Scotland
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-east-stirlingshire-lochee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | 🏟️ | Loche
+ e United 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: F
+ alkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-east-stirlingshire-lochee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:East Stirlingshire 2-3 Lochee United
+DESCRIPTION:Piala Scotland
+LOCATION:Falkirk Stadium\, Falkirk
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-newtongrange-star-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Newton
+ grange Star 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: N
+ ew Victoria Park\, Newtongrange
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-newtongrange-star-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T140000Z
+DTEND:20250927T154500Z
+SUMMARY:Newtongrange Star 1-3 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:New Victoria Park\, Newtongrange
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-clydebank-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan kedua | ✈️ | Clydeban
+ k 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: H
+ olm Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251025-clydebank-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251025T140000Z
+DTEND:20251025T154500Z
+SUMMARY:Clydebank 3-1 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:Holm Park\, Clydebank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-bonnyton-thistle-east-stirlingshire-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:EAST STIRLING | Piala Scotland | Pusingan pertama | ✈️ | Bonnyt
+ on Thistle 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: T
+ he Synergy Arena\, Kilmarnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20261003-bonnyton-thistle-east-stirlingshire@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261003T140000Z
+DTEND:20261003T154500Z
+SUMMARY:Bonnyton Thistle 2-0 East Stirlingshire
+DESCRIPTION:Piala Scotland
+LOCATION:The Synergy Arena\, Kilmarnock
+END:VEVENT
+END:VCALENDAR

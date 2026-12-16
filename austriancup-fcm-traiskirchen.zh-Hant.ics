@@ -7,8 +7,101 @@ X-WR-CALNAME:FCM Traiskirchen · 奧地利盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20160716-fcm-traiskirchen-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | 🏟️ | SV Horn 🇦
+ 🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sportzen
+ trum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160716-fcm-traiskirchen-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160716T173000Z
+DTEND:20160716T191500Z
+SUMMARY:FCM Traiskirchen 1-3 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sportzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-fcm-traiskirchen-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190720
+DTEND;VALUE=DATE:20190721
+SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | 🏟️ | SV Horn 🇦
+ 🇹
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 奧地利盃\n球場: Sport- u
+ nd Freizeitzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-fcm-traiskirchen-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190720T180000Z
+DTEND:20190720T194500Z
+SUMMARY:FCM Traiskirchen 1-5 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sport- und Freizeitzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-lafnitz-fcm-traiskirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | ✈️ | SV Lafnitz 🇦
+ 🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 奧地利盃\n球場: Fußball
+ arena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-lafnitz-fcm-traiskirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T160000Z
+DTEND:20210716T174500Z
+SUMMARY:SV Lafnitz 3-0 FCM Traiskirchen
+DESCRIPTION:奧地利盃
+LOCATION:Fußballarena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-fcm-traiskirchen-sku-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | 🏟️ | SKU Amstetten 
+ 🇦🇹
+DESCRIPTION:奧地利盃\n球場: ARBÖ-Arena\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-fcm-traiskirchen-sku-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:FCM Traiskirchen 1-4 SKU Amstetten
+DESCRIPTION:奧地利盃
+LOCATION:ARBÖ-Arena\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-fcm-traiskirchen-wsg-tirol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | 🏟️ | WSG Tirol 🇦
+ 🇹
+DESCRIPTION:奧地利盃\n球場: Sportzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-fcm-traiskirchen-wsg-tirol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:FCM Traiskirchen 0-4 WSG Tirol
+DESCRIPTION:奧地利盃
+LOCATION:Sportzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260724-fcm-traiskirchen-svg-bleiburg-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第一輪 | 🏟️ | SVG Bleiburg 
@@ -18,7 +111,7 @@ DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: ARBÖ-Ar
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260724-fcm-traiskirchen-svg-bleiburg@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260724T173000Z
 DTEND:20260724T191500Z
 SUMMARY:FCM Traiskirchen 4-0 SVG Bleiburg
@@ -27,7 +120,7 @@ LOCATION:ARBÖ-Arena\, Traiskirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260905-fcm-traiskirchen-fk-austria-wien-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:TRAISKIRCHEN | 奧地利盃 | 第二輪 | 🏟️ | FK Austria Wien
@@ -37,7 +130,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 奧地利盃\n球場: ARBÖ-Ar
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260905-fcm-traiskirchen-fk-austria-wien@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260905T153000Z
 DTEND:20260905T171500Z
 SUMMARY:FCM Traiskirchen 0-6 FK Austria Wien

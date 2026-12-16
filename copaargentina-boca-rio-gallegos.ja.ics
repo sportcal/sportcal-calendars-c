@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boca Río Gallegos · コパ・アルヘンティーナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110907-boca-rio-gallegos-real-madrid-rg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Interior Z
+ one | 🏟️ | Real Madrid (RG) 🇦🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110907-boca-rio-gallegos-real-madrid-rg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110907T170000Z
+DTEND:20110907T184500Z
+SUMMARY:Boca Río Gallegos 2-0 Real Madrid (RG)
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-racing-t-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | 第3ラウ
+ ンド | ✈️ | Racing (T) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-racing-t-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Racing (T) 0-0 Boca Río Gallegos
+DESCRIPTION:コパ・アルヘンティーナ\nRacing (T) won 4–3 on pena
+ lties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-boca-rio-gallegos-petrolero-austral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Regional P
+ reliminary Round I | 🏟️ | Petrolero Austral 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: Nido de las
+  Aguilas\, Río Gallegos\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-boca-rio-gallegos-petrolero-austral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Boca Río Gallegos 3-2 Petrolero Austral
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Nido de las Aguilas\, Río Gallegos\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-cr-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Regional P
+ reliminary Round II | ✈️ | Huracán (CR) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: César Muñ
+ oz\, Comodoro Rivadavia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-huracan-cr-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Huracán (CR) 1-3 Boca Río Gallegos
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:César Muñoz\, Comodoro Rivadavia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-racing-t-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Regional P
+ reliminary Round III | ✈️ | Racing (T) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: Cayetano Ca
+ stro\, Trelew\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-racing-t-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Racing (T) 1-2 Boca Río Gallegos
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Cayetano Castro\, Trelew\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140126-boca-rio-gallegos-deportivo-roca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140126
+DTEND;VALUE=DATE:20140127
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Torneo Arg
+ entino B Zone | 🏟️ | Deportivo Roca 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: Defensores 
+ del Carmen\, Río Gallegos\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140126-boca-rio-gallegos-deportivo-roca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140126
+DTEND;VALUE=DATE:20140127
+SUMMARY:Boca Río Gallegos 2-1 Deportivo Roca
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Defensores del Carmen\, Río Gallegos\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140205-villa-mitre-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Torneo Arg
+ entino B Zone | ✈️ | Villa Mitre 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: El Fortín\
+ , Bahía Blanca\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140205-villa-mitre-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140205
+DTEND;VALUE=DATE:20140206
+SUMMARY:Villa Mitre 0-1 Boca Río Gallegos
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:El Fortín\, Bahía Blanca\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140219-cipolletti-boca-rio-gallegos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:BOCA RÍO GALLEGOS | コパ・アルヘンティーナ | Regional I
+ nitial Round III | ✈️ | Cipolletti 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: La Visera d
+ e Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140219-cipolletti-boca-rio-gallegos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140219
+DTEND;VALUE=DATE:20140220
+SUMMARY:Cipolletti 1-1 Boca Río Gallegos
+DESCRIPTION:コパ・アルヘンティーナ\nCipolletti won 5–4 on pena
+ lties.
+LOCATION:La Visera de Cemento\, Cipolletti\, Pcia. de Río Negro
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Grieskirchen · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20160715-sv-grieskirchen-sc-wiener-neustadt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160715
+DTEND;VALUE=DATE:20160716
+SUMMARY:SV GRIESKIRCHEN | অস্ট্রিয়ান কাপ | প
+ ্রথম রাউন্ড | 🏟️ | SC Wiener Neustadt 🇦🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Trattnachtalstadio
+ n\, Grieskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160715-sv-grieskirchen-sc-wiener-neustadt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160715T170000Z
+DTEND:20160715T184500Z
+SUMMARY:SV Grieskirchen 0-2 SC Wiener Neustadt
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Trattnachtalstadion\, Grieskirchen
+END:VEVENT
+END:VCALENDAR

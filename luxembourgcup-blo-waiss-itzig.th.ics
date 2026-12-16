@@ -8,8 +8,65 @@ X-WR-CALNAME:Blo Waiss Itzig · ถ้วย ลักเซมเบิร
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20240907-brouch-blo-waiss-itzig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:BLO WAISS ITZIG | ถ้วย ลักเซมเบิร์ก
+  | รอบแรก | ✈️ | Brouch 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240907-brouch-blo-waiss-itzig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Brouch 3-5 Blo Waiss Itzig
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nหลัง
+ ต่อเวลาพิเศษ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-blo-waiss-itzig-wiltz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:BLO WAISS ITZIG | ถ้วย ลักเซมเบิร์ก
+  | รอบที่สอง | 🏟️ | Wiltz 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : [[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-blo-waiss-itzig-wiltz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Blo Waiss Itzig 0-4 Wiltz
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:[[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:BLO WAISS ITZIG | ถ้วย ลักเซมเบิร์ก
+  | รอบแรก | 🏟️ | Avenir Beggen 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : [[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-blo-waiss-itzig-avenir-beggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Blo Waiss Itzig 1-2 Avenir Beggen
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nหลัง
+ ต่อเวลาพิเศษ
+LOCATION:[[Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260903-blo-waiss-itzig-minerva-lintgen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:BLO WAISS ITZIG | ถ้วย ลักเซมเบิร์ก
@@ -19,7 +76,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260903-blo-waiss-itzig-minerva-lintgen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Blo Waiss Itzig 0-2 Minerva Lintgen

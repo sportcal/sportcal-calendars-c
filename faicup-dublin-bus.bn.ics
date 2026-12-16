@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dublin Bus · আয়ারল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20180422-dublin-bus-firhouse-clover-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180422
+DTEND;VALUE=DATE:20180423
+SUMMARY:DUBLIN BUS | আয়ারল্যান্ড কাপ | ব
+ াছাই পর্ব | 🏟️ | Firhouse Clover 🇮🇪
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Coldcut Road\, 
+ Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180422-dublin-bus-firhouse-clover@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180422T100000Z
+DTEND:20180422T114500Z
+SUMMARY:Dublin Bus 4-2 Firhouse Clover
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Coldcut Road\, Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-dublin-bus-cie-ranch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:DUBLIN BUS | আয়ারল্যান্ড কাপ | প
+ ্রথম রাউন্ড | 🏟️ | CIÉ Ranch 🇮🇪
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Coldcut Road\, 
+ Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-dublin-bus-cie-ranch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T140000Z
+DTEND:20180811T154500Z
+SUMMARY:Dublin Bus 0-1 CIÉ Ranch
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Coldcut Road\, Clondalkin
+END:VEVENT
+END:VCALENDAR

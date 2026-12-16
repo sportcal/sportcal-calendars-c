@@ -1,0 +1,181 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dessel Sport · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-dessel-sport-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:DESSEL SPORT | बेल्जियन कप | दौर 6 | 🏟
+ ️ | Club Brugge 🇧🇪
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Lorzestraat\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-dessel-sport-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T183000Z
+DTEND:20110921T201500Z
+SUMMARY:Dessel Sport 2-3 Club Brugge
+DESCRIPTION:बेल्जियन कप
+LOCATION:Lorzestraat\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-lokeren-dessel-sport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:DESSEL SPORT | बेल्जियन कप | दौर 6 | ✈
+ ️ | Lokeren 🇧🇪
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20120926-lokeren-dessel-sport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Lokeren 3-0 Dessel Sport
+DESCRIPTION:बेल्जियन कप
+LOCATION:Daknamstadion\, Lokeren
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150822-dessel-sport-bornem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:DESSEL SPORT | बेल्जियन कप | पाँचवा
+ ँ दौर | 🏟️ | Bornem 🇧🇪
+DESCRIPTION:बेल्जियन कप\nस्टेडियम: Arma
+ nd Melis Stadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150822-dessel-sport-bornem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:Dessel Sport 2-0 Bornem
+DESCRIPTION:बेल्जियन कप
+LOCATION:Armand Melis Stadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-genk-dessel-sport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:DESSEL SPORT | बेल्जियन कप | 6th Round | ✈️
+  | Genk 🇧🇪
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-genk-dessel-sport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T180000Z
+DTEND:20150923T194500Z
+SUMMARY:Genk 5-2 Dessel Sport
+DESCRIPTION:बेल्जियन कप
+LOCATION:Cristal Arena\, Genk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160920-dessel-sport-excel-mouscron-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160920
+DTEND;VALUE=DATE:20160921
+SUMMARY:DESSEL SPORT | बेल्जियन कप | छठा दौ
+ र | 🏟️ | Excel Mouscron 🇧🇪
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160920-dessel-sport-excel-mouscron@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160920T183000Z
+DTEND:20160920T201500Z
+SUMMARY:Dessel Sport 3-3 Excel Mouscron
+DESCRIPTION:बेल्जियन कप\nExcel Mouscron won 8–7 on pe
+ nalties.
+LOCATION:Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-dessel-sport-virton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:DESSEL SPORT | बेल्जियन कप | पाँचवा
+ ँ दौर | 🏟️ | Virton 🇧🇪
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-dessel-sport-virton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T150000Z
+DTEND:20190824T164500Z
+SUMMARY:Dessel Sport 3-1 Virton
+DESCRIPTION:बेल्जियन कप
+LOCATION:Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-dessel-sport-excel-mouscron-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:DESSEL SPORT | बेल्जियन कप | छठा दौ
+ र | 🏟️ | Excel Mouscron 🇧🇪
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-dessel-sport-excel-mouscron@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T183000Z
+DTEND:20190925T201500Z
+SUMMARY:Dessel Sport 0-1 Excel Mouscron
+DESCRIPTION:बेल्जियन कप
+LOCATION:Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221109-dessel-sport-gent-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221109
+DTEND;VALUE=DATE:20221110
+SUMMARY:DESSEL SPORT | बेल्जियन कप | छठा दौ
+ र | 🏟️ | Gent 🇧🇪
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Armand Melis Stadium\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20221109-dessel-sport-gent@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221109T193000Z
+DTEND:20221109T211500Z
+SUMMARY:Dessel Sport 0-5 Gent
+DESCRIPTION:बेल्जियन कप
+LOCATION:Armand Melis Stadium\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250906-dessel-sport-rwdm-brussels-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:DESSEL SPORT | बेल्जियन कप | छठा दौ
+ र | 🏟️ | RWDM Brussels 🇧🇪
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Armand Melisstadion\, Dessel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250906-dessel-sport-rwdm-brussels@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250906T173000Z
+DTEND:20250906T191500Z
+SUMMARY:Dessel Sport 2-4 RWDM Brussels
+DESCRIPTION:बेल्जियन कप
+LOCATION:Armand Melisstadion\, Dessel
+END:VEVENT
+END:VCALENDAR

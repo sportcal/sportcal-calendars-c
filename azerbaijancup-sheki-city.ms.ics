@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sheki City · Piala Azerbaijan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-sheki-city-araz-saatli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251009
+DTEND;VALUE=DATE:20251010
+SUMMARY:SHEKI CITY | Piala Azerbaijan | Pusingan pertama | 🏟️ | Araz S
+ aatli 🇦🇿
+DESCRIPTION:Sepak mula: 12:00 (Europe/Madrid) · Piala Azerbaijan\nStadium:
+  Rekord ARENA\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-sheki-city-araz-saatli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251009T100000Z
+DTEND:20251009T114500Z
+SUMMARY:Sheki City 3-2 Araz Saatli
+DESCRIPTION:Piala Azerbaijan
+LOCATION:Rekord ARENA\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251028-karvan-sheki-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251028
+DTEND;VALUE=DATE:20251029
+SUMMARY:SHEKI CITY | Piala Azerbaijan | Pusingan kedua | ✈️ | Karvan 
+ 🇦🇿
+DESCRIPTION:Sepak mula: 11:00 (Europe/Madrid) · Piala Azerbaijan\nStadium:
+  City Stadium\, Yevlakh
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251028-karvan-sheki-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251028T100000Z
+DTEND:20251028T114500Z
+SUMMARY:Karvan 3-1 Sheki City
+DESCRIPTION:Piala Azerbaijan
+LOCATION:City Stadium\, Yevlakh
+END:VEVENT
+END:VCALENDAR

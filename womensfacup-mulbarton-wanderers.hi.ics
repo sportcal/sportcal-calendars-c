@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mulbarton Wanderers · महिला एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-milton-keynes-dons-mulbarton-wanderers-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:MULBARTON WANDERERS | महिला एफए कप | First roun
+ d proper | ✈️ | Milton Keynes Dons 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Wes
+ ton Park\, Wootton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-milton-keynes-dons-mulbarton-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Milton Keynes Dons 8-1 Mulbarton Wanderers
+DESCRIPTION:महिला एफए कप
+LOCATION:Weston Park\, Wootton
+END:VEVENT
+END:VCALENDAR

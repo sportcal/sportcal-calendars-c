@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mossley Hill · महिला एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-sheffield-united-community-mossley-hill-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:MOSSLEY HILL | महिला एफए कप | First round prope
+ r | ✈️ | Sheffield United Community 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Can
+ non Park\, Retford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-sheffield-united-community-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Sheffield United Community 2-1 Mossley Hill
+DESCRIPTION:महिला एफए कप
+LOCATION:Cannon Park\, Retford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-hull-city-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:MOSSLEY HILL | महिला एफए कप | First round prope
+ r | ✈️ | Hull City 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Hul
+ l University Sports Ground\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-hull-city-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Hull City 3-2 Mossley Hill
+DESCRIPTION:महिला एफए कप
+LOCATION:Hull University Sports Ground\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-mossley-hill-liverpool-marshall-feds-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:MOSSLEY HILL | महिला एफए कप | First round prope
+ r | 🏟️ | Liverpool Marshall Feds 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Mos
+ sley Hill Athletic Club\, Mossley Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-mossley-hill-liverpool-marshall-feds@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Mossley Hill 2-1 Liverpool Marshall Feds
+DESCRIPTION:महिला एफए कप
+LOCATION:Mossley Hill Athletic Club\, Mossley Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-newcastle-united-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:MOSSLEY HILL | महिला एफए कप | Second round prop
+ er | ✈️ | Newcastle United 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: New
+  Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-newcastle-united-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:Newcastle United 4-1 Mossley Hill
+DESCRIPTION:महिला एफए कप
+LOCATION:New Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-farsley-celtic-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:MOSSLEY HILL | महिला एफए कप | First round prope
+ r | ✈️ | Farsley Celtic 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Thr
+ ostle Nest\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-farsley-celtic-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Farsley Celtic 2-0 Mossley Hill
+DESCRIPTION:महिला एफए कप
+LOCATION:Throstle Nest\, Farsley
+END:VEVENT
+END:VCALENDAR

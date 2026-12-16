@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CRAC · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20130411-crac-nautico-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130411
+DTEND;VALUE=DATE:20130412
+SUMMARY:CRAC | コパ・ド・ブラジル | 第1ラウンド - 第1戦 | 
+ 🏟️ | Náutico 🇧🇷
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130411-crac-nautico@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130411T010000Z
+DTEND:20130411T024500Z
+SUMMARY:CRAC 3-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130419-nautico-crac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130419
+DTEND;VALUE=DATE:20130420
+SUMMARY:CRAC | コパ・ド・ブラジル | 第1ラウンド - 第2戦 | 
+ ✈️ | Náutico 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130419-nautico-crac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130418T233000Z
+DTEND:20130419T011500Z
+SUMMARY:Náutico 1-1 CRAC
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130501-crac-betim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:CRAC | コパ・ド・ブラジル | 第2ラウンド - 第1戦 | 
+ 🏟️ | Betim 🇧🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130501-crac-betim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T190000Z
+DTEND:20130501T204500Z
+SUMMARY:CRAC 3-2 Betim
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130516-betim-crac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130516
+DTEND;VALUE=DATE:20130517
+SUMMARY:CRAC | コパ・ド・ブラジル | 第2ラウンド - 第2戦 | 
+ ✈️ | Betim 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena do Calçado\, Nova Serrana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130516-betim-crac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130515T233000Z
+DTEND:20130516T011500Z
+SUMMARY:Betim 0-1 CRAC
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena do Calçado\, Nova Serrana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130711-santos-crac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130711
+DTEND;VALUE=DATE:20130712
+SUMMARY:CRAC | コパ・ド・ブラジル | 第3ラウンド - 第1戦 | 
+ ✈️ | Santos 🇧🇷
+DESCRIPTION:キックオフ: 02:50 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130711-santos-crac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130711T005000Z
+DTEND:20130711T023500Z
+SUMMARY:Santos 1-1 CRAC
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Vila Belmiro\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130725-crac-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130725
+DTEND;VALUE=DATE:20130726
+SUMMARY:CRAC | コパ・ド・ブラジル | 第3ラウンド - 第2戦 | 
+ 🏟️ | Santos 🇧🇷
+DESCRIPTION:キックオフ: 02:50 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130725-crac-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130725T005000Z
+DTEND:20130725T023500Z
+SUMMARY:CRAC 0-2 Santos
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+END:VCALENDAR

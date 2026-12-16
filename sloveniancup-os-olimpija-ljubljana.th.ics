@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OŠ Olimpija Ljubljana · สโลวีเนียนคั
+ พ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20230826-os-olimpija-ljubljana-komenda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:OŠ OLIMPIJA LJUBLJANA | สโลวีเนียนคัพ | 
+ รอบเบื้องต้น | 🏟️ | Komenda 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230826-os-olimpija-ljubljana-komenda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:OŠ Olimpija Ljubljana 2-2 Komenda
+DESCRIPTION:สโลวีเนียนคัพ\nKomenda won 4–1 on p
+ enalties.
+END:VEVENT
+END:VCALENDAR

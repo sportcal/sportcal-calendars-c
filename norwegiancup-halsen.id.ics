@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Halsen · Piala Norwegia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20160413-halsen-sandefjord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Sandefjord 🇳
+ 🇴
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-halsen-sandefjord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T170000Z
+DTEND:20160413T184500Z
+SUMMARY:Halsen 0-8 Sandefjord
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-halsen-notodden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Notodden 🇳
+ 🇴
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-halsen-notodden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Halsen 1-2 Notodden
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-halsen-fram-larvik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Fram Larvik 
+ 🇳🇴
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-halsen-fram-larvik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Halsen 0-4 Fram Larvik
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen KG\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-halsen-notodden-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210725
+DTEND;VALUE=DATE:20210726
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Notodden 🇳
+ 🇴
+DESCRIPTION:Waktu mulai: 14:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210725-halsen-notodden@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210725T120000Z
+DTEND:20210725T134500Z
+SUMMARY:Halsen 1-5 Notodden
+DESCRIPTION:Piala Norwegia
+LOCATION:Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220504-halsen-sandefjord-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Sandefjord 🇳
+ 🇴
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen Kunstgress\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220504-halsen-sandefjord@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T160000Z
+DTEND:20220504T174500Z
+SUMMARY:Halsen 1-4 Sandefjord
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen Kunstgress\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-halsen-fram-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:HALSEN | Piala Norwegia | Babak pertama | 🏟️ | Fram 🇳🇴
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen kunstgress\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-halsen-fram@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T170000Z
+DTEND:20230524T184500Z
+SUMMARY:Halsen 2-0 Fram
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen kunstgress\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-halsen-start-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:HALSEN | Piala Norwegia | Babak kedua | 🏟️ | Start 🇳🇴
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Norwegia\nStadion: 
+ Bergeskogen kunstgress\, Larvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-halsen-start@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Halsen 0-3 Start
+DESCRIPTION:Piala Norwegia
+LOCATION:Bergeskogen kunstgress\, Larvik
+END:VEVENT
+END:VCALENDAR

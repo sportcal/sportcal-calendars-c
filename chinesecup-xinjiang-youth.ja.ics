@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Xinjiang Youth · FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20140330-jiaozhou-fengfa-xinjiang-youth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140330
+DTEND;VALUE=DATE:20140331
+SUMMARY:XINJIANG YOUTH | FAカップ | 第1ラウンド | ✈️ | Jiaozhou
+  Fengfa 🇨🇳
+DESCRIPTION:キックオフ: 09:30 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Tiantai Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140330-jiaozhou-fengfa-xinjiang-youth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140330T073000Z
+DTEND:20140330T091500Z
+SUMMARY:Jiaozhou Fengfa 1-2 Xinjiang Youth
+DESCRIPTION:中国FAカップ
+LOCATION:Tiantai Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-chongqing-lifan-xinjiang-youth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:XINJIANG YOUTH | FAカップ | 第2ラウンド | ✈️ | Chongqin
+ g Lifan 🇨🇳
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Nanchuan Sports Center\, Chongqing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-chongqing-lifan-xinjiang-youth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T113000Z
+DTEND:20140424T131500Z
+SUMMARY:Chongqing Lifan 4-1 Xinjiang Youth
+DESCRIPTION:中国FAカップ
+LOCATION:Nanchuan Sports Center\, Chongqing
+END:VEVENT
+END:VCALENDAR

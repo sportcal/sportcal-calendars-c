@@ -4,11 +4,658 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Alloa Athletic · Totes les competicions
-X-WR-CALDESC:Totes les competicions: League One\, Scottish Cup.
-X-SPORTCAL-COMBINED:scotleague1,scottishcup
+X-WR-CALDESC:Totes les competicions: League One\, League Cup\, Scottish Cup
+ .
+X-SPORTCAL-COMBINED:scotleague1,scotleaguecup,scottishcup
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-alloa-athletic-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110730
+DTEND;VALUE=DATE:20110731
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ nhất | 🏟️ | Morton 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20110730-alloa-athletic-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110730T140000Z
+DTEND:20110730T154500Z
+SUMMARY:Alloa Athletic 0-3 Morton
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-alloa-athletic-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ hai | 🏟️ | Annan Athletic 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-alloa-athletic-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111022T140000Z
+DTEND:20111022T154500Z
+SUMMARY:Alloa Athletic 2-2 Annan Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111029-annan-athletic-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111029
+DTEND;VALUE=DATE:20111030
+SUMMARY:ALLOA | Cúp Scotland | Second round replays | ✈️ | Annan Athle
+ tic 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Galabank
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111029-annan-athletic-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111029T140000Z
+DTEND:20111029T154500Z
+SUMMARY:Annan Athletic 2-0 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Galabank
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-queen-of-the-south-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120804
+DTEND;VALUE=DATE:20120805
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ nhất | ✈️ | Queen of 
+ the South 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20120804-queen-of-the-south-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120804T140000Z
+DTEND:20120804T154500Z
+SUMMARY:Queen of the South 5-2 Alloa Athletic
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:Palmerston Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-rangers-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121103
+DTEND;VALUE=DATE:20121104
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Rangers 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20121103-rangers-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121103T150000Z
+DTEND:20121103T164500Z
+SUMMARY:Rangers 7-0 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-peterhead-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ nhất | ✈️ | Peterhead
+  🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Balmoor Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130803-peterhead-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T140000Z
+DTEND:20130803T154500Z
+SUMMARY:Peterhead 0-2 Alloa Athletic
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:Balmoor Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-aberdeen-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130827
+DTEND;VALUE=DATE:20130828
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ hai | ✈️ | Aberdeen 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Pittodrie Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20130827-aberdeen-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130827T184500Z
+DTEND:20130827T203000Z
+SUMMARY:Aberdeen 0-0 Alloa Athletic
+DESCRIPTION:Cúp Liên đoàn Scotland\nAberdeen won 6–5 on penalties.
+LOCATION:Pittodrie Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-alloa-athletic-inverurie-loco-works-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131102
+DTEND;VALUE=DATE:20131103
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | 🏟️ | Inverurie Loco W
+ orks 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131102-alloa-athletic-inverurie-loco-works@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131102T150000Z
+DTEND:20131102T164500Z
+SUMMARY:Alloa Athletic 3-0 Inverurie Loco Works
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-alloa-athletic-stirling-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131130
+DTEND;VALUE=DATE:20131201
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Stirling Albion
+  🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131130-alloa-athletic-stirling-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131130T150000Z
+DTEND:20131130T164500Z
+SUMMARY:Alloa Athletic 3-2 Stirling Albion
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140208-alloa-athletic-dumbarton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140208
+DTEND;VALUE=DATE:20140209
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ năm | 🏟️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20140208-alloa-athletic-dumbarton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140208T150000Z
+DTEND:20140208T164500Z
+SUMMARY:Alloa Athletic 0-1 Dumbarton
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-alloa-athletic-stirling-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140802
+DTEND;VALUE=DATE:20140803
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ nhất | 🏟️ | Stirling
+  Albion 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140802-alloa-athletic-stirling-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140802T140000Z
+DTEND:20140802T154500Z
+SUMMARY:Alloa Athletic 1-0 Stirling Albion
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hamilton-academical-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140826
+DTEND;VALUE=DATE:20140827
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ hai | ✈️ | Hamilton Aca
+ demical 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20140826-hamilton-academical-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140826T184500Z
+DTEND:20140826T203000Z
+SUMMARY:Hamilton Academical 4-1 Alloa Athletic
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:New Douglas Park\, Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-ayr-united-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Ayr United 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-ayr-united-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Ayr United 1-1 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141111-alloa-athletic-ayr-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141111
+DTEND;VALUE=DATE:20141112
+SUMMARY:ALLOA | Cúp Scotland | Replays | 🏟️ | Ayr United 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141111-alloa-athletic-ayr-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141111T194500Z
+DTEND:20141111T213000Z
+SUMMARY:Alloa Athletic 4-0 Ayr United
+DESCRIPTION:Cúp Scotland
+LOCATION:Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-alloa-athletic-hibernian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Hibernian 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-alloa-athletic-hibernian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141129T150000Z
+DTEND:20141129T164500Z
+SUMMARY:Alloa Athletic 1-2 Hibernian
+DESCRIPTION:Cúp Scotland
+LOCATION:Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-berwick-rangers-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:ALLOA | Cúp Liên đoàn | Vòng thứ nhất | ✈️ | Berwick R
+ angers 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Liên đoàn 
+ Scotland\nSân vận động: Shielfield Park\, Berwick-upon-Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scotleaguecup-20150801-berwick-rangers-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T140000Z
+DTEND:20150801T154500Z
+SUMMARY:Berwick Rangers 3-2 Alloa Athletic
+DESCRIPTION:Cúp Liên đoàn Scotland
+LOCATION:Shielfield Park\, Berwick-upon-Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151208-dumbarton-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151208
+DTEND;VALUE=DATE:20151209
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151208-dumbarton-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151208T193000Z
+DTEND:20151208T211500Z
+SUMMARY:Dumbarton 5-0 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-peterhead-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161126
+DTEND;VALUE=DATE:20161127
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Peterhead 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161126-peterhead-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161126T150000Z
+DTEND:20161126T164500Z
+SUMMARY:Peterhead 0-1 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Balmoor Stadium\, Peterhead
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-alloa-athletic-dunfermline-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170121
+DTEND;VALUE=DATE:20170122
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Dunfermline Ath
+ letic 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170121-alloa-athletic-dunfermline-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170121T150000Z
+DTEND:20170121T164500Z
+SUMMARY:Alloa Athletic 2-3 Dunfermline Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-stenhousemuir-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Stenhousemuir 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-stenhousemuir-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Stenhousemuir 1-2 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Ochilview Park\, Stenhousemuir
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-alloa-athletic-dundee-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Dundee United 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20180120-alloa-athletic-dundee-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T150000Z
+DTEND:20180120T164500Z
+SUMMARY:Alloa Athletic 0-2 Dundee United
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-alloa-athletic-brechin-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181124
+DTEND;VALUE=DATE:20181125
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | 🏟️ | Brechin City 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181124-alloa-athletic-brechin-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181124T150000Z
+DTEND:20181124T164500Z
+SUMMARY:Alloa Athletic 3-0 Brechin City
+DESCRIPTION:Cúp Scotland
+LOCATION:Indodrill Stadium\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-st-mirren-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190119
+DTEND;VALUE=DATE:20190120
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | ✈️ | St Mirren 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190119-st-mirren-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190119T150000Z
+DTEND:20190119T164500Z
+SUMMARY:St Mirren 3-2 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-elgin-city-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191123
+DTEND;VALUE=DATE:20191124
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Elgin City 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191123-elgin-city-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191123T150000Z
+DTEND:20191123T164500Z
+SUMMARY:Elgin City 1-3 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-alloa-athletic-inverness-caledonian-thistle-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200118
+DTEND;VALUE=DATE:20200119
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Inverness Caled
+ onian Thistle 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20200118-alloa-athletic-inverness-caledonian-thistle@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20200118T150000Z
+DTEND:20200118T164500Z
+SUMMARY:Alloa Athletic 2-3 Inverness Caledonian Thistle
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-alloa-athletic-cove-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210109
+DTEND;VALUE=DATE:20210110
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ hai | 🏟️ | Cove Rangers 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210109-alloa-athletic-cove-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210109T150000Z
+DTEND:20210109T164500Z
+SUMMARY:Alloa Athletic 2-3 Cove Rangers
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-alloa-athletic-bonnyrigg-rose-athletic-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211127
+DTEND;VALUE=DATE:20211128
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | 🏟️ | Bonnyrigg Rose A
+ thletic 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211127-alloa-athletic-bonnyrigg-rose-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211127T150000Z
+DTEND:20211127T164500Z
+SUMMARY:Alloa Athletic 5-0 Bonnyrigg Rose Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-alloa-athletic-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220122
+DTEND;VALUE=DATE:20220123
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Celtic 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220122-alloa-athletic-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220122T173000Z
+DTEND:20220122T191500Z
+SUMMARY:Alloa Athletic 1-2 Celtic
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221125-broomhill-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221125
+DTEND;VALUE=DATE:20221126
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Broomhill 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221125-broomhill-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221125T194500Z
+DTEND:20221125T213000Z
+SUMMARY:Broomhill 1-2 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Broadwood Stadium\, Cumbernauld
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-alloa-athletic-falkirk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230121
+DTEND;VALUE=DATE:20230122
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Falkirk 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230121-alloa-athletic-falkirk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230121T150000Z
+DTEND:20230121T164500Z
+SUMMARY:Alloa Athletic 1-2 Falkirk
+DESCRIPTION:Cúp Scotland
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-dunbar-united-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Dunbar United 
+ 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: New Countess Park\, Dunbar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-dunbar-united-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Dunbar United 1-2 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:New Countess Park\, Dunbar
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-motherwell-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240120
+DTEND;VALUE=DATE:20240121
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | ✈️ | Motherwell 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240120-motherwell-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240120T150000Z
+DTEND:20240120T164500Z
+SUMMARY:Motherwell 3-1 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Fir Park\, Motherwell
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241129-dumbarton-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241129
+DTEND;VALUE=DATE:20241130
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Dumbarton 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20241129-dumbarton-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241129T194500Z
+DTEND:20241129T213000Z
+SUMMARY:Dumbarton 3-2 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Dumbarton Football Stadium\, Dumbarton
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-raith-rovers-alloa-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251129
+DTEND;VALUE=DATE:20251130
+SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Raith Rovers 🇬
+ 🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Stark's Park\, Kirkcaldy
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20251129-raith-rovers-alloa-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251129T150000Z
+DTEND:20251129T164500Z
+SUMMARY:Raith Rovers 1-0 Alloa Athletic
+DESCRIPTION:Cúp Scotland
+LOCATION:Stark's Park\, Kirkcaldy
+END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-threave-rovers-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ALLOA | Cúp Scotland | Vòng thứ ba | ✈️ | Threave Rovers 
@@ -18,7 +665,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261128-threave-rovers-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261128T150000Z
 DTEND:20261128T164500Z
 SUMMARY:Threave Rovers 1-5 Alloa Athletic
@@ -27,7 +674,7 @@ LOCATION:Meadow Park\, Castle Douglas
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-alloa-athletic-ross-county-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:ALLOA | League One | 🏟️ | Ross County 🇬🇧
@@ -36,7 +683,7 @@ DESCRIPTION:League One Scotland\nSân vận động: Recreation Park\, Allo
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261212-alloa-athletic-ross-county@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Alloa Athletic 2-4 Ross County
@@ -45,7 +692,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-hamilton-academical-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ALLOA | League One | ✈️ | Hamilton Academical 🇬🇧
@@ -53,7 +700,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261219-hamilton-academical-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Hamilton Academical - Alloa Athletic · TBD
@@ -63,7 +710,7 @@ LOCATION:New Douglas Park\, South Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261223-alloa-athletic-east-fife-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:ALLOA | League One | 🏟️ | East Fife 🇬🇧
@@ -71,7 +718,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20261223-alloa-athletic-east-fife@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Alloa Athletic - East Fife · TBD
@@ -81,7 +728,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-queen-of-the-south-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:ALLOA | League One | ✈️ | Queen of the South 🇬🇧
@@ -89,7 +736,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270102-queen-of-the-south-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Queen of the South - Alloa Athletic · TBD
@@ -99,7 +746,7 @@ LOCATION:Palmerston Park\, Dumfries
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-alloa-athletic-peterhead-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ALLOA | League One | 🏟️ | Peterhead 🇬🇧
@@ -107,7 +754,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270109-alloa-athletic-peterhead@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Alloa Athletic - Peterhead · TBD
@@ -118,7 +765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-alloa-athletic-inverness-caledonian-thistle-dia@sp
  ortcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:ALLOA | Cúp Scotland | Vòng thứ tư | 🏟️ | Inverness Caled
@@ -129,7 +776,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20270116-alloa-athletic-inverness-caledonian-thistle@sportc
  al
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20270116T150000Z
 DTEND:20270116T164500Z
 SUMMARY:Alloa Athletic - Inverness Caledonian Thistle
@@ -138,7 +785,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-airdrieonians-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:ALLOA | League One | ✈️ | Airdrieonians 🇬🇧
@@ -146,7 +793,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270123-airdrieonians-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Airdrieonians - Alloa Athletic · TBD
@@ -156,7 +803,7 @@ LOCATION:Excelsior Stadium\, North Lanarkshire
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-alloa-athletic-montrose-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:ALLOA | League One | 🏟️ | Montrose 🇬🇧
@@ -164,7 +811,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270130-alloa-athletic-montrose@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Alloa Athletic - Montrose · TBD
@@ -174,7 +821,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-ross-county-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:ALLOA | League One | ✈️ | Ross County 🇬🇧
@@ -182,7 +829,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270213-ross-county-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Ross County - Alloa Athletic · TBD
@@ -192,7 +839,7 @@ LOCATION:Victoria Park\, Dingwall
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-alloa-athletic-east-kilbride-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ALLOA | League One | 🏟️ | East Kilbride 🇬🇧
@@ -200,7 +847,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270220-alloa-athletic-east-kilbride@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Alloa Athletic - East Kilbride · TBD
@@ -210,7 +857,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-cove-rangers-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ALLOA | League One | ✈️ | Cove Rangers 🇬🇧
@@ -218,7 +865,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270227-cove-rangers-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Cove Rangers - Alloa Athletic · TBD
@@ -228,7 +875,7 @@ LOCATION:Allan Park\, Aberdeen\, Aberdeen City
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-alloa-athletic-hamilton-academical-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:ALLOA | League One | 🏟️ | Hamilton Academical 🇬🇧
@@ -236,7 +883,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270306-alloa-athletic-hamilton-academical@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Alloa Athletic - Hamilton Academical · TBD
@@ -246,7 +893,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-east-fife-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ALLOA | League One | ✈️ | East Fife 🇬🇧
@@ -254,7 +901,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270313-east-fife-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:East Fife - Alloa Athletic · TBD
@@ -264,7 +911,7 @@ LOCATION:Bayview Stadium\, Fife
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-alloa-athletic-queen-of-the-south-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:ALLOA | League One | 🏟️ | Queen of the South 🇬🇧
@@ -272,7 +919,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270320-alloa-athletic-queen-of-the-south@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Alloa Athletic - Queen of the South · TBD
@@ -282,7 +929,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-alloa-athletic-airdrieonians-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:ALLOA | League One | 🏟️ | Airdrieonians 🇬🇧
@@ -290,7 +937,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270327-alloa-athletic-airdrieonians@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Alloa Athletic - Airdrieonians · TBD
@@ -300,7 +947,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-montrose-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:ALLOA | League One | ✈️ | Montrose 🇬🇧
@@ -308,7 +955,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270403-montrose-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Montrose - Alloa Athletic · TBD
@@ -318,7 +965,7 @@ LOCATION:Links Park\, Montrose
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-east-kilbride-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:ALLOA | League One | ✈️ | East Kilbride 🇬🇧
@@ -326,7 +973,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270410-east-kilbride-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:East Kilbride - Alloa Athletic · TBD
@@ -336,7 +983,7 @@ LOCATION:K-Park Training Academy\, East Kilbride
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-alloa-athletic-ross-county-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:ALLOA | League One | 🏟️ | Ross County 🇬🇧
@@ -344,7 +991,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270417-alloa-athletic-ross-county@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Alloa Athletic - Ross County · TBD
@@ -354,7 +1001,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-alloa-athletic-cove-rangers-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:ALLOA | League One | 🏟️ | Cove Rangers 🇬🇧
@@ -362,7 +1009,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270424-alloa-athletic-cove-rangers@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Alloa Athletic - Cove Rangers · TBD
@@ -372,7 +1019,7 @@ LOCATION:Recreation Park\, Alloa
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-peterhead-alloa-athletic-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ALLOA | League One | ✈️ | Peterhead 🇬🇧
@@ -380,7 +1027,7 @@ DESCRIPTION:Chờ xác nhận giờ · League One Scotland
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleague1-20270501-peterhead-alloa-athletic@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Peterhead - Alloa Athletic · TBD

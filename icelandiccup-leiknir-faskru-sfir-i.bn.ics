@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leiknir Fáskrúðsfirði · আইসল্যান্ড 
+ কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | আইসল্যান্ড কা
+ প | প্রথম রাউন্ড | 🏟️ | UMF Sindri Höfn 🇮
+ 🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Fjarðabyggðarhölli
+ n\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Leiknir Fáskrúðsfirði 1-3 UMF Sindri Höfn
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Fjarðabyggðarhöllin\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-leiknir-faskru-sfir-i-einherji-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200613
+DTEND;VALUE=DATE:20200614
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | আইসল্যান্ড কা
+ প | দ্বিতীয় রাউন্ড | 🏟️ | Einherji 
+ 🇮🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Búðagrund\, Fáskr
+ úðsfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-leiknir-faskru-sfir-i-einherji@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200613T140000Z
+DTEND:20200613T154500Z
+SUMMARY:Leiknir Fáskrúðsfirði 3-1 Einherji
+DESCRIPTION:আইসল্যান্ড কাপ
+LOCATION:Búðagrund\, Fáskrúðsfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210502-leiknir-faskru-sfir-i-hottur-huginn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210502
+DTEND;VALUE=DATE:20210503
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | আইসল্যান্ড কা
+ প | দ্বিতীয় রাউন্ড | 🏟️ | Höttur/Hugi
+ nn 🇮🇸
+DESCRIPTION:আইসল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210502-leiknir-faskru-sfir-i-hottur-huginn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210502
+DTEND;VALUE=DATE:20210503
+SUMMARY:Leiknir Fáskrúðsfirði 3-0 Höttur/Huginn
+DESCRIPTION:আইসল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210622-volsungur-leiknir-faskru-sfir-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | আইসল্যান্ড কা
+ প | Third round (round of 32) | ✈️ | Völsungur 🇮🇸
+DESCRIPTION:আইসল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210622-volsungur-leiknir-faskru-sfir-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:Völsungur 2-1 Leiknir Fáskrúðsfirði
+DESCRIPTION:আইসল্যান্ড কাপ\nঅতিরিক্
+ ত সময়ের পর।
+END:VEVENT
+END:VCALENDAR

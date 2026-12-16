@@ -7,8 +7,48 @@ X-WR-CALNAME:MK-United · ফিনল্যান্ড কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240228-mk-united-pk-35-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240228
+DTEND;VALUE=DATE:20240229
+SUMMARY:MK-UNITED | ফিনল্যান্ড কাপ | Ronda 0 - Gr
+ up 2 | 🏟️ | PK-35/2 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Jalkapallostadion\, M
+ yyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240228-mk-united-pk-35-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240228T180000Z
+DTEND:20240228T194500Z
+SUMMARY:MK-United 2-0 PK-35/2
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Jalkapallostadion\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-mk-united-espa-renat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:MK-UNITED | ফিনল্যান্ড কাপ | রাউন
+ ্ড 1 - Grup 2 | 🏟️ | EsPa/Renat 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Jalkapallostadion\, M
+ yyrmäki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-mk-united-espa-renat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240313T180000Z
+DTEND:20240313T194500Z
+SUMMARY:MK-United 1-3 EsPa/Renat
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Jalkapallostadion\, Myyrmäki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260322-fc-eagles-mk-united-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
 SUMMARY:MK-UNITED | ফিনল্যান্ড কাপ | Group 1 (Cap
@@ -19,7 +59,7 @@ DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260322-fc-eagles-mk-united@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260322T100000Z
 DTEND:20260322T114500Z
 SUMMARY:FC Eagles 1-5 MK-United
@@ -28,7 +68,7 @@ LOCATION:Töölö PK 1 TN\, Helsinki
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260327-japs-47-mk-united-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:MK-UNITED | ফিনল্যান্ড কাপ | রাউন
@@ -39,7 +79,7 @@ DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260327-japs-47-mk-united@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260327T170000Z
 DTEND:20260327T184500Z
 SUMMARY:JäPS/47 2-2 MK-United

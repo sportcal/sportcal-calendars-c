@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Meusburger FC Wolfurt · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20230722-meusburger-fc-wolfurt-sv-austria-salzburg-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:MEUSBURGER FC WOLFURT | ऑस्ट्रियाई कप | प
+ हला दौर | 🏟️ | SV Austria Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 08:30 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Sportplatz Wolfurt\, Wolfur
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230722-meusburger-fc-wolfurt-sv-austria-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T063000Z
+DTEND:20230722T081500Z
+SUMMARY:Meusburger FC Wolfurt 0-1 SV Austria Salzburg
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Sportplatz Wolfurt\, Wolfurt
+END:VEVENT
+END:VCALENDAR

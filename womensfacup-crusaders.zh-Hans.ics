@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Crusaders · 女子足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20251026-leafield-athletic-crusaders-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:CRUSADERS | 女子足总杯 | First round proper | ✈️ | Leafiel
+ d Athletic 🇬🇧
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 女子足总杯\n球场: Castl
+ e Vale Stadium\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-leafield-athletic-crusaders@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T150000Z
+DTEND:20251026T164500Z
+SUMMARY:Leafield Athletic 8-0 Crusaders
+DESCRIPTION:女子足总杯
+LOCATION:Castle Vale Stadium\, Birmingham
+END:VEVENT
+END:VCALENDAR

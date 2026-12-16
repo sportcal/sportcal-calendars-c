@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FFC Wacker Munich · महिला डीएफबी-पो
+ काल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20220821-ffc-wacker-munich-fc-ingolstadt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220821
+DTEND;VALUE=DATE:20220822
+SUMMARY:FFC WACKER MUNICH | महिला डीएफबी-पोका
+ ल | पहला दौर | 🏟️ | FC Ingolstadt 🇩🇪
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Bezirkssport
+ anlage Untersendling\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20220821-ffc-wacker-munich-fc-ingolstadt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220821T130000Z
+DTEND:20220821T144500Z
+SUMMARY:FFC Wacker Munich 0-0 FC Ingolstadt
+DESCRIPTION:महिला डीएफबी-पोकाल\nFC Ingolsta
+ dt won 5–4 on penalties.
+LOCATION:Bezirkssportanlage Untersendling\, Munich
+END:VEVENT
+END:VCALENDAR

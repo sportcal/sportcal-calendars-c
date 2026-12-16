@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shuvalan · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-shuvalan-sabail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:SHUVALAN | আজারবাইজান কাপ | দ্বি
+ তীয় রাউন্ড | 🏟️ | Sabail 🇦🇿
+DESCRIPTION:কিকঅফ: 10:30 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: AZAL Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-shuvalan-sabail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T093000Z
+DTEND:20171129T111500Z
+SUMMARY:Shuvalan 1-2 Sabail
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:AZAL Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-shuvalan-kesla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181206
+DTEND;VALUE=DATE:20181207
+SUMMARY:SHUVALAN | আজারবাইজান কাপ | প্রথ
+ ম রাউন্ড | 🏟️ | Keşla 🇦🇿
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: AZAL Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20181206-shuvalan-kesla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181206T130000Z
+DTEND:20181206T144500Z
+SUMMARY:Shuvalan 0-3 Keşla
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:AZAL Arena\, Baku
+END:VEVENT
+END:VCALENDAR

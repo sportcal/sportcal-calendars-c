@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sveti Nikola Burgas · बुल्गारियाई क
+ प
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20201001-sveti-nikola-burgas-sportist-svoge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201001
+DTEND;VALUE=DATE:20201002
+SUMMARY:SVETI NIKOLA BURGAS | बुल्गारियाई कप | 
+ प्रारंभिक दौर | 🏟️ | Sportist Svoge 🇧🇬
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बुल्गा
+ रियाई कप\nस्टेडियम: Stadion Pomorie\, Pomori
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201001-sveti-nikola-burgas-sportist-svoge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201001T130000Z
+DTEND:20201001T144500Z
+SUMMARY:Sveti Nikola Burgas 0-4 Sportist Svoge
+DESCRIPTION:बुल्गारियाई कप
+LOCATION:Stadion Pomorie\, Pomorie
+END:VEVENT
+END:VCALENDAR

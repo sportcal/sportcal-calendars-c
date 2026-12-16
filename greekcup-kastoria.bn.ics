@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kastoria · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20230827-asteras-petriti-kastoria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:KASTORIA | গ্রিক কাপ | Qualifying rounds | ✈️ |
+  Asteras Petriti 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Eps Kerkyra Ground\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-asteras-petriti-kastoria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Asteras Petriti 2-0 Kastoria
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Eps Kerkyra Ground\, Corfu
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dinamo Batumi · ジョージアスーパーカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiansupercup-20230630-torpedo-kutaisi-dinamo-batumi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230630
+DTEND;VALUE=DATE:20230701
+SUMMARY:DINAMO BATUMI | ジョージアスーパーカップ | 準決勝 | 
+ ✈️ | Torpedo Kutaisi 🇬🇪
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · ジョージアスー
+ パーカップ\nスタジアム: Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20230630-torpedo-kutaisi-dinamo-batumi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230630T130000Z
+DTEND:20230630T144500Z
+SUMMARY:Torpedo Kutaisi 0-0 Dinamo Batumi
+DESCRIPTION:ジョージアスーパーカップ\nDinamo Batumi won 6–5 o
+ n penalties.
+LOCATION:Erosi Manjgaladze Stadium\, Samtredia
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20230704-dinamo-tbilisi-dinamo-batumi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230704
+DTEND;VALUE=DATE:20230705
+SUMMARY:DINAMO BATUMI | ジョージアスーパーカップ | 決勝 | ✈
+ ️ | Dinamo Tbilisi 🇬🇪
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · ジョージアスー
+ パーカップ\nスタジアム: Boris Paichadze Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20230704-dinamo-tbilisi-dinamo-batumi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230704T160000Z
+DTEND:20230704T174500Z
+SUMMARY:Dinamo Tbilisi 1-1 Dinamo Batumi
+DESCRIPTION:ジョージアスーパーカップ\nDinamo Tbilisi won 4–3 
+ on penalties.
+LOCATION:Boris Paichadze Dinamo Arena\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20240628-dinamo-batumi-torpedo-kutaisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240628
+DTEND;VALUE=DATE:20240629
+SUMMARY:DINAMO BATUMI | ジョージアスーパーカップ | 準決勝 | 
+ 🏟️ | Torpedo Kutaisi 🇬🇪
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · ジョージアスー
+ パーカップ\nスタジアム: Adjarabet Arena\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20240628-dinamo-batumi-torpedo-kutaisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240628T170000Z
+DTEND:20240628T184500Z
+SUMMARY:Dinamo Batumi 3-3 Torpedo Kutaisi
+DESCRIPTION:ジョージアスーパーカップ\nTorpedo Kutaisi won 3–2
+  on penalties.
+LOCATION:Adjarabet Arena\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20240703-dinamo-batumi-fc-iberia-1999-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+SUMMARY:DINAMO BATUMI | ジョージアスーパーカップ | Match for th
+ ird place | 🏟️ | FC Iberia 1999 🇬🇪
+DESCRIPTION:ジョージアスーパーカップ\nスタジアム: Adjarabe
+ t Arena\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20240703-dinamo-batumi-fc-iberia-1999@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+SUMMARY:Dinamo Batumi 3-2 FC Iberia 1999
+DESCRIPTION:ジョージアスーパーカップ
+LOCATION:Adjarabet Arena\, Batumi
+END:VEVENT
+END:VCALENDAR

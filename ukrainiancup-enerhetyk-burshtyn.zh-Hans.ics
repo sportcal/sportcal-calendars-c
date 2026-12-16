@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Enerhetyk Burshtyn · 乌克兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20110817-desna-chernihiv-enerhetyk-burshtyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:ENERHETYK BURSHTYN | 乌克兰杯 | Second Preliminary Round (1/32)
+  | ✈️ | Desna Chernihiv 🇺🇦
+DESCRIPTION:乌克兰杯\n球场: imeni Haharyna\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110817-desna-chernihiv-enerhetyk-burshtyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110817
+DTEND;VALUE=DATE:20110818
+SUMMARY:Desna Chernihiv 0-2 Enerhetyk Burshtyn
+DESCRIPTION:乌克兰杯
+LOCATION:imeni Haharyna\, Chernihiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-enerhetyk-burshtyn-chornomorets-odesa-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ENERHETYK BURSHTYN | 乌克兰杯 | 32强赛 | 🏟️ | Chornomore
+ ts Odesa 🇺🇦
+DESCRIPTION:乌克兰杯\n球场: Enerhetyk\, Burshtyn\, Ivano-Frankivsk Ob
+ last
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-enerhetyk-burshtyn-chornomorets-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:Enerhetyk Burshtyn 0-1 Chornomorets Odesa
+DESCRIPTION:乌克兰杯
+LOCATION:Enerhetyk\, Burshtyn\, Ivano-Frankivsk Oblast
+END:VEVENT
+END:VCALENDAR

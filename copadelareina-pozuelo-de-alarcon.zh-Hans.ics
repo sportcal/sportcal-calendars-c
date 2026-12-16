@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pozuelo de Alarcón · 西班牙女王杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-rayo-vallecano-pozuelo-de-alarcon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:POZUELO DE ALARCÓN | 西班牙女王杯 | 第一轮 | ✈️ | Ray
+ o Vallecano 🇪🇸
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 西班牙女王杯\n球场: Ci
+ udad Deportiva Rayo Vallecano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-rayo-vallecano-pozuelo-de-alarcon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T180000Z
+DTEND:20250910T194500Z
+SUMMARY:Rayo Vallecano 1-0 Pozuelo de Alarcón
+DESCRIPTION:西班牙女王杯
+LOCATION:Ciudad Deportiva Rayo Vallecano\, Madrid
+END:VEVENT
+END:VCALENDAR

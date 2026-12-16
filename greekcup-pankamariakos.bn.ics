@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pankamariakos · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20220831-ermis-meligous-pankamariakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:PANKAMARIAKOS | গ্রিক কাপ | Qualifying rounds | ✈
+ ️ | Ermis Meligous 🇬🇷
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Astrous Cynuria Municipal Stadium\
+ , Meligos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220831-ermis-meligous-pankamariakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220831T143000Z
+DTEND:20220831T161500Z
+SUMMARY:Ermis Meligous 5-0 Pankamariakos
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Astrous Cynuria Municipal Stadium\, Meligos
+END:VEVENT
+END:VCALENDAR

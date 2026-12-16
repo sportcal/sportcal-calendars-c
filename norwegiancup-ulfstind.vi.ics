@@ -7,8 +7,27 @@ X-WR-CALNAME:Ulfstind · Cúp Na Uy
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20250413-ulfstind-tromsdalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:ULFSTIND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Tromsdalen 
+ 🇳🇴
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Na Uy\nSân v
+ ận động: TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-ulfstind-tromsdalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Ulfstind 0-3 Tromsdalen
+DESCRIPTION:Cúp Na Uy
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-ulfstind-troms-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ULFSTIND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Tromsø 🇳
@@ -18,7 +37,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Na Uy\nSân v
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-ulfstind-troms@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Ulfstind 0-5 Tromsø

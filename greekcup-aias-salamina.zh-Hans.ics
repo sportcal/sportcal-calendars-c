@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aias Salamina · 希腊杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20100905-aias-salamina-zakynthos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:AIAS SALAMINA | 希腊杯 | 第一轮 | 🏟️ | Zakynthos 🇬
+ 🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 希腊杯\n球场: Perama Stad
+ ium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100905-aias-salamina-zakynthos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100905T130000Z
+DTEND:20100905T144500Z
+SUMMARY:Aias Salamina 1-0 Zakynthos
+DESCRIPTION:希腊杯
+LOCATION:Perama Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100915-aias-salamina-pierikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:AIAS SALAMINA | 希腊杯 | 第二轮 | 🏟️ | Pierikos 🇬🇷
+DESCRIPTION:开赛: 14:45 (Europe/Madrid) · 希腊杯\n球场: Perama Stad
+ ium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100915-aias-salamina-pierikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T124500Z
+DTEND:20100915T143000Z
+SUMMARY:Aias Salamina 0-0 Pierikos
+DESCRIPTION:希腊杯\nPierikos won 3–0 on penalties.
+LOCATION:Perama Stadium\, Perama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210828-ao-poros-aias-salamina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210828
+DTEND;VALUE=DATE:20210829
+SUMMARY:AIAS SALAMINA | 希腊杯 | Qualifying rounds | ✈️ | AO Poros 
+ 🇬🇷
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 希腊杯\n球场: Atsalenios 
+ Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210828-ao-poros-aias-salamina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210828T140000Z
+DTEND:20210828T154500Z
+SUMMARY:AO Poros 0-0 Aias Salamina
+DESCRIPTION:希腊杯\nAias Salamina won 4–3 on penalties.
+LOCATION:Atsalenios Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-aias-salamina-panachaiki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:AIAS SALAMINA | 希腊杯 | Qualifying rounds | 🏟️ | Panachaik
+ i 🇬🇷
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 希腊杯\n球场: Municipal S
+ tadium of Salamina\, Salamina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-aias-salamina-panachaiki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Aias Salamina 0-2 Panachaiki
+DESCRIPTION:希腊杯
+LOCATION:Municipal Stadium of Salamina\, Salamina
+END:VEVENT
+END:VCALENDAR

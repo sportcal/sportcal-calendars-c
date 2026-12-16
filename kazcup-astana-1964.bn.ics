@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Astana-1964 · কাজাখস্তান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20140423-astana-1964-maktaaral-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:ASTANA-1964 | কাজাখস্তান কাপ | প্র
+ থম রাউন্ড | 🏟️ | Maktaaral 🇰🇿
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Kazhimukan Munaitpaso
+ v Stadium\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-astana-1964-maktaaral@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T120000Z
+DTEND:20140423T134500Z
+SUMMARY:Astana-1964 4-0 Maktaaral
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Kazhimukan Munaitpasov Stadium\, Astana
+END:VEVENT
+END:VCALENDAR

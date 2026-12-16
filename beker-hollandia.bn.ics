@@ -7,8 +7,47 @@ X-WR-CALNAME:Hollandia · কেএনভিবি বেকার
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20130828-4-dvs-33-hollandia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:HOLLANDIA | কেএনভিবি বেকার | প্রথ
+ ম রাউন্ড | ✈️ | DVS '33 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: DVS'33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130828-4-dvs-33-hollandia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T180000Z
+DTEND:20130828T194500Z
+SUMMARY:DVS '33 4-1 Hollandia
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:DVS'33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-hollandia-acv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:HOLLANDIA | কেএনভিবি বেকার | প্রথ
+ ম প্রাথমিক পর্ব | 🏟️ | ACV 🇳🇱
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Juliana Sportpark\, H
+ oorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-hollandia-acv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210814T150000Z
+DTEND:20210814T164500Z
+SUMMARY:Hollandia 1-5 ACV
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Juliana Sportpark\, Hoorn
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20260902-hollandia-6-halsteren-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:HOLLANDIA | কেএনভিবি বেকার | প্রথ
@@ -18,7 +57,7 @@ DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260902-hollandia-6-halsteren@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
 SUMMARY:Hollandia 2-2 Halsteren

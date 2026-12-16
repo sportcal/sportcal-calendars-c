@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Traiskirchen · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:TRAISKIRCHEN | 奥地利杯 | 第一轮 | ✈️ | Elektra 🇦🇹
+DESCRIPTION:开赛: 09:00 (Europe/Madrid) · 奥地利杯\n球场: Sportpla
+ tz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170716T070000Z
+DTEND:20170716T084500Z
+SUMMARY:Elektra 2-1 Traiskirchen
+DESCRIPTION:奥地利杯
+LOCATION:Sportplatz Elektra\, Vienna
+END:VEVENT
+END:VCALENDAR

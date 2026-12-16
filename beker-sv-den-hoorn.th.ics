@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Den Hoorn · เคเอ็นวีบี เบเกอ
+ ร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20200829-stedoco-sv-den-hoorn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:SV DEN HOORN | เคเอ็นวีบี เบเกอร์
+  | รอบเบื้องต้นแรก | ✈️ | SteDoCo 🇳
+ 🇱
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark SteDo
+ Co\, Hoornaar
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20200829-stedoco-sv-den-hoorn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T150000Z
+DTEND:20200829T164500Z
+SUMMARY:SteDoCo 10-0 SV Den Hoorn
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark SteDoCo\, Hoornaar
+END:VEVENT
+END:VCALENDAR

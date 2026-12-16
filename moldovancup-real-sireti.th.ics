@@ -7,8 +7,104 @@ X-WR-CALNAME:Real Sireți · ถ้วย มอลโดวา
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:moldovancup-20240924-tarigrad-real-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบแร
+ ก | ✈️ | Țarigrad 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Țarigrad Stadium\, Țarigrad
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-tarigrad-real-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:Țarigrad 0-2 Real Sireți
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Țarigrad Stadium\, Țarigrad
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20241022-olimpia-balti-real-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบที
+ ่สอง | ✈️ | Olimpia Bălți 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Locomotiv Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20241022-olimpia-balti-real-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241022T110000Z
+DTEND:20241022T124500Z
+SUMMARY:Olimpia Bălți 1-2 Real Sireți
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Locomotiv Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250301-balti-real-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบ 16 
+ ทีม | ✈️ | Bălți 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Bălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250301-balti-real-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250301T110000Z
+DTEND:20250301T124500Z
+SUMMARY:Bălți 5-2 Real Sireți
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Bălți Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-real-sireti-atletico-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบเบ
+ ื้องต้นที่สาม | 🏟️ | Atletico Bălți 🇲
+ 🇩
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-real-sireti-atletico-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T120000Z
+DTEND:20250930T134500Z
+SUMMARY:Real Sireți 7-2 Atletico Bălți
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20251029-politehnica-utm-real-sireti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบ 16 
+ ทีม | ✈️ | Politehnica UTM 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Suruceni Stadium\, Suruceni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20251029-politehnica-utm-real-sireti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T110000Z
+DTEND:20251029T124500Z
+SUMMARY:Politehnica UTM 6-1 Real Sireți
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Suruceni Stadium\, Suruceni
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20261028-real-sireti-victoria-ialoveni-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบ 16 
@@ -18,7 +114,7 @@ DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20261028-real-sireti-victoria-ialoveni@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T110000Z
 DTEND:20261028T124500Z
 SUMMARY:Real Sireți 8-0 Victoria Ialoveni
@@ -27,7 +123,7 @@ LOCATION:Nicolae Simatoc\, Lozova
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-dacia-buiucani-real-sireti-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบก่
@@ -37,7 +133,7 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย มอล
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270319-dacia-buiucani-real-sireti@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Dacia Buiucani - Real Sireți · TBD
@@ -48,7 +144,7 @@ LOCATION:Nisporeni Stadium\, Nisporeni
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-real-sireti-dacia-buiucani-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:REAL SIREȚI | ถ้วย มอลโดวา | รอบก่
@@ -58,7 +154,7 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย มอล
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20270414-real-sireti-dacia-buiucani@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Real Sireți - Dacia Buiucani · TBD

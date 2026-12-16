@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eesti Koondis · এস্তোনিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100629-eesti-koondis-sillamae-kalev-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100629
+DTEND;VALUE=DATE:20100630
+SUMMARY:EESTI KOONDIS | এস্তোনিয়া কাপ | প্
+ রথম রাউন্ড | 🏟️ | Sillamäe Kalev 🇪🇪
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · এস্তোনি
+ য়া কাপ\nস্টেডিয়াম: Kadriorg Stadium\, Ta
+ llinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100629-eesti-koondis-sillamae-kalev@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100629T150000Z
+DTEND:20100629T164500Z
+SUMMARY:Eesti Koondis 0-7 Sillamäe Kalev
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Kadriorg Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130621-turi-ganvix-jk-eesti-koondis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130621
+DTEND;VALUE=DATE:20130622
+SUMMARY:EESTI KOONDIS | এস্তোনিয়া কাপ | প্
+ রথম রাউন্ড | ✈️ | Türi Ganvix JK 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20130621-turi-ganvix-jk-eesti-koondis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130621
+DTEND;VALUE=DATE:20130622
+SUMMARY:Türi Ganvix JK 3-2 Eesti Koondis
+DESCRIPTION:এস্তোনিয়া কাপ
+END:VEVENT
+END:VCALENDAR

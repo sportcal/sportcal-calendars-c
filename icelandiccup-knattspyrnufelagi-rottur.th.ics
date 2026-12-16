@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Knattspyrnufélagið Þróttur · ถ้วย ไอซ์แ
+ ลนด์
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20200624-knattspyrnufelagi-rottur-fh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200624
+DTEND;VALUE=DATE:20200625
+SUMMARY:KNATTSPYRNUFÉLAGIÐ ÞRÓTTUR | ถ้วย ไอซ์แลน
+ ด์ | Third round (round of 32) | 🏟️ | FH 🇮🇸
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ถ้ว
+ ย ไอซ์แลนด์\nสนาม: Valbjarnarvöllur\, Reykjav
+ ík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200624-knattspyrnufelagi-rottur-fh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200624T191500Z
+DTEND:20200624T210000Z
+SUMMARY:Knattspyrnufélagið Þróttur 1-2 FH
+DESCRIPTION:ถ้วย ไอซ์แลนด์
+LOCATION:Valbjarnarvöllur\, Reykjavík
+END:VEVENT
+END:VCALENDAR

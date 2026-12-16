@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slutsksakhar Slutsk · 벨라루스 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-orsha-slutsksakhar-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:SLUTSKSAKHAR SLUTSK | 벨라루스 컵 | 첫 번째 라운드 | ✈
+ ️ | Orsha 🇧🇾
+DESCRIPTION:벨라루스 컵\n경기장: City Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-orsha-slutsksakhar-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Orsha 1-4 Slutsksakhar Slutsk
+DESCRIPTION:벨라루스 컵
+LOCATION:City Stadium\, Orsha
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-slutsksakhar-slutsk-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:SLUTSKSAKHAR SLUTSK | 벨라루스 컵 | 32강전 | 🏟️ | Minsk
+  🇧🇾
+DESCRIPTION:벨라루스 컵\n경기장: City Stadium\, Slutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-slutsksakhar-slutsk-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:Slutsksakhar Slutsk 0-7 Minsk
+DESCRIPTION:벨라루스 컵
+LOCATION:City Stadium\, Slutsk
+END:VEVENT
+END:VCALENDAR

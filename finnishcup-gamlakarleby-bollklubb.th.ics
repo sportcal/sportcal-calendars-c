@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamlakarleby Bollklubb · ถ้วย ฟินแลนด
+ ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220413-gamlakarleby-bollklubb-ac-oulu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:GAMLAKARLEBY BOLLKLUBB | ถ้วย ฟินแลนด์ | 
+ รอบที่สาม - Grup 3 | 🏟️ | AC Oulu 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Kokkolan Keskuskenttä\, Kokko
+ la
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-gamlakarleby-bollklubb-ac-oulu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T143000Z
+DTEND:20220413T161500Z
+SUMMARY:Gamlakarleby Bollklubb 0-5 AC Oulu
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kokkolan Keskuskenttä\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-oulun-tyovaen-palloilijat-gamlakarleby-bollklubb-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:GAMLAKARLEBY BOLLKLUBB | ถ้วย ฟินแลนด์ | 
+ รอบที่ 3 - Grup 4 | ✈️ | Oulun Työväen Palloilijat 🇫
+ 🇮
+DESCRIPTION:ถ้วย ฟินแลนด์\nสนาม: Heinäpä
+ ä tekonurmi\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230429-oulun-tyovaen-palloilijat-gamlakarleby-bollklubb@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230429
+DTEND;VALUE=DATE:20230430
+SUMMARY:Oulun Työväen Palloilijat 3-3 Gamlakarleby Bollklubb
+DESCRIPTION:ถ้วย ฟินแลนด์\nOulun Työväen Palloili
+ jat won 5–4 on penalties.
+LOCATION:Heinäpää tekonurmi\, Oulu
+END:VEVENT
+END:VCALENDAR

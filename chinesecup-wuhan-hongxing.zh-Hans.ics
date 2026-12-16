@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wuhan Hongxing · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-shandong-youth-wuhan-hongxing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:WUHAN HONGXING | 足总杯 | 第一轮 | ✈️ | Shandong Youth 
+ 🇨🇳
+DESCRIPTION:开赛: 09:00 (Europe/Madrid) · 中国足协杯\n球场: Lunen
+ g Taishan Football School\, Weifang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-shandong-youth-wuhan-hongxing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T070000Z
+DTEND:20130526T084500Z
+SUMMARY:Shandong Youth 3-4 Wuhan Hongxing
+DESCRIPTION:中国足协杯
+LOCATION:Luneng Taishan Football School\, Weifang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-chengdu-blades-wuhan-hongxing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130602
+DTEND;VALUE=DATE:20130603
+SUMMARY:WUHAN HONGXING | 足总杯 | 第二轮 | ✈️ | Chengdu Blades 
+ 🇨🇳
+DESCRIPTION:开赛: 10:00 (Europe/Madrid) · 中国足协杯\n球场: Dujia
+ ngyan Phoenix Stadium\, Dujiangyan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-chengdu-blades-wuhan-hongxing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130602T080000Z
+DTEND:20130602T094500Z
+SUMMARY:Chengdu Blades 1-0 Wuhan Hongxing
+DESCRIPTION:中国足协杯
+LOCATION:Dujiangyan Phoenix Stadium\, Dujiangyan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-shenzhen-fengpeng-wuhan-hongxing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140331
+DTEND;VALUE=DATE:20140401
+SUMMARY:WUHAN HONGXING | 足总杯 | 第一轮 | ✈️ | Shenzhen Fengpeng
+  🇨🇳
+DESCRIPTION:开赛: 09:00 (Europe/Madrid) · 中国足协杯\n球场: Unive
+ rsiade Center\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-shenzhen-fengpeng-wuhan-hongxing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140331T070000Z
+DTEND:20140331T084500Z
+SUMMARY:Shenzhen Fengpeng 2-2 Wuhan Hongxing
+DESCRIPTION:中国足协杯\nWuhan Hongxing won 3–2 on penalties.
+LOCATION:Universiade Center\, Shenzhen
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140425-wuhan-hongxing-yanbian-baekdu-tigers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140425
+DTEND;VALUE=DATE:20140426
+SUMMARY:WUHAN HONGXING | 足总杯 | 第二轮 | 🏟️ | Yanbian Baekdu T
+ igers 🇨🇳
+DESCRIPTION:开赛: 09:30 (Europe/Madrid) · 中国足协杯\n球场: Hanko
+ u Culture & Sports Center\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140425-wuhan-hongxing-yanbian-baekdu-tigers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140425T073000Z
+DTEND:20140425T091500Z
+SUMMARY:Wuhan Hongxing 3-0 Yanbian Baekdu Tigers
+DESCRIPTION:中国足协杯
+LOCATION:Hankou Culture & Sports Center\, Wuhan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-hangzhou-daikin-greentown-wuhan-hongxing-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140522
+DTEND;VALUE=DATE:20140523
+SUMMARY:WUHAN HONGXING | 足总杯 | 第三轮 | ✈️ | Hangzhou Daikin G
+ reentown 🇨🇳
+DESCRIPTION:开赛: 13:35 (Europe/Madrid) · 中国足协杯\n球场: Yello
+ w Dragon Sports Center\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-hangzhou-daikin-greentown-wuhan-hongxing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140522T113500Z
+DTEND:20140522T132000Z
+SUMMARY:Hangzhou Daikin Greentown 1-0 Wuhan Hongxing
+DESCRIPTION:中国足协杯
+LOCATION:Yellow Dragon Sports Center\, Hangzhou
+END:VEVENT
+END:VCALENDAR

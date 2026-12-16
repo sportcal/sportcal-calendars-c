@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FFC Gera · মহিলা ডিএফবি-পোকাল
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-ffc-gera-fsv-gutersloh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:FFC GERA | মহিলা ডিএফবি-পোকাল | প
+ ্রথম রাউন্ড | 🏟️ | FSV Gütersloh 🇩🇪
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · মহিলা ড
+ িএফবি-পোকাল\nস্টেডিয়াম: Sportarea
+ l Gera-Liebschwitz\, Gera
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-ffc-gera-fsv-gutersloh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T090000Z
+DTEND:20150823T104500Z
+SUMMARY:FFC Gera 0-12 FSV Gütersloh
+DESCRIPTION:মহিলা ডিএফবি-পোকাল
+LOCATION:Sportareal Gera-Liebschwitz\, Gera
+END:VEVENT
+END:VCALENDAR

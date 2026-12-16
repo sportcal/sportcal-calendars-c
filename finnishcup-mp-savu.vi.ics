@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MP/SavU · Cúp Phần Lan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230318-komeetat-mp-savu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:MP/SAVU | Cúp Phần Lan | Vòng 1 - Grup 7 | ✈️ | Komeetat 
+ 🇫🇮
+DESCRIPTION:Cúp Phần Lan\nSân vận động: Vehkalampi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-komeetat-mp-savu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:Komeetat 0-2 MP/SavU
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Vehkalampi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-mp-savu-savonlinnan-seudun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:MP/SAVU | Cúp Phần Lan | Vòng 2 - Grup 6 | 🏟️ | Savonlinna
+ n Seudun Palloseura 🇫🇮
+DESCRIPTION:Cúp Phần Lan\nSân vận động: Mikkelin-jp-halli\, Mikkel
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230401-mp-savu-savonlinnan-seudun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230401
+DTEND;VALUE=DATE:20230402
+SUMMARY:MP/SavU 1-4 Savonlinnan Seudun Palloseura
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Mikkelin-jp-halli\, Mikkeli
+END:VEVENT
+END:VCALENDAR

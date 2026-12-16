@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deportivo Tabacal · โกปา อาร์เจนติ
+ นา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-deportivo-rio-dorado-deportivo-tabacal-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:DEPORTIVO TABACAL | โกปา อาร์เจนตินา 
+ | Regional Preliminary Round I | ✈️ | Deportivo Río Dorado 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: C
+ omplejo Deportivo Municipal\, Apolinario Saravia\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-deportivo-rio-dorado-deportivo-tabacal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Deportivo Río Dorado 1-1 Deportivo Tabacal
+DESCRIPTION:โกปา อาร์เจนตินา\nDeportivo Tabac
+ al won 4–3 on penalties.
+LOCATION:Complejo Deportivo Municipal\, Apolinario Saravia\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-deportivo-tabacal-progreso-rdlf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:DEPORTIVO TABACAL | โกปา อาร์เจนตินา 
+ | Regional Preliminary Round II | 🏟️ | Progreso (RdlF) 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: D
+ ep. Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-deportivo-tabacal-progreso-rdlf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Deportivo Tabacal 3-0 Progreso (RdlF)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Dep. Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-deportivo-tabacal-union-aconquija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:DEPORTIVO TABACAL | โกปา อาร์เจนตินา 
+ | Regional Preliminary Round III | 🏟️ | Unión Aconquija 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: D
+ eportivo Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-deportivo-tabacal-union-aconquija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Deportivo Tabacal 0-0 Unión Aconquija
+DESCRIPTION:โกปา อาร์เจนตินา\nUnión Aconquij
+ a won 4–2 on penalties.
+LOCATION:Deportivo Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-deportivo-tabacal-independiente-hy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:DEPORTIVO TABACAL | โกปา อาร์เจนตินา 
+ | Round I | 🏟️ | Independiente (HY) 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 01:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: El Tabacal\, Orán\, 
+ Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-deportivo-tabacal-independiente-hy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141015T230000Z
+DTEND:20141016T004500Z
+SUMMARY:Deportivo Tabacal 0-0 Independiente (HY)
+DESCRIPTION:โกปา อาร์เจนตินา\nIndependiente (
+ HY) won 7–6 on penalties.
+LOCATION:El Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+END:VCALENDAR

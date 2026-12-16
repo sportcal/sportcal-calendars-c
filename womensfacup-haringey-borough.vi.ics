@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haringey Borough · Cúp FA nữ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20231112-hertford-town-haringey-borough-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:HARINGEY BOROUGH | Cúp FA nữ | First round proper | ✈️ | Her
+ tford Town 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Hertingfordbury Park\, Hertfo
+ rd
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-hertford-town-haringey-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Hertford Town 1-3 Haringey Borough
+DESCRIPTION:Cúp FA nữ
+LOCATION:Hertingfordbury Park\, Hertford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-haringey-borough-moneyfields-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:HARINGEY BOROUGH | Cúp FA nữ | Second round proper | 🏟️ | M
+ oneyfields 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Coles Park\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-haringey-borough-moneyfields@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Haringey Borough 1-3 Moneyfields
+DESCRIPTION:Cúp FA nữ
+LOCATION:Coles Park\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-haringey-borough-bristol-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:HARINGEY BOROUGH | Cúp FA nữ | First round proper | 🏟️ | Br
+ istol Rovers 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp FA nữ\nSân
+  vận động: Coles Park\, Tottenham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-haringey-borough-bristol-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Haringey Borough 0-3 Bristol Rovers
+DESCRIPTION:Cúp FA nữ
+LOCATION:Coles Park\, Tottenham
+END:VEVENT
+END:VCALENDAR

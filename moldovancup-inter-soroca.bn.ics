@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inter Soroca · মলডোভা কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20200808-riscani-inter-soroca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:INTER SOROCA | মলডোভা কাপ | প্রাথমি
+ ক পর্ব | ✈️ | Rîșcani 🇲🇩
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-riscani-inter-soroca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200808T143000Z
+DTEND:20200808T161500Z
+SUMMARY:Rîșcani 0-1 Inter Soroca
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Rîșcani Stadium\, Rîșcani
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-inter-soroca-falesti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:INTER SOROCA | মলডোভা কাপ | প্রথম র
+ াউন্ড | 🏟️ | Fălești 🇲🇩
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-inter-soroca-falesti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200815T143000Z
+DTEND:20200815T161500Z
+SUMMARY:Inter Soroca 2-3 Fălești
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210914-inter-soroca-victoria-chisinau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210914
+DTEND;VALUE=DATE:20210915
+SUMMARY:INTER SOROCA | মলডোভা কাপ | দ্বিতীয
+ ় রাউন্ড | 🏟️ | Victoria Chișinău 🇲🇩
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210914-inter-soroca-victoria-chisinau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210914T130000Z
+DTEND:20210914T144500Z
+SUMMARY:Inter Soroca 0-1 Victoria Chișinău
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-fc-visoca-inter-soroca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:INTER SOROCA | মলডোভা কাপ | প্রথম র
+ াউন্ড | ✈️ | FC Visoca 🇲🇩
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-fc-visoca-inter-soroca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T140000Z
+DTEND:20220830T154500Z
+SUMMARY:FC Visoca 1-1 Inter Soroca
+DESCRIPTION:মলডোভা কাপ\nFC Visoca won 4–3 on penalties.
+LOCATION:Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-inter-soroca-iskra-ribnita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:INTER SOROCA | মলডোভা কাপ | প্রথম র
+ াউন্ড | 🏟️ | Iskra Rîbnița 🇲🇩
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Soroca Stadium\, Soroca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-inter-soroca-iskra-ribnita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230829T140000Z
+DTEND:20230829T154500Z
+SUMMARY:Inter Soroca 0-3 Iskra Rîbnița
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Soroca Stadium\, Soroca
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kopyl · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20210508-kopyl-viktoriya-maryina-gorka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:KOPYL | बेलारूस कप | प्रारंभिक 
+ दौर | 🏟️ | Viktoriya Maryina Gorka 🇧🇾
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · बेलारू
+ स कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-kopyl-viktoriya-maryina-gorka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Kopyl 0-0 Viktoriya Maryina Gorka
+DESCRIPTION:बेलारूस कप\nKopyl won 3–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-kopyl-bgu-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210522
+DTEND;VALUE=DATE:20210523
+SUMMARY:KOPYL | बेलारूस कप | पहला दौर | 
+ 🏟️ | BGU Minsk 🇧🇾
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेलारू
+ स कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-kopyl-bgu-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210522T140000Z
+DTEND:20210522T154500Z
+SUMMARY:Kopyl 2-1 BGU Minsk
+DESCRIPTION:बेलारूस कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210530-kopyl-orsha-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210530
+DTEND;VALUE=DATE:20210531
+SUMMARY:KOPYL | बेलारूस कप | दूसरा दौर | 
+ 🏟️ | Orsha 🇧🇾
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · बेलारू
+ स कप
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210530-kopyl-orsha@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210530T110000Z
+DTEND:20210530T124500Z
+SUMMARY:Kopyl 0-4 Orsha
+DESCRIPTION:बेलारूस कप
+END:VEVENT
+END:VCALENDAR

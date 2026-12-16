@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Siegelbach · महिला डीएफबी-पोक
+ ाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-sc-siegelbach-borussia-monchengladbach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SC SIEGELBACH | महिला डीएफबी-पोकाल 
+ | पहला दौर | 🏟️ | Borussia Mönchengladbach 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Sportplatz S
+ iegelbach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-sc-siegelbach-borussia-monchengladbach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T120000Z
+DTEND:20150823T134500Z
+SUMMARY:SC Siegelbach 2-4 Borussia Mönchengladbach
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Sportplatz Siegelbach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-sc-siegelbach-1-ffv-erfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:SC SIEGELBACH | महिला डीएफबी-पोकाल 
+ | पहला दौर | 🏟️ | 1. FFV Erfurt 🇩🇪
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Sportanlage 
+ Siegelbach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-sc-siegelbach-1-ffv-erfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240818T113000Z
+DTEND:20240818T131500Z
+SUMMARY:SC Siegelbach 2-5 1. FFV Erfurt
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Sportanlage Siegelbach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250816-1-ffc-montabaur-sc-siegelbach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250816
+DTEND;VALUE=DATE:20250817
+SUMMARY:SC SIEGELBACH | महिला डीएफबी-पोकाल 
+ | प्ले-ऑफ़ | ✈️ | 1. FFC Montabaur 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Sportplatz E
+ schelbach\, Montabaur
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20250816-1-ffc-montabaur-sc-siegelbach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250816T120000Z
+DTEND:20250816T134500Z
+SUMMARY:1. FFC Montabaur 3-0 SC Siegelbach
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Sportplatz Eschelbach\, Montabaur
+END:VEVENT
+END:VCALENDAR

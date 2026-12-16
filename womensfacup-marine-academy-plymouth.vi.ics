@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marine Academy Plymouth · Cúp FA nữ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20231126-keynsham-town-marine-academy-plymouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:MARINE ACADEMY PLYMOUTH | Cúp FA nữ | First round proper | ✈
+ ️ | Keynsham Town 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: The AJN Stadium\, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-keynsham-town-marine-academy-plymouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Keynsham Town 3-3 Marine Academy Plymouth
+DESCRIPTION:Cúp FA nữ\nKeynsham Town won 8–7 on penalties.
+LOCATION:The AJN Stadium\, Keynsham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-bursledon-marine-academy-plymouth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:MARINE ACADEMY PLYMOUTH | Cúp FA nữ | First round proper | ✈
+ ️ | Bursledon 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp FA nữ\nSân
+  vận động: Toynbee School\, Chandler's Ford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-bursledon-marine-academy-plymouth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Bursledon 0-4 Marine Academy Plymouth
+DESCRIPTION:Cúp FA nữ
+LOCATION:Toynbee School\, Chandler's Ford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-marine-academy-plymouth-bristol-rovers-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:MARINE ACADEMY PLYMOUTH | Cúp FA nữ | Second round proper | 🏟
+ ️ | Bristol Rovers 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp FA nữ\nSân
+  vận động: Manadon Sports Hub\, Plymouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-marine-academy-plymouth-bristol-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T143000Z
+DTEND:20241124T161500Z
+SUMMARY:Marine Academy Plymouth 0-4 Bristol Rovers
+DESCRIPTION:Cúp FA nữ
+LOCATION:Manadon Sports Hub\, Plymouth
+END:VEVENT
+END:VCALENDAR

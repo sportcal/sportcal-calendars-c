@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kári Akranes · ถ้วย ไอซ์แลนด์
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140513-kari-akranes-kv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:KÁRI AKRANES | ถ้วย ไอซ์แลนด์ | รอ
+ บที่สอง | 🏟️ | KV 🇮🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ถ้ว
+ ย ไอซ์แลนด์\nสนาม: KR-Völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-kari-akranes-kv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T180000Z
+DTEND:20140513T194500Z
+SUMMARY:Kári Akranes 0-4 KV
+DESCRIPTION:ถ้วย ไอซ์แลนด์
+LOCATION:KR-Völlur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hamar-kari-akranes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:KÁRI AKRANES | ถ้วย ไอซ์แลนด์ | รอ
+ บแรก | ✈️ | Hamar 🇮🇸
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ไอซ์แลนด์\nสนาม: Jáverk-völlurinn\, Selfos
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150502-hamar-kari-akranes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T150000Z
+DTEND:20150502T164500Z
+SUMMARY:Hamar 0-7 Kári Akranes
+DESCRIPTION:ถ้วย ไอซ์แลนด์
+LOCATION:Jáverk-völlurinn\, Selfoss
+END:VEVENT
+END:VCALENDAR

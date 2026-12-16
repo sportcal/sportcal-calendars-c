@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Khobi · 格鲁吉亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20130821-baia-zugdidi-khobi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:KHOBI | 格鲁吉亚杯 | First legs | ✈️ | Baia Zugdidi 🇬
+ 🇪
+DESCRIPTION:格鲁吉亚杯\n球场: Gulia Tutberidze Stadium\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130821-baia-zugdidi-khobi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:Baia Zugdidi 1-1 Khobi
+DESCRIPTION:格鲁吉亚杯
+LOCATION:Gulia Tutberidze Stadium\, Zugdidi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-khobi-baia-zugdidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:KHOBI | 格鲁吉亚杯 | Second legs | 🏟️ | Baia Zugdidi 🇬
+ 🇪
+DESCRIPTION:格鲁吉亚杯\n球场: Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-khobi-baia-zugdidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Khobi 2-1 Baia Zugdidi
+DESCRIPTION:格鲁吉亚杯
+LOCATION:Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160824-khobi-tskhinvali-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:KHOBI | 格鲁吉亚杯 | 第一轮 | 🏟️ | Tskhinvali 🇬🇪
+DESCRIPTION:格鲁吉亚杯\n球场: Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160824-khobi-tskhinvali@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:Khobi 2-0 Tskhinvali
+DESCRIPTION:格鲁吉亚杯
+LOCATION:Tsentraluri Stadioni\, Khobi
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-khobi-chikhura-sachkhere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:KHOBI | 格鲁吉亚杯 | 第二轮 | 🏟️ | Chikhura Sachkhere 
+ 🇬🇪
+DESCRIPTION:格鲁吉亚杯
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160921-khobi-chikhura-sachkhere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:Khobi 1-3 Chikhura Sachkhere
+DESCRIPTION:格鲁吉亚杯
+END:VEVENT
+END:VCALENDAR

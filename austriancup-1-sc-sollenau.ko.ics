@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. SC Sollenau · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100730-1-sc-sollenau-ufc-purbach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:1. SC SOLLENAU | 오스트리아컵 | 예비 라운드 | 🏟️ | 
+ UFC Purbach 🇦🇹
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100730-1-sc-sollenau-ufc-purbach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:1. SC Sollenau 2-1 UFC Purbach
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-1-sc-sollenau-favoritner-ac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:1. SC SOLLENAU | 오스트리아컵 | 첫 번째 라운드 | 🏟
+ ️ | Favoritner AC 🇦🇹
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-1-sc-sollenau-favoritner-ac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:1. SC Sollenau 4-2 Favoritner AC
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-1-sc-sollenau-sv-mattersburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150717
+DTEND;VALUE=DATE:20150718
+SUMMARY:1. SC SOLLENAU | 오스트리아컵 | 첫 번째 라운드 | 🏟
+ ️ | SV Mattersburg 🇦🇹
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Sportplatz\, Sollenau
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-1-sc-sollenau-sv-mattersburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150717T173000Z
+DTEND:20150717T191500Z
+SUMMARY:1. SC Sollenau 0-3 SV Mattersburg
+DESCRIPTION:오스트리아컵
+LOCATION:Sportplatz\, Sollenau
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mossley Hill · Cúp FA nữ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20121209-sheffield-united-community-mossley-hill-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:MOSSLEY HILL | Cúp FA nữ | First round proper | ✈️ | Sheffie
+ ld United Community 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Cannon Park\, Retford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20121209-sheffield-united-community-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121209
+DTEND;VALUE=DATE:20121210
+SUMMARY:Sheffield United Community 2-1 Mossley Hill
+DESCRIPTION:Cúp FA nữ
+LOCATION:Cannon Park\, Retford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-hull-city-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:MOSSLEY HILL | Cúp FA nữ | First round proper | ✈️ | Hull Ci
+ ty 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Hull University Sports Ground
+ \, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-hull-city-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Hull City 3-2 Mossley Hill
+DESCRIPTION:Cúp FA nữ
+LOCATION:Hull University Sports Ground\, Kingston upon Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-mossley-hill-liverpool-marshall-feds-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:MOSSLEY HILL | Cúp FA nữ | First round proper | 🏟️ | Liverp
+ ool Marshall Feds 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Mossley Hill Athletic Club\, 
+ Mossley Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20151206-mossley-hill-liverpool-marshall-feds@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151206
+DTEND;VALUE=DATE:20151207
+SUMMARY:Mossley Hill 2-1 Liverpool Marshall Feds
+DESCRIPTION:Cúp FA nữ
+LOCATION:Mossley Hill Athletic Club\, Mossley Hill
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-newcastle-united-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:MOSSLEY HILL | Cúp FA nữ | Second round proper | ✈️ | Newcas
+ tle United 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: New Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20160110-newcastle-united-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160110
+DTEND;VALUE=DATE:20160111
+SUMMARY:Newcastle United 4-1 Mossley Hill
+DESCRIPTION:Cúp FA nữ
+LOCATION:New Ferens Park\, Belmont
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-farsley-celtic-mossley-hill-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:MOSSLEY HILL | Cúp FA nữ | First round proper | ✈️ | Farsley
+  Celtic 🇬🇧
+DESCRIPTION:Cúp FA nữ\nSân vận động: Throstle Nest\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-farsley-celtic-mossley-hill@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Farsley Celtic 2-0 Mossley Hill
+DESCRIPTION:Cúp FA nữ
+LOCATION:Throstle Nest\, Farsley
+END:VEVENT
+END:VCALENDAR

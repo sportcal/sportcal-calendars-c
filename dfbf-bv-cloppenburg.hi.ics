@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BV Cloppenburg · महिला डीएफबी-पोक
+ ाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-bramfelder-sv-bv-cloppenburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:BV CLOPPENBURG | महिला डीएफबी-पोकाल
+  | पहला दौर | ✈️ | Bramfelder SV 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Stadion Elle
+ rnreihe\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-bramfelder-sv-bv-cloppenburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T120000Z
+DTEND:20150823T134500Z
+SUMMARY:Bramfelder SV 2-3 BV Cloppenburg
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Stadion Ellernreihe\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150927-bv-cloppenburg-ff-usv-jena-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150927
+DTEND;VALUE=DATE:20150928
+SUMMARY:BV CLOPPENBURG | महिला डीएफबी-पोकाल
+  | दूसरा दौर | 🏟️ | FF USV Jena 🇩🇪
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: TimePartner 
+ Arena\, Cloppenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150927-bv-cloppenburg-ff-usv-jena@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150927T110000Z
+DTEND:20150927T124500Z
+SUMMARY:BV Cloppenburg 1-2 FF USV Jena
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:TimePartner Arena\, Cloppenburg
+END:VEVENT
+END:VCALENDAR

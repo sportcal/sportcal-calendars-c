@@ -7,8 +7,149 @@ X-WR-CALNAME:EVV · เคเอ็นวีบี เบเกอร์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20130828-owios-4-evv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บแรก | ✈️ | OWIOS 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Bovenmolen\, Ol
+ debroek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130828-owios-4-evv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T160000Z
+DTEND:20130828T174500Z
+SUMMARY:OWIOS 1-5 EVV
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Bovenmolen\, Oldebroek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130926-3-de-treffers-4-evv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130926
+DTEND;VALUE=DATE:20130927
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บที่สอง | ✈️ | De Treffers 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark Zuid\
+ , Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130926-3-de-treffers-4-evv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130926T180000Z
+DTEND:20130926T194500Z
+SUMMARY:De Treffers 0-1 EVV
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark Zuid\, Groesbeek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131029-jvc-cuijk-4-evv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131029
+DTEND;VALUE=DATE:20131030
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บที่สาม | ✈️ | JVC Cuijk 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: De Groenendijks
+ e Kampen\, Cuijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131029-jvc-cuijk-4-evv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131029T190000Z
+DTEND:20131029T204500Z
+SUMMARY:JVC Cuijk 3-0 EVV
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:De Groenendijkse Kampen\, Cuijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20140924-4-evv-1-az-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บที่สอง | 🏟️ | AZ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: portpark "In De
+  Bandert"\, Echt-Susteren
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20140924-4-evv-1-az@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T190000Z
+DTEND:20140924T204500Z
+SUMMARY:EVV 0-1 AZ
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:portpark "In De Bandert"\, Echt-Susteren
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20160920-4-evv-2-rkc-waalwijk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160920
+DTEND;VALUE=DATE:20160921
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บแรก | 🏟️ | RKC Waalwijk 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark "In d
+ e Bandert"\, Echt
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20160920-4-evv-2-rkc-waalwijk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160920T180000Z
+DTEND:20160920T194500Z
+SUMMARY:EVV 0-3 RKC Waalwijk
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark "In de Bandert"\, Echt
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180818-4-evv-vv-brielle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180818
+DTEND;VALUE=DATE:20180819
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บเบื้องต้นแรก | 🏟️ | VV Brielle 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark In de
+  Bandert\, Echt
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180818-4-evv-vv-brielle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180818T150000Z
+DTEND:20180818T164500Z
+SUMMARY:EVV 7-0 VV Brielle
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark In de Bandert\, Echt
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180822-3-rkav-volendam-4-evv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180822
+DTEND;VALUE=DATE:20180823
+SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
+ บเบื้องต้นที่สอง | ✈️ | RKAV Volendam 
+ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Julianaweg\, Vo
+ lendam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180822-3-rkav-volendam-4-evv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180822T180000Z
+DTEND:20180822T194500Z
+SUMMARY:RKAV Volendam 1-0 EVV
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Julianaweg\, Volendam
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20260902-hercules-4-evv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
@@ -18,7 +159,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260902-hercules-4-evv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
 SUMMARY:Hercules 1-3 EVV
@@ -27,7 +168,7 @@ LOCATION:Utrecht
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260922-4-evv-6-halsteren-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260922
 DTEND;VALUE=DATE:20260923
 SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
@@ -38,7 +179,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260922-4-evv-6-halsteren@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260922T180000Z
 DTEND:20260922T194500Z
 SUMMARY:EVV 3-1 Halsteren
@@ -47,7 +188,7 @@ LOCATION:Echt
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261028-4-vvsb-4-evv-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:EVV | เคเอ็นวีบี เบเกอร์ | รอ
@@ -58,7 +199,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20261028-4-vvsb-4-evv@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T190000Z
 DTEND:20261028T204500Z
 SUMMARY:VVSB 4-0 EVV

@@ -1,0 +1,254 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Weiz · ออสเตรียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100725-sk-sturm-graz-ii-sc-weiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100725
+DTEND;VALUE=DATE:20100726
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบเบื
+ ้องต้น | ✈️ | SK Sturm Graz II 🇦🇹
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100725-sk-sturm-graz-ii-sc-weiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100725
+DTEND;VALUE=DATE:20100726
+SUMMARY:SK Sturm Graz II 2-0 SC Weiz
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-weiz-neumarkt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | Neumarkt 🇦🇹
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-weiz-neumarkt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:SC Weiz 5-1 Neumarkt
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110921-sc-weiz-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบที่
+ สอง | 🏟️ | Sturm Graz 🇦🇹
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110921-sc-weiz-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:SC Weiz 0-4 Sturm Graz
+DESCRIPTION:ออสเตรียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-sc-weiz-sk-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150717
+DTEND;VALUE=DATE:20150718
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | SK Rapid Wien 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Siemens Energy-Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-sc-weiz-sk-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150717T170000Z
+DTEND:20150717T184500Z
+SUMMARY:SC Weiz 1-5 SK Rapid Wien
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Siemens Energy-Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170714-sc-weiz-lafnitz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170714
+DTEND;VALUE=DATE:20170715
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | Lafnitz 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Siemens Energy Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170714-sc-weiz-lafnitz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170714T100000Z
+DTEND:20170714T114500Z
+SUMMARY:SC Weiz 2-1 Lafnitz
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Siemens Energy Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170919-union-st-florian-sc-weiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบที่
+ สอง | ✈️ | Union St. Florian 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Sportpark St. Florian\, Saint F
+ lorian
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170919-union-st-florian-sc-weiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T100000Z
+DTEND:20170919T114500Z
+SUMMARY:Union St. Florian 1-0 SC Weiz
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Sportpark St. Florian\, Saint Florian
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | ASK Elektra 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Stadion Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200922T173000Z
+DTEND:20200922T191500Z
+SUMMARY:SC Weiz 0-1 ASK Elektra
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Stadion Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-dellach-gail-sc-weiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | ✈️ | SV Dellach/Gail 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Sportplatz SV Dellach/Gail
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-dellach-gail-sc-weiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T163000Z
+DTEND:20210716T181500Z
+SUMMARY:SV Dellach/Gail 1-3 SC Weiz
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Sportplatz SV Dellach/Gail
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sc-weiz-sc-austria-lustenau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210921
+DTEND;VALUE=DATE:20210922
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบที่
+ สอง | 🏟️ | SC Austria Lustenau 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Siemens Energy Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210921-sc-weiz-sc-austria-lustenau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210921T160000Z
+DTEND:20210921T174500Z
+SUMMARY:SC Weiz 1-0 SC Austria Lustenau
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Siemens Energy Stadion\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20211026-sc-weiz-austria-klagenfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบที่
+ สาม | 🏟️ | Austria Klagenfurt 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Wörthersee Stadion\, Klagenfur
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20211026-sc-weiz-austria-klagenfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T123000Z
+DTEND:20211026T141500Z
+SUMMARY:SC Weiz 1-4 Austria Klagenfurt
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230721-fc-marchfeld-donauauen-sc-weiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | ✈️ | FC Marchfeld Donauauen 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · ออส
+ เตรียนคัพ\nสนาม: Aulandstadion\, Mannsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230721-fc-marchfeld-donauauen-sc-weiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T090000Z
+DTEND:20230721T104500Z
+SUMMARY:FC Marchfeld Donauauen 1-1 SC Weiz
+DESCRIPTION:ออสเตรียนคัพ\nFC Marchfeld Donauauen wo
+ n 4–2 on penalties.
+LOCATION:Aulandstadion\, Mannsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-sc-weiz-sv-lafnitz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | SV Lafnitz 🇦🇹
+DESCRIPTION:ออสเตรียนคัพ\nสนาม: Strobl Aren
+ a\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-sc-weiz-sv-lafnitz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:SC Weiz 3-3 SV Lafnitz
+DESCRIPTION:ออสเตรียนคัพ\nSV Lafnitz won 8–7 on p
+ enalties.
+LOCATION:Strobl Arena\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sc-weiz-admira-wacker-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SC WEIZ | ออสเตรียนคัพ | รอบแรก
+  | 🏟️ | Admira Wacker 🇦🇹
+DESCRIPTION:ออสเตรียนคัพ\nสนาม: Strobl Aren
+ a Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sc-weiz-admira-wacker@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SC Weiz 0-3 Admira Wacker
+DESCRIPTION:ออสเตรียนคัพ
+LOCATION:Strobl Arena Weiz\, Weiz
+END:VEVENT
+END:VCALENDAR

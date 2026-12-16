@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maltepespor · เตอร์กิชคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:MALTEPESPOR | เตอร์กิชคัพ | รอบแร
+ ก | 🏟️ | Beylerbeyi 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180829-maltepespor-beylerbeyi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:Maltepespor 1-0 Beylerbeyi
+DESCRIPTION:เตอร์กิชคัพ\nหลังต่อเว
+ ลาพิเศษ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-maltepespor-sultanbeyli-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:MALTEPESPOR | เตอร์กิชคัพ | รอบที
+ ่สอง | 🏟️ | Sultanbeyli Belediyespor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-maltepespor-sultanbeyli-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Maltepespor 1-1 Sultanbeyli Belediyespor
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-maltepespor-menemen-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:MALTEPESPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | 🏟️ | Menemen Belediyespor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180925-maltepespor-menemen-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:Maltepespor 1-2 Menemen Belediyespor
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+END:VCALENDAR

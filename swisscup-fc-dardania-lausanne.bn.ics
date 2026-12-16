@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Dardania Lausanne · সুইস কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20150815-fc-bulle-fc-dardania-lausanne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:FC DARDANIA LAUSANNE | সুইস কাপ | রাউন্ড 
+ 1 | ✈️ | FC Bulle 🇨🇭
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · সুইস কা
+ প\nস্টেডিয়াম: Stade de Bouleyres\, Bulle
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150815-fc-bulle-fc-dardania-lausanne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150815T150000Z
+DTEND:20150815T164500Z
+SUMMARY:FC Bulle 2-1 FC Dardania Lausanne
+DESCRIPTION:সুইস কাপ
+LOCATION:Stade de Bouleyres\, Bulle
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210815-fc-dardania-lausanne-fc-rorschach-goldach-17-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210815
+DTEND;VALUE=DATE:20210816
+SUMMARY:FC DARDANIA LAUSANNE | সুইস কাপ | রাউন্ড 
+ 1 | 🏟️ | FC Rorschach Goldach 17 🇨🇭
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · সুইস কা
+ প\nস্টেডিয়াম: Centre sportif de Chavannes\, Chavann
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210815-fc-dardania-lausanne-fc-rorschach-goldach-17@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210815T143000Z
+DTEND:20210815T161500Z
+SUMMARY:FC Dardania Lausanne 1-2 FC Rorschach Goldach 17
+DESCRIPTION:সুইস কাপ
+LOCATION:Centre sportif de Chavannes\, Chavannes
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cruz del Sur · โกปา อาร์เจนตินา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110907-cruz-del-sur-maronese-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:CRUZ DEL SUR | โกปา อาร์เจนตินา | Int
+ erior Zone | 🏟️ | Maronese 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110907-cruz-del-sur-maronese@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110907T190000Z
+DTEND:20110907T204500Z
+SUMMARY:Cruz del Sur 1-0 Maronese
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-deportivo-roca-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:CRUZ DEL SUR | โกปา อาร์เจนตินา | ร
+ อบที่สาม | ✈️ | Deportivo Roca 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-deportivo-roca-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Deportivo Roca 1-0 Cruz del Sur
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-maronese-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:CRUZ DEL SUR | โกปา อาร์เจนตินา | ร
+ อบที่สาม | ✈️ | Maronese 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-maronese-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Maronese 1-1 Cruz del Sur
+DESCRIPTION:โกปา อาร์เจนตินา\nCruz del Sur wo
+ n 3–0 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141015-belgrano-e-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141015
+DTEND;VALUE=DATE:20141016
+SUMMARY:CRUZ DEL SUR | โกปา อาร์เจนตินา | Rou
+ nd I | ✈️ | Belgrano (E) 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Municipal Dante Arist
+ eo Brozzi\, Esquel\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141015-belgrano-e-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141015T200000Z
+DTEND:20141015T214500Z
+SUMMARY:Belgrano (E) 0-1 Cruz del Sur
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Municipal Dante Aristeo Brozzi\, Esquel\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:CRUZ DEL SUR | โกปา อาร์เจนตินา | Rou
+ nd I | ✈️ | CAI 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Municipal de Comodoro
+  Rivadavia\, Comodoro Rivadavia\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-cai-cruz-del-sur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T190000Z
+DTEND:20141022T204500Z
+SUMMARY:CAI 5-2 Cruz del Sur
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Municipal de Comodoro Rivadavia\, Comodoro Rivadavia\, Pcia. de Ch
+ ubut
+END:VEVENT
+END:VCALENDAR

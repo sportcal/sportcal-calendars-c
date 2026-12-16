@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Chikhura Sachkhere · ซูเปอร์คัพ จอ
+ ร์เจีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiansupercup-20131222-fc-chikhura-sachkhere-fc-dinamo-tbilisi-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131222
+DTEND;VALUE=DATE:20131223
+SUMMARY:FC CHIKHURA SACHKHERE | ซูเปอร์คัพ จอร์
+ เจีย | รอบชิงชนะเลิศ | 🏟️ | FC Dina
+ mo Tbilisi 🇬🇪
+DESCRIPTION:ซูเปอร์คัพ จอร์เจีย\nสน
+ าม: Mikheil Meskhi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20131222-fc-chikhura-sachkhere-fc-dinamo-tbilisi@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131222
+DTEND;VALUE=DATE:20131223
+SUMMARY:FC Chikhura Sachkhere 1-0 FC Dinamo Tbilisi
+DESCRIPTION:ซูเปอร์คัพ จอร์เจีย
+LOCATION:Mikheil Meskhi Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20141211-fc-dinamo-tbilisi-fc-chikhura-sachkhere-dia@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:FC CHIKHURA SACHKHERE | ซูเปอร์คัพ จอร์
+ เจีย | รอบชิงชนะเลิศ | ✈️ | FC Dinam
+ o Tbilisi 🇬🇪
+DESCRIPTION:ซูเปอร์คัพ จอร์เจีย\nสน
+ าม: Boris Paichadze Dinamo Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiansupercup-20141211-fc-dinamo-tbilisi-fc-chikhura-sachkhere@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141211
+DTEND;VALUE=DATE:20141212
+SUMMARY:FC Dinamo Tbilisi 1-0 FC Chikhura Sachkhere
+DESCRIPTION:ซูเปอร์คัพ จอร์เจีย
+LOCATION:Boris Paichadze Dinamo Arena
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VV SVBO · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20240904-aswh-vv-svbo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:VV SVBO | केएनवीबी बेकर | पहला प
+ ्रारंभिक दौर | ✈️ | ASWH 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Schildman\, Hendr
+ ik-Ido-Ambacht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240904-aswh-vv-svbo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240904T180000Z
+DTEND:20240904T194500Z
+SUMMARY:ASWH 3-1 VV SVBO
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Schildman\, Hendrik-Ido-Ambacht
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ižakovci · สโลวีเนียนคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20220815-rakican-izakovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220815
+DTEND;VALUE=DATE:20220816
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | MNZ Murska So
+ bota | ✈️ | Rakičan 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Rakičan Field\, Rakičan
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220815-rakican-izakovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220815T150000Z
+DTEND:20220815T164500Z
+SUMMARY:Rakičan 5-1 Ižakovci
+DESCRIPTION:สโลวีเนียนคัพ
+LOCATION:Rakičan Field\, Rakičan
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230819-izakovci-cankova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | รอบเ
+ บื้องต้น | 🏟️ | Cankova 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230819-izakovci-cankova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230819
+DTEND;VALUE=DATE:20230820
+SUMMARY:Ižakovci 2-1 Cankova
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-izakovci-ljutomer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | รอบแ
+ รก | 🏟️ | Ljutomer 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-izakovci-ljutomer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:Ižakovci 1-5 Ljutomer
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-hodos-izakovci-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | รอบแ
+ รก | ✈️ | Hodoš 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240828-hodos-izakovci@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:Hodoš 0-0 Ižakovci
+DESCRIPTION:สโลวีเนียนคัพ\nHodoš won 7–6 on pe
+ nalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-izakovci-cven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:IŽAKOVCI | สโลวีเนียนคัพ | MNZ Murska So
+ bota | 🏟️ | Cven 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250903-izakovci-cven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:Ižakovci 1-2 Cven
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+END:VCALENDAR

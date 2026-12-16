@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Narva United · 에스토니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20170412-narva-united-kuressaare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:NARVA UNITED | 에스토니아 컵 | 8강전 | 🏟️ | Kuressaare
+  🇪🇪
+DESCRIPTION:에스토니아 컵\n경기장: Narva Fama staadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170412-narva-united-kuressaare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:Narva United 3-1 Kuressaare
+DESCRIPTION:에스토니아 컵
+LOCATION:Narva Fama staadion\, Narva
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170510-fci-tallinn-narva-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:NARVA UNITED | 에스토니아 컵 | 준결승 | ✈️ | FCI Talli
+ nn 🇪🇪
+DESCRIPTION:에스토니아 컵\n경기장: Lasnamäe kunstmurustaadion\, T
+ allinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170510-fci-tallinn-narva-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170510
+DTEND;VALUE=DATE:20170511
+SUMMARY:FCI Tallinn 2-0 Narva United
+DESCRIPTION:에스토니아 컵
+LOCATION:Lasnamäe kunstmurustaadion\, Tallinn
+END:VEVENT
+END:VCALENDAR

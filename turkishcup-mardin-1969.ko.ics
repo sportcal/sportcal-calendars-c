@@ -7,8 +7,46 @@ X-WR-CALNAME:Mardin 1969 · 튀르키예컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20241009-beykoz-ishakl-mardin-1969-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:MARDIN 1969 | 튀르키예컵 | 두 번째 라운드 | ✈️ | Bey
+ koz İshaklı 🇹🇷
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Alemdağ\, Beykoz
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-beykoz-ishakl-mardin-1969@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Beykoz İshaklı 2-6 Mardin 1969
+DESCRIPTION:튀르키예컵
+LOCATION:Alemdağ\, Beykoz
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-etimesgut-belediyespor-mardin-1969-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:MARDIN 1969 | 튀르키예컵 | 세 번째 라운드 | ✈️ | Eti
+ mesgut Belediyespor 🇹🇷
+DESCRIPTION:킥오프: 11:30 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-etimesgut-belediyespor-mardin-1969@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T103000Z
+DTEND:20241029T121500Z
+SUMMARY:Etimesgut Belediyespor 2-0 Mardin 1969
+DESCRIPTION:튀르키예컵
+LOCATION:Etimesgut Belediyesi Atatürk\, Ankara
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261202-keciorengucu-mardin-1969-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:MARDIN 1969 | 튀르키예컵 | 네 번째 라운드 | ✈️ | Ke
@@ -18,7 +56,7 @@ DESCRIPTION:킥오프: 11:30 (Europe/Madrid) · 튀르키예컵\n경기장:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-keciorengucu-mardin-1969@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T103000Z
 DTEND:20261202T121500Z
 SUMMARY:Keçiörengücü 4-1 Mardin 1969

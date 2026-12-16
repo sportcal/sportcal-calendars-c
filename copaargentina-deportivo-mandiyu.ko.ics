@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deportivo Mandiyú · 코파 아르헨티나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20121107-deportivo-mandiyu-comunicaciones-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:DEPORTIVO MANDIYÚ | 코파 아르헨티나 | 세 번째 라운드 
+ | 🏟️ | Comunicaciones (M) 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-deportivo-mandiyu-comunicaciones-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Deportivo Mandiyú 3-1 Comunicaciones (M)
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121205-jorge-brown-p-deportivo-mandiyu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:DEPORTIVO MANDIYÚ | 코파 아르헨티나 | 네 번째 라운드 
+ | ✈️ | Jorge Brown (P) 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121205-jorge-brown-p-deportivo-mandiyu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:Jorge Brown (P) 2-1 Deportivo Mandiyú
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+END:VCALENDAR

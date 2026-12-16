@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IFK Helsingfors · Cúp Phần Lan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220413-sumu-sob-ifk-helsingfors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:IFK HELSINGFORS | Cúp Phần Lan | Vòng thứ ba - Grup 2 | ✈
+ ️ | SUMU/sob 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-sumu-sob-ifk-helsingfors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T170000Z
+DTEND:20220413T184500Z
+SUMMARY:SUMU/sob 0-10 IFK Helsingfors
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+END:VCALENDAR

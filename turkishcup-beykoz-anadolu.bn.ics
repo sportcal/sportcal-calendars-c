@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beykoz Anadolu · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20250917-galata-beykoz-anadolu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:BEYKOZ ANADOLU | তুর্কি কাপ | দ্বিতী
+ য় রাউন্ড | ✈️ | Galata 🇹🇷
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Bayrampaşa Çetin Emeç Stadiu
+ m\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-galata-beykoz-anadolu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T120000Z
+DTEND:20250917T134500Z
+SUMMARY:Galata 1-5 Beykoz Anadolu
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Bayrampaşa Çetin Emeç Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-beykoz-anadolu-yalova-fk-77-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:BEYKOZ ANADOLU | তুর্কি কাপ | তৃতীয় 
+ রাউন্ড | 🏟️ | Yalova FK 77 🇹🇷
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · তুর্কি 
+ কাপ\nস্টেডিয়াম: Maltepe Hasan Polat Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-beykoz-anadolu-yalova-fk-77@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T103000Z
+DTEND:20251029T121500Z
+SUMMARY:Beykoz Anadolu 1-3 Yalova FK 77
+DESCRIPTION:তুর্কি কাপ
+LOCATION:Maltepe Hasan Polat Stadium\, Istanbul
+END:VEVENT
+END:VCALENDAR

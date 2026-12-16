@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Newcastle United U21 (ACA) · 英锦赛
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20181204-newcastle-united-u21-aca-macclesfield-town-l2-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:NEWCASTLE UNITED U21 (ACA) | 英锦赛 | 北区 | 🏟️ | Maccles
+ field Town (L2) 🇬🇧
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 英锦赛\n球场: St James' P
+ ark\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181204-newcastle-united-u21-aca-macclesfield-town-l2@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T190000Z
+DTEND:20181204T204500Z
+SUMMARY:Newcastle United U21 (ACA) 1-1 Macclesfield Town (L2)
+DESCRIPTION:英锦赛\nNewcastle United U21 (ACA) won 5–3 on penalties.
+LOCATION:St James' Park\, Newcastle upon Tyne
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-sunderland-l1-newcastle-united-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:NEWCASTLE UNITED U21 (ACA) | 英锦赛 | 北区 | ✈️ | Sunderla
+ nd (L1) 🇬🇧
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 英锦赛\n球场: Stadium of 
+ Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-sunderland-l1-newcastle-united-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190108T194500Z
+DTEND:20190108T213000Z
+SUMMARY:Sunderland (L1) 4-0 Newcastle United U21 (ACA)
+DESCRIPTION:英锦赛
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+END:VCALENDAR

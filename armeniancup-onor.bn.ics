@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Onor · আর্মেনিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniancup-20231005-gandzasar-kapan-onor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231005
+DTEND;VALUE=DATE:20231006
+SUMMARY:ONOR | আর্মেনিয়া কাপ | প্রথম 
+ রাউন্ড | ✈️ | Gandzasar Kapan 🇦🇲
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · আর্মেনি
+ য়া কাপ\nস্টেডিয়াম: Gandzasar Stadium\, K
+ apan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231005-gandzasar-kapan-onor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231005T100000Z
+DTEND:20231005T114500Z
+SUMMARY:Gandzasar Kapan 5-1 Onor
+DESCRIPTION:আর্মেনিয়া কাপ
+LOCATION:Gandzasar Stadium\, Kapan
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Hellas Kagran · অস্ট্রিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-hellas-kagran-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:SC HELLAS KAGRAN | অস্ট্রিয়ান কাপ | 
+ প্রথম রাউন্ড | 🏟️ | Wacker Innsbruck 🇦🇹
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110806-sc-hellas-kagran-wacker-innsbruck@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110806
+DTEND;VALUE=DATE:20110807
+SUMMARY:SC Hellas Kagran 0-4 Wacker Innsbruck
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Phoenix · আয়ারল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20130531-phoenix-dundalk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130531
+DTEND;VALUE=DATE:20130601
+SUMMARY:PHOENIX | আয়ারল্যান্ড কাপ | দ্
+ বিতীয় রাউন্ড | 🏟️ | Dundalk 🇮🇪
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ\nস্টেডিয়াম: Oriel Park\, Du
+ ndalk
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130531-phoenix-dundalk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130531T184500Z
+DTEND:20130531T203000Z
+SUMMARY:Phoenix 0-4 Dundalk
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+END:VCALENDAR

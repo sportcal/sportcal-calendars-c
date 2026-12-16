@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Avenida · 巴西盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20190214-avenida-guarani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:AVENIDA | 巴西盃 | First Stage | 🏟️ | Guarani 🇧🇷
+DESCRIPTION:開賽: 00:30 (Europe/Madrid) · 巴西盃\n球場: Estádio do
+ s Eucaliptos\, Santa Cruz do Sul
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-avenida-guarani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190213T233000Z
+DTEND:20190214T011500Z
+SUMMARY:Avenida 1-0 Guarani
+DESCRIPTION:巴西盃
+LOCATION:Estádio dos Eucaliptos\, Santa Cruz do Sul
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-corinthians-avenida-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190221
+DTEND;VALUE=DATE:20190222
+SUMMARY:AVENIDA | 巴西盃 | Second Stage | ✈️ | Corinthians 🇧🇷
+DESCRIPTION:開賽: 01:30 (Europe/Madrid) · 巴西盃\n球場: Arena Corin
+ thians\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-corinthians-avenida@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190221T003000Z
+DTEND:20190221T021500Z
+SUMMARY:Corinthians 4-2 Avenida
+DESCRIPTION:巴西盃
+LOCATION:Arena Corinthians\, São Paulo
+END:VEVENT
+END:VCALENDAR

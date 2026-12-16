@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Blarney United · Piala Irlandia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:BLARNEY UNITED | Piala Irlandia | Babak kedua | 🏟️ | Malahide 
+ United 🇮🇪
+DESCRIPTION:Piala Irlandia\nStadion: O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-blarney-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Blarney United 1-4 Malahide United
+DESCRIPTION:Piala Irlandia
+LOCATION:O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130330-parkvilla-blarney-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130330
+DTEND;VALUE=DATE:20130331
+SUMMARY:BLARNEY UNITED | Piala Irlandia | Babak pertama | ✈️ | Parkvill
+ a 🇮🇪
+DESCRIPTION:Piala Irlandia\nStadion: Claremont Stadium\, Navan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130330-parkvilla-blarney-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130330
+DTEND;VALUE=DATE:20130331
+SUMMARY:Parkvilla 1-1 Blarney United
+DESCRIPTION:Piala Irlandia
+LOCATION:Claremont Stadium\, Navan
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130406-blarney-united-parkvilla-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:BLARNEY UNITED | Piala Irlandia | First round Replays | 🏟️ | P
+ arkvilla 🇮🇪
+DESCRIPTION:Piala Irlandia\nStadion: O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130406-blarney-united-parkvilla@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130406
+DTEND;VALUE=DATE:20130407
+SUMMARY:Blarney United 2-1 Parkvilla
+DESCRIPTION:Piala Irlandia
+LOCATION:O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130601-blarney-united-derry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130601
+DTEND;VALUE=DATE:20130602
+SUMMARY:BLARNEY UNITED | Piala Irlandia | Babak kedua | 🏟️ | Derry Cit
+ y 🇮🇪
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala Irlandia\nStadion: 
+ O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20130601-blarney-united-derry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130601T140000Z
+DTEND:20130601T154500Z
+SUMMARY:Blarney United 0-4 Derry City
+DESCRIPTION:Piala Irlandia
+LOCATION:O'Shea Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-blarney-united-derry-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:BLARNEY UNITED | Piala Irlandia | Babak pertama | 🏟️ | Derry C
+ ity 🇮🇪
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Irlandia\nStadion: 
+ O'Shea Park\, Blarney
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-blarney-united-derry-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T160000Z
+DTEND:20180811T174500Z
+SUMMARY:Blarney United 2-12 Derry City
+DESCRIPTION:Piala Irlandia
+LOCATION:O'Shea Park\, Blarney
+END:VEVENT
+END:VCALENDAR

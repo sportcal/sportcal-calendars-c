@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASKÖ Oedt · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20240727-vfb-hohenems-asko-oedt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:ASKÖ OEDT | ऑस्ट्रियाई कप | पहला 
+ दौर | ✈️ | VfB Hohenems 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप\nस्टेडियम
+ : Herrenriedstadion\, Hohenems
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-vfb-hohenems-asko-oedt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:VfB Hohenems 4-4 ASKÖ Oedt
+DESCRIPTION:ऑस्ट्रियाई कप\nASKÖ Oedt won 4–2 on 
+ penalties.
+LOCATION:Herrenriedstadion\, Hohenems
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240828-asko-oedt-austria-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240828
+DTEND;VALUE=DATE:20240829
+SUMMARY:ASKÖ OEDT | ऑस्ट्रियाई कप | दूसर
+ ा दौर | 🏟️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Transdanubia Sportanlage Oe
+ dt\, Traun
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240828-asko-oedt-austria-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240828T170000Z
+DTEND:20240828T184500Z
+SUMMARY:ASKÖ Oedt 2-3 Austria Wien
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Transdanubia Sportanlage Oedt\, Traun
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250726-asko-oedt-sv-austria-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:ASKÖ OEDT | ऑस्ट्रियाई कप | पहला 
+ दौर | 🏟️ | SV Austria Salzburg 🇦🇹
+DESCRIPTION:ऑस्ट्रियाई कप\nस्टेडियम
+ : Transdanubia\, Traun
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250726-asko-oedt-sv-austria-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:ASKÖ Oedt 1-0 SV Austria Salzburg
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Transdanubia\, Traun
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-asko-oedt-wsg-tirol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:ASKÖ OEDT | ऑस्ट्रियाई कप | दूसर
+ ा दौर | 🏟️ | WSG Tirol 🇦🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Transdanubia Sportanlage Ku
+ nstrasen\, Traun
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-asko-oedt-wsg-tirol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250827T160000Z
+DTEND:20250827T174500Z
+SUMMARY:ASKÖ Oedt 1-3 WSG Tirol
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Transdanubia Sportanlage Kunstrasen\, Traun
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vändra JK Vaprus II ja FC Lelle ÜM · ถ้วย เอส
+ โตเนีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20220811-viljandi-jk-tulevik-vandra-jk-vaprus-ii-ja-fc-lell
+ e-um-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220811
+DTEND;VALUE=DATE:20220812
+SUMMARY:VÄNDRA JK VAPRUS II JA FC LELLE ÜM | ถ้วย เอสโต
+ เนีย | Second round (1/32) | ✈️ | Viljandi JK Tulevik 🇪🇪
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย เอสโตเนีย\nสนาม: Viljandi linnastaadion\, Vi
+ ljandi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20220811-viljandi-jk-tulevik-vandra-jk-vaprus-ii-ja-fc-lell
+ e-um@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220811T160000Z
+DTEND:20220811T174500Z
+SUMMARY:Viljandi JK Tulevik 4-1 Vändra JK Vaprus II ja FC Lelle ÜM
+DESCRIPTION:ถ้วย เอสโตเนีย
+LOCATION:Viljandi linnastaadion\, Viljandi
+END:VEVENT
+END:VCALENDAR

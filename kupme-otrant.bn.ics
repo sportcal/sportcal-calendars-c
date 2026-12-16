@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Otrant · মন্টিনিগ্রো কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20100915-sutjeska-otrant-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:OTRANT | মন্টিনিগ্রো কাপ | প্রথ
+ ম রাউন্ড | ✈️ | Sutjeska 🇲🇪
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · মন্টিনি
+ গ্রো কাপ\nস্টেডিয়াম: Gradski stadion\, 
+ Nikšić
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20100915-sutjeska-otrant@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T143000Z
+DTEND:20100915T161500Z
+SUMMARY:Sutjeska 7-0 Otrant
+DESCRIPTION:মন্টিনিগ্রো কাপ
+LOCATION:Gradski stadion\, Nikšić
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20110824-otrant-bokelj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110824
+DTEND;VALUE=DATE:20110825
+SUMMARY:OTRANT | মন্টিনিগ্রো কাপ | প্রথ
+ ম রাউন্ড | 🏟️ | Bokelj 🇲🇪
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · মন্টিনি
+ গ্রো কাপ\nস্টেডিয়াম: Stadion Olympic\, 
+ Ulcinj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20110824-otrant-bokelj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110824T150000Z
+DTEND:20110824T164500Z
+SUMMARY:Otrant 0-4 Bokelj
+DESCRIPTION:মন্টিনিগ্রো কাপ
+LOCATION:Stadion Olympic\, Ulcinj
+END:VEVENT
+END:VCALENDAR

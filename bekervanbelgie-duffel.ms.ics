@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Duffel · Piala Belgium
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-duffel-union-sg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:DUFFEL | Piala Belgium | Pusingan kelima | 🏟️ | Union SG 🇧
+ 🇪
+DESCRIPTION:Piala Belgium\nStadium: Gemeentelijk sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-duffel-union-sg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Duffel 1-3 Union SG
+DESCRIPTION:Piala Belgium
+LOCATION:Gemeentelijk sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-duffel-knokke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:DUFFEL | Piala Belgium | Pusingan kelima | 🏟️ | Knokke 🇧
+ 🇪
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Belgium\nStadium: Ge
+ meentelijk Sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-duffel-knokke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Duffel 2-1 Knokke
+DESCRIPTION:Piala Belgium
+LOCATION:Gemeentelijk Sportcentrum\, Duffel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-zulte-waregem-duffel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:DUFFEL | Piala Belgium | Pusingan keenam | ✈️ | Zulte Waregem 
+ 🇧🇪
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Belgium\nStadium: Re
+ genboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-zulte-waregem-duffel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Zulte Waregem 4-2 Duffel
+DESCRIPTION:Piala Belgium
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+END:VCALENDAR

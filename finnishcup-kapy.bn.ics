@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KaPy · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240224-tips-legends-kapy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:KAPY | ফিনল্যান্ড কাপ | Ronda 0 - Grup 2 
+ | ✈️ | TiPS/Legends 🇫🇮
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tikkurila\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-tips-legends-kapy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240224T100000Z
+DTEND:20240224T114500Z
+SUMMARY:TiPS/Legends 3-2 KaPy
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tikkurila\, Vantaa
+END:VEVENT
+END:VCALENDAR

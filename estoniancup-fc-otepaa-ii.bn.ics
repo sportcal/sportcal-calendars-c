@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Otepää II · এস্তোনিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100720-tulevik-fc-otepaa-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100720
+DTEND;VALUE=DATE:20100721
+SUMMARY:FC OTEPÄÄ II | এস্তোনিয়া কাপ | প্
+ রথম রাউন্ড | ✈️ | Tulevik 🇪🇪
+DESCRIPTION:কিকঅফ: 17:45 (Europe/Madrid) · এস্তোনি
+ য়া কাপ\nস্টেডিয়াম: Viljandi linnastaadio
+ n\, Viljandi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100720-tulevik-fc-otepaa-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100720T154500Z
+DTEND:20100720T173000Z
+SUMMARY:Tulevik 14-0 FC Otepää II
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Viljandi linnastaadion\, Viljandi
+END:VEVENT
+END:VCALENDAR

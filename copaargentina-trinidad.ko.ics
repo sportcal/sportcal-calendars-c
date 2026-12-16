@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Trinidad · 코파 아르헨티나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110907-trinidad-sportivo-del-bono-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110907
+DTEND;VALUE=DATE:20110908
+SUMMARY:TRINIDAD | 코파 아르헨티나 | Interior Zone | 🏟️ | Sport
+ ivo Del Bono 🇦🇷
+DESCRIPTION:킥오프: 02:30 (Europe/Madrid) · 코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110907-trinidad-sportivo-del-bono@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110907T003000Z
+DTEND:20110907T021500Z
+SUMMARY:Trinidad 1-0 Sportivo Del Bono
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110915-trinidad-union-vk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:TRINIDAD | 코파 아르헨티나 | 세 번째 라운드 | 🏟️ 
+ | Unión (VK) 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110915-trinidad-union-vk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110915
+DTEND;VALUE=DATE:20110916
+SUMMARY:Trinidad 1-1 Unión (VK)
+DESCRIPTION:코파 아르헨티나\nUnión (VK) won 4–2 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131120-trinidad-desamparados-sj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:TRINIDAD | 코파 아르헨티나 | Regional Preliminary Round II |
+  🏟️ | Desamparados (SJ) 🇦🇷
+DESCRIPTION:코파 아르헨티나\n경기장: San Juan del Bicentenario\, 
+ San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131120-trinidad-desamparados-sj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:Trinidad 1-2 Desamparados (SJ)
+DESCRIPTION:코파 아르헨티나
+LOCATION:San Juan del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+END:VCALENDAR

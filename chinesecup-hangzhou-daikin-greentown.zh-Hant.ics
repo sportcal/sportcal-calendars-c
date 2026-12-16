@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hangzhou Daikin Greentown · 足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130710-hangzhou-daikin-greentown-shanghai-shenxin-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:HANGZHOU DAIKIN GREENTOWN | 足總盃 | 第四輪 | 🏟️ | Shang
+ hai Shenxin 🇨🇳
+DESCRIPTION:開賽: 13:35 (Europe/Madrid) · 中國足協盃\n球場: Yello
+ w Dragon Sports Center\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130710-hangzhou-daikin-greentown-shanghai-shenxin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130710T113500Z
+DTEND:20130710T132000Z
+SUMMARY:Hangzhou Daikin Greentown 2-0 Shanghai Shenxin
+DESCRIPTION:中國足協盃
+LOCATION:Yellow Dragon Sports Center\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-guangzhou-evergrande-hangzhou-daikin-greentown-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:HANGZHOU DAIKIN GREENTOWN | 足總盃 | 八強賽 | ✈️ | Guangz
+ hou Evergrande 🇨🇳
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 中國足協盃\n球場: Tianh
+ e Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130807-guangzhou-evergrande-hangzhou-daikin-greentown@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130807T120000Z
+DTEND:20130807T134500Z
+SUMMARY:Guangzhou Evergrande 2-2 Hangzhou Daikin Greentown
+DESCRIPTION:中國足協盃\nGuangzhou Evergrande won 5–3 on penalties.
+LOCATION:Tianhe Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-hangzhou-daikin-greentown-wuhan-hongxing-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140522
+DTEND;VALUE=DATE:20140523
+SUMMARY:HANGZHOU DAIKIN GREENTOWN | 足總盃 | 第三輪 | 🏟️ | Wuhan
+  Hongxing 🇨🇳
+DESCRIPTION:開賽: 13:35 (Europe/Madrid) · 中國足協盃\n球場: Yello
+ w Dragon Sports Center\, Hangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-hangzhou-daikin-greentown-wuhan-hongxing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140522T113500Z
+DTEND:20140522T132000Z
+SUMMARY:Hangzhou Daikin Greentown 1-0 Wuhan Hongxing
+DESCRIPTION:中國足協盃
+LOCATION:Yellow Dragon Sports Center\, Hangzhou
+END:VEVENT
+END:VCALENDAR

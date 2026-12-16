@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Raika Kuchl · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20220717-sv-raika-kuchl-wolfsberg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220717
+DTEND;VALUE=DATE:20220718
+SUMMARY:SV RAIKA KUCHL | অস্ট্রিয়ান কাপ | প
+ ্রথম রাউন্ড | 🏟️ | Wolfsberg 🇦🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sportplatz Kuchl\,
+  Kuchl
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220717-sv-raika-kuchl-wolfsberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220717T150000Z
+DTEND:20220717T164500Z
+SUMMARY:SV Raika Kuchl 1-4 Wolfsberg
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportplatz Kuchl\, Kuchl
+END:VEVENT
+END:VCALENDAR

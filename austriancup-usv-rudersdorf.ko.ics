@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USV Rudersdorf · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20160717-usv-rudersdorf-sv-mattersburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160717
+DTEND;VALUE=DATE:20160718
+SUMMARY:USV RUDERSDORF | 오스트리아컵 | 첫 번째 라운드 | 🏟
+ ️ | SV Mattersburg 🇦🇹
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Sportplatz Rudersdorf\, Rudersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160717-usv-rudersdorf-sv-mattersburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160717T150000Z
+DTEND:20160717T164500Z
+SUMMARY:USV Rudersdorf 0-7 SV Mattersburg
+DESCRIPTION:오스트리아컵
+LOCATION:Sportplatz Rudersdorf\, Rudersdorf
+END:VEVENT
+END:VCALENDAR

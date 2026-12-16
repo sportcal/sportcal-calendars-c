@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parma · কোপ্পা ইতালিয়া মহি
+ লা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-san-marino-parma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:PARMA | কোপ্পা ইতালিয়া মহিলা
+  | প্রথম রাউন্ড | ✈️ | San Marino 🇮🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া মহিলা\nস্টেডিয়াম: 
+ Campo Sportivo Acquaviva\, Acquaviva
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-san-marino-parma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250921T130000Z
+DTEND:20250921T144500Z
+SUMMARY:San Marino 0-4 Parma
+DESCRIPTION:কোপ্পা ইতালিয়া মহিলা
+LOCATION:Campo Sportivo Acquaviva\, Acquaviva
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-parma-s-s-lazio-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:PARMA | কোপ্পা ইতালিয়া মহিলা
+  | দ্বিতীয় রাউন্ড | 🏟️ | S.S. Lazio 🇮
+ 🇹
+DESCRIPTION:কিকঅফ: 14:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া মহিলা\nস্টেডিয়াম: 
+ Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-parma-s-s-lazio@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T133000Z
+DTEND:20251221T151500Z
+SUMMARY:Parma 0-1 S.S. Lazio
+DESCRIPTION:কোপ্পা ইতালিয়া মহিলা
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+END:VCALENDAR

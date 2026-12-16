@@ -7,8 +7,232 @@ X-WR-CALNAME:Muğlaspor · तुर्की कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170830-muglaspor-ayd-nspor-1923-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:MUĞLASPOR | तुर्की कप | दूसरा दौर 
+ | 🏟️ | Aydınspor 1923 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170830-muglaspor-ayd-nspor-1923@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:Muğlaspor 1-0 Aydınspor 1923
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-muglaspor-etimesgut-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:MUĞLASPOR | तुर्की कप | तीसरा दौर 
+ | 🏟️ | Etimesgut Belediyespor 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-muglaspor-etimesgut-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Muğlaspor 1-1 Etimesgut Belediyespor
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-kemerspor-2003-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:MUĞLASPOR | तुर्की कप | दूसरा दौर 
+ | ✈️ | Kemerspor 2003 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-kemerspor-2003-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Kemerspor 2003 2-2 Muğlaspor
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-muglaspor-k-z-lcabolukspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:MUĞLASPOR | तुर्की कप | दूसरा दौर 
+ | 🏟️ | Kızılcabölükspor 🇹🇷
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Muğla Atatürk\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-muglaspor-k-z-lcabolukspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T103000Z
+DTEND:20201021T121500Z
+SUMMARY:Muğlaspor 1-1 Kızılcabölükspor
+DESCRIPTION:तुर्की कप\nMuğlaspor won 3–1 on penalties.
+LOCATION:Muğla Atatürk\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-samsunspor-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:MUĞLASPOR | तुर्की कप | तीसरा दौर 
+ | ✈️ | Samsunspor 🇹🇷
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-samsunspor-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201105T100000Z
+DTEND:20201105T114500Z
+SUMMARY:Samsunspor 1-3 Muğlaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Yeni 19 Mayıs\, Samsun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-ankaraspor-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201124
+DTEND;VALUE=DATE:20201125
+SUMMARY:MUĞLASPOR | तुर्की कप | चौथा दौर | 
+ ✈️ | Ankaraspor 🇹🇷
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Osmanlı\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201124-ankaraspor-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201124T113000Z
+DTEND:20201124T131500Z
+SUMMARY:Ankaraspor 1-1 Muğlaspor
+DESCRIPTION:तुर्की कप\nMuğlaspor won 3–0 on penalties.
+LOCATION:Osmanlı\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-kas-mpasa-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201215
+DTEND;VALUE=DATE:20201216
+SUMMARY:MUĞLASPOR | तुर्की कप | पाँचवाँ द
+ ौर | ✈️ | Kasımpaşa 🇹🇷
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201215-kas-mpasa-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201215T100000Z
+DTEND:20201215T114500Z
+SUMMARY:Kasımpaşa 5-0 Muğlaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Recep Tayyip Erdoğan\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-muglaspor-sar-yer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:MUĞLASPOR | तुर्की कप | दूसरा दौर 
+ | 🏟️ | Sarıyer 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Muğla Atatürk\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-muglaspor-sar-yer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Muğlaspor 4-4 Sarıyer
+DESCRIPTION:तुर्की कप\nSarıyer won 4–2 on penalties.
+LOCATION:Muğla Atatürk\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-alanya-1221-fsk-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:MUĞLASPOR | तुर्की कप | पहला दौर | 
+ ✈️ | Alanya 1221 FSK 🇹🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Alanya Milli Egemenlik Stadium\, Antaly
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-alanya-1221-fsk-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T120000Z
+DTEND:20250903T134500Z
+SUMMARY:Alanya 1221 FSK 0-3 Muğlaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Alanya Milli Egemenlik Stadium\, Antalya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250918-eskisehirspor-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:MUĞLASPOR | तुर्की कप | दूसरा दौर 
+ | ✈️ | Eskişehirspor 🇹🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Prof. Dr. Fethi Heper Stadium\, Eskişe
+ hir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250918-eskisehirspor-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250918T170000Z
+DTEND:20250918T184500Z
+SUMMARY:Eskişehirspor 0-3 Muğlaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Prof. Dr. Fethi Heper Stadium\, Eskişehir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-manisa-fk-muglaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:MUĞLASPOR | तुर्की कप | तीसरा दौर 
+ | ✈️ | Manisa FK 🇹🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Manisa 19 Mayıs Stadium\, Manisa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251029-manisa-fk-muglaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T150000Z
+DTEND:20251029T164500Z
+SUMMARY:Manisa FK 0-2 Muğlaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Manisa 19 Mayıs Stadium\, Manisa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-muglaspor-bodrum-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:MUĞLASPOR | तुर्की कप | चौथा दौर | 
+ 🏟️ | Bodrum FK 🇹🇷
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Muğla Atatürk Stadium\, Muğla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-muglaspor-bodrum-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T103000Z
+DTEND:20251203T121500Z
+SUMMARY:Muğlaspor 1-2 Bodrum FK
+DESCRIPTION:तुर्की कप
+LOCATION:Muğla Atatürk Stadium\, Muğla
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261202-sivasspor-muglaspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:MUĞLASPOR | तुर्की कप | चौथा दौर | 
@@ -18,7 +242,7 @@ DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · तुर्की
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261202-sivasspor-muglaspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261202T103000Z
 DTEND:20261202T121500Z
 SUMMARY:Sivasspor 1-0 Muğlaspor

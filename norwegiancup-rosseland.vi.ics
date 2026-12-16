@@ -7,8 +7,65 @@ X-WR-CALNAME:Rosseland · Cúp Na Uy
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-rosseland-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:ROSSELAND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Bryne 🇳
+ 🇴
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Na Uy\nSân v
+ ận động: Rosselandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-rosseland-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Rosseland 1-4 Bryne
+DESCRIPTION:Cúp Na Uy
+LOCATION:Rosselandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:ROSSELAND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Na Uy\nSân v
+ ận động: Rosseland Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Rosseland 1-6 Viking
+DESCRIPTION:Cúp Na Uy
+LOCATION:Rosseland Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rosseland-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:ROSSELAND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Bryne 🇳
+ 🇴
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Na Uy\nSân v
+ ận động: Rosseland kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rosseland-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Rosseland 1-3 Bryne
+DESCRIPTION:Cúp Na Uy
+LOCATION:Rosseland kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260826-rosseland-bryne-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:ROSSELAND | Cúp Na Uy | Vòng thứ nhất | 🏟️ | Bryne 🇳
@@ -18,7 +75,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Na Uy\nSân v
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260826-rosseland-bryne@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260826T160000Z
 DTEND:20260826T174500Z
 SUMMARY:Rosseland 0-3 Bryne

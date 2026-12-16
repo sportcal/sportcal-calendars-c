@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hamme · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-hamme-zulte-waregem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:HAMME | बेल्जियन कप | दौर 6 | 🏟️ | Z
+ ulte Waregem 🇧🇪
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Gemeentelijk Stadion Vigor Wuiten
+ s Hamme\, Hamme
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-hamme-zulte-waregem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Hamme 1-2 Zulte Waregem
+DESCRIPTION:बेल्जियन कप
+LOCATION:Gemeentelijk Stadion Vigor Wuitens Hamme\, Hamme
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-cappellen-hamme-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:HAMME | बेल्जियन कप | पाँचवाँ द
+ ौर | ✈️ | Cappellen 🇧🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Stadion Jos Van Wellen\, Kapellen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190825-cappellen-hamme@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Cappellen 1-0 Hamme
+DESCRIPTION:बेल्जियन कप
+LOCATION:Stadion Jos Van Wellen\, Kapellen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-rochefort-hamme-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:HAMME | बेल्जियन कप | छठा दौर | ✈
+ ️ | Rochefort 🇧🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
+ यन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-rochefort-hamme@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T140000Z
+DTEND:20240908T154500Z
+SUMMARY:Rochefort 1-1 Hamme
+DESCRIPTION:बेल्जियन कप\nRochefort won 5–4 on penalti
+ es.
+END:VEVENT
+END:VCALENDAR

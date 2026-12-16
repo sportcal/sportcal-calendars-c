@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Þór A. · আইসল্যান্ড কাপ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20130530-or-a-stjarnan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130530
+DTEND;VALUE=DATE:20130531
+SUMMARY:ÞÓR A. | আইসল্যান্ড কাপ | তৃতী
+ য় রাউন্ড | 🏟️ | Stjarnan 🇮🇸
+DESCRIPTION:কিকঅফ: 21:15 (Europe/Madrid) · আইসল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Þórsvöllur\, Akure
+ yri
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130530-or-a-stjarnan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130530T191500Z
+DTEND:20130530T210000Z
+SUMMARY:Þór A. 3-3 Stjarnan
+DESCRIPTION:আইসল্যান্ড কাপ\nStjarnan won 4–3 on
+  penalties.
+LOCATION:Þórsvöllur\, Akureyri
+END:VEVENT
+END:VCALENDAR

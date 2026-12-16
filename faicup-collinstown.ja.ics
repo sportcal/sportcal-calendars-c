@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Collinstown · アイルランドカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20150601-collinstown-avondale-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150601
+DTEND;VALUE=DATE:20150602
+SUMMARY:COLLINSTOWN | アイルランドカップ | 第2ラウンド | 🏟
+ ️ | Avondale United 🇮🇪
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · アイルランドカ
+ ップ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-collinstown-avondale-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150601T140000Z
+DTEND:20150601T154500Z
+SUMMARY:Collinstown 0-2 Avondale United
+DESCRIPTION:アイルランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-st-mochta-s-collinstown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:COLLINSTOWN | アイルランドカップ | 予選ラウンド | 
+ ✈️ | St. Mochta's 🇮🇪
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Porterstown Road\, Clonsilla
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-st-mochta-s-collinstown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190419T184500Z
+DTEND:20190419T203000Z
+SUMMARY:St. Mochta's 0-1 Collinstown
+DESCRIPTION:アイルランドカップ
+LOCATION:Porterstown Road\, Clonsilla
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190811-collinstown-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:COLLINSTOWN | アイルランドカップ | 第1ラウンド | 🏟
+ ️ | Galway United 🇮🇪
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190811-collinstown-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190811T130000Z
+DTEND:20190811T144500Z
+SUMMARY:Collinstown 1-2 Galway United
+DESCRIPTION:アイルランドカップ
+LOCATION:Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240517-wayside-celtic-collinstown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240517
+DTEND;VALUE=DATE:20240518
+SUMMARY:COLLINSTOWN | アイルランドカップ | 第1ラウンド | ✈
+ ️ | Wayside Celtic 🇮🇪
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Jackson Park\, Kilternan\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240517-wayside-celtic-collinstown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240517T184500Z
+DTEND:20240517T203000Z
+SUMMARY:Wayside Celtic 2-1 Collinstown
+DESCRIPTION:アイルランドカップ
+LOCATION:Jackson Park\, Kilternan\, County Dublin
+END:VEVENT
+END:VCALENDAR

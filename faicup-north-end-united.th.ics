@@ -7,8 +7,67 @@ X-WR-CALNAME:North End United · ถ้วย ไอร์แลนด์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20180422-north-end-united-cherry-orchard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180422
+DTEND;VALUE=DATE:20180423
+SUMMARY:NORTH END UNITED | ถ้วย ไอร์แลนด์ | ร
+ อบคัดเลือก | 🏟️ | Cherry Orchard 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: The River Field\, Curracloe
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180422-north-end-united-cherry-orchard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180422T130000Z
+DTEND:20180422T144500Z
+SUMMARY:North End United 2-0 Cherry Orchard
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:The River Field\, Curracloe
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-north-end-united-galway-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:NORTH END UNITED | ถ้วย ไอร์แลนด์ | ร
+ อบแรก | 🏟️ | Galway United 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: Ferrycarrig Park\, Crossabe
+ g
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-north-end-united-galway-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T170000Z
+DTEND:20180811T184500Z
+SUMMARY:North End United 0-4 Galway United
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:Ferrycarrig Park\, Crossabeg
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250511-north-end-united-castlebar-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250512
+SUMMARY:NORTH END UNITED | ถ้วย ไอร์แลนด์ | ร
+ อบแรก | 🏟️ | Castlebar Celtic 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย ไอร์แลนด์\nสนาม: Hollygrove\, Wexford Town\,
+  County Wexford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250511-north-end-united-castlebar-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250511T130000Z
+DTEND:20250511T144500Z
+SUMMARY:North End United 1-4 Castlebar Celtic
+DESCRIPTION:ถ้วย ไอร์แลนด์
+LOCATION:Hollygrove\, Wexford Town\, County Wexford
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260516-castlebar-celtic-north-end-united-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20260517
 SUMMARY:NORTH END UNITED | ถ้วย ไอร์แลนด์ | ร
@@ -19,7 +78,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260516-castlebar-celtic-north-end-united@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260516T160000Z
 DTEND:20260516T174500Z
 SUMMARY:Castlebar Celtic - North End United

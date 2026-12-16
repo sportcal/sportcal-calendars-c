@@ -8,8 +8,493 @@ X-WR-CALNAME:Cameroon · แอฟริกา คัพ ออฟ เน
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:afcon-20150120-mali-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150120
+DTEND;VALUE=DATE:20150121
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม D | ✈️ | Mali
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Esta
+ dio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20150120-mali-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150120T190000Z
+DTEND:20150120T204500Z
+SUMMARY:Mali 1-1 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Estadio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20150124-cameroon-guinea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150124
+DTEND;VALUE=DATE:20150125
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม D | 🏟️ | Guinea
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Esta
+ dio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20150124-cameroon-guinea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150124T190000Z
+DTEND:20150124T204500Z
+SUMMARY:Cameroon 1-1 Guinea
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Estadio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20150128-cameroon-ivory-coast-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150128
+DTEND;VALUE=DATE:20150129
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม D | 🏟️ | Ivory Coast
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Esta
+ dio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20150128-cameroon-ivory-coast@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150128T180000Z
+DTEND:20150128T194500Z
+SUMMARY:Cameroon 0-1 Ivory Coast
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Estadio de Malabo\, Malabo
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170114-burkina-faso-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170114
+DTEND;VALUE=DATE:20170115
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | ✈️ | Burkina Faso
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170114-burkina-faso-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170114T190000Z
+DTEND:20170114T204500Z
+SUMMARY:Burkina Faso 1-1 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170118-cameroon-guinea-bissau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170118
+DTEND;VALUE=DATE:20170119
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | 🏟️ | Guinea-Bissau
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170118-cameroon-guinea-bissau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170118T190000Z
+DTEND:20170118T204500Z
+SUMMARY:Cameroon 2-1 Guinea-Bissau
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170122-cameroon-gabon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170122
+DTEND;VALUE=DATE:20170123
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | 🏟️ | Gabon
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170122-cameroon-gabon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170122T190000Z
+DTEND:20170122T204500Z
+SUMMARY:Cameroon 0-0 Gabon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170128-senegal-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170128
+DTEND;VALUE=DATE:20170129
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบก่อนรองชนะเลิศ | ✈️ |
+  Senegal
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de Franceville\, Franceville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170128-senegal-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170128T190000Z
+DTEND:20170128T204500Z
+SUMMARY:Senegal 0-0 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+ \nCameroon won 5–4 on penalties.
+LOCATION:Stade de Franceville\, Franceville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170202-cameroon-ghana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170202
+DTEND;VALUE=DATE:20170203
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบรองชนะเลิศ | 🏟️ | Ghana
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de Franceville\, Franceville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170202-cameroon-ghana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170202T190000Z
+DTEND:20170202T204500Z
+SUMMARY:Cameroon 2-0 Ghana
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de Franceville\, Franceville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170205-egypt-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170205
+DTEND;VALUE=DATE:20170206
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบชิงชนะเลิศ | ✈️ | Egypt
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20170205-egypt-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170205T190000Z
+DTEND:20170205T204500Z
+SUMMARY:Egypt 1-2 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de l'Amitié\, Libreville
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190625-cameroon-guinea-bissau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190625
+DTEND;VALUE=DATE:20190626
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | 🏟️ | Guinea-Bissau
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Isma
+ ilia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190625-cameroon-guinea-bissau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190625T170000Z
+DTEND:20190625T184500Z
+SUMMARY:Cameroon 2-0 Guinea-Bissau
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Ismailia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190629-cameroon-ghana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190629
+DTEND;VALUE=DATE:20190630
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | 🏟️ | Ghana
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Isma
+ ilia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190629-cameroon-ghana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190629T170000Z
+DTEND:20190629T184500Z
+SUMMARY:Cameroon 0-0 Ghana
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Ismailia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190702-benin-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190702
+DTEND;VALUE=DATE:20190703
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม F | ✈️ | Benin
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Isma
+ ilia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190702-benin-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190702T160000Z
+DTEND:20190702T174500Z
+SUMMARY:Benin 0-0 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Ismailia Stadium\, Ismailia
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190706-nigeria-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190706
+DTEND;VALUE=DATE:20190707
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบ 16 ทีม | ✈️ | Nigeria
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Alex
+ andria Stadium\, Alexandria
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20190706-nigeria-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190706T160000Z
+DTEND:20190706T174500Z
+SUMMARY:Nigeria 3-2 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Alexandria Stadium\, Alexandria
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220109-cameroon-burkina-faso-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220109
+DTEND;VALUE=DATE:20220110
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | 🏟️ | Burkina Faso
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Olem
+ be Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220109-cameroon-burkina-faso@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220109T160000Z
+DTEND:20220109T174500Z
+SUMMARY:Cameroon 2-1 Burkina Faso
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220113-cameroon-ethiopia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220113
+DTEND;VALUE=DATE:20220114
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | 🏟️ | Ethiopia
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Olem
+ be Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220113-cameroon-ethiopia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220113T160000Z
+DTEND:20220113T174500Z
+SUMMARY:Cameroon 4-1 Ethiopia
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220117-cape-verde-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220117
+DTEND;VALUE=DATE:20220118
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม A | ✈️ | Cape Verde
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Olem
+ be Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220117-cape-verde-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220117T160000Z
+DTEND:20220117T174500Z
+SUMMARY:Cape Verde 1-1 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220124-cameroon-comoros-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220124
+DTEND;VALUE=DATE:20220125
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบ 16 ทีม | 🏟️ | Comoros
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Olem
+ be Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220124-cameroon-comoros@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220124T190000Z
+DTEND:20220124T204500Z
+SUMMARY:Cameroon 2-1 Comoros
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220129-gambia-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220129
+DTEND;VALUE=DATE:20220130
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบก่อนรองชนะเลิศ | ✈️ |
+  Gambia
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Japo
+ ma Stadium\, Douala
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220129-gambia-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220129T160000Z
+DTEND:20220129T174500Z
+SUMMARY:Gambia 0-2 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Japoma Stadium\, Douala
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220203-cameroon-egypt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220203
+DTEND;VALUE=DATE:20220204
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบรองชนะเลิศ | 🏟️ | Egypt
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Olem
+ be Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220203-cameroon-egypt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220203T190000Z
+DTEND:20220203T204500Z
+SUMMARY:Cameroon 0-0 Egypt
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+ \nEgypt won 3–1 on penalties.
+LOCATION:Olembe Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220205-burkina-faso-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220205
+DTEND;VALUE=DATE:20220206
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | นัดชิงอันดับที่สาม | ✈
+ ️ | Burkina Faso
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+ \nสนาม: Ahmadou Ahidjo Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20220205-burkina-faso-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220205
+DTEND;VALUE=DATE:20220206
+SUMMARY:Burkina Faso 3-3 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+ \nCameroon won 5–3 on penalties.
+LOCATION:Ahmadou Ahidjo Stadium\, Yaoundé
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240115-cameroon-guinea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240115
+DTEND;VALUE=DATE:20240116
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม C | 🏟️ | Guinea
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Char
+ les Konan Banny Stadium\, Yamoussoukro
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240115-cameroon-guinea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240115T170000Z
+DTEND:20240115T184500Z
+SUMMARY:Cameroon 1-1 Guinea
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Charles Konan Banny Stadium\, Yamoussoukro
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240119-senegal-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240119
+DTEND;VALUE=DATE:20240120
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม C | ✈️ | Senegal
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Char
+ les Konan Banny Stadium\, Yamoussoukro
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240119-senegal-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240119T170000Z
+DTEND:20240119T184500Z
+SUMMARY:Senegal 3-1 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Charles Konan Banny Stadium\, Yamoussoukro
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240123-gambia-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240123
+DTEND;VALUE=DATE:20240124
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | กลุ่ม C | ✈️ | Gambia
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Stad
+ e de la Paix\, Bouaké
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240123-gambia-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240123T170000Z
+DTEND:20240123T184500Z
+SUMMARY:Gambia 2-3 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Stade de la Paix\, Bouaké
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240127-nigeria-cameroon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240127
+DTEND;VALUE=DATE:20240128
+SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
+ นส์ | รอบ 16 ทีม | ✈️ | Nigeria
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · แอฟ
+ ริกา คัพ ออฟ เนชันส์\nสนาม: Feli
+ x Houphouet Boigny Stadium\, Abidjan
+END:VEVENT
+BEGIN:VEVENT
+UID:afcon-20240127-nigeria-cameroon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240127T200000Z
+DTEND:20240127T214500Z
+SUMMARY:Nigeria 2-0 Cameroon
+DESCRIPTION:แอฟริกา คัพ ออฟ เนชันส์
+LOCATION:Felix Houphouet Boigny Stadium\, Abidjan
+END:VEVENT
+BEGIN:VEVENT
 UID:afcon-20251224-cameroon-gabon-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251224
 DTEND;VALUE=DATE:20251225
 SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
@@ -20,7 +505,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · แอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20251224-cameroon-gabon@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251224T200000Z
 DTEND:20251224T214500Z
 SUMMARY:Cameroon 1-0 Gabon
@@ -29,7 +514,7 @@ LOCATION:Adrar Stadium\, Agadir
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20251228-ivory-coast-cameroon-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251228
 DTEND;VALUE=DATE:20251229
 SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
@@ -40,7 +525,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · แอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20251228-ivory-coast-cameroon@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251228T200000Z
 DTEND:20251228T214500Z
 SUMMARY:Ivory Coast 1-1 Cameroon
@@ -49,7 +534,7 @@ LOCATION:Marrakesh Stadium\, Marrakesh
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20251231-mozambique-cameroon-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20251231
 DTEND;VALUE=DATE:20260101
 SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
@@ -60,7 +545,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20251231-mozambique-cameroon@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART:20251231T190000Z
 DTEND:20251231T204500Z
 SUMMARY:Mozambique 1-2 Cameroon
@@ -69,7 +554,7 @@ LOCATION:Adrar Stadium\, Agadir
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20260104-south-africa-cameroon-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260104
 DTEND;VALUE=DATE:20260105
 SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
@@ -80,7 +565,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20260104-south-africa-cameroon@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260104T190000Z
 DTEND:20260104T204500Z
 SUMMARY:South Africa 1-2 Cameroon
@@ -89,7 +574,7 @@ LOCATION:Al Medina Stadium\, Rabat
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20260109-cameroon-morocco-dia@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260109
 DTEND;VALUE=DATE:20260110
 SUMMARY:CAMEROON | แอฟริกา คัพ ออฟ เนชั
@@ -101,7 +586,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · แอฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:afcon-20260109-cameroon-morocco@sportcal
-DTSTAMP:20261211T112020Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260109T190000Z
 DTEND:20260109T204500Z
 SUMMARY:Cameroon 0-2 Morocco

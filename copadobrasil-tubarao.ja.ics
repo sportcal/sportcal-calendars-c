@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tubarão · コパ・ド・ブラジル
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20180201-tubarao-america-de-natal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180201
+DTEND;VALUE=DATE:20180202
+SUMMARY:TUBARÃO | コパ・ド・ブラジル | First Stage | 🏟️ | Am
+ érica de Natal 🇧🇷
+DESCRIPTION:キックオフ: 00:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Domingos Silveira Gonzales\, Tubarão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180201-tubarao-america-de-natal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180131T230000Z
+DTEND:20180201T004500Z
+SUMMARY:Tubarão 2-0 América de Natal
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Domingos Silveira Gonzales\, Tubarão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180221-atletico-paranaense-tubarao-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180221
+DTEND;VALUE=DATE:20180222
+SUMMARY:TUBARÃO | コパ・ド・ブラジル | Second Stage | ✈️ | At
+ lético Paranaense 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180221-atletico-paranaense-tubarao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180221T223000Z
+DTEND:20180222T001500Z
+SUMMARY:Atlético Paranaense 5-4 Tubarão
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Baixada\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-tubarao-brasil-de-pelotas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:TUBARÃO | コパ・ド・ブラジル | First Stage | 🏟️ | Br
+ asil de Pelotas 🇧🇷
+DESCRIPTION:キックオフ: 23:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Domingos Silveira Gonzales\, Tubarão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-tubarao-brasil-de-pelotas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190214T220000Z
+DTEND:20190214T234500Z
+SUMMARY:Tubarão 0-0 Brasil de Pelotas
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Domingos Silveira Gonzales\, Tubarão
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TuS Issel · महिला डीएफबी-पोका
+ ल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-dirmingen-tus-issel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:TUS ISSEL | महिला डीएफबी-पोकाल | 
+ पहला दौर | ✈️ | SV Dirmingen 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Sportplatz D
+ irmingen\, Eppelborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-dirmingen-tus-issel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T120000Z
+DTEND:20150823T134500Z
+SUMMARY:SV Dirmingen 3-3 TuS Issel
+DESCRIPTION:महिला डीएफबी-पोकाल\nTuS Issel w
+ on 4–2 on penalties.
+LOCATION:Sportplatz Dirmingen\, Eppelborn
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150926-sv-hegnach-tus-issel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150926
+DTEND;VALUE=DATE:20150927
+SUMMARY:TUS ISSEL | महिला डीएफबी-पोकाल | 
+ दूसरा दौर | ✈️ | SV Hegnach 🇩🇪
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Sportplatz H
+ egnach\, Waiblingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150926-sv-hegnach-tus-issel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150926T130000Z
+DTEND:20150926T144500Z
+SUMMARY:SV Hegnach 3-1 TuS Issel
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Sportplatz Hegnach\, Waiblingen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240817-fortuna-koln-tus-issel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+SUMMARY:TUS ISSEL | महिला डीएफबी-पोकाल | 
+ पहला दौर | ✈️ | Fortuna Köln 🇩🇪
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Merian Stadi
+ on\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240817-fortuna-koln-tus-issel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240817T143000Z
+DTEND:20240817T161500Z
+SUMMARY:Fortuna Köln 3-1 TuS Issel
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Merian Stadion\, Cologne
+END:VEVENT
+END:VCALENDAR

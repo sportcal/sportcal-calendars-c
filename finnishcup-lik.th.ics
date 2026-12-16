@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LIK · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20170813-lik-yllatys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170813
+DTEND;VALUE=DATE:20170814
+SUMMARY:LIK | ถ้วย ฟินแลนด์ | รอบที่ส
+ อง | 🏟️ | Yllätys 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Sävträsk UK N\, Liljendal
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170813-lik-yllatys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170813T120000Z
+DTEND:20170813T134500Z
+SUMMARY:LIK 2-2 Yllätys
+DESCRIPTION:ถ้วย ฟินแลนด์\nLIK won 7–4 on penalti
+ es.
+LOCATION:Sävträsk UK N\, Liljendal
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170912-lik-fc-honka-akatemia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170912
+DTEND;VALUE=DATE:20170913
+SUMMARY:LIK | ถ้วย ฟินแลนด์ | รอบที่ส
+ าม | 🏟️ | FC Honka/Akatemia 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Liljendalin urheilukenttä\, L
+ oviisa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170912-lik-fc-honka-akatemia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170912T150000Z
+DTEND:20170912T164500Z
+SUMMARY:LIK 0-9 FC Honka/Akatemia
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Liljendalin urheilukenttä\, Loviisa
+END:VEVENT
+END:VCALENDAR

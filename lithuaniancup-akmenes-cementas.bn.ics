@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Akmenės Cementas · লিথুয়ানিয়া ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-sirvena-akmenes-cementas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170429
+DTEND;VALUE=DATE:20170430
+SUMMARY:AKMENĖS CEMENTAS | লিথুয়ানিয়া কাপ 
+ | প্রথম রাউন্ড | ✈️ | Širvėna 🇱🇹
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Biržai Stadium
+ \, Biržai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170429-sirvena-akmenes-cementas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170429T100000Z
+DTEND:20170429T114500Z
+SUMMARY:Širvėna 2-3 Akmenės Cementas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Biržai Stadium\, Biržai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170526-akmenes-cementas-koralas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170526
+DTEND;VALUE=DATE:20170527
+SUMMARY:AKMENĖS CEMENTAS | লিথুয়ানিয়া কাপ 
+ | রাউন্ড অব 32 | 🏟️ | Koralas 🇱🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: Naujoji Akmenė
+  Stadium\, Naujoji Akmenė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170526-akmenes-cementas-koralas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170526T160000Z
+DTEND:20170526T174500Z
+SUMMARY:Akmenės Cementas 1-3 Koralas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:Naujoji Akmenė Stadium\, Naujoji Akmenė\, Lithuania
+END:VEVENT
+END:VCALENDAR

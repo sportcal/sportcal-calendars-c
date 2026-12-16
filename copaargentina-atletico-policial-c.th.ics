@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Policial (C) · โกปา อาร์เจน
+ ตินา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-atletico-policial-c-villa-cubas-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:ATLÉTICO POLICIAL (C) | โกปา อาร์เจนติ
+ นา | Regional Preliminary Round II | 🏟️ | Villa Cubas (C) 🇦
+ 🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: B
+ icentenario\, Catamarca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-atletico-policial-c-villa-cubas-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Atlético Policial (C) 0-2 Villa Cubas (C)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Bicentenario\, Catamarca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-atletico-policial-c-villa-cubas-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:ATLÉTICO POLICIAL (C) | โกปา อาร์เจนติ
+ นา | Round I | 🏟️ | Villa Cubas (C) 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Bicentenario Ciudad d
+ e Catamarca\, San Fernando del Valle de Catamarca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-atletico-policial-c-villa-cubas-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T003000Z
+DTEND:20141016T021500Z
+SUMMARY:Atlético Policial (C) 3-0 Villa Cubas (C)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Bicentenario Ciudad de Catamarca\, San Fernando del Valle de Catam
+ arca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-atletico-policial-c-juventud-alianza-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:ATLÉTICO POLICIAL (C) | โกปา อาร์เจนติ
+ นา | Round II | 🏟️ | Juventud Alianza 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 01:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Bicentenario Ciudad d
+ e Catamarca\, San Fernando del Valle de Catamarca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-atletico-policial-c-juventud-alianza@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T000000Z
+DTEND:20141030T014500Z
+SUMMARY:Atlético Policial (C) 2-0 Juventud Alianza
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Bicentenario Ciudad de Catamarca\, San Fernando del Valle de Catam
+ arca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-atletico-policial-c-atletico-concepcion-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:ATLÉTICO POLICIAL (C) | โกปา อาร์เจนติ
+ นา | Round III | 🏟️ | Atlético Concepción 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 01:45 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Bicentenario Ciudad d
+ e Catamarca\, San Fernando del Valle de Catamarca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-atletico-policial-c-atletico-concepcion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T004500Z
+DTEND:20141113T023000Z
+SUMMARY:Atlético Policial (C) 1-0 Atlético Concepción
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Bicentenario Ciudad de Catamarca\, San Fernando del Valle de Catam
+ arca\, Pcia. de Catamarca
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-sportivo-del-bono-atletico-policial-c-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:ATLÉTICO POLICIAL (C) | โกปา อาร์เจนติ
+ นา | Round IV | ✈️ | Sportivo Del Bono 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Juan Bautista Del Bon
+ o\, Rivadavia\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-sportivo-del-bono-atletico-policial-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141127T200000Z
+DTEND:20141127T214500Z
+SUMMARY:Sportivo Del Bono 1-0 Atlético Policial (C)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Juan Bautista Del Bono\, Rivadavia\, Pcia. de San Juan
+END:VEVENT
+END:VCALENDAR

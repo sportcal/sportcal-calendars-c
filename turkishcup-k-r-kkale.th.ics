@@ -7,8 +7,85 @@ X-WR-CALNAME:Kırıkkale · เตอร์กิชคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20240911-cank-r-k-r-kkale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240911
+DTEND;VALUE=DATE:20240912
+SUMMARY:KIRIKKALE | เตอร์กิชคัพ | รอบแรก 
+ | ✈️ | Çankırı 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Çankırı Atatürk\, Çankırı
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20240911-cank-r-k-r-kkale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240911T103000Z
+DTEND:20240911T121500Z
+SUMMARY:Çankırı 1-2 Kırıkkale
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Çankırı Atatürk\, Çankırı
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241008-zonguldakspor-k-r-kkale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241008
+DTEND;VALUE=DATE:20241009
+SUMMARY:KIRIKKALE | เตอร์กิชคัพ | รอบที่
+ สอง | ✈️ | Zonguldakspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Karaelmas Kemal Köksal\, Zongulda
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241008-zonguldakspor-k-r-kkale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241008T120000Z
+DTEND:20241008T134500Z
+SUMMARY:Zonguldakspor 2-4 Kırıkkale
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Karaelmas Kemal Köksal\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-k-r-kkale-yeni-malatyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:KIRIKKALE | เตอร์กิชคัพ | รอบที่
+ สาม | 🏟️ | Yeni Malatyaspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Başpınar\, Kirikkale
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241030-k-r-kkale-yeni-malatyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T103000Z
+DTEND:20241030T121500Z
+SUMMARY:Kırıkkale 2-0 Yeni Malatyaspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Başpınar\, Kirikkale
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-1461-trabzon-k-r-kkale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:KIRIKKALE | เตอร์กิชคัพ | รอบที่
+ สี่ | ✈️ | 1461 Trabzon 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Of İlçe\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-1461-trabzon-k-r-kkale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:1461 Trabzon 3-1 Kırıkkale
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Of İlçe\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20260916-k-r-kkale-k-rsehir-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:KIRIKKALE | เตอร์กิชคัพ | รอบแรก 
@@ -18,7 +95,7 @@ DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เตอ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20260916-k-r-kkale-k-rsehir@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T110000Z
 DTEND:20260916T124500Z
 SUMMARY:Kırıkkale 0-3 Kırşehir

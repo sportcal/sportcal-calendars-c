@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Samgurali Tskaltubo · 喬治亞盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:georgiancup-20130822-samgurali-tskaltubo-kolkheti-1913-poti-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130822
+DTEND;VALUE=DATE:20130823
+SUMMARY:SAMGURALI TSKALTUBO | 喬治亞盃 | First legs | 🏟️ | Kolkhet
+ i-1913 Poti 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: 26 May Stadium\, Tsqaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130822-samgurali-tskaltubo-kolkheti-1913-poti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130822
+DTEND;VALUE=DATE:20130823
+SUMMARY:Samgurali Tskaltubo 1-2 Kolkheti-1913 Poti
+DESCRIPTION:喬治亞盃
+LOCATION:26 May Stadium\, Tsqaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-kolkheti-1913-poti-samgurali-tskaltubo-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:SAMGURALI TSKALTUBO | 喬治亞盃 | Second legs | ✈️ | Kolkhet
+ i-1913 Poti 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20130917-kolkheti-1913-poti-samgurali-tskaltubo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Kolkheti-1913 Poti 1-0 Samgurali Tskaltubo
+DESCRIPTION:喬治亞盃
+LOCATION:Fazisi Stadium\, Poti
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-samgurali-tskaltubo-torpedo-kutaisi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:SAMGURALI TSKALTUBO | 喬治亞盃 | 第一輪 | 🏟️ | Torpedo 
+ Kutaisi 🇬🇪
+DESCRIPTION:喬治亞盃\n球場: Stadioni 26 Maisi\, Tskaltubo
+END:VEVENT
+BEGIN:VEVENT
+UID:georgiancup-20160823-samgurali-tskaltubo-torpedo-kutaisi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160823
+DTEND;VALUE=DATE:20160824
+SUMMARY:Samgurali Tskaltubo 1-4 Torpedo Kutaisi
+DESCRIPTION:喬治亞盃
+LOCATION:Stadioni 26 Maisi\, Tskaltubo
+END:VEVENT
+END:VCALENDAR

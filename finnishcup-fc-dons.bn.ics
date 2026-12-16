@@ -7,8 +7,84 @@ X-WR-CALNAME:FC Dons · ফিনল্যান্ড কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20230325-fc-samba-fc-dons-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC DONS | ফিনল্যান্ড কাপ | রাউন
+ ্ড 1 - Grup 2 | ✈️ | FC Samba 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-fc-samba-fc-dons@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC Samba 0-3 FC Dons
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230409-fc-dons-helsingin-ponnistus-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:FC DONS | ফিনল্যান্ড কাপ | রাউন
+ ্ড 2 - Grup 1 | 🏟️ | Helsingin Ponnistus/2 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Puotila\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230409-fc-dons-helsingin-ponnistus-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:FC Dons 3-2 Helsingin Ponnistus/2
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Puotila\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-fc-dons-tuusulan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:FC DONS | ফিনল্যান্ড কাপ | রাউন
+ ্ড 3 - Grup 1 | 🏟️ | Tuusulan Palloseura 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Tali\, Pitäjänmäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230506-fc-dons-tuusulan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230506
+DTEND;VALUE=DATE:20230507
+SUMMARY:FC Dons 1-2 Tuusulan Palloseura
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tali\, Pitäjänmäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-fc-dons-hps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240310
+DTEND;VALUE=DATE:20240311
+SUMMARY:FC DONS | ফিনল্যান্ড কাপ | রাউন
+ ্ড 1 - Grup 1 | 🏟️ | HPS 🇫🇮
+DESCRIPTION:কিকঅফ: 13:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240310-fc-dons-hps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240310T121500Z
+DTEND:20240310T140000Z
+SUMMARY:FC Dons 2-3 HPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260321-fc-dons-fc-kiffen-3-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:FC DONS | ফিনল্যান্ড কাপ | Group 1 (Capit
@@ -19,7 +95,7 @@ DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-fc-dons-fc-kiffen-3@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T170000Z
 DTEND:20260321T184500Z
 SUMMARY:FC Dons 0-5 FC Kiffen/3

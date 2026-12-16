@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Minsk · বেলারুশ সুপার কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org and ru.wikipedia.org)\, 
+ licensed under CC BY-SA 4.0
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:MINSK | বেলারুশ সুপার কাপ | ফাই
+ নাল | ✈️ | BATE Borisov 🇧🇾
+DESCRIPTION:বেলারুশ সুপার কাপ\nস্টে
+ ডিয়াম: Football Manege\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiansupercup-20140315-bate-borisov-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140315
+DTEND;VALUE=DATE:20140316
+SUMMARY:BATE Borisov 1-0 Minsk
+DESCRIPTION:বেলারুশ সুপার কাপ
+LOCATION:Football Manege\, Minsk
+END:VEVENT
+END:VCALENDAR

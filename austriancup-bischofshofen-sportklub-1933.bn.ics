@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bischofshofen Sportklub 1933 · অস্ট্রিয়া
+ ন কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20230722-fc-pinzgau-saalfelden-bischofshofen-sportklub-1933
+ -dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:BISCHOFSHOFEN SPORTKLUB 1933 | অস্ট্রিয়ান 
+ কাপ | প্রথম রাউন্ড | ✈️ | FC Pinzgau Saalf
+ elden 🇦🇹
+DESCRIPTION:কিকঅফ: 10:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sportanlage Brüge
+ rau\, Saalfelden
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230722-fc-pinzgau-saalfelden-bischofshofen-sportklub-1933
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T080000Z
+DTEND:20230722T094500Z
+SUMMARY:FC Pinzgau Saalfelden 3-2 Bischofshofen Sportklub 1933
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportanlage Brügerau\, Saalfelden
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-bischofshofen-sportklub-1933-tsv-hartberg-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:BISCHOFSHOFEN SPORTKLUB 1933 | অস্ট্রিয়ান 
+ কাপ | প্রথম রাউন্ড | 🏟️ | TSV Hartberg 
+ 🇦🇹
+DESCRIPTION:অস্ট্রিয়ান কাপ\nস্টেডি
+ য়াম: Sportplatz\, Bischofshofen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-bischofshofen-sportklub-1933-tsv-hartberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:Bischofshofen Sportklub 1933 1-11 TSV Hartberg
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportplatz\, Bischofshofen
+END:VEVENT
+END:VCALENDAR

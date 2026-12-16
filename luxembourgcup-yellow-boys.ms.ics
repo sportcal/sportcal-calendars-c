@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yellow Boys · Piala Luxembourg
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:YELLOW BOYS | Piala Luxembourg | Pusingan kedua | ✈️ | Young Bo
+ ys Diekirch 🇱🇺
+DESCRIPTION:Piala Luxembourg\nStadium: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Young Boys Diekirch 0-4 Yellow Boys
+DESCRIPTION:Piala Luxembourg
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:YELLOW BOYS | Piala Luxembourg | Pusingan 32 | ✈️ | Grevenmache
+ r 🇱🇺
+DESCRIPTION:Piala Luxembourg\nStadium: Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Grevenmacher 2-4 Yellow Boys
+DESCRIPTION:Piala Luxembourg\nSelepas masa tambahan.
+LOCATION:Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:YELLOW BOYS | Piala Luxembourg | Pusingan 16 | 🏟️ | Jeunesse C
+ anach 🇱🇺
+DESCRIPTION:Piala Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:Yellow Boys 3-2 Jeunesse Canach
+DESCRIPTION:Piala Luxembourg\nSelepas masa tambahan.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:YELLOW BOYS | Piala Luxembourg | Suku akhir | 🏟️ | UNA Strasse
+ n 🇱🇺
+DESCRIPTION:Piala Luxembourg\nStadium: Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:Yellow Boys 0-2 UNA Strassen
+DESCRIPTION:Piala Luxembourg
+LOCATION:Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+END:VCALENDAR

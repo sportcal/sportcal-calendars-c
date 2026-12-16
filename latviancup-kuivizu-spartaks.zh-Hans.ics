@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kuivižu Spartaks · 拉脱维亚杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20250517-kuivizu-spartaks-upesciema-warriors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:KUIVIŽU SPARTAKS | 拉脱维亚杯 | 第一轮 | 🏟️ | Upescie
+ ma Warriors 🇱🇻
+DESCRIPTION:拉脱维亚杯
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20250517-kuivizu-spartaks-upesciema-warriors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250517
+DTEND;VALUE=DATE:20250518
+SUMMARY:Kuivižu Spartaks 0-5 Upesciema Warriors
+DESCRIPTION:拉脱维亚杯
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,46 @@ X-WR-CALNAME:Oratório · 巴西盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20130411-oratorio-goias-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130411
+DTEND;VALUE=DATE:20130412
+SUMMARY:ORATÓRIO | 巴西盃 | 第一輪 - 首回合 | 🏟️ | Goiás 
+ 🇧🇷
+DESCRIPTION:開賽: 01:30 (Europe/Madrid) · 巴西盃\n球場: Estádio Gl
+ icério Marques\, Macapá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130411-oratorio-goias@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130410T233000Z
+DTEND:20130411T011500Z
+SUMMARY:Oratório 1-3 Goiás
+DESCRIPTION:巴西盃
+LOCATION:Estádio Glicério Marques\, Macapá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250227-oratorio-sao-jose-rs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:ORATÓRIO | 巴西盃 | 第一輪 | 🏟️ | São José-RS 🇧
+ 🇷
+DESCRIPTION:開賽: 00:00 (Europe/Madrid) · 巴西盃\n球場: Zerão\, Ma
+ capá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250227-oratorio-sao-jose-rs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250226T230000Z
+DTEND:20250227T004500Z
+SUMMARY:Oratório 1-3 São José-RS
+DESCRIPTION:巴西盃
+LOCATION:Zerão\, Macapá
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260225-tombense-oratorio-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:ORATÓRIO | 巴西盃 | 第二輪 | ✈️ | Tombense 🇧🇷
@@ -17,7 +55,7 @@ DESCRIPTION:開賽: 23:00 (Europe/Madrid) · 巴西盃\n球場: Almeidão\,
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260225-tombense-oratorio@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T220000Z
 DTEND:20260225T234500Z
 SUMMARY:Tombense 1-1 Oratório

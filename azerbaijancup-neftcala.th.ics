@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neftçala · ถ้วย อาเซอร์ไบจาน
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-khazar-lankaran-neftcala-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:NEFTÇALA | ถ้วย อาเซอร์ไบจาน | ร
+ อบที่สอง | ✈️ | Khazar Lankaran 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: Lankaran City Stad
+ ium\, Lankaran
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-khazar-lankaran-neftcala@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T110000Z
+DTEND:20131204T124500Z
+SUMMARY:Khazar Lankaran 4-0 Neftçala
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:Lankaran City Stadium\, Lankaran
+END:VEVENT
+END:VCALENDAR

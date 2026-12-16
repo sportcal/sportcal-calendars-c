@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saatli-Araz · ถ้วย อาเซอร์ไบจา
+ น
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20241012-shafa-baku-saatli-araz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241012
+DTEND;VALUE=DATE:20241013
+SUMMARY:SAATLI-ARAZ | ถ้วย อาเซอร์ไบจาน | 
+ รอบแรก | ✈️ | Shafa Baku 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20241012-shafa-baku-saatli-araz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241012T123000Z
+DTEND:20241012T141500Z
+SUMMARY:Shafa Baku 2-0 Saatli-Araz
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:ASK Arena\, Baku
+END:VEVENT
+END:VCALENDAR

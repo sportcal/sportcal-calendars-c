@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HAlku · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160128-halku-rips-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160128
+DTEND;VALUE=DATE:20160129
+SUMMARY:HALKU | ফিনল্যান্ড কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | RiPS 🇫🇮
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Söderkullan TN\, Sip
+ oo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160128-halku-rips@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160128T183000Z
+DTEND:20160128T201500Z
+SUMMARY:HAlku 0-5 RiPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Söderkullan TN\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-halku-asku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240316
+DTEND;VALUE=DATE:20240317
+SUMMARY:HALKU | ফিনল্যান্ড কাপ | রাউন্
+ ড 1 - Grup 5 | 🏟️ | AskU 🇫🇮
+DESCRIPTION:কিকঅফ: 12:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Monitoimihalli\, Jär
+ venpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240316-halku-asku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240316T111500Z
+DTEND:20240316T130000Z
+SUMMARY:HAlku 3-1 AskU
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240401-halku-njs-3-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240401
+DTEND;VALUE=DATE:20240402
+SUMMARY:HALKU | ফিনল্যান্ড কাপ | রাউন্
+ ড 2 - Grup 4 | 🏟️ | NJS/3 🇫🇮
+DESCRIPTION:কিকঅফ: 12:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Monitoimihalli\, Jär
+ venpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240401-halku-njs-3@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240401T101500Z
+DTEND:20240401T120000Z
+SUMMARY:HAlku 1-3 NJS/3
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Balears · কোপা দে লা রেইনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-balears-se-aem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:BALEARS | কোপা দে লা রেইনা | প্রথ
+ ম রাউন্ড | 🏟️ | SE AEM 🇪🇸
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Campo de Son Malfe
+ rit\, Palma de Mallorca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-balears-se-aem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T150000Z
+DTEND:20250910T164500Z
+SUMMARY:Balears 0-2 SE AEM
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Campo de Son Malferit\, Palma de Mallorca
+END:VEVENT
+END:VCALENDAR

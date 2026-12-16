@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lashyn · কাজাখস্তান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20140423-lashyn-spartak-semey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140423
+DTEND;VALUE=DATE:20140424
+SUMMARY:LASHYN | কাজাখস্তান কাপ | প্রথম
+  রাউন্ড | 🏟️ | Spartak Semey 🇰🇿
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Ortaliq Stadium\, Kar
+ atau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140423-lashyn-spartak-semey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140423T100000Z
+DTEND:20140423T114500Z
+SUMMARY:Lashyn 2-0 Spartak Semey
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Ortaliq Stadium\, Karatau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-shakhter-karagandy-lashyn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:LASHYN | কাজাখস্তান কাপ | দ্বিত
+ ীয় রাউন্ড | ✈️ | Shakhter Karagandy 🇰🇿
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Shakhtyor Stadium\, K
+ aragandy
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20140514-shakhter-karagandy-lashyn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140514T130000Z
+DTEND:20140514T144500Z
+SUMMARY:Shakhter Karagandy 3-0 Lashyn
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Shakhtyor Stadium\, Karagandy
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150329-lashyn-bolat-amt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150329
+DTEND;VALUE=DATE:20150330
+SUMMARY:LASHYN | কাজাখস্তান কাপ | প্রাথ
+ মিক পর্ব | 🏟️ | Bolat-AMT 🇰🇿
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Lashyn Stadium\, Tara
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150329-lashyn-bolat-amt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150329T090000Z
+DTEND:20150329T104500Z
+SUMMARY:Lashyn 0-2 Bolat-AMT
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Lashyn Stadium\, Taraz
+END:VEVENT
+END:VCALENDAR

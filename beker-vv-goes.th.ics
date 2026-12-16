@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VV Goes · เคเอ็นวีบี เบเกอร
+ ์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20210921-vv-goes-vv-dovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210921
+DTEND;VALUE=DATE:20210922
+SUMMARY:VV GOES | เคเอ็นวีบี เบเกอร์ | 
+ รอบเบื้องต้นที่สอง | 🏟️ | VV DOVO
+  🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark Het S
+ chenge\, Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210921-vv-goes-vv-dovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210921T180000Z
+DTEND:20210921T194500Z
+SUMMARY:VV Goes 1-2 VV DOVO
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark Het Schenge\, Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-vv-goes-usv-hercules-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:VV GOES | เคเอ็นวีบี เบเกอร์ | 
+ รอบเบื้องต้นแรก | 🏟️ | USV Hercules 
+ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark Het S
+ chenge\, Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-vv-goes-usv-hercules@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T180000Z
+DTEND:20240903T194500Z
+SUMMARY:VV Goes 2-4 USV Hercules
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark Het Schenge\, Goes
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250903-usv-hercules-vv-goes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:VV GOES | เคเอ็นวีบี เบเกอร์ | 
+ รอบเบื้องต้นแรก | ✈️ | USV Hercules 🇳
+ 🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250903-usv-hercules-vv-goes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T180000Z
+DTEND:20250903T194500Z
+SUMMARY:USV Hercules 4-0 VV Goes
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Utrecht
+END:VEVENT
+END:VCALENDAR

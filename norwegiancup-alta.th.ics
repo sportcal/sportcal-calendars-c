@@ -7,8 +7,674 @@ X-WR-CALNAME:Alta · นอร์เวย์คัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-lyngen-karnes-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Lyngen/Karnes 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Geitnes kunstgress\, Karnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-lyngen-karnes-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Lyngen/Karnes 1-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Geitnes kunstgress\, Karnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-mo-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120510
+DTEND;VALUE=DATE:20120511
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Mo 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Sagbakken kunstgress\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120510-mo-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120510T160000Z
+DTEND:20120510T174500Z
+SUMMARY:Mo 0-1 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Sagbakken kunstgress\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-alta-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-alta-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Alta 2-2 Bodø/Glimt
+DESCRIPTION:นอร์เวย์คัพ\nBodø/Glimt won 5–4 on pen
+ alties.
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-bossekop-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Bossekop 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-bossekop-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Bossekop 1-4 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-str-mmen-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Strømmen 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Strømmen Stadion\, Strømmen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-str-mmen-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T130000Z
+DTEND:20130501T144500Z
+SUMMARY:Strømmen 2-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Strømmen Stadion\, Strømmen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-alta-h-nefoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Hønefoss 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-alta-h-nefoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Alta 2-1 Hønefoss
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-haugesund-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สี
+ ่ | ✈️ | Haugesund 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-haugesund-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Haugesund 4-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Haugesund Stadion\, Haugesund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bossekop-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Bossekop 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-bossekop-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Bossekop 1-4 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-kongsvinger-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Kongsvinger 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-kongsvinger-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Kongsvinger 5-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-fl-ya-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Fløya 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Fløyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-fl-ya-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Fløya 1-0 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Fløyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160414-kirkenes-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160414
+DTEND;VALUE=DATE:20160415
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Kirkenes 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Kirkenes Stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160414-kirkenes-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160414T143000Z
+DTEND:20160414T161500Z
+SUMMARY:Kirkenes 2-5 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Kirkenes Stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160428-alta-finnsnes-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | 🏟️ | Finnsnes 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160428-alta-finnsnes@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160428T170000Z
+DTEND:20160428T184500Z
+SUMMARY:Alta 3-1 Finnsnes
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160505-alta-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160505
+DTEND;VALUE=DATE:20160506
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160505-alta-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160505T160000Z
+DTEND:20160505T174500Z
+SUMMARY:Alta 1-4 Bodø/Glimt
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-alta-senja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | 
+ 🏟️ | Senja 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-alta-senja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Alta 5-1 Senja
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-ullensaker-kisa-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Ullensaker/Kisa 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: UKI Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-ullensaker-kisa-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Ullensaker/Kisa 2-0 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:UKI Arena\, Jessheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bj-rnevatn-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Bjørnevatn 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Bjørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-bj-rnevatn-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T140000Z
+DTEND:20180418T154500Z
+SUMMARY:Bjørnevatn 0-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Bjørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-alta-tromsdalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | 🏟️ | Tromsdalen 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-alta-tromsdalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T160000Z
+DTEND:20180502T174500Z
+SUMMARY:Alta 3-1 Tromsdalen
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Tromsø 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T160000Z
+DTEND:20180509T174500Z
+SUMMARY:Alta 0-1 Tromsø
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-porsanger-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Porsanger 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Lakselv Kunstgress\, Lakselv
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-porsanger-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Porsanger 0-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Lakselv Kunstgress\, Lakselv
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-fl-ya-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Fløya 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Fløy Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-fl-ya-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Fløya 0-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Fløy Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190620-alta-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Stabæk 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190620-alta-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190620T160000Z
+DTEND:20190620T174500Z
+SUMMARY:Alta 1-4 Stabæk
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-skjerv-y-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Skjervøy 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-skjerv-y-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T133000Z
+DTEND:20210724T151500Z
+SUMMARY:Skjervøy 0-1 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | 🏟️ | Tromsø 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T120000Z
+DTEND:20210801T134500Z
+SUMMARY:Alta 3-1 Tromsø
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-alta-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210922-alta-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T160000Z
+DTEND:20210922T174500Z
+SUMMARY:Alta 1-2 Bodø/Glimt
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-bossekop-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220518
+DTEND;VALUE=DATE:20220519
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Bossekop 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: COOP Arena Kunstgress\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220518-bossekop-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220518T160000Z
+DTEND:20220518T174500Z
+SUMMARY:Bossekop 0-2 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:COOP Arena Kunstgress\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-tromsdalen-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Tromsdalen 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-tromsdalen-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T163000Z
+DTEND:20220622T181500Z
+SUMMARY:Tromsdalen 2-0 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230523-alta-bossekop-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230523
+DTEND;VALUE=DATE:20230524
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | 
+ 🏟️ | Bossekop 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230523-alta-bossekop@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230523T160000Z
+DTEND:20230523T174500Z
+SUMMARY:Alta 7-0 Bossekop
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-skjerv-y-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Skjervøy 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-skjerv-y-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Skjervøy 2-3 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Tromsø 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T160000Z
+DTEND:20230607T174500Z
+SUMMARY:Alta 0-1 Tromsø
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-kirkenes-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Kirkenes 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Kirkenes stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-kirkenes-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T150000Z
+DTEND:20240410T164500Z
+SUMMARY:Kirkenes 0-11 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Kirkenes stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-skjerv-y-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | ✈️ | Skjervøy 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-skjerv-y-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Skjervøy 0-1 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-alta-stab-k-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Stabæk 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-alta-stab-k@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T170000Z
+DTEND:20240501T184500Z
+SUMMARY:Alta 3-4 Stabæk
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Finnmarkshallen\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-bj-rnevatn-alta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
+ ️ | Bjørnevatn 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: Bjørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250412-bj-rnevatn-alta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250412T100000Z
+DTEND:20250412T114500Z
+SUMMARY:Bjørnevatn 0-11 Alta
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:Bjørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-alta-skeid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250424
+DTEND;VALUE=DATE:20250425
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
+ ง | 🏟️ | Skeid 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250424-alta-skeid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250424T160000Z
+DTEND:20250424T174500Z
+SUMMARY:Alta 3-0 Skeid
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-alta-kristiansund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250507
+DTEND;VALUE=DATE:20250508
+SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สา
+ ม | 🏟️ | Kristiansund 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
+ ์เวย์คัพ\nสนาม: SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250507-alta-kristiansund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250507T160000Z
+DTEND:20250507T174500Z
+SUMMARY:Alta 0-4 Kristiansund
+DESCRIPTION:นอร์เวย์คัพ
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-bossekop-alta-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:ALTA | นอร์เวย์คัพ | รอบแรก | ✈
@@ -18,7 +684,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · นอร
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-bossekop-alta@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Bossekop 1-2 Alta
@@ -27,7 +693,7 @@ LOCATION:COOP Arena Kunstgress\, Alta
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-alta-troms-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:ALTA | นอร์เวย์คัพ | รอบที่สอ
@@ -37,7 +703,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · นอร
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-alta-troms@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Alta 1-2 Tromsø

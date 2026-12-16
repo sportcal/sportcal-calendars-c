@@ -8,8 +8,45 @@ X-WR-CALNAME:Rodange 91 · ถ้วย ลักเซมเบิร์
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-kehlen-rodange-91-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:RODANGE 91 | ถ้วย ลักเซมเบิร์ก | 
+ รอบที่สอง | ✈️ | Kehlen 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-kehlen-rodange-91@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Kehlen 2-2 Rodange 91
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nRodange 91 w
+ on 4–1 on penalties. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231108-rodange-91-bettembourg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:RODANGE 91 | ถ้วย ลักเซมเบิร์ก | 
+ รอบ 32 ทีม | 🏟️ | Bettembourg 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Jos Philippart
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231108-rodange-91-bettembourg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231108
+DTEND;VALUE=DATE:20231109
+SUMMARY:Rodange 91 3-4 Bettembourg
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Jos Philippart
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-schieren-rodange-91-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:RODANGE 91 | ถ้วย ลักเซมเบิร์ก | 
@@ -19,7 +56,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-jeunesse-schieren-rodange-91@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Jeunesse Schieren 0-0 Rodange 91
@@ -29,7 +66,7 @@ LOCATION:Terrain Am Ge'er
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-rodange-91-koeppchen-wormeldange-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:RODANGE 91 | ถ้วย ลักเซมเบิร์ก | 
@@ -39,7 +76,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261107-rodange-91-koeppchen-wormeldange@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:Rodange 91 3-3 Koeppchen Wormeldange
@@ -49,7 +86,7 @@ LOCATION:Stade Jos Philippart
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-daring-echternach-rodange-91-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:RODANGE 91 | ถ้วย ลักเซมเบิร์ก | 
@@ -59,7 +96,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261213-daring-echternach-rodange-91@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Daring Echternach 0-4 Rodange 91

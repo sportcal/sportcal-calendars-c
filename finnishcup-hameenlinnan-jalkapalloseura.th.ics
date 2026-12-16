@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hämeenlinnan Jalkapalloseura · ถ้วย ฟินแล
+ นด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220414-tampere-united-hameenlinnan-jalkapalloseura-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220414
+DTEND;VALUE=DATE:20220415
+SUMMARY:HÄMEENLINNAN JALKAPALLOSEURA | ถ้วย ฟินแลนด
+ ์ | รอบที่สาม - Grup 1 | ✈️ | Tampere United 🇫
+ 🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Kaupin urheilukeskus 3\, Tampe
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220414-tampere-united-hameenlinnan-jalkapalloseura@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20220414T150000Z
+DTEND:20220414T164500Z
+SUMMARY:Tampere United 1-3 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kaupin urheilukeskus 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:HÄMEENLINNAN JALKAPALLOSEURA | ถ้วย ฟินแลนด
+ ์ | รอบที่สี่ - Grup 1 | ✈️ | Piikkiön Palloseura
+  🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: POP-Areena\, Piikkiö\, Kaarin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-piikkion-palloseura-hameenlinnan-jalkapalloseura@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T153000Z
+DTEND:20220503T171500Z
+SUMMARY:Piikkiön Palloseura 1-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:ถ้วย ฟินแลนด์\nHämeenlinnan Jalkapallo
+ seura won 5–3 on penalties.
+LOCATION:POP-Areena\, Piikkiö\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-hameenlinnan-jalkapalloseura-fc-kiffen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:HÄMEENLINNAN JALKAPALLOSEURA | ถ้วย ฟินแลนด
+ ์ | รอบที่ห้า | 🏟️ | FC Kiffen 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Pullerin tekonurmi\, Hämeenli
+ nna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-hameenlinnan-jalkapalloseura-fc-kiffen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220525T153000Z
+DTEND:20220525T171500Z
+SUMMARY:Hämeenlinnan Jalkapalloseura 2-0 FC Kiffen
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Pullerin tekonurmi\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230425-ace-hameenlinnan-jalkapalloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:HÄMEENLINNAN JALKAPALLOSEURA | ถ้วย ฟินแลนด
+ ์ | รอบที่ 3 - Grup 2 | ✈️ | ACE 🇫🇮
+DESCRIPTION:ถ้วย ฟินแลนด์\nสนาม: Kauppi\, T
+ ampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230425-ace-hameenlinnan-jalkapalloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:ACE 0-4 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:HÄMEENLINNAN JALKAPALLOSEURA | ถ้วย ฟินแลนด
+ ์ | รอบที่ 4 - Grup 2 | ✈️ | FC Jazz 🇫🇮
+DESCRIPTION:ถ้วย ฟินแลนด์\nสนาม: Pori Stadi
+ um\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-fc-jazz-hameenlinnan-jalkapalloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:FC Jazz 4-1 Hämeenlinnan Jalkapalloseura
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+END:VCALENDAR

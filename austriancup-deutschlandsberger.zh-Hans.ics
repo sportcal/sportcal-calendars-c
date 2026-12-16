@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Deutschlandsberger · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170715-deutschlandsberger-rb-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170715
+DTEND;VALUE=DATE:20170716
+SUMMARY:DEUTSCHLANDSBERGER | 奥地利杯 | 第一轮 | 🏟️ | RB Salzbu
+ rg 🇦🇹
+DESCRIPTION:开赛: 10:00 (Europe/Madrid) · 奥地利杯\n球场: Koralmst
+ adion\, Deutschlandsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170715-deutschlandsberger-rb-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170715T080000Z
+DTEND:20170715T094500Z
+SUMMARY:Deutschlandsberger 0-7 RB Salzburg
+DESCRIPTION:奥地利杯
+LOCATION:Koralmstadion\, Deutschlandsberg
+END:VEVENT
+END:VCALENDAR

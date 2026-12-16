@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASK Elektra · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20190719-atsv-wolfsberg-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:ASK ELEKTRA | অস্ট্রিয়ান কাপ | প্
+ রথম রাউন্ড | ✈️ | ATSV Wolfsberg 🇦🇹
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: ATSV Arena\, Wolfs
+ berg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-atsv-wolfsberg-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190719T180000Z
+DTEND:20190719T194500Z
+SUMMARY:ATSV Wolfsberg 4-1 ASK Elektra
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:ATSV Arena\, Wolfsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200922
+DTEND;VALUE=DATE:20200923
+SUMMARY:ASK ELEKTRA | অস্ট্রিয়ান কাপ | প্
+ রথম রাউন্ড | ✈️ | SC Weiz 🇦🇹
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Stadion Weiz\, Wei
+ z
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200922-sc-weiz-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200922T173000Z
+DTEND:20200922T191500Z
+SUMMARY:SC Weiz 0-1 ASK Elektra
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Stadion Weiz\, Weiz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201016
+DTEND;VALUE=DATE:20201017
+SUMMARY:ASK ELEKTRA | অস্ট্রিয়ান কাপ | দ্
+ বিতীয় রাউন্ড | ✈️ | SV Horn 🇦🇹
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sparkasse Horn Are
+ na\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201016T173000Z
+DTEND:20201016T191500Z
+SUMMARY:SV Horn 0-3 ASK Elektra
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201216-lask-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201216
+DTEND;VALUE=DATE:20201217
+SUMMARY:ASK ELEKTRA | অস্ট্রিয়ান কাপ | তৃ
+ তীয় রাউন্ড | ✈️ | LASK 🇦🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Linzer Stadion\, L
+ inz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201216-lask-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201216T170000Z
+DTEND:20201216T184500Z
+SUMMARY:LASK 3-0 ASK Elektra
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+END:VCALENDAR

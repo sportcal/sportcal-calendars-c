@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dornbirn 1913 · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20190719-wiener-sc-dornbirn-1913-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:DORNBIRN 1913 | অস্ট্রিয়ান কাপ | প
+ ্রথম রাউন্ড | ✈️ | Wiener SC 🇦🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Sportclub-Platz\, 
+ Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-wiener-sc-dornbirn-1913@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190719T183000Z
+DTEND:20190719T201500Z
+SUMMARY:Wiener SC 2-6 Dornbirn 1913
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Sportclub-Platz\, Wien
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-st-anna-dornbirn-1913-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:DORNBIRN 1913 | অস্ট্রিয়ান কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | St. Anna 🇦🇹
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Bollwerk-Arena\, A
+ igen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-st-anna-dornbirn-1913@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190924T113000Z
+DTEND:20190924T131500Z
+SUMMARY:St. Anna 2-0 Dornbirn 1913
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Bollwerk-Arena\, Aigen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BSV Grün-Weiss Neukölln · เดเอฟเบโพคา
+ ลหญิง
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20200919-bsv-grun-weiss-neukolln-sv-meppen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200919
+DTEND;VALUE=DATE:20200920
+SUMMARY:BSV GRÜN-WEISS NEUKÖLLN | เดเอฟเบโพคาลห
+ ญิง | รอบแรก | 🏟️ | SV Meppen 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง\nสนาม: Volkspark Mariendor
+ f\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20200919-bsv-grun-weiss-neukolln-sv-meppen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200919T120000Z
+DTEND:20200919T134500Z
+SUMMARY:BSV Grün-Weiss Neukölln 0-9 SV Meppen
+DESCRIPTION:เดเอฟเบโพคาลหญิง
+LOCATION:Volkspark Mariendorf\, Berlin
+END:VEVENT
+END:VCALENDAR

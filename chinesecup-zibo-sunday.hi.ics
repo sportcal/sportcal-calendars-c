@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zibo Sunday · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-dongguan-nancheng-zibo-sunday-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:ZIBO SUNDAY | एफए कप | पहला दौर | ✈️ | 
+ Dongguan Nancheng 🇨🇳
+DESCRIPTION:किकऑफ़: 10:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Dongguan Nancheng Sports Park\, D
+ ongguan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-dongguan-nancheng-zibo-sunday@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T080000Z
+DTEND:20130526T094500Z
+SUMMARY:Dongguan Nancheng 3-0 Zibo Sunday
+DESCRIPTION:चीनी एफए कप
+LOCATION:Dongguan Nancheng Sports Park\, Dongguan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-shaanxi-laochenggen-zibo-sunday-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140331
+DTEND;VALUE=DATE:20140401
+SUMMARY:ZIBO SUNDAY | एफए कप | पहला दौर | ✈️ | 
+ Shaanxi Laochenggen 🇨🇳
+DESCRIPTION:किकऑफ़: 09:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140331-shaanxi-laochenggen-zibo-sunday@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140331T070000Z
+DTEND:20140331T084500Z
+SUMMARY:Shaanxi Laochenggen 7-0 Zibo Sunday
+DESCRIPTION:चीनी एफए कप
+LOCATION:Shaanxi Province Stadium\, Xi'an
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strathspey · Cúp Scotland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20160924-beith-juniors-strathspey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160924
+DTEND;VALUE=DATE:20160925
+SUMMARY:STRATHSPEY | Cúp Scotland | Vòng thứ nhất | ✈️ | Beith Ju
+ niors 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Scotland\nSâ
+ n vận động: Bellsdale Park\, Beith
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20160924-beith-juniors-strathspey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160924T140000Z
+DTEND:20160924T154500Z
+SUMMARY:Beith Juniors 6-0 Strathspey
+DESCRIPTION:Cúp Scotland
+LOCATION:Bellsdale Park\, Beith
+END:VEVENT
+END:VCALENDAR

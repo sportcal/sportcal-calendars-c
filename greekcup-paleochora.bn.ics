@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paleochora · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20180826-ethnikos-piraeus-paleochora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180826
+DTEND;VALUE=DATE:20180827
+SUMMARY:PALEOCHORA | গ্রিক কাপ | Qualifying rounds | ✈️
+  | Ethnikos Piraeus 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Grigoris Lambrakis Stadium\, Kalli
+ thea
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180826-ethnikos-piraeus-paleochora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180826T140000Z
+DTEND:20180826T154500Z
+SUMMARY:Ethnikos Piraeus 3-1 Paleochora
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Grigoris Lambrakis Stadium\, Kallithea
+END:VEVENT
+END:VCALENDAR

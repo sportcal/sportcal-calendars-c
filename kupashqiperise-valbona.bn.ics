@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Valbona · আলবেনিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-burreli-valbona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:VALBONA | আলবেনিয়া কাপ | রাউন্
+ ড অব 64 | ✈️ | Burreli 🇦🇱
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · আলবেনিয
+ ়া কাপ\nস্টেডিয়াম: Liri Ballabani Stadium\,
+  Burrel
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-burreli-valbona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Burreli 1-1 Valbona
+DESCRIPTION:আলবেনিয়া কাপ\nBurreli won 5–4 on pen
+ alties.
+LOCATION:Liri Ballabani Stadium\, Burrel
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-valbona-beselidhja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:VALBONA | আলবেনিয়া কাপ | রাউন্
+ ড অব 64 | 🏟️ | Besëlidhja 🇦🇱
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · আলবেনিয
+ ়া কাপ\nস্টেডিয়াম: Internacional Complex\, 
+ Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-valbona-beselidhja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Valbona 1-0 Besëlidhja
+DESCRIPTION:আলবেনিয়া কাপ
+LOCATION:Internacional Complex\, Pezë Helmës
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-erzeni-valbona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:VALBONA | আলবেনিয়া কাপ | রাউন্
+ ড অব 32 | ✈️ | Erzeni 🇦🇱
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · আলবেনিয
+ ়া কাপ\nস্টেডিয়াম: Tofik Jashari Stadium\, 
+ Shijak
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-erzeni-valbona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241120T120000Z
+DTEND:20241120T134500Z
+SUMMARY:Erzeni 2-1 Valbona
+DESCRIPTION:আলবেনিয়া কাপ
+LOCATION:Tofik Jashari Stadium\, Shijak
+END:VEVENT
+END:VCALENDAR

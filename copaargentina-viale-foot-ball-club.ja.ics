@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viale Foot-Ball Club · コパ・アルヘンティーナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20141030-viale-foot-ball-club-belgrano-p-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:VIALE FOOT-BALL CLUB | コパ・アルヘンティーナ | Round II
+  | 🏟️ | Belgrano (P) 🇦🇷
+DESCRIPTION:キックオフ: 01:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: La Loma\, Viale\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-viale-foot-ball-club-belgrano-p@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T000000Z
+DTEND:20141030T014500Z
+SUMMARY:Viale Foot-Ball Club 1-0 Belgrano (P)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:La Loma\, Viale\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-viale-foot-ball-club-colegiales-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:VIALE FOOT-BALL CLUB | コパ・アルヘンティーナ | Round II
+ I | 🏟️ | Colegiales (C) 🇦🇷
+DESCRIPTION:キックオフ: 01:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: La Loma\, Viale\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-viale-foot-ball-club-colegiales-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T000000Z
+DTEND:20141113T014500Z
+SUMMARY:Viale Foot-Ball Club 2-1 Colegiales (C)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:La Loma\, Viale\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141126-ferroviario-c-viale-foot-ball-club-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141126
+DTEND;VALUE=DATE:20141127
+SUMMARY:VIALE FOOT-BALL CLUB | コパ・アルヘンティーナ | Round IV
+  | ✈️ | Ferroviario (C) 🇦🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Juan Carlos Vallejos\, Corrientes\, Pcia. d
+ e Corrientes
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141126-ferroviario-c-viale-foot-ball-club@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141126T200000Z
+DTEND:20141126T214500Z
+SUMMARY:Ferroviario (C) 1-1 Viale Foot-Ball Club
+DESCRIPTION:コパ・アルヘンティーナ\nViale Foot-Ball Club won 3
+ –2 on penalties.
+LOCATION:Juan Carlos Vallejos\, Corrientes\, Pcia. de Corrientes
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141205-gimnasia-y-esgrima-cdu-viale-foot-ball-club-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141205
+DTEND;VALUE=DATE:20141206
+SUMMARY:VIALE FOOT-BALL CLUB | コパ・アルヘンティーナ | Regional
+  Final Stage | ✈️ | Gimnasia y Esgrima (CdU) 🇦🇷
+DESCRIPTION:キックオフ: 01:15 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Manuel y Ramón Núñez\, Concepción del U
+ ruguay\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141205-gimnasia-y-esgrima-cdu-viale-foot-ball-club@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141205T001500Z
+DTEND:20141205T020000Z
+SUMMARY:Gimnasia y Esgrima (CdU) 0-1 Viale Foot-Ball Club
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Manuel y Ramón Núñez\, Concepción del Uruguay\, Pcia. de Entre
+  Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150521-san-lorenzo-viale-foot-ball-club-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150521
+DTEND;VALUE=DATE:20150522
+SUMMARY:VIALE FOOT-BALL CLUB | コパ・アルヘンティーナ | ラウ
+ ンド64 | ✈️ | San Lorenzo 🇦🇷
+DESCRIPTION:キックオフ: 02:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Estadio Antonio Romero\, Formosa\, Pcia. de
+  Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150521-san-lorenzo-viale-foot-ball-club@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150521T000000Z
+DTEND:20150521T014500Z
+SUMMARY:San Lorenzo 3-0 Viale Foot-Ball Club
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+END:VCALENDAR

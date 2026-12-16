@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Detonit · 북마케도니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20210915-detonit-makedonija-g-p-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210915
+DTEND;VALUE=DATE:20210916
+SUMMARY:DETONIT | 북마케도니아 컵 | 첫 번째 라운드 | 🏟️ |
+  Makedonija G.P. 🇲🇰
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 북마케도니아 컵\n경
+ 기장: Gradski stadion\, Radovish
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20210915-detonit-makedonija-g-p@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210915T130000Z
+DTEND:20210915T144500Z
+SUMMARY:Detonit 0-3 Makedonija G.P.
+DESCRIPTION:북마케도니아 컵
+LOCATION:Gradski stadion\, Radovish
+END:VEVENT
+END:VCALENDAR

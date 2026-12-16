@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Höchst · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20140712-hochst-mattersburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140712
+DTEND;VALUE=DATE:20140713
+SUMMARY:HÖCHST | ऑस्ट्रियाई कप | पहला द
+ ौर | 🏟️ | Mattersburg 🇦🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Rheinaustadion\, Höchst
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140712-hochst-mattersburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140712T150000Z
+DTEND:20140712T164500Z
+SUMMARY:Höchst 1-2 Mattersburg
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Rheinaustadion\, Höchst
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nikarm · ถ้วย อาร์เมเนีย
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniancup-20231006-syunik-nikarm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231006
+DTEND;VALUE=DATE:20231007
+SUMMARY:NIKARM | ถ้วย อาร์เมเนีย | รอบแ
+ รก | ✈️ | Syunik 🇦🇲
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย อาร์เมเนีย\nสนาม: Gandzasar Stadium\, Kapa
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231006-syunik-nikarm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231006T100000Z
+DTEND:20231006T114500Z
+SUMMARY:Syunik 7-0 Nikarm
+DESCRIPTION:ถ้วย อาร์เมเนีย
+LOCATION:Gandzasar Stadium\, Kapan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240822-nikarm-syunik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240822
+DTEND;VALUE=DATE:20240823
+SUMMARY:NIKARM | ถ้วย อาร์เมเนีย | รอบแ
+ รก | 🏟️ | Syunik 🇦🇲
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · ถ้ว
+ ย อาร์เมเนีย\nสนาม: Vanadzor City Stadium\, 
+ Vanadzor
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240822-nikarm-syunik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240822T123000Z
+DTEND:20240822T141500Z
+SUMMARY:Nikarm 0-11 Syunik
+DESCRIPTION:ถ้วย อาร์เมเนีย
+LOCATION:Vanadzor City Stadium\, Vanadzor
+END:VEVENT
+END:VCALENDAR

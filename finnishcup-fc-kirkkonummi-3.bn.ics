@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Kirkkonummi/3 · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220306-fc-kirkkonummi-3-pps-old-stars-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:FC KIRKKONUMMI/3 | ফিনল্যান্ড কাপ | প
+ ্রথম রাউন্ড - Grup 3 | 🏟️ | PPS/Old Stars 🇫
+ 🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Urheilupuisto\, Kirkk
+ onummi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-fc-kirkkonummi-3-pps-old-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T170000Z
+DTEND:20220306T184500Z
+SUMMARY:FC Kirkkonummi/3 0-2 PPS/Old Stars
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Urheilupuisto\, Kirkkonummi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-fc-kirkkonummi-3-akilles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC KIRKKONUMMI/3 | ফিনল্যান্ড কাপ | র
+ াউন্ড 1 - Grup 5 | 🏟️ | Akilles 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Urheilupuisto\, Kirkkonummi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-fc-kirkkonummi-3-akilles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC Kirkkonummi/3 3-8 Akilles
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Urheilupuisto\, Kirkkonummi
+END:VEVENT
+END:VCALENDAR

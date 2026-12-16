@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spouwen-Mopertingen · Piala Belgium
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SPOUWEN-MOPERTINGEN | Piala Belgium | Pusingan kelima | 🏟️ | O
+ osterzonen Oosterwijk 🇧🇪
+DESCRIPTION:Piala Belgium\nStadium: Complex Blookstraat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Spouwen-Mopertingen 3-2 Oosterzonen Oosterwijk
+DESCRIPTION:Piala Belgium
+LOCATION:Complex Blookstraat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-anderlecht-spouwen-mopertingen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:SPOUWEN-MOPERTINGEN | Piala Belgium | 6th Round | ✈️ | Anderlec
+ ht 🇧🇪
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Belgium\nStadium: Co
+ nstant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-anderlecht-spouwen-mopertingen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T180000Z
+DTEND:20150923T194500Z
+SUMMARY:Anderlecht 3-1 Spouwen-Mopertingen
+DESCRIPTION:Piala Belgium
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+END:VCALENDAR

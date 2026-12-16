@@ -8,8 +8,47 @@ X-WR-CALNAME:Hollandia · เคเอ็นวีบี เบเกอร
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:beker-20130828-4-dvs-33-hollandia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:HOLLANDIA | เคเอ็นวีบี เบเกอร์ | 
+ รอบแรก | ✈️ | DVS '33 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: DVS'33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130828-4-dvs-33-hollandia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T180000Z
+DTEND:20130828T194500Z
+SUMMARY:DVS '33 4-1 Hollandia
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:DVS'33\, Ermelo
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-hollandia-acv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:HOLLANDIA | เคเอ็นวีบี เบเกอร์ | 
+ รอบเบื้องต้นแรก | 🏟️ | ACV 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Juliana Sportpa
+ rk\, Hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-hollandia-acv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210814T150000Z
+DTEND:20210814T164500Z
+SUMMARY:Hollandia 1-5 ACV
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Juliana Sportpark\, Hoorn
+END:VEVENT
+BEGIN:VEVENT
 UID:beker-20260902-hollandia-6-halsteren-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:HOLLANDIA | เคเอ็นวีบี เบเกอร์ | 
@@ -20,7 +59,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
 END:VEVENT
 BEGIN:VEVENT
 UID:beker-20260902-hollandia-6-halsteren@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T180000Z
 DTEND:20260902T194500Z
 SUMMARY:Hollandia 2-2 Halsteren

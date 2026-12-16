@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lincoln United · 女子FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LINCOLN UNITED | 女子FAカップ | First round proper | ✈️ | 
+ Shifnal Town 🇬🇧
+DESCRIPTION:女子FAカップ\nスタジアム: Acoustafoam Stadium\, Shifn
+ al
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shifnal-town-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shifnal Town 0-4 Lincoln United
+DESCRIPTION:女子FAカップ
+LOCATION:Acoustafoam Stadium\, Shifnal
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:LINCOLN UNITED | 女子FAカップ | Second round proper | ✈️ |
+  West Bromwich Albion 🇬🇧
+DESCRIPTION:女子FAカップ\nスタジアム: Coles Lane\, Sutton Coldfie
+ ld
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-west-bromwich-albion-lincoln-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:West Bromwich Albion 4-1 Lincoln United
+DESCRIPTION:女子FAカップ
+LOCATION:Coles Lane\, Sutton Coldfield
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LINCOLN UNITED | 女子FAカップ | First round proper | 🏟️ |
+  Loughborough Lightning 🇬🇧
+DESCRIPTION:女子FAカップ\nスタジアム: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-lincoln-united-loughborough-lightning@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Lincoln United 1-2 Loughborough Lightning
+DESCRIPTION:女子FAカップ
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LINCOLN UNITED | 女子FAカップ | First round proper | 🏟️ |
+  Stourbridge 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · 女子FAカップ\n
+ スタジアム: Ashby Avenue\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-lincoln-united-stourbridge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Lincoln United 1-3 Stourbridge
+DESCRIPTION:女子FAカップ
+LOCATION:Ashby Avenue\, Lincoln
+END:VEVENT
+END:VCALENDAR

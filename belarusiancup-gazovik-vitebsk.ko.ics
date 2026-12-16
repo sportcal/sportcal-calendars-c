@@ -7,8 +7,61 @@ X-WR-CALNAME:Gazovik Vitebsk · 벨라루스 컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20210509-prodtsentr-vitebsk-gazovik-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210509
+DTEND;VALUE=DATE:20210510
+SUMMARY:GAZOVIK VITEBSK | 벨라루스 컵 | 예비 라운드 | ✈️ | Pr
+ odtsentr Vitebsk 🇧🇾
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 벨라루스 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-prodtsentr-vitebsk-gazovik-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210509T100000Z
+DTEND:20210509T114500Z
+SUMMARY:Prodtsentr Vitebsk 0-2 Gazovik Vitebsk
+DESCRIPTION:벨라루스 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-postavy-gazovik-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210522
+DTEND;VALUE=DATE:20210523
+SUMMARY:GAZOVIK VITEBSK | 벨라루스 컵 | 첫 번째 라운드 | ✈️ 
+ | Postavy 🇧🇾
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 벨라루스 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210522-postavy-gazovik-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210522T110000Z
+DTEND:20210522T124500Z
+SUMMARY:Postavy 0-1 Gazovik Vitebsk
+DESCRIPTION:벨라루스 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:GAZOVIK VITEBSK | 벨라루스 컵 | 두 번째 라운드 | 🏟️
+  | Naftan Novopolotsk 🇧🇾
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 벨라루스 컵\n경기장
+ : Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-gazovik-vitebsk-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T120000Z
+DTEND:20210529T134500Z
+SUMMARY:Gazovik Vitebsk 1-8 Naftan Novopolotsk
+DESCRIPTION:벨라루스 컵
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260503-gazovik-vitebsk-miory-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260503
 DTEND;VALUE=DATE:20260504
 SUMMARY:GAZOVIK VITEBSK | 벨라루스 컵 | 두 번째 라운드 - Vitebsk
@@ -18,7 +71,7 @@ DESCRIPTION:킥오프: 05:00 (Europe/Madrid) · 벨라루스 컵\n경기장
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260503-gazovik-vitebsk-miory@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260503T030000Z
 DTEND:20260503T044500Z
 SUMMARY:Gazovik Vitebsk 1-0 Miory
@@ -27,7 +80,7 @@ LOCATION:Vitebsk Sports Club\, Vitebsk
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-gazovik-vitebsk-volna-pinsk-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:GAZOVIK VITEBSK | 벨라루스 컵 | 세 번째 라운드 | 🏟️
@@ -37,7 +90,7 @@ DESCRIPTION:킥오프: 05:00 (Europe/Madrid) · 벨라루스 컵\n경기장
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-gazovik-vitebsk-volna-pinsk@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260527T030000Z
 DTEND:20260527T044500Z
 SUMMARY:Gazovik Vitebsk 1-4 Volna Pinsk

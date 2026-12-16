@@ -7,8 +7,46 @@ X-WR-CALNAME:Gandzasar · 亚美尼亚杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:armeniancup-20181024-ararat-armenia-gandzasar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:GANDZASAR | 亚美尼亚杯 | Quarter–finals | ✈️ | Ararat-Ar
+ menia 🇦🇲
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 亚美尼亚杯\n球场: Vazge
+ n Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181024-ararat-armenia-gandzasar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181024T140000Z
+DTEND:20181024T154500Z
+SUMMARY:Ararat-Armenia 1-1 Gandzasar
+DESCRIPTION:亚美尼亚杯
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181107-gandzasar-ararat-armenia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181107
+DTEND;VALUE=DATE:20181108
+SUMMARY:GANDZASAR | 亚美尼亚杯 | Quarter–finals | 🏟️ | Ararat-A
+ rmenia 🇦🇲
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 亚美尼亚杯\n球场: Yerev
+ an Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181107-gandzasar-ararat-armenia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181107T140000Z
+DTEND:20181107T154500Z
+SUMMARY:Gandzasar 0-1 Ararat-Armenia
+DESCRIPTION:亚美尼亚杯
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniancup-20261026-van-gandzasar-dia@sportcal
-DTSTAMP:20261212T025252Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:GANDZASAR | 亚美尼亚杯 | 16强赛 | ✈️ | Van 🇦🇲
@@ -17,7 +55,7 @@ DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 亚美尼亚杯\n球场: City
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261026-van-gandzasar@sportcal
-DTSTAMP:20261212T025252Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261026T110000Z
 DTEND:20261026T124500Z
 SUMMARY:Van 2-1 Gandzasar

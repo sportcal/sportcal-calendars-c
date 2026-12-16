@@ -7,8 +7,181 @@ X-WR-CALNAME:Haddington Athletic · スコティッシュカップ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20201212-bsc-glasgow-haddington-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201212
+DTEND;VALUE=DATE:20201213
+SUMMARY:HADDINGTON | スコティッシュカップ | Preliminary rounds | 
+ ✈️ | BSC Glasgow 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201212-bsc-glasgow-haddington-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201212T150000Z
+DTEND:20201212T164500Z
+SUMMARY:BSC Glasgow 2-3 Haddington Athletic
+DESCRIPTION:スコティッシュカップ
+LOCATION:Recreation Park\, Alloa
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-haddington-athletic-formartine-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201226
+DTEND;VALUE=DATE:20201227
+SUMMARY:HADDINGTON | スコティッシュカップ | 第1ラウンド | 
+ 🏟️ | Formartine United 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20201226-haddington-athletic-formartine-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201226T150000Z
+DTEND:20201226T164500Z
+SUMMARY:Haddington Athletic 1-2 Formartine United
+DESCRIPTION:スコティッシュカップ
+LOCATION:Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210918-deveronvale-haddington-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210918
+DTEND;VALUE=DATE:20210919
+SUMMARY:HADDINGTON | スコティッシュカップ | 第1ラウンド | 
+ ✈️ | Deveronvale 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Princess Royal Park\, Banff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210918-deveronvale-haddington-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210918T140000Z
+DTEND:20210918T154500Z
+SUMMARY:Deveronvale 2-2 Haddington Athletic
+DESCRIPTION:スコティッシュカップ
+LOCATION:Princess Royal Park\, Banff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210925-haddington-athletic-deveronvale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210925
+DTEND;VALUE=DATE:20210926
+SUMMARY:HADDINGTON | スコティッシュカップ | Replays | 🏟️ | D
+ everonvale 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20210925-haddington-athletic-deveronvale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210925T140000Z
+DTEND:20210925T154500Z
+SUMMARY:Haddington Athletic 1-1 Deveronvale
+DESCRIPTION:スコティッシュカップ\nHaddington Athletic won 5–3 o
+ n penalties.
+LOCATION:Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-brechin-city-haddington-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211023
+DTEND;VALUE=DATE:20211024
+SUMMARY:HADDINGTON | スコティッシュカップ | 第2ラウンド | 
+ ✈️ | Brechin City 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20211023-brechin-city-haddington-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211023T140000Z
+DTEND:20211023T154500Z
+SUMMARY:Brechin City 2-1 Haddington Athletic
+DESCRIPTION:スコティッシュカップ
+LOCATION:Glebe Park\, Brechin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-haddington-athletic-darvel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:HADDINGTON | スコティッシュカップ | 予備ラウンド | 
+ 🏟️ | Darvel 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-haddington-athletic-darvel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T140000Z
+DTEND:20220827T154500Z
+SUMMARY:Haddington Athletic 1-3 Darvel
+DESCRIPTION:スコティッシュカップ
+LOCATION:Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-st-andrews-united-haddington-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:HADDINGTON | スコティッシュカップ | 第2予備ラウン
+ ド | ✈️ | St Andrews United 🇬🇧
+DESCRIPTION:キックオフ: 15:30 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Clayton Caravan Park Recreation Ground\, St An
+ drews
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-st-andrews-united-haddington-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T133000Z
+DTEND:20230902T151500Z
+SUMMARY:St Andrews United 1-0 Haddington Athletic
+DESCRIPTION:スコティッシュカップ
+LOCATION:Clayton Caravan Park Recreation Ground\, St Andrews
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-haddington-athletic-auchinleck-talbot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:HADDINGTON | スコティッシュカップ | 第2予備ラウン
+ ド | 🏟️ | Auchinleck Talbot 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-haddington-athletic-auchinleck-talbot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T140000Z
+DTEND:20240831T154500Z
+SUMMARY:Haddington Athletic 1-4 Auchinleck Talbot
+DESCRIPTION:スコティッシュカップ
+LOCATION:Millfield Park\, Haddington
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-auchinleck-talbot-haddington-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:HADDINGTON | スコティッシュカップ | 第2予備ラウン
+ ド | ✈️ | Auchinleck Talbot 🇬🇧
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
+ カップ\nスタジアム: Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-auchinleck-talbot-haddington-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T140000Z
+DTEND:20250830T154500Z
+SUMMARY:Auchinleck Talbot 4-0 Haddington Athletic
+DESCRIPTION:スコティッシュカップ
+LOCATION:Beechwood Park\, Auchinleck
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20260822-dalkeith-thistle-haddington-athletic-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:HADDINGTON | スコティッシュカップ | 第2予備ラウン
@@ -18,7 +191,7 @@ DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260822-dalkeith-thistle-haddington-athletic@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Dalkeith Thistle 1-2 Haddington Athletic
@@ -27,7 +200,7 @@ LOCATION:King's Park\, Dalkeith
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260912-drumchapel-united-haddington-athletic-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:HADDINGTON | スコティッシュカップ | 第3予備ラウン
@@ -37,7 +210,7 @@ DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20260912-drumchapel-united-haddington-athletic@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260912T140000Z
 DTEND:20260912T154500Z
 SUMMARY:Drumchapel United 0-3 Haddington Athletic
@@ -46,7 +219,7 @@ LOCATION:Donald Dewar Centre\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261003-haddington-athletic-cumbernauld-colts-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:HADDINGTON | スコティッシュカップ | 第1ラウンド | 
@@ -56,7 +229,7 @@ DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スコティッシュ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261003-haddington-athletic-cumbernauld-colts@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261003T140000Z
 DTEND:20261003T154500Z
 SUMMARY:Haddington Athletic 0-2 Cumbernauld Colts

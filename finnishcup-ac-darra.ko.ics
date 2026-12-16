@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AC Darra · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230310-ac-darra-euran-pallo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230310
+DTEND;VALUE=DATE:20230311
+SUMMARY:AC DARRA | 핀란드 컵 | 1라운드 - Grup 4 | 🏟️ | Euran Pa
+ llo 🇫🇮
+DESCRIPTION:핀란드 컵\n경기장: Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230310-ac-darra-euran-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230310
+DTEND;VALUE=DATE:20230311
+SUMMARY:AC Darra 0-8 Euran Pallo
+DESCRIPTION:핀란드 컵
+LOCATION:Kauppi\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-ac-darra-ilves-3-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240224
+DTEND;VALUE=DATE:20240225
+SUMMARY:AC DARRA | 핀란드 컵 | Ronda 0 - Grup 4 | 🏟️ | Ilves/3 
+ 🇫🇮
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 핀란드 컵\n경기장: T
+ ammelan stadion\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240224-ac-darra-ilves-3@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240224T110000Z
+DTEND:20240224T124500Z
+SUMMARY:AC Darra 2-4 Ilves/3
+DESCRIPTION:핀란드 컵
+LOCATION:Tammelan stadion\, Tampere
+END:VEVENT
+END:VCALENDAR

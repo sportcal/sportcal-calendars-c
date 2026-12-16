@@ -7,9 +7,121 @@ X-WR-CALNAME:Roeselare · 벨기에컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20101027-westerlo-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:ROESELARE | 벨기에컵 | 6라운드 | ✈️ | Westerlo 🇧🇪
+DESCRIPTION:킥오프: 21:30 (Europe/Madrid) · 벨기에컵\n경기장: He
+ t Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-westerlo-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Westerlo 2-0 Roeselare
+DESCRIPTION:벨기에컵
+LOCATION:Het Kuipje\, Westerlo
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ROESELARE | 벨기에컵 | 6라운드 | ✈️ | Gent 🇧🇪
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 벨기에컵\n경기장: Ju
+ les Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20110921-gent-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T183000Z
+DTEND:20110921T201500Z
+SUMMARY:Gent 4-0 Roeselare
+DESCRIPTION:벨기에컵
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-roeselare-waasland-beveren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:ROESELARE | 벨기에컵 | 6라운드 | 🏟️ | Waasland-Beveren 
+ 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20130925-roeselare-waasland-beveren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Roeselare 1-5 Waasland-Beveren
+DESCRIPTION:벨기에컵
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-roeselare-eupen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:ROESELARE | 벨기에컵 | 여섯 번째 라운드 | 🏟️ | Eupe
+ n 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20160921-roeselare-eupen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T180000Z
+DTEND:20160921T194500Z
+SUMMARY:Roeselare 2-3 Eupen
+DESCRIPTION:벨기에컵
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-roeselare-club-brugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ROESELARE | 벨기에컵 | 여섯 번째 라운드 | 🏟️ | Club
+  Brugge 🇧🇪
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 벨기에컵\n경기장: Sc
+ hiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20170920-roeselare-club-brugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T183000Z
+DTEND:20170920T201500Z
+SUMMARY:Roeselare 1-5 Club Brugge
+DESCRIPTION:벨기에컵
+LOCATION:Schiervelde Stadion\, Roeselare
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-seraing-roeselare-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:ROESELARE | 벨기에컵 | 다섯 번째 라운드 | ✈️ | Serai
+ ng 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: St
+ ade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-seraing-roeselare@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T180000Z
+DTEND:20190824T194500Z
+SUMMARY:Seraing 1-0 Roeselare
+DESCRIPTION:벨기에컵
+LOCATION:Stade du Pairay\, Seraing
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-roeselare-patro-eisden-maasmechelen-dia@sportca
  l
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:ROESELARE | 벨기에컵 | 여섯 번째 라운드 | 🏟️ | Patr
@@ -19,7 +131,7 @@ DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: Sc
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-roeselare-patro-eisden-maasmechelen@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T180000Z
 DTEND:20260926T194500Z
 SUMMARY:Roeselare 1-2 Patro Eisden Maasmechelen

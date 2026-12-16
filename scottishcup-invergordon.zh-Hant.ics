@@ -7,8 +7,103 @@ X-WR-CALNAME:Invergordon · 蘇格蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20220827-invergordon-newtongrange-star-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:INVERGORDON | 蘇格蘭盃 | 預賽輪 | 🏟️ | Newtongrange Sta
+ r 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Victoria
+  Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-invergordon-newtongrange-star@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T140000Z
+DTEND:20220827T154500Z
+SUMMARY:Invergordon 1-5 Newtongrange Star
+DESCRIPTION:蘇格蘭盃
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240810-culter-invergordon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:INVERGORDON | 蘇格蘭盃 | 第一預賽輪 | ✈️ | Culter 🇬
+ 🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Crombie 
+ Park\, Peterculter
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240810-culter-invergordon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240810T140000Z
+DTEND:20240810T154500Z
+SUMMARY:Culter 4-0 Invergordon
+DESCRIPTION:蘇格蘭盃
+LOCATION:Crombie Park\, Peterculter
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250809-invergordon-lochar-thistle-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:INVERGORDON | 蘇格蘭盃 | 第一預賽輪 | 🏟️ | Lochar Thi
+ stle 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Victoria
+  Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250809-invergordon-lochar-thistle@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250809T140000Z
+DTEND:20250809T154500Z
+SUMMARY:Invergordon 3-1 Lochar Thistle
+DESCRIPTION:蘇格蘭盃
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-invergordon-dunipace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+SUMMARY:INVERGORDON | 蘇格蘭盃 | 第二預賽輪 | 🏟️ | Dunipace 
+ 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Victoria
+  Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250830-invergordon-dunipace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250830T140000Z
+DTEND:20250830T154500Z
+SUMMARY:Invergordon 3-1 Dunipace
+DESCRIPTION:蘇格蘭盃
+LOCATION:Victoria Park\, Dingwall
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-glenafton-athletic-invergordon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:INVERGORDON | 蘇格蘭盃 | 第一輪 | ✈️ | Glenafton Athleti
+ c 🇬🇧
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Loch Par
+ k\, New Cumnock
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-glenafton-athletic-invergordon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T140000Z
+DTEND:20250927T154500Z
+SUMMARY:Glenafton Athletic 3-2 Invergordon
+DESCRIPTION:蘇格蘭盃
+LOCATION:Loch Park\, New Cumnock
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20261003-threave-rovers-invergordon-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:INVERGORDON | 蘇格蘭盃 | 第一輪 | ✈️ | Threave Rovers 
@@ -18,7 +113,7 @@ DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 蘇格蘭盃\n球場: Meadow P
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261003-threave-rovers-invergordon@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261003T120000Z
 DTEND:20261003T134500Z
 SUMMARY:Threave Rovers 3-2 Invergordon

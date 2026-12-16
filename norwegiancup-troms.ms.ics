@@ -7,8 +7,918 @@ X-WR-CALNAME:Tromsø · Piala Norway
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-porsanger-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Porsanger 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Lak
+ selv kunstgress\, Straumen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-porsanger-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Porsanger 0-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Lakselv kunstgress\, Straumen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-stj-rdals-blink-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120509
+DTEND;VALUE=DATE:20120510
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Stjørdals-Blink
+  🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Øv
+ erlands Minde\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120509-stj-rdals-blink-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120509T160000Z
+DTEND:20120509T174500Z
+SUMMARY:Stjørdals-Blink 1-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Øverlands Minde\, Stjørdalshalsen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-troms-tromsdalen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120620
+DTEND;VALUE=DATE:20120621
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | 🏟️ | Tromsdalen 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120620-troms-tromsdalen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120620T160000Z
+DTEND:20120620T174500Z
+SUMMARY:Tromsø 4-0 Tromsdalen
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-start-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120704
+DTEND;VALUE=DATE:20120705
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Start 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Sø
+ r Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120704-start-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120704T160000Z
+DTEND:20120704T174500Z
+SUMMARY:Start 1-1 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 4–1 on penalties.
+LOCATION:Sør Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120819-troms-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120819
+DTEND;VALUE=DATE:20120820
+SUMMARY:TROMSØ | Piala Norway | Suku akhir | 🏟️ | Bodø/Glimt 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120819-troms-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120819T150000Z
+DTEND:20120819T164500Z
+SUMMARY:Tromsø 1-0 Bodø/Glimt
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:TROMSØ | Piala Norway | Separuh akhir | 🏟️ | Molde 🇳🇴
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120926-troms-molde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120926T180000Z
+DTEND:20120926T194500Z
+SUMMARY:Tromsø 2-1 Molde
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20121125-h-dd-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121125
+DTEND;VALUE=DATE:20121126
+SUMMARY:TROMSØ | Piala Norway | Akhir | ✈️ | Hødd 🇳🇴
+DESCRIPTION:Sepak mula: 13:15 (Europe/Madrid) · Piala Norway\nStadium: Ull
+ evaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20121125-h-dd-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121125T121500Z
+DTEND:20121125T140000Z
+SUMMARY:Hødd 1-1 Tromsø
+DESCRIPTION:Piala Norway\nHødd won 4–2 on penalties.
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kirkenes-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Kirkenes 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Norway\nStadium: Kir
+ kenes Stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-kirkenes-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T150000Z
+DTEND:20130417T164500Z
+SUMMARY:Kirkenes 1-8 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Kirkenes Stadion\, Kirkenes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-fl-ya-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130501
+DTEND;VALUE=DATE:20130502
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Fløya 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Fl
+ øyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130501-fl-ya-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130501T160000Z
+DTEND:20130501T174500Z
+SUMMARY:Fløya 2-3 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Fløyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-troms-follo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | 🏟️ | Follo 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130529-troms-follo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T160000Z
+DTEND:20130529T174500Z
+SUMMARY:Tromsø 3-1 Follo
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-rosenborg-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130619
+DTEND;VALUE=DATE:20130620
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Rosenborg 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ler
+ kendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130619-rosenborg-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130619T160000Z
+DTEND:20130619T174500Z
+SUMMARY:Rosenborg 2-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-mj-lner-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Mjølner 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Nar
+ vik stadion\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140424-mj-lner-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T160000Z
+DTEND:20140424T174500Z
+SUMMARY:Mjølner 0-0 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 8–7 on penalties.
+LOCATION:Narvik stadion\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-finnsnes-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Finnsnes 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Fin
+ nsnes Stadium\, Finnsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140507-finnsnes-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140507T160000Z
+DTEND:20140507T174500Z
+SUMMARY:Finnsnes 2-2 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 4–2 on penalties.
+LOCATION:Finnsnes Stadium\, Finnsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-troms-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140605
+DTEND;VALUE=DATE:20140606
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | 🏟️ | Bodø/Glimt 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20140605-troms-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140605T160000Z
+DTEND:20140605T174500Z
+SUMMARY:Tromsø 1-2 Bodø/Glimt
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-mo-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150422
+DTEND;VALUE=DATE:20150423
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Mo 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: New
+  Sagbakken stadium\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150422-mo-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150422T160000Z
+DTEND:20150422T174500Z
+SUMMARY:Mo 1-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:New Sagbakken stadium\, Mo i Rana
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-senja-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150506
+DTEND;VALUE=DATE:20150507
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Senja 🇳🇴
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Norway\nStadium: Isl
+ andbotn\, Silsand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20150506-senja-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150506T170000Z
+DTEND:20150506T184500Z
+SUMMARY:Senja 2-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Islandbotn\, Silsand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-lyn-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Lyn 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Bis
+ lett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160413-lyn-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160413T160000Z
+DTEND:20160413T174500Z
+SUMMARY:Lyn 0-7 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Bislett Stadium\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-mj-lner-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Mjølner 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Nar
+ vik Stadium\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160427-mj-lner-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160427T160000Z
+DTEND:20160427T174500Z
+SUMMARY:Mjølner 0-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Narvik Stadium\, Narvik
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-tromsdalen-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Tromsdalen 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: TUI
+ L Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160504-tromsdalen-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160504T160000Z
+DTEND:20160504T174500Z
+SUMMARY:Tromsdalen 2-3 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-troms-odd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | 🏟️ | Odd 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160525-troms-odd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T160000Z
+DTEND:20160525T174500Z
+SUMMARY:Tromsø 3-2 Odd
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160921-troms-rosenborg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:TROMSØ | Piala Norway | Suku akhir | 🏟️ | Rosenborg 🇳🇴
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20160921-troms-rosenborg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T180000Z
+DTEND:20160921T194500Z
+SUMMARY:Tromsø 1-1 Rosenborg
+DESCRIPTION:Piala Norway\nRosenborg won 5–3 on penalties.
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-bj-rnevatn-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170426
+DTEND;VALUE=DATE:20170427
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Bjørnevatn 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Bj
+ ørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170426-bj-rnevatn-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170426T160000Z
+DTEND:20170426T174500Z
+SUMMARY:Bjørnevatn 0-5 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Bjørneparken\, Bjørnevatn
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-finnsnes-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170524
+DTEND;VALUE=DATE:20170525
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Finnsnes 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Fin
+ nsnes Stadion\, Finnsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170524-finnsnes-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170524T160000Z
+DTEND:20170524T174500Z
+SUMMARY:Finnsnes 0-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Finnsnes Stadion\, Finnsnes
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-fl-ya-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170531
+DTEND;VALUE=DATE:20170601
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Fløya 🇳🇴
+DESCRIPTION:Sepak mula: 18:30 (Europe/Madrid) · Piala Norway\nStadium: Fl
+ øya Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170531-fl-ya-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170531T163000Z
+DTEND:20170531T181500Z
+SUMMARY:Fløya 1-3 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Fløya Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-lillestr-m-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Lillestrøm 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:30 (Europe/Madrid) · Piala Norway\nStadium: År
+ åsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20170809-lillestr-m-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T163000Z
+DTEND:20170809T181500Z
+SUMMARY:Lillestrøm 1-0 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-skjerv-y-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Skjervøy 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Skj
+ ervøy kunstgress\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180418-skjerv-y-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Skjervøy 1-3 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Skjervøy kunstgress\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-senja-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180502
+DTEND;VALUE=DATE:20180503
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Senja 🇳🇴
+DESCRIPTION:Sepak mula: 18:15 (Europe/Madrid) · Piala Norway\nStadium: Isl
+ andbotn\, Silsand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180502-senja-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180502T161500Z
+DTEND:20180502T180000Z
+SUMMARY:Senja 0-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Islandbotn\, Silsand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Alta 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alt
+ a Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180509-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T160000Z
+DTEND:20180509T174500Z
+SUMMARY:Alta 0-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Alta Idrettspark\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180614
+DTEND;VALUE=DATE:20180615
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | 🏟️ | Vålerenga 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20180614-troms-valerenga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180614T160000Z
+DTEND:20180614T174500Z
+SUMMARY:Tromsø 3-3 Vålerenga
+DESCRIPTION:Piala Norway\nVålerenga won 5–4 on penalties.
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-norild-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Norild 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Vad
+ sø Stadion\, Vadsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-norild-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T160000Z
+DTEND:20190501T174500Z
+SUMMARY:Norild 1-8 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Vadsø Stadion\, Vadsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-melbo-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190522
+DTEND;VALUE=DATE:20190523
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Melbo 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Hav
+ fisk Stadion\, Melbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190522-melbo-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190522T160000Z
+DTEND:20190522T174500Z
+SUMMARY:Melbo 1-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Havfisk Stadion\, Melbu
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190620-kongsvinger-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190620
+DTEND;VALUE=DATE:20190621
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Kongsvinger 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Gje
+ mselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190620-kongsvinger-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190620T160000Z
+DTEND:20190620T174500Z
+SUMMARY:Kongsvinger 1-0 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-skanland-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Skånland 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Norway\nStadium: Sk
+ ånland Kunstgress\, Evenskjer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-skanland-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T130000Z
+DTEND:20210724T144500Z
+SUMMARY:Skånland 0-11 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Skånland Kunstgress\, Evenskjer
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210801
+DTEND;VALUE=DATE:20210802
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Alta 🇳🇴
+DESCRIPTION:Sepak mula: 14:00 (Europe/Madrid) · Piala Norway\nStadium: Sma
+ rtDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210801-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210801T120000Z
+DTEND:20210801T134500Z
+SUMMARY:Alta 3-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-ishavsbyen-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Ishavsbyen 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: TUI
+ L Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-ishavsbyen-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Ishavsbyen 0-8 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:TUIL Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-skjerv-y-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220622
+DTEND;VALUE=DATE:20220623
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Skjervøy 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ler
+ øy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220622-skjerv-y-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220622T160000Z
+DTEND:20220622T174500Z
+SUMMARY:Skjervøy 1-4 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Lerøy Stadion\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220817-hamkam-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220817
+DTEND;VALUE=DATE:20220818
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | HamKam 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Bri
+ skeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220817-hamkam-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220817T160000Z
+DTEND:20220817T174500Z
+SUMMARY:HamKam 0-0 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 6–5 on penalties.
+LOCATION:Briskeby Arena\, Hamar
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-start-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Start 🇳🇴
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Norway\nStadium: Sø
+ r Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230312-start-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230312T160000Z
+DTEND:20230312T174500Z
+SUMMARY:Start 1-1 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 5–4 on penalties.
+LOCATION:Sør Arena\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230319-troms-lillestr-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230319
+DTEND;VALUE=DATE:20230320
+SUMMARY:TROMSØ | Piala Norway | Suku akhir | 🏟️ | Lillestrøm 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Norway\nStadium: Alf
+ heim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230319-troms-lillestr-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230319T160000Z
+DTEND:20230319T174500Z
+SUMMARY:Tromsø 2-3 Lillestrøm
+DESCRIPTION:Piala Norway
+LOCATION:Alfheim Stadion\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-hif-stein-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | HIF/Stein 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Norway\nStadium: Vå
+ r Energi Arena\, Hammerfest
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-hif-stein-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T150000Z
+DTEND:20230524T164500Z
+SUMMARY:HIF/Stein 0-8 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Vår Energi Arena\, Hammerfest
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-tromsdalen-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230601
+DTEND;VALUE=DATE:20230602
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Tromsdalen 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Rom
+ ssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230601-tromsdalen-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230601T160000Z
+DTEND:20230601T174500Z
+SUMMARY:Tromsdalen 1-1 Tromsø
+DESCRIPTION:Piala Norway\nTromsø won 4–1 on penalties.
+LOCATION:Romssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-alta-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Alta 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Sma
+ rtDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230607-alta-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230607T160000Z
+DTEND:20230607T174500Z
+SUMMARY:Alta 0-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:SmartDok Arena\, Alta
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-bod-glimt-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230628
+DTEND;VALUE=DATE:20230629
+SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Bodø/Glimt 
+ 🇳🇴
+DESCRIPTION:Sepak mula: 19:05 (Europe/Madrid) · Piala Norway\nStadium: Asp
+ myra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230628-bod-glimt-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230628T170500Z
+DTEND:20230628T185000Z
+SUMMARY:Bodø/Glimt 3-2 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-sortland-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240410
+DTEND;VALUE=DATE:20240411
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Sortland 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Bl
+ åbyhallen\, Sortland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240410-sortland-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240410T160000Z
+DTEND:20240410T174500Z
+SUMMARY:Sortland 0-6 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Blåbyhallen\, Sortland
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-fl-ya-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Fløya 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Fl
+ øyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240424-fl-ya-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240424T160000Z
+DTEND:20240424T174500Z
+SUMMARY:Fløya 0-6 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Fløyabanen\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240501
+DTEND;VALUE=DATE:20240502
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | ✈️ | Vålerenga 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Norway\nStadium: Int
+ ility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240501-valerenga-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240501T140000Z
+DTEND:20240501T154500Z
+SUMMARY:Vålerenga 1-0 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Intility Arena\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-hamna-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250413
+DTEND;VALUE=DATE:20250414
+SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Hamna 🇳🇴
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Norway\nStadium: Fl
+ øya Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250413-hamna-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250413T140000Z
+DTEND:20250413T154500Z
+SUMMARY:Hamna 0-10 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Fløya Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250423-skjerv-y-troms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Skjervøy 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Skj
+ ervøy kunstgress\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250423-skjerv-y-troms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T160000Z
+DTEND:20250423T174500Z
+SUMMARY:Skjervøy 0-1 Tromsø
+DESCRIPTION:Piala Norway
+LOCATION:Skjervøy kunstgress\, Skjervøy
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250508-troms-kfum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250508
+DTEND;VALUE=DATE:20250509
+SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | 🏟️ | KFUM 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Rom
+ ssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20250508-troms-kfum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250508T160000Z
+DTEND:20250508T174500Z
+SUMMARY:Tromsø 0-1 KFUM
+DESCRIPTION:Piala Norway
+LOCATION:Romssa Arena\, Tromsø
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260822-ulfstind-troms-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:TROMSØ | Piala Norway | Pusingan pertama | ✈️ | Ulfstind 🇳
@@ -18,7 +928,7 @@ DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Norway\nStadium: Tø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260822-ulfstind-troms@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T140000Z
 DTEND:20260822T154500Z
 SUMMARY:Ulfstind 0-5 Tromsø
@@ -27,7 +937,7 @@ LOCATION:Tønsnes kunstgressbane\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-alta-troms-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:TROMSØ | Piala Norway | Pusingan kedua | ✈️ | Alta 🇳🇴
@@ -36,7 +946,7 @@ DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Fin
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260916-alta-troms@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T160000Z
 DTEND:20260916T174500Z
 SUMMARY:Alta 1-2 Tromsø
@@ -45,7 +955,7 @@ LOCATION:Finnmarkshallen\, Alta
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-troms-haugesund-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:TROMSØ | Piala Norway | Pusingan ketiga | 🏟️ | Haugesund 🇳
@@ -55,7 +965,7 @@ DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Norway\nStadium: Rom
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20261028-troms-haugesund@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T180000Z
 DTEND:20261028T194500Z
 SUMMARY:Tromsø 3-2 Haugesund
@@ -64,7 +974,7 @@ LOCATION:Romssa Arena\, Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-lyn-troms-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:TROMSØ | Piala Norway | Pusingan keempat | ✈️ | Lyn 🇳🇴
@@ -72,7 +982,7 @@ DESCRIPTION:Masa belum disahkan · Piala Norway
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20270307-lyn-troms@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Lyn - Tromsø · TBD

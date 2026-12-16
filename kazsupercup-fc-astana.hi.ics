@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Astana · कज़ाखस्तान सुपर क
+ प
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazsupercup-20110302-fc-tobol-fc-astana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:FC ASTANA | कज़ाखस्तान सुपर कप | 
+ फाइनल | ✈️ | FC Tobol 🇰🇿
+DESCRIPTION:कज़ाखस्तान सुपर कप\nस्ट
+ ेडियम: Astana Arena\, Astana
+END:VEVENT
+BEGIN:VEVENT
+UID:kazsupercup-20110302-fc-tobol-fc-astana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:FC Tobol 1-2 FC Astana
+DESCRIPTION:कज़ाखस्तान सुपर कप
+LOCATION:Astana Arena\, Astana
+END:VEVENT
+END:VCALENDAR

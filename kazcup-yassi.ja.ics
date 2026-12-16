@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yassi · カザフスタンカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:YASSI | カザフスタンカップ | 第1予備ラウンド | 🏟
+ ️ | Khan-Tengri 🇰🇿
+DESCRIPTION:キックオフ: 12:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T100000Z
+DTEND:20220406T114500Z
+SUMMARY:Yassi 0-0 Khan-Tengri
+DESCRIPTION:カザフスタンカップ\nYassi won 2–1 on penalties.
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:YASSI | カザフスタンカップ | 第2予備ラウンド | 🏟
+ ️ | Zhas Kyran 🇰🇿
+DESCRIPTION:キックオフ: 12:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T100000Z
+DTEND:20220412T114500Z
+SUMMARY:Yassi 2-0 Zhas Kyran
+DESCRIPTION:カザフスタンカップ
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:YASSI | カザフスタンカップ | 第3予備ラウンド | ✈
+ ️ | Kaisar 🇰🇿
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · カザフスタンカ
+ ップ\nスタジアム: Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T120000Z
+DTEND:20220504T134500Z
+SUMMARY:Kaisar 3-0 Yassi
+DESCRIPTION:カザフスタンカップ
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+END:VCALENDAR

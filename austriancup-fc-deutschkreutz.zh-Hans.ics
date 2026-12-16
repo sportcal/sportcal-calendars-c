@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Deutschkreutz · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20210717-fc-deutschkreutz-sku-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210717
+DTEND;VALUE=DATE:20210718
+SUMMARY:FC DEUTSCHKREUTZ | 奥地利杯 | 第一轮 | 🏟️ | SKU Amstett
+ en 🇦🇹
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 奥地利杯\n球场: Deutschk
+ reutz
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210717-fc-deutschkreutz-sku-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210717T140000Z
+DTEND:20210717T154500Z
+SUMMARY:FC Deutschkreutz 0-3 SKU Amstetten
+DESCRIPTION:奥地利杯
+LOCATION:Deutschkreutz
+END:VEVENT
+END:VCALENDAR

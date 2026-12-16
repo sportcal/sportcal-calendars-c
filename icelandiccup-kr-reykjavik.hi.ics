@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KR Reykjavík · आइसलैंड कप
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20160525-kr-reykjavik-umf-selfoss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:KR REYKJAVÍK | आइसलैंड कप | राउंड ऑ
+ फ़ 32 | 🏟️ | UMF Selfoss 🇮🇸
+DESCRIPTION:आइसलैंड कप
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160525-kr-reykjavik-umf-selfoss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:KR Reykjavík 1-2 UMF Selfoss
+DESCRIPTION:आइसलैंड कप\nअतिरिक्त सम
+ य के बाद।
+END:VEVENT
+END:VCALENDAR

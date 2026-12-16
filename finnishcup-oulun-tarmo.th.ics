@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oulun Tarmo · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150130-oulun-tarmo-tervarit-j-jupa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150130
+DTEND;VALUE=DATE:20150131
+SUMMARY:OULUN TARMO | ถ้วย ฟินแลนด์ | รอบท
+ ี่สอง | 🏟️ | Tervarit-j Jupa 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Heinäpään jalkapallohalli\,
+  Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150130-oulun-tarmo-tervarit-j-jupa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150130T163000Z
+DTEND:20150130T181500Z
+SUMMARY:Oulun Tarmo 0-3 Tervarit-j Jupa
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Heinäpään jalkapallohalli\, Oulu
+END:VEVENT
+END:VCALENDAR

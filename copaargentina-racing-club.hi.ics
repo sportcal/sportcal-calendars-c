@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Racing Club · कोपा अर्जेंटीना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20160525-racing-club-gimnasia-y-tiro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:RACING CLUB | कोपा अर्जेंटीना | रा
+ उंड ऑफ़ 64 | 🏟️ | Gimnasia y Tiro 🇦🇷
+DESCRIPTION:किकऑफ़: 23:40 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Estadio Antonio Rom
+ ero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160525-racing-club-gimnasia-y-tiro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160525T214000Z
+DTEND:20160525T232500Z
+SUMMARY:Racing Club 2-0 Gimnasia y Tiro
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160824-racing-club-olimpo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160824
+DTEND;VALUE=DATE:20160825
+SUMMARY:RACING CLUB | कोपा अर्जेंटीना | रा
+ उंड ऑफ़ 32 | 🏟️ | Olimpo 🇦🇷
+DESCRIPTION:किकऑफ़: 02:10 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Estadio Padre Ernes
+ to Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160824-racing-club-olimpo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160824T001000Z
+DTEND:20160824T015500Z
+SUMMARY:Racing Club 2-1 Olimpo
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161020-racing-club-gimnasia-y-esgrima-lp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161020
+DTEND;VALUE=DATE:20161021
+SUMMARY:RACING CLUB | कोपा अर्जेंटीना | रा
+ उंड ऑफ़ 16 | 🏟️ | Gimnasia y Esgrima (LP) 🇦🇷
+DESCRIPTION:किकऑफ़: 02:10 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Estadio Ciudad de L
+ anús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161020-racing-club-gimnasia-y-esgrima-lp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161020T001000Z
+DTEND:20161020T015500Z
+SUMMARY:Racing Club 0-1 Gimnasia y Esgrima (LP)
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Estadio Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

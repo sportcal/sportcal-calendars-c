@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Käerjéng · ルクセンブルクカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-red-black-egalite-kaerjeng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:KÄERJÉNG | ルクセンブルクカップ | 第2ラウンド | 
+ ✈️ | Red Black Egalité 🇱🇺
+DESCRIPTION:ルクセンブルクカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-red-black-egalite-kaerjeng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Red Black Egalité 1-2 Käerjéng
+DESCRIPTION:ルクセンブルクカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-kaerjeng-marisca-mersch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:KÄERJÉNG | ルクセンブルクカップ | ラウンド32 | 🏟
+ ️ | Marisca Mersch 🇱🇺
+DESCRIPTION:ルクセンブルクカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-kaerjeng-marisca-mersch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Käerjéng 0-0 Marisca Mersch
+DESCRIPTION:ルクセンブルクカップ\nKäerjéng won 5–3 on penalti
+ es. After extra time.
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-kaerjeng-differdange-03-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:KÄERJÉNG | ルクセンブルクカップ | ラウンド16 | 🏟
+ ️ | Differdange 03 🇱🇺
+DESCRIPTION:ルクセンブルクカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250312-kaerjeng-differdange-03@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:Käerjéng 0-4 Differdange 03
+DESCRIPTION:ルクセンブルクカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-minerva-lintgen-kaerjeng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:KÄERJÉNG | ルクセンブルクカップ | 第2ラウンド | 
+ ✈️ | Minerva Lintgen 🇱🇺
+DESCRIPTION:ルクセンブルクカップ\nスタジアム: Stade Jean Don
+ nersbach
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-minerva-lintgen-kaerjeng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Minerva Lintgen 0-3 Käerjéng
+DESCRIPTION:ルクセンブルクカップ
+LOCATION:Stade Jean Donnersbach
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-mamer-32-kaerjeng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:KÄERJÉNG | ルクセンブルクカップ | ラウンド32 | ✈
+ ️ | Mamer 32 🇱🇺
+DESCRIPTION:ルクセンブルクカップ\nスタジアム: Stade Francois
+  Trausch
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-mamer-32-kaerjeng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Mamer 32 2-0 Käerjéng
+DESCRIPTION:ルクセンブルクカップ
+LOCATION:Stade Francois Trausch
+END:VEVENT
+END:VCALENDAR

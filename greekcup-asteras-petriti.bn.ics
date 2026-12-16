@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Asteras Petriti · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20220831-pao-koutseliou-asteras-petriti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220831
+DTEND;VALUE=DATE:20220901
+SUMMARY:ASTERAS PETRITI | গ্রিক কাপ | Qualifying rounds | 
+ ✈️ | PAO Koutseliou 🇬🇷
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: EPS Epirus Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220831-pao-koutseliou-asteras-petriti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220831T143000Z
+DTEND:20220831T161500Z
+SUMMARY:PAO Koutseliou 1-2 Asteras Petriti
+DESCRIPTION:গ্রিক কাপ
+LOCATION:EPS Epirus Stadium\, Ioannina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220921-asteras-petriti-apollon-paralimnio-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220921
+DTEND;VALUE=DATE:20220922
+SUMMARY:ASTERAS PETRITI | গ্রিক কাপ | Qualifying rounds | 
+ 🏟️ | Apollon Paralimnio 🇬🇷
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Eps Kerkyra Ground\, Petriti
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20220921-asteras-petriti-apollon-paralimnio@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220921T130000Z
+DTEND:20220921T144500Z
+SUMMARY:Asteras Petriti 0-0 Apollon Paralimnio
+DESCRIPTION:গ্রিক কাপ\nApollon Paralimnio won 4–2 on pena
+ lties.
+LOCATION:Eps Kerkyra Ground\, Petriti
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-asteras-petriti-kastoria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230827
+DTEND;VALUE=DATE:20230828
+SUMMARY:ASTERAS PETRITI | গ্রিক কাপ | Qualifying rounds | 
+ 🏟️ | Kastoria 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Eps Kerkyra Ground\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230827-asteras-petriti-kastoria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230827T140000Z
+DTEND:20230827T154500Z
+SUMMARY:Asteras Petriti 2-0 Kastoria
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Eps Kerkyra Ground\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-asteras-petriti-ao-chanioti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:ASTERAS PETRITI | গ্রিক কাপ | Qualifying rounds | 
+ 🏟️ | AO Chanioti 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Eps Kerkyra Ground\, Corfu
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20230903-asteras-petriti-ao-chanioti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230903T140000Z
+DTEND:20230903T154500Z
+SUMMARY:Asteras Petriti 2-3 AO Chanioti
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Eps Kerkyra Ground\, Corfu
+END:VEVENT
+END:VCALENDAR

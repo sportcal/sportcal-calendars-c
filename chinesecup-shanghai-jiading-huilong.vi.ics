@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shanghai Jiading Huilong · Cúp FA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20220820-zibo-cuju-shanghai-jiading-huilong-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220820
+DTEND;VALUE=DATE:20220821
+SUMMARY:SHANGHAI JIADING HUILONG | Cúp FA | Vòng thứ nhất | ✈️ | 
+ Zibo Cuju 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Dalian Youth Football Training Base Main Stadium
+ \, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20220820-zibo-cuju-shanghai-jiading-huilong@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220820T113000Z
+DTEND:20220820T131500Z
+SUMMARY:Zibo Cuju 3-1 Shanghai Jiading Huilong
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Dalian Youth Football Training Base Main Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230531-hunan-billows-shanghai-jiading-huilong-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:SHANGHAI JIADING HUILONG | Cúp FA | Vòng thứ hai | ✈️ | Hun
+ an Billows 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 09:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Loudi Sports Center\, Loudi
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230531-hunan-billows-shanghai-jiading-huilong@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230531T073000Z
+DTEND:20230531T091500Z
+SUMMARY:Hunan Billows 1-0 Shanghai Jiading Huilong
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Loudi Sports Center\, Loudi
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-guangxi-hengchen-shanghai-jiading-huilong-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:SHANGHAI JIADING HUILONG | Cúp FA | Vòng thứ hai | ✈️ | Gua
+ ngxi Hengchen 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 09:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Nanning Sports School Wuhe Campus Football Field
+ \, Nanning
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-guangxi-hengchen-shanghai-jiading-huilong@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250419T073000Z
+DTEND:20250419T091500Z
+SUMMARY:Guangxi Hengchen 2-1 Shanghai Jiading Huilong
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Nanning Sports School Wuhe Campus Football Field\, Nanning
+END:VEVENT
+END:VCALENDAR

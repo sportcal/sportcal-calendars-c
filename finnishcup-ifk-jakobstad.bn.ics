@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IFK Jakobstad · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20130324-ifk-jakobstad-gbk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130324
+DTEND;VALUE=DATE:20130325
+SUMMARY:IFK JAKOBSTAD | ফিনল্যান্ড কাপ | রা
+ উন্ড 4 | 🏟️ | GBK 🇫🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tellushallen\, Jakobs
+ tad
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130324-ifk-jakobstad-gbk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130324T163000Z
+DTEND:20130324T181500Z
+SUMMARY:IFK Jakobstad 0-8 GBK
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tellushallen\, Jakobstad
+END:VEVENT
+END:VCALENDAR

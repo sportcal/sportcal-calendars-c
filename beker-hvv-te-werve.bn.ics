@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HVV Te Werve · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20180825-hvv-te-werve-sv-marvilde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180825
+DTEND;VALUE=DATE:20180826
+SUMMARY:HVV TE WERVE | কেএনভিবি বেকার | দ্ব
+ িতীয় প্রাথমিক পর্ব | 🏟️ | SV Marvi
+ lde 🇳🇱
+DESCRIPTION:কিকঅফ: 14:30 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Sportpark Vredenburch
+ \, Rijswijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180825-hvv-te-werve-sv-marvilde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180825T123000Z
+DTEND:20180825T141500Z
+SUMMARY:HVV Te Werve 3-1 SV Marvilde
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Sportpark Vredenburch\, Rijswijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180926-hvv-te-werve-ajax-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:HVV TE WERVE | কেএনভিবি বেকার | প্র
+ থম রাউন্ড | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Sportpark Duinweterin
+ g\, Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180926-hvv-te-werve-ajax@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T184500Z
+DTEND:20180926T203000Z
+SUMMARY:HVV Te Werve 0-7 Ajax
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Sportpark Duinwetering\, Noordwijk
+END:VEVENT
+END:VCALENDAR

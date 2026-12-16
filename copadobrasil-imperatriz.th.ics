@@ -7,8 +7,86 @@ X-WR-CALNAME:Imperatriz · โกปา ดู บราซิล
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20160316-imperatriz-fortaleza-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:IMPERATRIZ | โกปา ดู บราซิล | รอบแ
+ รก | 🏟️ | Fortaleza 🇧🇷
+DESCRIPTION:โกปา ดู บราซิล\nสนาม: Estádio 
+ Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160316-imperatriz-fortaleza@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:Imperatriz 1-1 Fortaleza
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160428-fortaleza-imperatriz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:IMPERATRIZ | โกปา ดู บราซิล | รอบแ
+ รก | ✈️ | Fortaleza 🇧🇷
+DESCRIPTION:โกปา ดู บราซิล\nสนาม: Castelão
+ \, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160428-fortaleza-imperatriz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:Fortaleza 2-0 Imperatriz
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Castelão\, Fortaleza
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190213-imperatriz-nautico-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190213
+DTEND;VALUE=DATE:20190214
+SUMMARY:IMPERATRIZ | โกปา ดู บราซิล | First Stage |
+  🏟️ | Náutico 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Frei Epifânio D'Aba
+ dia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190213-imperatriz-nautico@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190213T003000Z
+DTEND:20190213T021500Z
+SUMMARY:Imperatriz 1-1 Náutico
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200212-imperatriz-vitoria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200212
+DTEND;VALUE=DATE:20200213
+SUMMARY:IMPERATRIZ | โกปา ดู บราซิล | First Stage |
+  🏟️ | Vitória 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Frei Epifânio D'Aba
+ dia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200212-imperatriz-vitoria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200212T003000Z
+DTEND:20200212T021500Z
+SUMMARY:Imperatriz 0-0 Vitória
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260225-imperatriz-amazonas-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:IMPERATRIZ | โกปา ดู บราซิล | รอบท
@@ -18,7 +96,7 @@ DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260225-imperatriz-amazonas@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T223000Z
 DTEND:20260226T001500Z
 SUMMARY:Imperatriz 0-3 Amazonas

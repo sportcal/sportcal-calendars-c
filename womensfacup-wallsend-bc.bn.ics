@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wallsend BC · মহিলা এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20251026-manchester-laces-wallsend-bc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:WALLSEND BC | মহিলা এফএ কাপ | First round pro
+ per | ✈️ | Manchester Laces 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: Ericstan Park\, Wythensh
+ awe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-manchester-laces-wallsend-bc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Manchester Laces 1-3 Wallsend BC
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Ericstan Park\, Wythenshawe
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-peterborough-united-wallsend-bc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251130
+DTEND;VALUE=DATE:20251201
+SUMMARY:WALLSEND BC | মহিলা এফএ কাপ | Second round pr
+ oper | ✈️ | Peterborough United 🇬🇧
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · মহিলা এ
+ ফএ কাপ\nস্টেডিয়াম: PIMS Stadium\, Peterboro
+ ugh
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251130-peterborough-united-wallsend-bc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251130T130000Z
+DTEND:20251130T144500Z
+SUMMARY:Peterborough United 4-0 Wallsend BC
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:PIMS Stadium\, Peterborough
+END:VEVENT
+END:VCALENDAR

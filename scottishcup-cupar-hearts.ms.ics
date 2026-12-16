@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cupar Hearts · Piala Scotland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20230812-abbey-vale-cupar-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:CUPAR HEARTS | Piala Scotland | Pusingan awal pertama | ✈️ | Ab
+ bey Vale 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Scotland\nStadium: M
+ aryfield Park\, New Abbey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230812-abbey-vale-cupar-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230812T130000Z
+DTEND:20230812T144500Z
+SUMMARY:Abbey Vale 0-5 Cupar Hearts
+DESCRIPTION:Piala Scotland
+LOCATION:Maryfield Park\, New Abbey
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-jeanfield-swifts-cupar-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:CUPAR HEARTS | Piala Scotland | Pusingan awal kedua | ✈️ | Jean
+ field Swifts 🇬🇧
+DESCRIPTION:Sepak mula: 13:30 (Europe/Madrid) · Piala Scotland\nStadium: R
+ iverside Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-jeanfield-swifts-cupar-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T113000Z
+DTEND:20230902T131500Z
+SUMMARY:Jeanfield Swifts 3-0 Cupar Hearts
+DESCRIPTION:Piala Scotland
+LOCATION:Riverside Stadium\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-cupar-hearts-wigtown-bladnoch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:CUPAR HEARTS | Piala Scotland | Pusingan awal kedua | 🏟️ | Wig
+ town & Bladnoch 🇬🇧
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Scotland\nStadium: W
+ arout Stadium\, Glenrothes
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-cupar-hearts-wigtown-bladnoch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T130000Z
+DTEND:20240831T144500Z
+SUMMARY:Cupar Hearts 4-0 Wigtown & Bladnoch
+DESCRIPTION:Piala Scotland
+LOCATION:Warout Stadium\, Glenrothes
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-berwick-rangers-cupar-hearts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240928
+DTEND;VALUE=DATE:20240929
+SUMMARY:CUPAR HEARTS | Piala Scotland | Pusingan pertama | ✈️ | Berwick
+  Rangers 🇬🇧
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Scotland\nStadium: S
+ hielfield Park\, Berwick-upon-Tweed\, England
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240928-berwick-rangers-cupar-hearts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240928T140000Z
+DTEND:20240928T154500Z
+SUMMARY:Berwick Rangers 4-2 Cupar Hearts
+DESCRIPTION:Piala Scotland
+LOCATION:Shielfield Park\, Berwick-upon-Tweed\, England
+END:VEVENT
+END:VCALENDAR

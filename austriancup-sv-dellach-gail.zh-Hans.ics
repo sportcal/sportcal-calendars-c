@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Dellach/Gail · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-dellach-gail-sc-weiz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:SV DELLACH/GAIL | 奥地利杯 | 第一轮 | 🏟️ | SC Weiz 🇦
+ 🇹
+DESCRIPTION:开赛: 18:30 (Europe/Madrid) · 奥地利杯\n球场: Sportpla
+ tz SV Dellach/Gail
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sv-dellach-gail-sc-weiz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T163000Z
+DTEND:20210716T181500Z
+SUMMARY:SV Dellach/Gail 1-3 SC Weiz
+DESCRIPTION:奥地利杯
+LOCATION:Sportplatz SV Dellach/Gail
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220719-sv-dellach-gail-kapfenberger-sv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220719
+DTEND;VALUE=DATE:20220720
+SUMMARY:SV DELLACH/GAIL | 奥地利杯 | 第一轮 | 🏟️ | Kapfenberger
+  SV 🇦🇹
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 奥地利杯\n球场: Sportpla
+ tz SV Dellach/Gail\, Dellach/Gail
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220719-sv-dellach-gail-kapfenberger-sv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220719T173000Z
+DTEND:20220719T191500Z
+SUMMARY:SV Dellach/Gail 1-2 Kapfenberger SV
+DESCRIPTION:奥地利杯
+LOCATION:Sportplatz SV Dellach/Gail\, Dellach/Gail
+END:VEVENT
+END:VCALENDAR

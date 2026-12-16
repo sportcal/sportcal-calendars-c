@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Aylesford · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-aylesford-dulwich-hamlet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:AYLESFORD | เอฟเอคัพหญิง | First round prop
+ er | 🏟️ | Dulwich Hamlet 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Cobdown Spo
+ rts & Social Club\, Aylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-aylesford-dulwich-hamlet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Aylesford 1-3 Dulwich Hamlet
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Cobdown Sports & Social Club\, Aylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-aylesford-reading-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:AYLESFORD | เอฟเอคัพหญิง | First round prop
+ er | 🏟️ | Reading 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Aylesford Recreation Ground\, A
+ ylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-aylesford-reading@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T153000Z
+DTEND:20241103T171500Z
+SUMMARY:Aylesford 3-1 Reading
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Aylesford Recreation Ground\, Aylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-aylesford-worthing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:AYLESFORD | เอฟเอคัพหญิง | Second round pro
+ per | 🏟️ | Worthing 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Aylesford Recreation Ground\, A
+ ylesford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-aylesford-worthing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T153000Z
+DTEND:20241124T171500Z
+SUMMARY:Aylesford 2-2 Worthing
+DESCRIPTION:เอฟเอคัพหญิง\nWorthing won 5–3 on pen
+ alties.
+LOCATION:Aylesford Recreation Ground\, Aylesford
+END:VEVENT
+END:VCALENDAR

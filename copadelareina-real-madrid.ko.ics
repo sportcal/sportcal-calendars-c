@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Madrid · 코파 데 라 레이나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20251220-espanyol-real-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251220
+DTEND;VALUE=DATE:20251221
+SUMMARY:REAL MADRID | 코파 데 라 레이나 | 16강전 | ✈️ | Espany
+ ol 🇪🇸
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 코파 데 라 레이나\n
+ 경기장: Ciutat Esportiva Dani Jarque\, Sant Adrià de Besòs
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251220-espanyol-real-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251220T180000Z
+DTEND:20251220T194500Z
+SUMMARY:Espanyol 0-4 Real Madrid
+DESCRIPTION:코파 데 라 레이나
+LOCATION:Ciutat Esportiva Dani Jarque\, Sant Adrià de Besòs
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-madrid-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:REAL MADRID | 코파 데 라 레이나 | 8강전 | 🏟️ | FC Bar
+ celona 🇪🇸
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 데 라 레이나\n
+ 경기장: Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-madrid-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T200000Z
+DTEND:20260205T214500Z
+SUMMARY:Real Madrid 0-4 FC Barcelona
+DESCRIPTION:코파 데 라 레이나
+LOCATION:Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+END:VCALENDAR

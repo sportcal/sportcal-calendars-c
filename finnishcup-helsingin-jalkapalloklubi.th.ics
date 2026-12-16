@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Helsingin Jalkapalloklubi · ถ้วย ฟินแลน
+ ด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220524-klubi-04-helsingin-jalkapalloklubi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220524
+DTEND;VALUE=DATE:20220525
+SUMMARY:HELSINGIN JALKAPALLOKLUBI | ถ้วย ฟินแลนด์ |
+  รอบที่ห้า | ✈️ | Klubi 04 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220524-klubi-04-helsingin-jalkapalloklubi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220524T150000Z
+DTEND:20220524T164500Z
+SUMMARY:Klubi 04 0-4 Helsingin Jalkapalloklubi
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220613-vps-helsingin-jalkapalloklubi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220613
+DTEND;VALUE=DATE:20220614
+SUMMARY:HELSINGIN JALKAPALLOKLUBI | ถ้วย ฟินแลนด์ |
+  รอบที่หก | ✈️ | VPS 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Kaarlen kenttä\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220613-vps-helsingin-jalkapalloklubi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220613T150000Z
+DTEND:20220613T164500Z
+SUMMARY:VPS 0-0 Helsingin Jalkapalloklubi
+DESCRIPTION:ถ้วย ฟินแลนด์\nHelsingin Jalkapalloklub
+ i won 2–1 on penalties.
+LOCATION:Kaarlen kenttä\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-helsingin-jalkapalloklubi-fc-honka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:HELSINGIN JALKAPALLOKLUBI | ถ้วย ฟินแลนด์ |
+  รอบที่ 5 | 🏟️ | FC Honka 🇫🇮
+DESCRIPTION:ถ้วย ฟินแลนด์\nสนาม: Bolt Arena
+ \, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230530-helsingin-jalkapalloklubi-fc-honka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:Helsingin Jalkapalloklubi 1-1 FC Honka
+DESCRIPTION:ถ้วย ฟินแลนด์\nFC Honka won 4–2 on pe
+ nalties.
+LOCATION:Bolt Arena\, Helsinki
+END:VEVENT
+END:VCALENDAR

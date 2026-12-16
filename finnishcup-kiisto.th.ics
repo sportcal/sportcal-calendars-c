@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kiisto · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160129-kiisto-kps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160129
+DTEND;VALUE=DATE:20160130
+SUMMARY:KIISTO | ถ้วย ฟินแลนด์ | รอบที่
+ สอง | 🏟️ | KPS 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Botniahalli\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160129-kiisto-kps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160129T173000Z
+DTEND:20160129T191500Z
+SUMMARY:Kiisto 3-2 KPS
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Botniahalli\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-tervarit-j-jupa-kiisto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160220
+DTEND;VALUE=DATE:20160221
+SUMMARY:KIISTO | ถ้วย ฟินแลนด์ | รอบที่
+ สาม | ✈️ | Tervarit-j/JuPa 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160220-tervarit-j-jupa-kiisto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160220T140000Z
+DTEND:20160220T154500Z
+SUMMARY:Tervarit-j/JuPa 0-2 Kiisto
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Heinäpää PH TN\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160319-kiisto-hercules-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160319
+DTEND;VALUE=DATE:20160320
+SUMMARY:KIISTO | ถ้วย ฟินแลนด์ | รอบที่
+ สี่ | 🏟️ | Hercules 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Botniahalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160319-kiisto-hercules@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160319T120000Z
+DTEND:20160319T134500Z
+SUMMARY:Kiisto 2-2 Hercules
+DESCRIPTION:ถ้วย ฟินแลนด์\nHercules won 5–3 on pe
+ nalties.
+LOCATION:Botniahalli\, Kokkola
+END:VEVENT
+END:VCALENDAR

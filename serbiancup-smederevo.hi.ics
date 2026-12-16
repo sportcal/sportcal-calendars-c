@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Smederevo · सर्बियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110921-smederevo-bask-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:SMEDEREVO | सर्बियाई कप | राउंड ऑ
+ फ़ 32 | 🏟️ | BASK 🇷🇸
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion FK Smederevo\, Smederevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-smederevo-bask@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Smederevo 1-0 BASK
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion FK Smederevo\, Smederevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111026-sloboda-uzice-smederevo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:SMEDEREVO | सर्बियाई कप | राउंड ऑ
+ फ़ 16 | ✈️ | Sloboda Užice 🇷🇸
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Gradski Stadion na Begluku\, Uži
+ ce
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111026-sloboda-uzice-smederevo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111026T120000Z
+DTEND:20111026T134500Z
+SUMMARY:Sloboda Užice 1-1 Smederevo
+DESCRIPTION:सर्बियाई कप\nSmederevo won 4–2 on penalti
+ es.
+LOCATION:Gradski Stadion na Begluku\, Užice
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111123-red-star-smederevo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:SMEDEREVO | सर्बियाई कप | क्वार्ट
+ र फाइनल | ✈️ | Red Star 🇷🇸
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion FK Crvena Zvezda\, Belgra
+ de
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20111123-red-star-smederevo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111123T170000Z
+DTEND:20111123T184500Z
+SUMMARY:Red Star 4-0 Smederevo
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion FK Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-smederevo-napredak-krusevac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:SMEDEREVO | सर्बियाई कप | राउंड ऑ
+ फ़ 32 | 🏟️ | Napredak Kruševac 🇷🇸
+DESCRIPTION:सर्बियाई कप\nस्टेडियम: Stad
+ ion FK Smederevo\, Smederevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-smederevo-napredak-krusevac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Smederevo 0-0 Napredak Kruševac
+DESCRIPTION:सर्बियाई कप\nSmederevo won 5–4 on penalti
+ es.
+LOCATION:Stadion FK Smederevo\, Smederevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20121024-javor-smederevo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:SMEDEREVO | सर्बियाई कप | राउंड ऑ
+ फ़ 16 | ✈️ | Javor 🇷🇸
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion kraj Moravice\, Ivanjica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20121024-javor-smederevo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T120000Z
+DTEND:20121024T134500Z
+SUMMARY:Javor 3-0 Smederevo
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion kraj Moravice\, Ivanjica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-smederevo-cukaricki-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:SMEDEREVO | सर्बियाई कप | राउंड ऑ
+ फ़ 32 | 🏟️ | Čukarički 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Gradski stadion\, Smederevo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-smederevo-cukaricki@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Smederevo 0-1 Čukarički
+DESCRIPTION:सर्बियाई कप
+LOCATION:Gradski stadion\, Smederevo
+END:VEVENT
+END:VCALENDAR

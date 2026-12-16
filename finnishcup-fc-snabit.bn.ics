@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Snåbit · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20240225-fc-snabit-torre-calcio-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:FC SNÅBIT | ফিনল্যান্ড কাপ | Ronda 0 - G
+ rup 3 | 🏟️ | Torre Calcio 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-fc-snabit-torre-calcio@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T180000Z
+DTEND:20240225T194500Z
+SUMMARY:FC Snåbit 0-2 Torre Calcio
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+END:VCALENDAR

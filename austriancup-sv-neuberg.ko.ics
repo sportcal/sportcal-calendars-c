@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Neuberg · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100730-sv-mattersburg-ii-sv-neuberg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:SV NEUBERG | 오스트리아컵 | 예비 라운드 | ✈️ | SV Ma
+ ttersburg II 🇦🇹
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100730-sv-mattersburg-ii-sv-neuberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:SV Mattersburg II 1-0 SV Neuberg
+DESCRIPTION:오스트리아컵
+END:VEVENT
+END:VCALENDAR

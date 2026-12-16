@@ -7,8 +7,154 @@ X-WR-CALNAME:Maringá · 巴西杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20150306-maringa-madureira-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150306
+DTEND;VALUE=DATE:20150307
+SUMMARY:MARINGÁ | 巴西杯 | 第一轮 | 🏟️ | Madureira 🇧🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 巴西杯\n球场: Estádio Re
+ gional Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150306-maringa-madureira@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150306T003000Z
+DTEND:20150306T021500Z
+SUMMARY:Maringá 2-0 Madureira
+DESCRIPTION:巴西杯
+LOCATION:Estádio Regional Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150415-madureira-maringa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150415
+DTEND;VALUE=DATE:20150416
+SUMMARY:MARINGÁ | 巴西杯 | 第一轮 | ✈️ | Madureira 🇧🇷
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 巴西杯\n球场: Estádio Co
+ nselheiro Galvão\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150415-madureira-maringa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150415T180000Z
+DTEND:20150415T194500Z
+SUMMARY:Madureira 3-1 Maringá
+DESCRIPTION:巴西杯
+LOCATION:Estádio Conselheiro Galvão\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150507-maringa-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150507
+DTEND;VALUE=DATE:20150508
+SUMMARY:MARINGÁ | 巴西杯 | 第二轮 | 🏟️ | Santos 🇧🇷
+DESCRIPTION:开赛: 03:00 (Europe/Madrid) · 巴西杯\n球场: Estádio Re
+ gional Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150507-maringa-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150507T010000Z
+DTEND:20150507T024500Z
+SUMMARY:Maringá 2-2 Santos
+DESCRIPTION:巴西杯
+LOCATION:Estádio Regional Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150514-santos-maringa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150514
+DTEND;VALUE=DATE:20150515
+SUMMARY:MARINGÁ | 巴西杯 | 第二轮 | ✈️ | Santos 🇧🇷
+DESCRIPTION:开赛: 00:30 (Europe/Madrid) · 巴西杯\n球场: Estádio Ur
+ bano Caldeira (Vila Belmiro)\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150514-santos-maringa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150513T223000Z
+DTEND:20150514T001500Z
+SUMMARY:Santos 1-0 Maringá
+DESCRIPTION:巴西杯
+LOCATION:Estádio Urbano Caldeira (Vila Belmiro)\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250225-maringa-juventude-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250225
+DTEND;VALUE=DATE:20250226
+SUMMARY:MARINGÁ | 巴西杯 | 第一轮 | 🏟️ | Juventude 🇧🇷
+DESCRIPTION:开赛: 23:30 (Europe/Madrid) · 巴西杯\n球场: Willie Davi
+ ds\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250225-maringa-juventude@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250225T223000Z
+DTEND:20250226T001500Z
+SUMMARY:Maringá 1-0 Juventude
+DESCRIPTION:巴西杯
+LOCATION:Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250306-maringa-uniao-to-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:MARINGÁ | 巴西杯 | 第二轮 | 🏟️ | União-TO 🇧🇷
+DESCRIPTION:开赛: 23:30 (Europe/Madrid) · 巴西杯\n球场: Willie Davi
+ ds\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250306-maringa-uniao-to@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250306T223000Z
+DTEND:20250307T001500Z
+SUMMARY:Maringá 4-2 União-TO
+DESCRIPTION:巴西杯
+LOCATION:Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250430-maringa-atletico-mineiro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20250501
+SUMMARY:MARINGÁ | 巴西杯 | 第三轮 - 首回合 | 🏟️ | Atlético 
+ Mineiro 🇧🇷
+DESCRIPTION:开赛: 00:30 (Europe/Madrid) · 巴西杯\n球场: Willie Davi
+ ds\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250430-maringa-atletico-mineiro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250429T223000Z
+DTEND:20250430T001500Z
+SUMMARY:Maringá 2-2 Atlético Mineiro
+DESCRIPTION:巴西杯
+LOCATION:Willie Davids\, Maringá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-atletico-mineiro-maringa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20250523
+SUMMARY:MARINGÁ | 巴西杯 | 第三轮 - 次回合 | ✈️ | Atlético M
+ ineiro 🇧🇷
+DESCRIPTION:开赛: 02:30 (Europe/Madrid) · 巴西杯\n球场: Arena MRV\,
+  Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-atletico-mineiro-maringa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250522T003000Z
+DTEND:20250522T021500Z
+SUMMARY:Atlético Mineiro 4-0 Maringá
+DESCRIPTION:巴西杯
+LOCATION:Arena MRV\, Belo Horizonte
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260224-boavista-maringa-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260224
 DTEND;VALUE=DATE:20260225
 SUMMARY:MARINGÁ | 巴西杯 | 第二轮 | ✈️ | Boavista 🇧🇷
@@ -17,7 +163,7 @@ DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 巴西杯\n球场: Elcyr Resen
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260224-boavista-maringa@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260224T193000Z
 DTEND:20260224T211500Z
 SUMMARY:Boavista 2-3 Maringá
@@ -26,7 +172,7 @@ LOCATION:Elcyr Resende\, Saquarema
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260311-maringa-uberlandia-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:MARINGÁ | 巴西杯 | 第三轮 | 🏟️ | Uberlândia 🇧🇷
@@ -35,7 +181,7 @@ DESCRIPTION:开赛: 23:30 (Europe/Madrid) · 巴西杯\n球场: Willie Davi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260311-maringa-uberlandia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260311T223000Z
 DTEND:20260312T001500Z
 SUMMARY:Maringá 3-2 Uberlândia
@@ -44,7 +190,7 @@ LOCATION:Willie Davids\, Maringá
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260319-maringa-goias-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:MARINGÁ | 巴西杯 | 第四轮 | 🏟️ | Goiás 🇧🇷
@@ -53,7 +199,7 @@ DESCRIPTION:开赛: 23:30 (Europe/Madrid) · 巴西杯\n球场: Willie Davi
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260319-maringa-goias@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260319T223000Z
 DTEND:20260320T001500Z
 SUMMARY:Maringá 0-1 Goiás

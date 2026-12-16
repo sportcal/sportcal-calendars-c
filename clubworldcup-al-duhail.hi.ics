@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Al-Duhail · क्लब विश्व कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20210201-al-duhail-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210201
+DTEND;VALUE=DATE:20210202
+SUMMARY:AL-DUHAIL | क्लब विश्व कप | पहला द
+ ौर | 🏟️ | Auckland City
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Ahmad bin Ali 
+ Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210201-al-duhail-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210201T173000Z
+DTEND:20210201T191500Z
+SUMMARY:Al-Duhail 3-0 Auckland City
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210204-al-duhail-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210204
+DTEND;VALUE=DATE:20210205
+SUMMARY:AL-DUHAIL | क्लब विश्व कप | दूसरा 
+ दौर | 🏟️ | Al Ahly
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Education City
+  Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210204-al-duhail-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210204T173000Z
+DTEND:20210204T191500Z
+SUMMARY:Al-Duhail 0-1 Al Ahly
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Education City Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210207-ulsan-hyundai-al-duhail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210207
+DTEND;VALUE=DATE:20210208
+SUMMARY:AL-DUHAIL | क्लब विश्व कप | Match for fifth p
+ lace | ✈️ | Ulsan Hyundai
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Ahmad bin Ali 
+ Stadium\, Al Rayyan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20210207-ulsan-hyundai-al-duhail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210207T150000Z
+DTEND:20210207T164500Z
+SUMMARY:Ulsan Hyundai 1-3 Al-Duhail
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Ahmad bin Ali Stadium\, Al Rayyan
+END:VEVENT
+END:VCALENDAR

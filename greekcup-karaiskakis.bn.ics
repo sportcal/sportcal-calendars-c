@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karaiskakis · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20180916-of-ierapetra-karaiskakis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180916
+DTEND;VALUE=DATE:20180917
+SUMMARY:KARAISKAKIS | গ্রিক কাপ | Qualifying rounds | ✈
+ ️ | OF Ierapetra 🇬🇷
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Petros Vouzounerakis Stadium\, Ier
+ apetra
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180916-of-ierapetra-karaiskakis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180916T133000Z
+DTEND:20180916T151500Z
+SUMMARY:OF Ierapetra 1-0 Karaiskakis
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Petros Vouzounerakis Stadium\, Ierapetra
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190925-kalamata-karaiskakis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:KARAISKAKIS | গ্রিক কাপ | Qualifying rounds | ✈
+ ️ | Kalamata 🇬🇷
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Theodoros Kolokotronis Stadium\, T
+ ripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190925-kalamata-karaiskakis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T130000Z
+DTEND:20190925T144500Z
+SUMMARY:Kalamata 0-0 Karaiskakis
+DESCRIPTION:গ্রিক কাপ\nKalamata won 4–3 on penalties.
+LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-karaiskakis-xanthi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:KARAISKAKIS | গ্রিক কাপ | Qualifying rounds | 🏟
+ ️ | Xanthi 🇬🇷
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Municipal Agioi Anargiroi Stadium\
+ , Arta
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-karaiskakis-xanthi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210926T130000Z
+DTEND:20210926T144500Z
+SUMMARY:Karaiskakis 0-2 Xanthi
+DESCRIPTION:গ্রিক কাপ
+LOCATION:Municipal Agioi Anargiroi Stadium\, Arta
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TP Mazembe · क्लब विश्व कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101210
+DTEND;VALUE=DATE:20101211
+SUMMARY:TP MAZEMBE | क्लब विश्व कप | क्वार
+ ्टर फाइनल | 🏟️ | Pachuca
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Mohammed Bin Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101210T160000Z
+DTEND:20101210T174500Z
+SUMMARY:TP Mazembe 1-0 Pachuca
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101214
+DTEND;VALUE=DATE:20101215
+SUMMARY:TP MAZEMBE | क्लब विश्व कप | सेमीफ
+ ाइनल | 🏟️ | Internacional
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Mohammed Bin Z
+ ayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101214-tp-mazembe-internacional@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101214T160000Z
+DTEND:20101214T174500Z
+SUMMARY:TP Mazembe 2-0 Internacional
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-tp-mazembe-internazionale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101218
+DTEND;VALUE=DATE:20101219
+SUMMARY:TP MAZEMBE | क्लब विश्व कप | फाइनल 
+ | 🏟️ | Internazionale
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Zayed Sports C
+ ity Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101218-tp-mazembe-internazionale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101218T170000Z
+DTEND:20101218T184500Z
+SUMMARY:TP Mazembe 0-3 Internazionale
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-tp-mazembe-sanfrecce-hiroshima-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151213
+DTEND;VALUE=DATE:20151214
+SUMMARY:TP MAZEMBE | क्लब विश्व कप | क्वार
+ ्टर फाइनल | 🏟️ | Sanfrecce Hiroshima
+DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Nagai Stadium\
+ , Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151213-tp-mazembe-sanfrecce-hiroshima@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151213T103000Z
+DTEND:20151213T121500Z
+SUMMARY:TP Mazembe 0-3 Sanfrecce Hiroshima
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:TP MAZEMBE | क्लब विश्व कप | Match for fifth 
+ place | ✈️ | América
+DESCRIPTION:किकऑफ़: 08:30 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Nagai Stadium\
+ , Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-america-tp-mazembe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T073000Z
+DTEND:20151216T091500Z
+SUMMARY:América 2-1 TP Mazembe
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+END:VCALENDAR

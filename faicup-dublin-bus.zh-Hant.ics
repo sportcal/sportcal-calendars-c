@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dublin Bus · 愛爾蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20180422-dublin-bus-firhouse-clover-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180422
+DTEND;VALUE=DATE:20180423
+SUMMARY:DUBLIN BUS | 愛爾蘭盃 | 資格賽輪 | 🏟️ | Firhouse Clove
+ r 🇮🇪
+DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 愛爾蘭盃\n球場: Coldcut 
+ Road\, Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180422-dublin-bus-firhouse-clover@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180422T100000Z
+DTEND:20180422T114500Z
+SUMMARY:Dublin Bus 4-2 Firhouse Clover
+DESCRIPTION:愛爾蘭盃
+LOCATION:Coldcut Road\, Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-dublin-bus-cie-ranch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:DUBLIN BUS | 愛爾蘭盃 | 第一輪 | 🏟️ | CIÉ Ranch 🇮
+ 🇪
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 愛爾蘭盃\n球場: Coldcut 
+ Road\, Clondalkin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-dublin-bus-cie-ranch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T140000Z
+DTEND:20180811T154500Z
+SUMMARY:Dublin Bus 0-1 CIÉ Ranch
+DESCRIPTION:愛爾蘭盃
+LOCATION:Coldcut Road\, Clondalkin
+END:VEVENT
+END:VCALENDAR

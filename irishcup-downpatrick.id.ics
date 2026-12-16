@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Downpatrick · Piala Northern Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20130907-downpatrick-saintfield-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:DOWNPATRICK | Piala Northern Ireland | Babak pertama | 🏟️ | Sa
+ intfield United 🇬🇧
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-downpatrick-saintfield-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Downpatrick 5-2 Saintfield United
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-downpatrick-uuj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:DOWNPATRICK | Piala Northern Ireland | Babak kedua | 🏟️ | UUJ 
+ 🇬🇧
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-downpatrick-uuj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Downpatrick 5-0 UUJ
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-newry-city-downpatrick-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:DOWNPATRICK | Piala Northern Ireland | Babak ketiga | ✈️ | Newr
+ y City 🇬🇧
+DESCRIPTION:Piala Northern Ireland\nStadion: The Showgrounds\, County Down
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-newry-city-downpatrick@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:Newry City 0-0 Downpatrick
+DESCRIPTION:Piala Northern Ireland\nSetelah perpanjangan waktu.
+LOCATION:The Showgrounds\, County Down
+END:VEVENT
+END:VCALENDAR

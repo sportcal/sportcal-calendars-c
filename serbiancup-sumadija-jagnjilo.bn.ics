@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Šumadija Jagnjilo · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20110831-sumadija-jagnjilo-zemun-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:ŠUMADIJA JAGNJILO | সার্বিয়ান কাপ | প
+ ্রাথমিক পর্ব | 🏟️ | Zemun 🇷🇸
+DESCRIPTION:সার্বিয়ান কাপ\nস্টেডিয
+ ়াম: Gradski Stadion\, Jagnjilo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110831-sumadija-jagnjilo-zemun@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:Šumadija Jagnjilo 1-0 Zemun
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Gradski Stadion\, Jagnjilo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-sumadija-jagnjilo-in-ija-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:ŠUMADIJA JAGNJILO | সার্বিয়ান কাপ | র
+ াউন্ড অব 32 | 🏟️ | Inđija 🇷🇸
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Gradski Stadion\, Jag
+ njilo
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20110921-sumadija-jagnjilo-in-ija@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110921T133000Z
+DTEND:20110921T151500Z
+SUMMARY:Šumadija Jagnjilo 2-2 Inđija
+DESCRIPTION:সার্বিয়ান কাপ\nInđija won 6–5 on 
+ penalties.
+LOCATION:Gradski Stadion\, Jagnjilo
+END:VEVENT
+END:VCALENDAR

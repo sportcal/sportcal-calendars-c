@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ferencváros · Women's Europa Cup
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uweuropacup-20251008-sparta-prague-ferencvaros-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251008
+DTEND;VALUE=DATE:20251009
+SUMMARY:FERENCVÁROS | Women's Europa Cup | দ্বিতীয় বা
+ ছাই পর্ব | ✈️ | Sparta Prague 🇨🇿
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ মহিলা ইউরোপা কাপ\nস্টেডিয়া
+ ম: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uweuropacup-20251008-sparta-prague-ferencvaros@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251008T170000Z
+DTEND:20251008T184500Z
+SUMMARY:Sparta Prague 0-0 Ferencváros
+DESCRIPTION:উয়েফা মহিলা ইউরোপা কাপ
+LOCATION:Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uweuropacup-20251016-ferencvaros-sparta-prague-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251016
+DTEND;VALUE=DATE:20251017
+SUMMARY:FERENCVÁROS | Women's Europa Cup | দ্বিতীয় বা
+ ছাই পর্ব | 🏟️ | Sparta Prague 🇨🇿
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · উয়েফা 
+ মহিলা ইউরোপা কাপ\nস্টেডিয়া
+ ম: Hévízi úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:uweuropacup-20251016-ferencvaros-sparta-prague@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251016T120000Z
+DTEND:20251016T134500Z
+SUMMARY:Ferencváros 0-5 Sparta Prague
+DESCRIPTION:উয়েফা মহিলা ইউরোপা কাপ
+LOCATION:Hévízi úti Stadion\, Budapest
+END:VEVENT
+END:VCALENDAR

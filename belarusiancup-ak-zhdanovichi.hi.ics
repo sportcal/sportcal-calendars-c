@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AK Zhdanovichi · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20140526-ak-zhdanovichi-torpedo-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140526
+DTEND;VALUE=DATE:20140527
+SUMMARY:AK ZHDANOVICHI | बेलारूस कप | पहला दौ
+ र | 🏟️ | Torpedo Minsk 🇧🇾
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140526-ak-zhdanovichi-torpedo-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140526T153000Z
+DTEND:20140526T171500Z
+SUMMARY:AK Zhdanovichi 1-0 Torpedo Minsk
+DESCRIPTION:बेलारूस कप
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-ak-zhdanovichi-slonim-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140611
+DTEND;VALUE=DATE:20140612
+SUMMARY:AK ZHDANOVICHI | बेलारूस कप | दूसरा द
+ ौर | 🏟️ | Slonim 🇧🇾
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-ak-zhdanovichi-slonim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140611T153000Z
+DTEND:20140611T171500Z
+SUMMARY:AK Zhdanovichi 0-0 Slonim
+DESCRIPTION:बेलारूस कप\nAK Zhdanovichi won 6–5 on penal
+ ties.
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:AK ZHDANOVICHI | बेलारूस कप | राउंड ऑ
+ फ़ 32 | 🏟️ | Naftan Novopolotsk 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-ak-zhdanovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T150000Z
+DTEND:20140726T164500Z
+SUMMARY:AK Zhdanovichi 0-4 Naftan Novopolotsk
+DESCRIPTION:बेलारूस कप
+LOCATION:SOK Olimpiysky\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-ak-zhdanovichi-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:AK ZHDANOVICHI | बेलारूस कप | दूसरा द
+ ौर | 🏟️ | Gorodeya 🇧🇾
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-ak-zhdanovichi-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150610T160000Z
+DTEND:20150610T174500Z
+SUMMARY:AK Zhdanovichi 1-6 Gorodeya
+DESCRIPTION:बेलारूस कप
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

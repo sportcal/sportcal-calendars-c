@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Timok · सर्बियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20120905-timok-sin-elic-nis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120905
+DTEND;VALUE=DATE:20120906
+SUMMARY:TIMOK | सर्बियाई कप | प्रारंभि
+ क दौर | 🏟️ | Sinđelić Niš 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Zaječar City Stadium\, Zaječar
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120905-timok-sin-elic-nis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120905T140000Z
+DTEND:20120905T154500Z
+SUMMARY:Timok 2-1 Sinđelić Niš
+DESCRIPTION:सर्बियाई कप
+LOCATION:Zaječar City Stadium\, Zaječar
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-timok-rad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:TIMOK | सर्बियाई कप | राउंड ऑफ़
+  32 | 🏟️ | Rad 🇷🇸
+DESCRIPTION:सर्बियाई कप\nस्टेडियम: Zaje
+ čar City Stadium\, Zaječar
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20120926-timok-rad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120926
+DTEND;VALUE=DATE:20120927
+SUMMARY:Timok 0-2 Rad
+DESCRIPTION:सर्बियाई कप
+LOCATION:Zaječar City Stadium\, Zaječar
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:TIMOK | सर्बियाई कप | प्रारंभि
+ क दौर | ✈️ | Trstenik PPT 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Gradski stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130904-trstenik-ppt-timok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130904T140000Z
+DTEND:20130904T154500Z
+SUMMARY:Trstenik PPT 1-0 Timok
+DESCRIPTION:सर्बियाई कप
+LOCATION:Gradski stadion\, Trstenik
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140903-moravac-mrstane-timok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:TIMOK | सर्बियाई कप | प्रारंभि
+ क दौर | ✈️ | Moravac Mrštane 🇷🇸
+DESCRIPTION:सर्बियाई कप\nस्टेडियम: SC O
+ RION\, Mrštane
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20140903-moravac-mrstane-timok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140903
+DTEND;VALUE=DATE:20140904
+SUMMARY:Moravac Mrštane 1-0 Timok
+DESCRIPTION:सर्बियाई कप
+LOCATION:SC ORION\, Mrštane
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20220914-jagodina-timok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:TIMOK | सर्बियाई कप | प्रारंभि
+ क दौर | ✈️ | Jagodina 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Jagodina City Stadium\, Jagodina\
+ , Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20220914-jagodina-timok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T140000Z
+DTEND:20220914T154500Z
+SUMMARY:Jagodina 1-0 Timok
+DESCRIPTION:सर्बियाई कप
+LOCATION:Jagodina City Stadium\, Jagodina\, Serbia
+END:VEVENT
+END:VCALENDAR

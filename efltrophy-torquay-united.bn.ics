@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Torquay United · ইএফএল ট্রফি
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20130903-torquay-united-portsmouth-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130903
+DTEND;VALUE=DATE:20130904
+SUMMARY:TORQUAY UNITED | ইএফএল ট্রফি | প্রথম 
+ রাউন্ড - দক্ষিণ বিভাগ | 🏟️ | Portsm
+ outh FC 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · ইএফএল ট
+ ্রফি\nস্টেডিয়াম: Plainmoor\, Torquay
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20130903-torquay-united-portsmouth-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130903T184500Z
+DTEND:20130903T203000Z
+SUMMARY:Torquay United 0-0 Portsmouth FC
+DESCRIPTION:ইএফএল ট্রফি\nPortsmouth FC won 5–3 on pen
+ alties.
+LOCATION:Plainmoor\, Torquay
+END:VEVENT
+END:VCALENDAR

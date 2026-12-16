@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sapanca Gençlikspor · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20220928-catalcaspor-sapanca-genclikspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220928
+DTEND;VALUE=DATE:20220929
+SUMMARY:SAPANCA GENÇLIKSPOR | तुर्की कप | दूसरा 
+ दौर | ✈️ | Çatalcaspor 🇹🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20220928-catalcaspor-sapanca-genclikspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T120000Z
+DTEND:20220928T134500Z
+SUMMARY:Çatalcaspor 2-3 Sapanca Gençlikspor
+DESCRIPTION:तुर्की कप
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-alt-nordu-sapanca-genclikspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:SAPANCA GENÇLIKSPOR | तुर्की कप | तीसरा 
+ दौर | ✈️ | Altınordu 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221019-alt-nordu-sapanca-genclikspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221019T110000Z
+DTEND:20221019T124500Z
+SUMMARY:Altınordu 5-0 Sapanca Gençlikspor
+DESCRIPTION:तुर्की कप
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-sapanca-genclikspor-dar-ca-genclerbirligi-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:SAPANCA GENÇLIKSPOR | तुर्की कप | पहला द
+ ौर | 🏟️ | Darıca Gençlerbirliği 🇹🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Sapanca Atatürk\, Sakarya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230927-sapanca-genclikspor-dar-ca-genclerbirligi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230927T120000Z
+DTEND:20230927T134500Z
+SUMMARY:Sapanca Gençlikspor 1-1 Darıca Gençlerbirliği
+DESCRIPTION:तुर्की कप\nSapanca Gençlikspor won 4–3 on pe
+ nalties.
+LOCATION:Sapanca Atatürk\, Sakarya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-sapanca-genclikspor-talasgucu-belediyespor-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:SAPANCA GENÇLIKSPOR | तुर्की कप | दूसरा 
+ दौर | 🏟️ | Talasgücü Belediyespor 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Sapanca Atatürk\, Sakarya
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-sapanca-genclikspor-talasgucu-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231011T110000Z
+DTEND:20231011T124500Z
+SUMMARY:Sapanca Gençlikspor 1-2 Talasgücü Belediyespor
+DESCRIPTION:तुर्की कप
+LOCATION:Sapanca Atatürk\, Sakarya
+END:VEVENT
+END:VCALENDAR

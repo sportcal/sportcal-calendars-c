@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:San Martín (M) · โกปา อาร์เจนติน
+ า
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110909-deportivo-maipu-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110909
+DTEND;VALUE=DATE:20110910
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Interior Zone | ✈️ | Deportivo Maipú 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110909-deportivo-maipu-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110909T000000Z
+DTEND:20110909T014500Z
+SUMMARY:Deportivo Maipú 0-0 San Martín (M)
+DESCRIPTION:โกปา อาร์เจนตินา\nDeportivo Maip
+ ú won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121205-union-vk-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ รอบที่สี่ | ✈️ | Unión (VK) 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121205-union-vk-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:Unión (VK) 2-1 San Martín (M)
+DESCRIPTION:โกปา อาร์เจนตินา
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-san-martin-m-gutierrez-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Regional Preliminary Round II | 🏟️ | Gutiérrez 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: L
+ ibertador General San Martín\, San Martín\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-san-martin-m-gutierrez@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:San Martín (M) 2-1 Gutiérrez
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Libertador General San Martín\, San Martín\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-sr-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Regional Preliminary Round III | ✈️ | Huracán (SR) 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: P
+ retel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-huracan-sr-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Huracán (SR) 3-1 San Martín (M)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Pretel Hermanos\, San Rafael\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-deportivo-guaymallen-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Round I | ✈️ | Deportivo Guaymallén 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Hugo Pedro Alastra\, 
+ Guaymallén\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-deportivo-guaymallen-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T003000Z
+DTEND:20141016T021500Z
+SUMMARY:Deportivo Guaymallén 2-0 San Martín (M)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Hugo Pedro Alastra\, Guaymallén\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160208-sportivo-rivadavia-san-martin-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160208
+DTEND;VALUE=DATE:20160209
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Regional Round - เลกแรก | ✈️ | Sportivo Rivadavia 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: El Coloso\, Venado Tu
+ erto\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160208-sportivo-rivadavia-san-martin-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160207T230000Z
+DTEND:20160208T004500Z
+SUMMARY:Sportivo Rivadavia 1-0 San Martín (M)
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:El Coloso\, Venado Tuerto\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160214-san-martin-m-sportivo-rivadavia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160214
+DTEND;VALUE=DATE:20160215
+SUMMARY:SAN MARTÍN (M) | โกปา อาร์เจนตินา | 
+ Regional Round - เลกที่สอง | 🏟️ | Sportivo Rivadavi
+ a 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 23:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Gral. San Martín\, S
+ an Martín\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160214-san-martin-m-sportivo-rivadavia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160214T220000Z
+DTEND:20160214T234500Z
+SUMMARY:San Martín (M) 2-1 Sportivo Rivadavia
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Gral. San Martín\, San Martín\, Pcia. de Mendoza
+END:VEVENT
+END:VCALENDAR

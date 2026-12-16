@@ -7,8 +7,46 @@ X-WR-CALNAME:Merelbeke · बेल्जियन कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:MERELBEKE | बेल्जियन कप | पाँचवाँ
+  दौर | ✈️ | Coxyde 🇧🇪
+DESCRIPTION:बेल्जियन कप\nस्टेडियम: Henr
+ i Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-coxyde-merelbeke@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Coxyde 1-0 Merelbeke
+DESCRIPTION:बेल्जियन कप
+LOCATION:Henri Houtsaegerstadion\, Koksijde
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:MERELBEKE | बेल्जियन कप | छठा दौर |
+  🏟️ | Lierse 🇧🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Sportpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250907-merelbeke-lierse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250907T140000Z
+DTEND:20250907T154500Z
+SUMMARY:Merelbeke 0-2 Lierse
+DESCRIPTION:बेल्जियन कप
+LOCATION:Sportpark Molenkouter\, Merelbeke
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260927-merelbeke-eupen-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
 SUMMARY:MERELBEKE | बेल्जियन कप | छठा दौर |
@@ -18,7 +56,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260927-merelbeke-eupen@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260927T140000Z
 DTEND:20260927T154500Z
 SUMMARY:Merelbeke 0-1 Eupen

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuberg (A) · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20180720-leobendorf-r-neuberg-a-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180720
+DTEND;VALUE=DATE:20180721
+SUMMARY:NEUBERG (A) | 奥地利杯 | 第一轮 | ✈️ | Leobendorf (R) 
+ 🇦🇹
+DESCRIPTION:开赛: 18:45 (Europe/Madrid) · 奥地利杯\n球场: Sportpla
+ tz Leobendorf\, Leobendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180720-leobendorf-r-neuberg-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180720T164500Z
+DTEND:20180720T183000Z
+SUMMARY:Leobendorf (R) 2-0 Neuberg (A)
+DESCRIPTION:奥地利杯
+LOCATION:Sportplatz Leobendorf\, Leobendorf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Muñiz · कोपा अर्जेंटीना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110831-deportivo-riestra-muniz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:MUÑIZ | कोपा अर्जेंटीना | पहला
+  दौर | ✈️ | Deportivo Riestra 🇦🇷
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Estadio Guillermo L
+ aza\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110831-deportivo-riestra-muniz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110831T180000Z
+DTEND:20110831T194500Z
+SUMMARY:Deportivo Riestra 1-0 Muñiz
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Estadio Guillermo Laza\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121023-deportivo-espanol-muniz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121023
+DTEND;VALUE=DATE:20121024
+SUMMARY:MUÑIZ | कोपा अर्जेंटीना | पहला
+  दौर | ✈️ | Deportivo Español 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121023-deportivo-espanol-muniz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121023
+DTEND;VALUE=DATE:20121024
+SUMMARY:Deportivo Español 3-3 Muñiz
+DESCRIPTION:कोपा अर्जेंटीना\nDeportivo Español
+  won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131112-sportivo-barracas-muniz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131112
+DTEND;VALUE=DATE:20131113
+SUMMARY:MUÑIZ | कोपा अर्जेंटीना | Metropolitan
+  Initial Round I | ✈️ | Sportivo Barracas 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना\nस्टेडि
+ यम: República de Italia\, Ciudad Evita\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131112-sportivo-barracas-muniz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131112
+DTEND;VALUE=DATE:20131113
+SUMMARY:Sportivo Barracas 0-0 Muñiz
+DESCRIPTION:कोपा अर्जेंटीना\nMuñiz won 4–3 o
+ n penalties.
+LOCATION:República de Italia\, Ciudad Evita\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-central-ballester-muniz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:MUÑIZ | कोपा अर्जेंटीना | Primera C/D 
+ Zone | ✈️ | Central Ballester 🇦🇷
+DESCRIPTION:कोपा अर्जेंटीना\nस्टेडि
+ यम: Nestor Bedgni\, Muñíz\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-central-ballester-muniz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Central Ballester 1-1 Muñiz
+DESCRIPTION:कोपा अर्जेंटीना\nCentral Ballester 
+ won 5–3 on penalties.
+LOCATION:Nestor Bedgni\, Muñíz\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141204-muniz-excursionistas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141204
+DTEND;VALUE=DATE:20141205
+SUMMARY:MUÑIZ | कोपा अर्जेंटीना | Round I | 
+ 🏟️ | Excursionistas 🇦🇷
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · कोपा अ
+ र्जेंटीना\nस्टेडियम: Malvinas Argentinas
+ \, Muñiz\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141204-muniz-excursionistas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141204T200000Z
+DTEND:20141204T214500Z
+SUMMARY:Muñiz 0-3 Excursionistas
+DESCRIPTION:कोपा अर्जेंटीना
+LOCATION:Malvinas Argentinas\, Muñiz\, Greater Buenos Aires
+END:VEVENT
+END:VCALENDAR

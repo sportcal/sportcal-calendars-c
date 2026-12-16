@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parolan Visa · फ़िनलैंड कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150207-parolan-visa-janpa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:PAROLAN VISA | फ़िनलैंड कप | दूसरा 
+ दौर | 🏟️ | JanPa 🇫🇮
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · फ़िनलै
+ ंड कप\nस्टेडियम: Pulleri tekonurmi\, Hämeenlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150207-parolan-visa-janpa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150207T110000Z
+DTEND:20150207T124500Z
+SUMMARY:Parolan Visa 0-2 JanPa
+DESCRIPTION:फ़िनलैंड कप
+LOCATION:Pulleri tekonurmi\, Hämeenlinna
+END:VEVENT
+END:VCALENDAR

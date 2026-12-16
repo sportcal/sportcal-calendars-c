@@ -1,0 +1,532 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Arsenal · মহিলা সুপার লিগ
+X-WR-CALDESC:Women's Super League (England) fixtures and results. Compiled 
+ by Momentum from official WSL Football fixture facts (CC0)\; cross-checked
+  vs Wikipedia (CC BY-SA). Kick-off times Europe/London\; unannounced kick-
+ offs are date-only.
+BEGIN:VEVENT
+UID:wsl-20260906-brighton-hove-albion-fc-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+  | ✈️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Broadfield Stadium
+ \, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260906-brighton-hove-albion-fc-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260906T110000Z
+DTEND:20260906T124500Z
+SUMMARY:Brighton & Hove Albion FC 0-1 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-arsenal-crystal-palace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+  | 🏟️ | Crystal Palace 🇬🇧
+DESCRIPTION:কিকঅফ: 15:45 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-arsenal-crystal-palace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260913T134500Z
+DTEND:20260913T153000Z
+SUMMARY:Arsenal 0-0 Crystal Palace
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260919-arsenal-manchester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা3
+  | 🏟️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260919-arsenal-manchester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260919T163000Z
+DTEND:20260919T181500Z
+SUMMARY:Arsenal 1-1 Manchester United
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260927-chelsea-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা4
+  | ✈️ | Chelsea 🇬🇧
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Stamford Bridge\, 
+ London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260927-chelsea-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260927T153000Z
+DTEND:20260927T171500Z
+SUMMARY:Chelsea 1-0 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261004-manchester-city-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা5
+  | ✈️ | Manchester City 🇬🇧
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Academy Stadium\, 
+ Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261004-manchester-city-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261004T153000Z
+DTEND:20261004T171500Z
+SUMMARY:Manchester City 4-2 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261017-arsenal-birmingham-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা6
+  | 🏟️ | Birmingham City 🇬🇧
+DESCRIPTION:কিকঅফ: 13:45 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261017-arsenal-birmingham-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261017T114500Z
+DTEND:20261017T133000Z
+SUMMARY:Arsenal 1-1 Birmingham City
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261024-tottenham-hotspur-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা7
+  | ✈️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:কিকঅফ: 13:45 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Brisbane Road\, Lo
+ ndon
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261024-tottenham-hotspur-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261024T114500Z
+DTEND:20261024T133000Z
+SUMMARY:Tottenham Hotspur 1-2 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Brisbane Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-arsenal-aston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা8
+  | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-arsenal-aston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261101T120000Z
+DTEND:20261101T134500Z
+SUMMARY:Arsenal 1-1 Aston Villa
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-liverpool-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা9
+  | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: BrewDog Stadium\, 
+ St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-liverpool-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261108T120000Z
+DTEND:20261108T134500Z
+SUMMARY:Liverpool 1-2 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261115-arsenal-london-city-lionesses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 0 | 🏟️ | London City Lionesses 🇬🇧
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261115-arsenal-london-city-lionesses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261115T163000Z
+DTEND:20261115T181500Z
+SUMMARY:Arsenal 1-1 London City Lionesses
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261122-arsenal-west-ham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 1 | 🏟️ | West Ham United 🇬🇧
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261122-arsenal-west-ham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261122T143000Z
+DTEND:20261122T161500Z
+SUMMARY:Arsenal 0-0 West Ham United
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261211-everton-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 2 | ✈️ | Everton 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Goodison Park\, Li
+ verpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261211-everton-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261211T190000Z
+DTEND:20261211T204500Z
+SUMMARY:Everton 1-4 Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-charlton-athletic-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 3 | ✈️ | Charlton Athletic 🇬🇧
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: The Valley\, Londo
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-charlton-athletic-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261220T120000Z
+DTEND:20261220T134500Z
+SUMMARY:Charlton Athletic - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-arsenal-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 4 | 🏟️ | Brighton & Hove Albion FC 🇬🇧
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-arsenal-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270110T123000Z
+DTEND:20270110T141500Z
+SUMMARY:Arsenal - Brighton & Hove Albion FC
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270121-arsenal-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 5 | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270121-arsenal-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270121T190000Z
+DTEND:20270121T204500Z
+SUMMARY:Arsenal - Liverpool
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-london-city-lionesses-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 6 | ✈️ | London City Lionesses 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Hayes Lane\, Londo
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-london-city-lionesses-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:London City Lionesses - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Hayes Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270130-arsenal-manchester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 7 | 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270130-arsenal-manchester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270130T173000Z
+DTEND:20270130T191500Z
+SUMMARY:Arsenal - Manchester City
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-birmingham-city-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 8 | ✈️ | Birmingham City 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: St Andrew's\, Birm
+ ingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-birmingham-city-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270207T140000Z
+DTEND:20270207T154500Z
+SUMMARY:Birmingham City - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-crystal-palace-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা1
+ 9 | ✈️ | Crystal Palace 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Gander Green Lane\
+ , London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-crystal-palace-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270214T140000Z
+DTEND:20270214T154500Z
+SUMMARY:Crystal Palace - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Gander Green Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270313-arsenal-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 0 | 🏟️ | Tottenham Hotspur 🇬🇧
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270313-arsenal-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270313T173000Z
+DTEND:20270313T191500Z
+SUMMARY:Arsenal - Tottenham Hotspur
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-aston-villa-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 1 | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Villa Park\, Birmi
+ ngham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-aston-villa-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270317T193000Z
+DTEND:20270317T211500Z
+SUMMARY:Aston Villa - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-arsenal-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 2 | 🏟️ | Chelsea 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-arsenal-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270328T130000Z
+DTEND:20270328T144500Z
+SUMMARY:Arsenal - Chelsea
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-arsenal-everton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 3 | 🏟️ | Everton 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Emirates Stadium\,
+  London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-arsenal-everton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270404T130000Z
+DTEND:20270404T144500Z
+SUMMARY:Arsenal - Everton
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-west-ham-united-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 4 | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Victoria Road\, Lo
+ ndon
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-west-ham-united-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270502T130000Z
+DTEND:20270502T144500Z
+SUMMARY:West Ham United - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Victoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-manchester-united-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 5 | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · মহিলা স
+ ুপার লিগ\nস্টেডিয়াম: Leigh Sports Villa
+ ge\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-manchester-united-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270509T120000Z
+DTEND:20270509T134500Z
+SUMMARY:Manchester United - Arsenal
+DESCRIPTION:মহিলা সুপার লিগ
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-arsenal-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:ARSENAL | মহিলা সুপার লিগ | ম্যা2
+ 6 | 🏟️ | Charlton Athletic 🇬🇧
+DESCRIPTION:সময় নিশ্চিতকরণ বাকি · ম
+ হিলা সুপার লিগ
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-arsenal-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Arsenal - Charlton Athletic · TBD
+DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
+ র সময় এখনো আনুষ্ঠানিক নয়। 
+ · মহিলা সুপার লিগ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

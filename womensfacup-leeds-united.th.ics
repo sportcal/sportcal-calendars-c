@@ -1,0 +1,451 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leeds United · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20120226-coventry-city-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Fourth round proper 
+ | ✈️ | Coventry City 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: The Oval\, 
+ Bedworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120226-coventry-city-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120226
+DTEND;VALUE=DATE:20120227
+SUMMARY:Coventry City 1-2 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:The Oval\, Bedworth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120311-bristol-academy-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120311
+DTEND;VALUE=DATE:20120312
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Fifth round proper |
+  ✈️ | Bristol Academy 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Stoke Giffo
+ rd Stadium\, Filton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20120311-bristol-academy-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120311
+DTEND;VALUE=DATE:20120312
+SUMMARY:Bristol Academy 3-0 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Stoke Gifford Stadium\, Filton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-leeds-united-west-ham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  🏟️ | West Ham United 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Throstle Ne
+ st\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130203-leeds-united-west-ham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130203
+DTEND;VALUE=DATE:20130204
+SUMMARY:Leeds United 3-2 West Ham United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Throstle Nest\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-watford-fc-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Fourth round proper 
+ | ✈️ | Watford FC 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Broadwater\
+ , Berkhamsted
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130224-watford-fc-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130224
+DTEND;VALUE=DATE:20130225
+SUMMARY:Watford FC 0-2 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Broadwater\, Berkhamsted
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130317-leeds-united-yeovil-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Fifth round proper |
+  🏟️ | Yeovil Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Throstle Ne
+ st\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130317-leeds-united-yeovil-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130317
+DTEND;VALUE=DATE:20130318
+SUMMARY:Leeds United 4-0 Yeovil Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Throstle Nest\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130331-lincoln-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130331
+DTEND;VALUE=DATE:20130401
+SUMMARY:LEEDS | เอฟเอคัพหญิง | รอบก่อ
+ นรองชนะเลิศ | ✈️ | Lincoln 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130331-lincoln-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130331T110000Z
+DTEND:20130331T124500Z
+SUMMARY:Lincoln 4-0 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Sincil Bank\, Lincoln
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-loughborough-students-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | ✈️ | Loughborough Students 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Loughboroug
+ h Stadium\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140112-loughborough-students-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140112
+DTEND;VALUE=DATE:20140113
+SUMMARY:Loughborough Students 1-4 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Loughborough Stadium\, Loughborough
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140223-leeds-united-london-bees-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140223
+DTEND;VALUE=DATE:20140224
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  🏟️ | London Bees 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Throstle Ne
+ st\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140223-leeds-united-london-bees@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140223
+DTEND;VALUE=DATE:20140224
+SUMMARY:Leeds United 1-3 London Bees
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Throstle Nest\, Farsley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-leeds-united-brighouse-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:LEEDS | เอฟเอคัพหญิง | First round proper |
+  🏟️ | Brighouse Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Wheatley Pa
+ rk\, Garforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-leeds-united-brighouse-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:Leeds United 1-0 Brighouse Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Wheatley Park\, Garforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-leeds-united-doncaster-rovers-belles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | 🏟️ | Doncaster Rovers Belles 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Thorp Arch\
+ , Thorp Arch
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181202-leeds-united-doncaster-rovers-belles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181202
+DTEND;VALUE=DATE:20181203
+SUMMARY:Leeds United 4-3 Doncaster Rovers Belles
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Thorp Arch\, Thorp Arch
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-huddersfield-town-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Graham Lesl
+ ie Arena\, Shelley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20190106-huddersfield-town-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190106
+DTEND;VALUE=DATE:20190107
+SUMMARY:Huddersfield Town 4-1 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Graham Leslie Arena\, Shelley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-hartlepool-united-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:LEEDS | เอฟเอคัพหญิง | First round proper |
+  ✈️ | Hartlepool United 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Grayfields 
+ Sports Pavilion\, Hartlepool
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-hartlepool-united-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Hartlepool United 0-4 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Grayfields Sports Pavilion\, Hartlepool
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-norton-stockton-ancients-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | ✈️ | Norton & Stockton Ancients 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Norton Spor
+ ts Complex\, Stockton-on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211205-norton-stockton-ancients-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211205
+DTEND;VALUE=DATE:20211206
+SUMMARY:Norton & Stockton Ancients 1-2 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Norton Sports Complex\, Stockton-on-Tees
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-leeds-united-durham-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  🏟️ | Durham 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Global Stad
+ ium\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211212-leeds-united-durham@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211212
+DTEND;VALUE=DATE:20211213
+SUMMARY:Leeds United 0-6 Durham
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Global Stadium\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-leeds-united-brighouse-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:LEEDS | เอฟเอคัพหญิง | First round proper |
+  🏟️ | Brighouse Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Global Stad
+ ium\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-leeds-united-brighouse-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Leeds United 1-1 Brighouse Town
+DESCRIPTION:เอฟเอคัพหญิง\nLeeds United won 1–0 on
+  penalties.
+LOCATION:Global Stadium\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-redcar-town-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | ✈️ | Redcar Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Mo Mowlam M
+ emorial Park\, Redcar
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-redcar-town-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Redcar Town 2-7 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Mo Mowlam Memorial Park\, Redcar
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-leeds-united-stoke-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  🏟️ | Stoke City 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Ings Lane\,
+  Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230108-leeds-united-stoke-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230108
+DTEND;VALUE=DATE:20230109
+SUMMARY:Leeds United 3-1 Stoke City
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Ings Lane\, Tadcaster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230129-arsenal-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230129
+DTEND;VALUE=DATE:20230130
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Fourth round proper 
+ | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20230129-arsenal-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230129T140000Z
+DTEND:20230129T154500Z
+SUMMARY:Arsenal 9-0 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Meadow Park\, Borehamwood
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-west-didsbury-chorlton-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:LEEDS | เอฟเอคัพหญิง | First round proper |
+  ✈️ | West Didsbury & Chorlton 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Brookburn R
+ oad\, Chorlton-cum-Hardy
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231112-west-didsbury-chorlton-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:West Didsbury & Chorlton 2-6 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Brookburn Road\, Chorlton-cum-Hardy
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-darwen-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | ✈️ | Darwen 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Multevo Anc
+ hor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231126-darwen-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231126
+DTEND;VALUE=DATE:20231127
+SUMMARY:Darwen 1-1 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง\nDarwen won 4–3 on penal
+ ties.
+LOCATION:Multevo Anchor Ground\, Darwen
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-leeds-united-fc-st-helens-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:LEEDS | เอฟเอคัพหญิง | First round proper |
+  🏟️ | FC St Helens 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Bannister Prentice Stadium\, Ga
+ rforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-leeds-united-fc-st-helens@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Leeds United 5-1 FC St Helens
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Bannister Prentice Stadium\, Garforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-huddersfield-town-leeds-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Second round proper 
+ | ✈️ | Huddersfield Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Graham Leslie Arena\, Kirkburto
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-huddersfield-town-leeds-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T130000Z
+DTEND:20251123T144500Z
+SUMMARY:Huddersfield Town 1-3 Leeds United
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Graham Leslie Arena\, Kirkburton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leeds-united-west-bromwich-albion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:LEEDS | เอฟเอคัพหญิง | Third round proper |
+  🏟️ | West Bromwich Albion 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: Bannister Prentice Stadium\, Ga
+ rforth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251214-leeds-united-west-bromwich-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T140000Z
+DTEND:20251214T154500Z
+SUMMARY:Leeds United 0-3 West Bromwich Albion
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Bannister Prentice Stadium\, Garforth
+END:VEVENT
+END:VCALENDAR

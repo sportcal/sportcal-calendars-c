@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Khazar Baku · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-zira-khazar-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:KHAZAR BAKU | আজারবাইজান কাপ | দ্ব
+ িতীয় রাউন্ড | ✈️ | Zira 🇦🇿
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Zira Olympic Sport Co
+ mplex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-zira-khazar-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T120000Z
+DTEND:20171129T134500Z
+SUMMARY:Zira 3-0 Khazar Baku
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Zira Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

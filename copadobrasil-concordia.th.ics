@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concórdia · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20250227-concordia-ponte-preta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:CONCÓRDIA | โกปา ดู บราซิล | รอบแ
+ รก | 🏟️ | Ponte Preta 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Domingos Machado de Lima\, Co
+ ncórdia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250227-concordia-ponte-preta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T003000Z
+DTEND:20250227T021500Z
+SUMMARY:Concórdia 2-1 Ponte Preta
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Domingos Machado de Lima\, Concórdia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-botafogo-pb-concordia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:CONCÓRDIA | โกปา ดู บราซิล | รอบท
+ ี่สอง | ✈️ | Botafogo-PB 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Almeidão\, João Pessoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-botafogo-pb-concordia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250312T003000Z
+DTEND:20250312T021500Z
+SUMMARY:Botafogo-PB 4-0 Concórdia
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Almeidão\, João Pessoa
+END:VEVENT
+END:VCALENDAR

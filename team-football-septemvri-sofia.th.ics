@@ -7,8 +7,439 @@ X-WR-CALNAME:Septemvri Sofia · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, First League.
 X-SPORTCAL-COMBINED:bulgariancup,firstleaguebg
 BEGIN:VEVENT
+UID:bulgariancup-20160921-septemvri-sofia-beroe-stara-zagora-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | 🏟️ | Beroe Stara Zagora 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20160921-septemvri-sofia-beroe-stara-zagora@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T130000Z
+DTEND:20160921T144500Z
+SUMMARY:Septemvri Sofia 2-0 Beroe Stara Zagora
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20161025-septemvri-sofia-dunav-ruse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | 🏟️ | Dunav Ruse 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20161025-septemvri-sofia-dunav-ruse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T120000Z
+DTEND:20161025T134500Z
+SUMMARY:Septemvri Sofia 0-2 Dunav Ruse
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170919-vihren-sandanski-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Vihren Sandanski 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Sandanski\, Sandansk
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20170919-vihren-sandanski-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T130000Z
+DTEND:20170919T144500Z
+SUMMARY:Vihren Sandanski 0-2 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Sandanski\, Sandanski
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171026-etar-veliko-tarnovo-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171026
+DTEND;VALUE=DATE:20171027
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | ✈️ | Etar Veliko Tarnovo 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Ivaylo\, Veliko Tarn
+ ovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20171026-etar-veliko-tarnovo-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171026T150000Z
+DTEND:20171026T164500Z
+SUMMARY:Etar Veliko Tarnovo 2-1 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Ivaylo\, Veliko Tarnovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-kariana-erden-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Kariana Erden 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Sporten kompleks Kariana\, E
+ rden
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20180925-kariana-erden-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T130000Z
+DTEND:20180925T144500Z
+SUMMARY:Kariana Erden 0-1 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Sporten kompleks Kariana\, Erden
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181031-lokomotiv-sofia-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | ✈️ | Lokomotiv Sofia 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20181031-lokomotiv-sofia-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T120000Z
+DTEND:20181031T134500Z
+SUMMARY:Lokomotiv Sofia 2-3 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190404-strumska-slava-radomir-septemvri-sofia-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบก
+ ่อนรองชนะเลิศ | ✈️ | Strumska Slava Radomir 
+ 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Gradski stadion\, Radomir
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190404-strumska-slava-radomir-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190404T130000Z
+DTEND:20190404T144500Z
+SUMMARY:Strumska Slava Radomir 0-2 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Gradski stadion\, Radomir
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190416-lokomotiv-plovdiv-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190416
+DTEND;VALUE=DATE:20190417
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | First legs | 
+ ✈️ | Lokomotiv Plovdiv 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190416-lokomotiv-plovdiv-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190416T160000Z
+DTEND:20190416T174500Z
+SUMMARY:Lokomotiv Plovdiv 4-0 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190423-septemvri-sofia-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190423
+DTEND;VALUE=DATE:20190424
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | Second legs |
+  🏟️ | Lokomotiv Plovdiv 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Natsionalen stadion Vasil Le
+ vski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190423-septemvri-sofia-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190423T160000Z
+DTEND:20190423T174500Z
+SUMMARY:Septemvri Sofia 0-0 Lokomotiv Plovdiv
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Natsionalen stadion Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-spartak-pleven-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190926
+DTEND;VALUE=DATE:20190927
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Spartak Pleven 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20190926-spartak-pleven-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190926T130000Z
+DTEND:20190926T144500Z
+SUMMARY:Spartak Pleven 3-4 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-septemvri-sofia-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | 🏟️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20191204-septemvri-sofia-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191204T113000Z
+DTEND:20191204T131500Z
+SUMMARY:Septemvri Sofia 0-3 Ludogorets Razgrad
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Dragalevtsi\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201022-chernomorets-balchik-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201022
+DTEND;VALUE=DATE:20201023
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Chernomorets Balchik 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20201022-chernomorets-balchik-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201022T120000Z
+DTEND:20201022T134500Z
+SUMMARY:Chernomorets Balchik 1-0 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Balchik\, Balchik
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210922-sportist-svoge-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Sportist Svoge 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Chavdar Tsvetkov\, S
+ voge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20210922-sportist-svoge-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T130000Z
+DTEND:20210922T144500Z
+SUMMARY:Sportist Svoge 0-1 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Chavdar Tsvetkov\, Svoge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211028-septemvri-sofia-etar-veliko-tarnovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211028
+DTEND;VALUE=DATE:20211029
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | 🏟️ | Etar Veliko Tarnovo 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion DIT\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20211028-septemvri-sofia-etar-veliko-tarnovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211028T120000Z
+DTEND:20211028T134500Z
+SUMMARY:Septemvri Sofia 4-1 Etar Veliko Tarnovo
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion DIT\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบก
+ ่อนรองชนะเลิศ | 🏟️ | PFC Levski Sofia 🇧
+ 🇬
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Vivacom Arena - Geor
+ gi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T153000Z
+DTEND:20220302T171500Z
+SUMMARY:Septemvri Sofia 0-2 PFC Levski Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221123-krumovgrad-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221123
+DTEND;VALUE=DATE:20221124
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Krumovgrad 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Krumovgrad\, Krumovg
+ rad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221123-krumovgrad-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221123T113000Z
+DTEND:20221123T131500Z
+SUMMARY:Krumovgrad 0-1 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Krumovgrad\, Krumovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221201-septemvri-sofia-cska-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221201
+DTEND;VALUE=DATE:20221202
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Balgarska Armia\, So
+ fia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20221201-septemvri-sofia-cska-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221201T100000Z
+DTEND:20221201T114500Z
+SUMMARY:Septemvri Sofia 1-2 CSKA Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Balgarska Armia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20230912-nesebar-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230912
+DTEND;VALUE=DATE:20230913
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบเ
+ บื้องต้น | ✈️ | Nesebar 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Nesebar\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20230912-nesebar-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230912T130000Z
+DTEND:20230912T144500Z
+SUMMARY:Nesebar 2-4 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Nesebar\, Nesebar
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231101-septemvri-sofia-botev-vratsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | 🏟️ | Botev Vratsa 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion DIT\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20231101-septemvri-sofia-botev-vratsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T113000Z
+DTEND:20231101T131500Z
+SUMMARY:Septemvri Sofia 5-5 Botev Vratsa
+DESCRIPTION:บัลแกเรียนคัพ\nBotev Vratsa won 4–3
+  on penalties.
+LOCATION:Stadion DIT\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241029-lokomotiv-mezdra-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Lokomotiv Mezdra 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20241029-lokomotiv-mezdra-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T113000Z
+DTEND:20241029T131500Z
+SUMMARY:Lokomotiv Mezdra 2-1 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-sportist-svoge-septemvri-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
+ ทีม | ✈️ | Sportist Svoge 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Chavdar Tsvetkov\, S
+ voge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251029-sportist-svoge-septemvri-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T113000Z
+DTEND:20251029T131500Z
+SUMMARY:Sportist Svoge 0-2 Septemvri Sofia
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Chavdar Tsvetkov\, Svoge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251215-septemvri-sofia-ludogorets-razgrad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251215
+DTEND;VALUE=DATE:20251216
+SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 16 
+ ทีม | 🏟️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251215-septemvri-sofia-ludogorets-razgrad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251215T153000Z
+DTEND:20251215T171500Z
+SUMMARY:Septemvri Sofia 1-3 Ludogorets Razgrad
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Stadion Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
 UID:firstleaguebg-20260718-septemvri-sofia-arda-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด1 | 🏟️ | Ar
@@ -19,7 +450,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260718-septemvri-sofia-arda@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T160000Z
 DTEND:20260718T174500Z
 SUMMARY:Septemvri Sofia 1-1 Arda
@@ -28,7 +459,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260726-lokomotiv-plovdiv-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด2 | ✈️ | Lok
@@ -39,7 +470,7 @@ DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260726-lokomotiv-plovdiv-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260726T181500Z
 DTEND:20260726T200000Z
 SUMMARY:Lokomotiv Plovdiv 2-1 Septemvri Sofia
@@ -48,7 +479,7 @@ LOCATION:Hristo Bonev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด3 | ✈️ | PFC
@@ -59,7 +490,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260801T160000Z
 DTEND:20260801T174500Z
 SUMMARY:PFC Levski Sofia 3-0 Septemvri Sofia
@@ -68,7 +499,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260809-septemvri-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด4 | 🏟️ | CS
@@ -79,7 +510,7 @@ DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260809-septemvri-sofia-cska-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260809T181500Z
 DTEND:20260809T200000Z
 SUMMARY:Septemvri Sofia 0-3 CSKA Sofia
@@ -88,7 +519,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260817-spartak-varna-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด5 | ✈️ | Spa
@@ -99,7 +530,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260817-spartak-varna-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260817T160000Z
 DTEND:20260817T174500Z
 SUMMARY:Spartak Varna 0-1 Septemvri Sofia
@@ -108,7 +539,7 @@ LOCATION:Stadion Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260823-septemvri-sofia-cska-1948-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด6 | 🏟️ | CS
@@ -119,7 +550,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260823-septemvri-sofia-cska-1948@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T160000Z
 DTEND:20260823T174500Z
 SUMMARY:Septemvri Sofia 1-0 CSKA 1948
@@ -128,7 +559,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260828-slavia-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด7 | ✈️ | Sla
@@ -139,7 +570,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260828-slavia-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260828T160000Z
 DTEND:20260828T174500Z
 SUMMARY:Slavia Sofia 1-1 Septemvri Sofia
@@ -148,7 +579,7 @@ LOCATION:Stadion Aleksandar Shalamanov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260904-septemvri-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด8 | 🏟️ | Bo
@@ -159,7 +590,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260904-septemvri-sofia-botev-vratsa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260904T160000Z
 DTEND:20260904T174500Z
 SUMMARY:Septemvri Sofia 2-3 Botev Vratsa
@@ -168,7 +599,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260914-ludogorets-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด9 | ✈️ | Lud
@@ -179,7 +610,7 @@ DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260914-ludogorets-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260914T173000Z
 DTEND:20260914T191500Z
 SUMMARY:Ludogorets 2-1 Septemvri Sofia
@@ -188,7 +619,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260919-septemvri-sofia-botev-plovdiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด10 | 🏟️ | B
@@ -199,7 +630,7 @@ DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260919-septemvri-sofia-botev-plovdiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260919T133000Z
 DTEND:20260919T151500Z
 SUMMARY:Septemvri Sofia 0-3 Botev Plovdiv
@@ -208,7 +639,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-septemvri-sofia-dunav-ruse-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด11 | 🏟️ | D
@@ -219,7 +650,7 @@ DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-septemvri-sofia-dunav-ruse@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261011T120000Z
 DTEND:20261011T134500Z
 SUMMARY:Septemvri Sofia 2-3 Dunav Ruse
@@ -229,7 +660,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-lokomotiv-gorna-oryahovitsa-septemvri-sofia-dia@s
  portcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:SEPTEMVRI | บัลแกเรียนคัพ | รอบ 32 
@@ -241,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261017-lokomotiv-gorna-oryahovitsa-septemvri-sofia@sport
  cal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261017T120000Z
 DTEND:20261017T134500Z
 SUMMARY:Lokomotiv Gorna Oryahovitsa 2-1 Septemvri Sofia
@@ -250,7 +681,7 @@ LOCATION:Stadion Lokomotiv\, Gorna Oryahovitsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-cherno-more-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด12 | ✈️ | Ch
@@ -261,7 +692,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-cherno-more-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T150000Z
 DTEND:20261027T164500Z
 SUMMARY:Cherno More 2-0 Septemvri Sofia
@@ -270,7 +701,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261102-arda-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด14 | ✈️ | Ar
@@ -281,7 +712,7 @@ DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261102-arda-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261102T173000Z
 DTEND:20261102T191500Z
 SUMMARY:Arda 2-1 Septemvri Sofia
@@ -290,7 +721,7 @@ LOCATION:Arena Arda\, Kardzhali
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261106-septemvri-sofia-lokomotiv-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด13 | 🏟️ | L
@@ -301,7 +732,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261106-septemvri-sofia-lokomotiv-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261106T150000Z
 DTEND:20261106T164500Z
 SUMMARY:Septemvri Sofia 1-0 Lokomotiv Sofia
@@ -310,7 +741,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261120-septemvri-sofia-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด15 | 🏟️ | L
@@ -321,7 +752,7 @@ DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261120-septemvri-sofia-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261120T160000Z
 DTEND:20261120T174500Z
 SUMMARY:Septemvri Sofia 0-0 Lokomotiv Plovdiv
@@ -330,7 +761,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261205-cska-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด17 | ✈️ | CS
@@ -341,7 +772,7 @@ DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · เฟิ
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261205-cska-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261205T153000Z
 DTEND:20261205T171500Z
 SUMMARY:CSKA Sofia 1-0 Septemvri Sofia
@@ -350,7 +781,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-septemvri-sofia-spartak-varna-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด18 | 🏟️ | S
@@ -360,7 +791,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-septemvri-sofia-spartak-varna@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Septemvri Sofia - Spartak Varna · TBD
@@ -371,7 +802,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-cska-1948-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด19 | ✈️ | CS
@@ -381,7 +812,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-cska-1948-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:CSKA 1948 - Septemvri Sofia · TBD
@@ -392,7 +823,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-septemvri-sofia-slavia-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด20 | 🏟️ | S
@@ -402,7 +833,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-septemvri-sofia-slavia-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Septemvri Sofia - Slavia Sofia · TBD
@@ -413,7 +844,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-botev-vratsa-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด21 | ✈️ | Bo
@@ -423,7 +854,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-botev-vratsa-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Botev Vratsa - Septemvri Sofia · TBD
@@ -434,7 +865,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-septemvri-sofia-ludogorets-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด22 | 🏟️ | L
@@ -444,7 +875,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-septemvri-sofia-ludogorets@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Septemvri Sofia - Ludogorets · TBD
@@ -455,7 +886,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-botev-plovdiv-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด23 | ✈️ | Bo
@@ -465,7 +896,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-botev-plovdiv-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Botev Plovdiv - Septemvri Sofia · TBD
@@ -476,7 +907,7 @@ LOCATION:Hristo Botev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-dunav-ruse-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด24 | ✈️ | Du
@@ -486,7 +917,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-dunav-ruse-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Dunav Ruse - Septemvri Sofia · TBD
@@ -497,7 +928,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-septemvri-sofia-cherno-more-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด25 | 🏟️ | C
@@ -507,7 +938,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-septemvri-sofia-cherno-more@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Septemvri Sofia - Cherno More · TBD
@@ -518,7 +949,7 @@ LOCATION:Septemvri Stadium (Sofia)\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-lokomotiv-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:SEPTEMVRI | เฟิสต์ลีก | นัด26 | ✈️ | Lo
@@ -528,7 +959,7 @@ DESCRIPTION:รอยืนยันเวลา · เฟิสต์ล
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-lokomotiv-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Lokomotiv Sofia - Septemvri Sofia · TBD

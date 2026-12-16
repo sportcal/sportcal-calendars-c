@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Järvenpään Palloseura · フィンランドカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220409-nurmijarven-jalkapalloseura-jarvenpaan-palloseura-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220409
+DTEND;VALUE=DATE:20220410
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | 第3ラウ
+ ンド - Grup 4 | ✈️ | Nurmijärven Jalkapalloseura 🇫🇮
+DESCRIPTION:キックオフ: 15:30 (Europe/Madrid) · フィンランドカ
+ ップ\nスタジアム: Klaukkalan urheilualue TN\, Klaukkala\, Nurmijär
+ vi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220409-nurmijarven-jalkapalloseura-jarvenpaan-palloseura@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220409T133000Z
+DTEND:20220409T151500Z
+SUMMARY:Nurmijärven Jalkapalloseura 1-4 Järvenpään Palloseura
+DESCRIPTION:フィンランドカップ
+LOCATION:Klaukkalan urheilualue TN\, Klaukkala\, Nurmijärvi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-hyvinkaan-palloseura-jarvenpaan-palloseura-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | 第4ラウ
+ ンド - Grup 4 | ✈️ | Hyvinkään Palloseura 🇫🇮
+DESCRIPTION:キックオフ: 17:30 (Europe/Madrid) · フィンランドカ
+ ップ\nスタジアム: Kankurin liikuntapuisto\, Hyvinkää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-hyvinkaan-palloseura-jarvenpaan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T153000Z
+DTEND:20220503T171500Z
+SUMMARY:Hyvinkään Palloseura 1-2 Järvenpään Palloseura
+DESCRIPTION:フィンランドカップ
+LOCATION:Kankurin liikuntapuisto\, Hyvinkää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-jarvenpaan-palloseura-komeetat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | 第5ラウ
+ ンド | 🏟️ | Komeetat 🇫🇮
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · フィンランドカ
+ ップ\nスタジアム: Järvenpään keskusurheilukenttä\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-jarvenpaan-palloseura-komeetat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220525T160000Z
+DTEND:20220525T174500Z
+SUMMARY:Järvenpään Palloseura 3-1 Komeetat
+DESCRIPTION:フィンランドカップ
+LOCATION:Järvenpään keskusurheilukenttä\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-laajasalon-palloseura-jarvenpaan-palloseura-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | ラウン
+ ド3 - Grup 1 | ✈️ | Laajasalon Palloseura 🇫🇮
+DESCRIPTION:フィンランドカップ\nスタジアム: Saari Areena\, La
+ ajasalo\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-laajasalon-palloseura-jarvenpaan-palloseura@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Laajasalon Palloseura 1-3 Järvenpään Palloseura
+DESCRIPTION:フィンランドカップ
+LOCATION:Saari Areena\, Laajasalo\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-nummelan-palloseura-jarvenpaan-palloseura-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | ラウン
+ ド4 - Grup 1 | ✈️ | Nummelan Palloseura 🇫🇮
+DESCRIPTION:フィンランドカップ\nスタジアム: Ojamart Areena\, 
+ Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230517-nummelan-palloseura-jarvenpaan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230517
+DTEND;VALUE=DATE:20230518
+SUMMARY:Nummelan Palloseura 1-1 Järvenpään Palloseura
+DESCRIPTION:フィンランドカップ\nJärvenpään Palloseura won 3–1
+  on penalties.
+LOCATION:Ojamart Areena\, Nummela\, Vihti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-jarvenpaan-palloseura-ekenas-idrottsforening-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:JÄRVENPÄÄN PALLOSEURA | フィンランドカップ | ラウン
+ ド5 | 🏟️ | Ekenäs Idrottsförening 🇫🇮
+DESCRIPTION:フィンランドカップ\nスタジアム: Keskuskenttä\, J
+ ärvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230531-jarvenpaan-palloseura-ekenas-idrottsforening@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:Järvenpään Palloseura 0-0 Ekenäs Idrottsförening
+DESCRIPTION:フィンランドカップ\nEkenäs Idrottsförening won 4–2
+  on penalties.
+LOCATION:Keskuskenttä\, Järvenpää
+END:VEVENT
+END:VCALENDAR

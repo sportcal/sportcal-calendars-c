@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verlaine · เบลเยียมคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:VERLAINE | เบลเยียมคัพ | รอบที่
+ ห้า | 🏟️ | Bambrugge 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T180000Z
+DTEND:20190823T194500Z
+SUMMARY:Verlaine 1-1 Bambrugge
+DESCRIPTION:เบลเยียมคัพ\nVerlaine won 4–2 on penalt
+ ies.
+LOCATION:Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:VERLAINE | เบลเยียมคัพ | รอบที่
+ หก | ✈️ | Union SG 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Stade Joseph Marien\, Forest\, Bru
+ ssels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Union SG 3-0 Verlaine
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+END:VCALENDAR

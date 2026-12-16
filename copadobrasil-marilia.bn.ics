@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marília · কোপা দো ব্রাজিল
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20210318-marilia-criciuma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210318
+DTEND;VALUE=DATE:20210319
+SUMMARY:MARÍLIA | কোপা দো ব্রাজিল | Matches | 
+ 🏟️ | Criciúma 🇧🇷
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Estádio Kléber An
+ drade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210318-marilia-criciuma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210318T183000Z
+DTEND:20210318T201500Z
+SUMMARY:Marília 0-0 Criciúma
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio Kléber Andrade\, Cariacica
+END:VEVENT
+END:VCALENDAR

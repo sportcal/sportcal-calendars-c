@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baikonur · 哈萨克斯坦杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20150329-baikonur-kyzyl-zhar-sk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150329
+DTEND;VALUE=DATE:20150330
+SUMMARY:BAIKONUR | 哈萨克斯坦杯 | 预赛轮 | 🏟️ | Kyzyl-Zhar SK
+  🇰🇿
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 哈萨克斯坦杯\n球场: Lo
+ komotive Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20150329-baikonur-kyzyl-zhar-sk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150329T100000Z
+DTEND:20150329T114500Z
+SUMMARY:Baikonur 0-1 Kyzyl-Zhar SK
+DESCRIPTION:哈萨克斯坦杯
+LOCATION:Lokomotive Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160321-kyzylzhar-baikonur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160321
+DTEND;VALUE=DATE:20160322
+SUMMARY:BAIKONUR | 哈萨克斯坦杯 | Grup stages - A组 | ✈️ | Kyzyl
+ zhar 🇰🇿
+DESCRIPTION:开赛: 11:00 (Europe/Madrid) · 哈萨克斯坦杯\n球场: Ka
+ rasai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160321-kyzylzhar-baikonur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160321T100000Z
+DTEND:20160321T114500Z
+SUMMARY:Kyzylzhar 3-0 Baikonur
+DESCRIPTION:哈萨克斯坦杯
+LOCATION:Karasai Stadium\, Petropavl
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160327-baikonur-bolat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160327
+DTEND;VALUE=DATE:20160328
+SUMMARY:BAIKONUR | 哈萨克斯坦杯 | Grup stages - A组 | 🏟️ | Bola
+ t 🇰🇿
+DESCRIPTION:开赛: 11:00 (Europe/Madrid) · 哈萨克斯坦杯\n球场: Ga
+ ni Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20160327-baikonur-bolat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160327T090000Z
+DTEND:20160327T104500Z
+SUMMARY:Baikonur 1-1 Bolat
+DESCRIPTION:哈萨克斯坦杯
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220407-baikonur-zhas-sunkar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220407
+DTEND;VALUE=DATE:20220408
+SUMMARY:BAIKONUR | 哈萨克斯坦杯 | 第一预赛轮 | 🏟️ | Zhas Su
+ nkar 🇰🇿
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 哈萨克斯坦杯\n球场: Ky
+ zylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220407-baikonur-zhas-sunkar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220407T100000Z
+DTEND:20220407T114500Z
+SUMMARY:Baikonur 1-4 Zhas Sunkar
+DESCRIPTION:哈萨克斯坦杯
+LOCATION:Kyzylorda
+END:VEVENT
+END:VCALENDAR

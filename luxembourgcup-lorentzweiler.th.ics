@@ -8,8 +8,120 @@ X-WR-CALNAME:Lorentzweiler · ถ้วย ลักเซมเบิร
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20231001-oberkorn-lorentzweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | ✈️ | Oberkorn 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-oberkorn-lorentzweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Oberkorn 1-4 Lorentzweiler
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-norden-02-lorentzweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบ 32 ทีม | ✈️ | Norden 02 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Auf dem Kiemel
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231029-norden-02-lorentzweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231029
+DTEND;VALUE=DATE:20231030
+SUMMARY:Norden 02 1-0 Lorentzweiler
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Auf dem Kiemel
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240907-racing-troisvierges-lorentzweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบแรก | ✈️ | Racing Troisvierges 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Jos Becker
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240907-racing-troisvierges-lorentzweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:Racing Troisvierges 2-4 Lorentzweiler
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Jos Becker
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-lorentzweiler-victoria-rosport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | 🏟️ | Victoria Rosport 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Terrain Rue de Hunsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-lorentzweiler-victoria-rosport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Lorentzweiler 0-2 Victoria Rosport
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Terrain Rue de Hunsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-tricolore-gasperich-lorentzweiler-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบที่สอง | ✈️ | Tricolore Gasperich 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Stade Emile Bintner
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-tricolore-gasperich-lorentzweiler@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Tricolore Gasperich 0-1 Lorentzweiler
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Stade Emile Bintner
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-lorentzweiler-rodange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
+  รอบ 32 ทีม | 🏟️ | Rodange 🇱🇺
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
+ : Terrain Rue de Hunsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-lorentzweiler-rodange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Lorentzweiler 2-4 Rodange
+DESCRIPTION:ถ้วย ลักเซมเบิร์ก
+LOCATION:Terrain Rue de Hunsdorf
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260920-72-erpeldange-lorentzweiler-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
@@ -19,7 +131,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-72-erpeldange-lorentzweiler@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:72 Erpeldange 3-4 Lorentzweiler
@@ -29,7 +141,7 @@ LOCATION:Stade An Der Trell
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-lorentzweiler-us-feulen-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LORENTZWEILER | ถ้วย ลักเซมเบิร์ก |
@@ -39,7 +151,7 @@ DESCRIPTION:ถ้วย ลักเซมเบิร์ก\nสนาม
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-lorentzweiler-us-feulen@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Lorentzweiler 1-4 US Feulen

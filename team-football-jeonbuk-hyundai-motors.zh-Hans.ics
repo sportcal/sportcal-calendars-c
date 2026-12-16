@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jeonbuk Hyundai Motors · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Club World Cup\, K League 1.
+X-SPORTCAL-COMBINED:clubworldcup,kleague1
+BEGIN:VEVENT
+UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161211
+DTEND;VALUE=DATE:20161212
+SUMMARY:JEONBUK HYUNDAI MOTORS | 世俱杯 | 第二轮 | 🏟️ | América
+DESCRIPTION:开赛: 08:00 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161211T070000Z
+DTEND:20161211T084500Z
+SUMMARY:Jeonbuk Hyundai Motors 1-2 América
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161214-jeonbuk-hyundai-motors-mamelodi-sundowns-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161214
+DTEND;VALUE=DATE:20161215
+SUMMARY:JEONBUK HYUNDAI MOTORS | 世俱杯 | Match for fifth place | 🏟
+ ️ | Mamelodi Sundowns
+DESCRIPTION:开赛: 08:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20161214-jeonbuk-hyundai-motors-mamelodi-sundowns@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161214T073000Z
+DTEND:20161214T091500Z
+SUMMARY:Jeonbuk Hyundai Motors 4-1 Mamelodi Sundowns
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Suita City Football Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:kleague1-20261206-jeonbuk-hyundai-motors-incheon-united-dia@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:JEONBUK HYUNDAI MOTORS | 韩国K联赛1 | Final A | 🏟️ | Inche
+ on United 🇰🇷
+DESCRIPTION:开赛: 06:00 (Europe/Madrid) · 韩国K联赛1\n球场: Jeonju
+  World Cup Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:kleague1-20261206-jeonbuk-hyundai-motors-incheon-united@sportcal
+DTSTAMP:20261205T085506Z
+DTSTART:20261206T050000Z
+DTEND:20261206T064500Z
+SUMMARY:Jeonbuk Hyundai Motors - Incheon United
+DESCRIPTION:韩国K联赛1
+LOCATION:Jeonju World Cup Stadium
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,104 @@ X-WR-CALNAME:Atletic Strășeni · মলডোভা কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:moldovancup-20210817-atletic-straseni-cimislia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210817
+DTEND;VALUE=DATE:20210818
+SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | প্রাথ
+ মিক পর্ব | 🏟️ | Cimișlia 🇲🇩
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210817-atletic-straseni-cimislia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210817T160000Z
+DTEND:20210817T174500Z
+SUMMARY:Atletic Strășeni 1-2 Cimișlia
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-atletic-straseni-victoria-chisinau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | প্রথম
+  রাউন্ড | 🏟️ | Victoria Chișinău 🇲🇩
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Simatoc Stadium\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220830-atletic-straseni-victoria-chisinau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T140000Z
+DTEND:20220830T154500Z
+SUMMARY:Atletic Strășeni 1-3 Victoria Chișinău
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Simatoc Stadium\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-vulturii-cutezatori-atletic-straseni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230829
+DTEND;VALUE=DATE:20230830
+SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | প্রথম
+  রাউন্ড | ✈️ | Vulturii Cutezători 🇲🇩
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20230829-vulturii-cutezatori-atletic-straseni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230829T140000Z
+DTEND:20230829T154500Z
+SUMMARY:Vulturii Cutezători 4-0 Atletic Strășeni
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Sîngerei Stadium\, Sîngerei
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-atletic-straseni-olimp-comrat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | প্রথম
+  রাউন্ড | 🏟️ | Olimp Comrat 🇲🇩
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-atletic-straseni-olimp-comrat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:Atletic Strășeni 1-4 Olimp Comrat
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-atletic-straseni-constructorul-leova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | দ্বিত
+ ীয় প্রাথমিক পর্ব | 🏟️ | Constructorul 
+ Leova 🇲🇩
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · মলডোভা 
+ কাপ\nস্টেডিয়াম: Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-atletic-straseni-constructorul-leova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T130000Z
+DTEND:20250917T144500Z
+SUMMARY:Atletic Strășeni 3-6 Constructorul Leova
+DESCRIPTION:মলডোভা কাপ
+LOCATION:Nicolae Simatoc\, Lozova
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20260805-edinet-atletic-straseni-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:ATLETIC STRĂȘENI | মলডোভা কাপ | প্রথম
@@ -18,7 +114,7 @@ DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · মলডোভা
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260805-edinet-atletic-straseni@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260805T143000Z
 DTEND:20260805T161500Z
 SUMMARY:Edineț 4-3 Atletic Strășeni

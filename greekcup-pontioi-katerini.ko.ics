@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pontioi Katerini · 그리스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20100905-pontioi-katerini-panegialios-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100905
+DTEND;VALUE=DATE:20100906
+SUMMARY:PONTIOI KATERINI | 그리스컵 | 첫 번째 라운드 | 🏟️ | 
+ Panegialios 🇬🇷
+DESCRIPTION:킥오프: 17:15 (Europe/Madrid) · 그리스컵\n경기장: Mu
+ nicipal Athletic Center of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20100905-pontioi-katerini-panegialios@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100905T151500Z
+DTEND:20100905T170000Z
+SUMMARY:Pontioi Katerini 1-2 Panegialios
+DESCRIPTION:그리스컵
+LOCATION:Municipal Athletic Center of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-pontioi-katerini-vyzas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:PONTIOI KATERINI | 그리스컵 | 두 번째 라운드 | 🏟️ | 
+ Vyzas 🇬🇷
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 그리스컵\n경기장: At
+ hletic Center of Municipality of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111123-pontioi-katerini-vyzas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111123T150000Z
+DTEND:20111123T164500Z
+SUMMARY:Pontioi Katerini 1-0 Vyzas
+DESCRIPTION:그리스컵
+LOCATION:Athletic Center of Municipality of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111220-pontioi-katerini-skoda-xanthi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111220
+DTEND;VALUE=DATE:20111221
+SUMMARY:PONTIOI KATERINI | 그리스컵 | 32강전 | 🏟️ | Skoda Xanthi
+  🇬🇷
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 그리스컵\n경기장: At
+ hletic Center of Municipality of Katerini\, Katerini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111220-pontioi-katerini-skoda-xanthi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111220T150000Z
+DTEND:20111220T164500Z
+SUMMARY:Pontioi Katerini 0-2 Skoda Xanthi
+DESCRIPTION:그리스컵
+LOCATION:Athletic Center of Municipality of Katerini\, Katerini
+END:VEVENT
+END:VCALENDAR

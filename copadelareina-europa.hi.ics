@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Europa · कोपा दे ला रेना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:EUROPA | कोपा दे ला रेना | पहला द
+ ौर | ✈️ | Cornellà 🇪🇸
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Camp Municipal de Corne
+ lla\, Cornellà de Llobregat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T184500Z
+DTEND:20250910T203000Z
+SUMMARY:Cornellà 0-6 Europa
+DESCRIPTION:कोपा दे ला रेना
+LOCATION:Camp Municipal de Cornella\, Cornellà de Llobregat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:EUROPA | कोपा दे ला रेना | दूसरा 
+ दौर | ✈️ | SE AEM 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Municipal de Recasens\,
+  Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T170000Z
+DTEND:20250930T184500Z
+SUMMARY:SE AEM 1-3 Europa
+DESCRIPTION:कोपा दे ला रेना
+LOCATION:Municipal de Recasens\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:EUROPA | कोपा दे ला रेना | तीसरा 
+ दौर | 🏟️ | DUX Logroño 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Nou Sardenya\, Barcelon
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251105T180000Z
+DTEND:20251105T194500Z
+SUMMARY:Europa 1-1 DUX Logroño
+DESCRIPTION:कोपा दे ला रेना\nEuropa won 3–2 on pe
+ nalties.
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:EUROPA | कोपा दे ला रेना | राउंड 
+ ऑफ़ 16 | 🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Nou Sardenya\, Barcelon
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251219T180000Z
+DTEND:20251219T194500Z
+SUMMARY:Europa 0-3 Athletic Club
+DESCRIPTION:कोपा दे ला रेना
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+END:VCALENDAR

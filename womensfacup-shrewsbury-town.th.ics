@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shrewsbury Town · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:SHREWSBURY | เอฟเอคัพหญิง | First round pro
+ per | 🏟️ | Lye Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: New Meadow\
+ , Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-shrewsbury-town-lye-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Shrewsbury Town 1-2 Lye Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:SHREWSBURY | เอฟเอคัพหญิง | First round pro
+ per | 🏟️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Community P
+ itch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-shrewsbury-town-wolverhampton-wanderers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Shrewsbury Town 2-8 Wolverhampton Wanderers
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Community Pitch\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:SHREWSBURY | เอฟเอคัพหญิง | First round pro
+ per | 🏟️ | Northampton Town 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-shrewsbury-town-northampton-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Shrewsbury Town 3-2 Northampton Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:SHREWSBURY | เอฟเอคัพหญิง | Second round pr
+ oper | 🏟️ | Sheffield 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241124-shrewsbury-town-sheffield@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241124T140000Z
+DTEND:20241124T154500Z
+SUMMARY:Shrewsbury Town 3-3 Sheffield
+DESCRIPTION:เอฟเอคัพหญิง\nShrewsbury Town won 4–2
+  on penalties.
+LOCATION:New Meadow\, Shrewsbury
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241208
+DTEND;VALUE=DATE:20241209
+SUMMARY:SHREWSBURY | เอฟเอคัพหญิง | Third round pro
+ per | ✈️ | Wolverhampton Wanderers 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · เอฟ
+ เอคัพหญิง\nสนาม: New Bucks Head\, Telford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241208-wolverhampton-wanderers-shrewsbury-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241208T140000Z
+DTEND:20241208T154500Z
+SUMMARY:Wolverhampton Wanderers 14-0 Shrewsbury Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:New Bucks Head\, Telford
+END:VEVENT
+END:VCALENDAR

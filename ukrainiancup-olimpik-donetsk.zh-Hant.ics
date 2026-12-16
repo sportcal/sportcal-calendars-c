@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olimpik Donetsk · 烏克蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:ukrainiancup-20110816-bukovyna-chernivtsi-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110816
+DTEND;VALUE=DATE:20110817
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | Second Preliminary Round (1/32) | 
+ ✈️ | Bukovyna Chernivtsi 🇺🇦
+DESCRIPTION:烏克蘭盃\n球場: Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110816-bukovyna-chernivtsi-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110816
+DTEND;VALUE=DATE:20110817
+SUMMARY:Bukovyna Chernivtsi 3-2 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120822-helios-kharkiv-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120822
+DTEND;VALUE=DATE:20120823
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | Second Preliminary Round (1/32) | 
+ ✈️ | Helios Kharkiv 🇺🇦
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 烏克蘭盃\n球場: Sonyachn
+ yi\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120822-helios-kharkiv-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120822T160000Z
+DTEND:20120822T174500Z
+SUMMARY:Helios Kharkiv 3-0 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Sonyachnyi\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130807-olimpik-donetsk-pfc-oleksandriya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130807
+DTEND;VALUE=DATE:20130808
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | Second Preliminary Round (1/32) | 
+ 🏟️ | PFC Oleksandriya 🇺🇦
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 烏克蘭盃\n球場: Olimpik\
+ , Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130807-olimpik-donetsk-pfc-oleksandriya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130807T140000Z
+DTEND:20130807T154500Z
+SUMMARY:Olimpik Donetsk 1-1 PFC Oleksandriya
+DESCRIPTION:烏克蘭盃\nPFC Oleksandriya won 5–3 on penalties.
+LOCATION:Olimpik\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-real-pharma-ovidiopol-olimpik-donetsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 32強賽 | ✈️ | Real Pharma Ov
+ idiopol 🇺🇦
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 烏克蘭盃\n球場: Ivan\, O
+ desa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-real-pharma-ovidiopol-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T143000Z
+DTEND:20140823T161500Z
+SUMMARY:Real Pharma Ovidiopol 0-1 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Ivan\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140928-olimpik-donetsk-metalurh-zaporizhya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140928
+DTEND;VALUE=DATE:20140929
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 - 首回合 | 🏟️ | M
+ etalurh Zaporizhya 🇺🇦
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 烏克蘭盃\n球場: Bannikov
+  Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140928-olimpik-donetsk-metalurh-zaporizhya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140928T130000Z
+DTEND:20140928T144500Z
+SUMMARY:Olimpik Donetsk 2-0 Metalurh Zaporizhya
+DESCRIPTION:烏克蘭盃
+LOCATION:Bannikov Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-metalurh-zaporizhya-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 - 次回合 | ✈️ | Me
+ talurh Zaporizhya 🇺🇦
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 烏克蘭盃\n球場: Slavutyc
+ h Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-metalurh-zaporizhya-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T150000Z
+DTEND:20141028T164500Z
+SUMMARY:Metalurh Zaporizhya 0-4 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Slavutych Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150304-vorskla-poltava-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150304
+DTEND;VALUE=DATE:20150305
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 八強賽 - 首回合 | ✈️ | V
+ orskla Poltava 🇺🇦
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 烏克蘭盃\n球場: Butovsky
+  Vorskla Stadium\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150304-vorskla-poltava-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150304T130000Z
+DTEND:20150304T144500Z
+SUMMARY:Vorskla Poltava 0-0 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Butovsky Vorskla Stadium\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150408-olimpik-donetsk-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150408
+DTEND;VALUE=DATE:20150409
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 八強賽 - 次回合 | 🏟️ | 
+ Vorskla Poltava 🇺🇦
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 烏克蘭盃\n球場: Bannikov
+  Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150408-olimpik-donetsk-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150408T110000Z
+DTEND:20150408T124500Z
+SUMMARY:Olimpik Donetsk 1-0 Vorskla Poltava
+DESCRIPTION:烏克蘭盃
+LOCATION:Bannikov Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150429-olimpik-donetsk-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150429
+DTEND;VALUE=DATE:20150430
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 準決賽 - 首回合 | 🏟️ | 
+ Dynamo Kyiv 🇺🇦
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 烏克蘭盃\n球場: VVL Dyna
+ mo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150429-olimpik-donetsk-dynamo-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150429T170000Z
+DTEND:20150429T184500Z
+SUMMARY:Olimpik Donetsk 0-0 Dynamo Kyiv
+DESCRIPTION:烏克蘭盃
+LOCATION:VVL Dynamo Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150520-dynamo-kyiv-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150520
+DTEND;VALUE=DATE:20150521
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 準決賽 - 次回合 | ✈️ | D
+ ynamo Kyiv 🇺🇦
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 烏克蘭盃\n球場: NSC Olim
+ piyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150520-dynamo-kyiv-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150520T160000Z
+DTEND:20150520T174500Z
+SUMMARY:Dynamo Kyiv 4-1 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-naftovyk-ukrnafta-okhtyrka-olimpik-donetsk-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 32強賽 | ✈️ | Naftovyk-Ukrna
+ fta Okhtyrka 🇺🇦
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · 烏克蘭盃\n球場: Naftovyk
+  Stadium\, Okhtyrka\, Sumy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-naftovyk-ukrnafta-okhtyrka-olimpik-donetsk@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20150822T153000Z
+DTEND:20150822T171500Z
+SUMMARY:Naftovyk-Ukrnafta Okhtyrka 0-2 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Naftovyk Stadium\, Okhtyrka\, Sumy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150923-olimpik-donetsk-dnipro-dnipropetrovsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 - 首回合 | 🏟️ | D
+ nipro Dnipropetrovsk 🇺🇦
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 烏克蘭盃\n球場: Bannikov
+  Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150923-olimpik-donetsk-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T140000Z
+DTEND:20150923T154500Z
+SUMMARY:Olimpik Donetsk 0-2 Dnipro Dnipropetrovsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Bannikov Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20151028-dnipro-dnipropetrovsk-olimpik-donetsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 - 次回合 | ✈️ | Dn
+ ipro Dnipropetrovsk 🇺🇦
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 烏克蘭盃\n球場: Dnipro-A
+ rena\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20151028-dnipro-dnipropetrovsk-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T170000Z
+DTEND:20151028T184500Z
+SUMMARY:Dnipro Dnipropetrovsk 3-2 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Dnipro-Arena\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-volyn-lutsk-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 32強賽 | ✈️ | Volyn Lutsk 
+ 🇺🇦
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 烏克蘭盃\n球場: Avanhard
+  Stadium\, Lutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-volyn-lutsk-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T160000Z
+DTEND:20160921T174500Z
+SUMMARY:Volyn Lutsk 2-1 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Avanhard Stadium\, Lutsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171025-vorskla-poltava-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 | ✈️ | Vorskla Poltav
+ a 🇺🇦
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 烏克蘭盃\n球場: Vorskla\
+ , Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20171025-vorskla-poltava-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T140000Z
+DTEND:20171025T154500Z
+SUMMARY:Vorskla Poltava 2-0 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Vorskla\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180926-zirka-kropyvnytskyi-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 32強賽 | ✈️ | Zirka Kropyvny
+ tskyi 🇺🇦
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 烏克蘭盃\n球場: Zirka\, 
+ Kropyvnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180926-zirka-kropyvnytskyi-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T140000Z
+DTEND:20180926T154500Z
+SUMMARY:Zirka Kropyvnytskyi 1-1 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃\nOlimpik Donetsk won 5–4 on penalties.
+LOCATION:Zirka\, Kropyvnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-shakhtar-donetsk-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | 16強賽 | ✈️ | Shakhtar Donet
+ sk 🇺🇦
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 烏克蘭盃\n球場: Metalist
+ \, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-shakhtar-donetsk-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T170000Z
+DTEND:20181031T184500Z
+SUMMARY:Shakhtar Donetsk 3-2 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Metalist\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-kremin-kremenchuk-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | Round of 32 (1/16 finals) | ✈️
+  | Kremin Kremenchuk 🇺🇦
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 烏克蘭盃\n球場: Lokomoty
+ v Stadium\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-kremin-kremenchuk-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T120000Z
+DTEND:20190925T134500Z
+SUMMARY:Kremin Kremenchuk 2-3 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Lokomotyv Stadium\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-fc-mariupol-olimpik-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191030
+DTEND;VALUE=DATE:20191031
+SUMMARY:OLIMPIK DONETSK | 烏克蘭盃 | Round of 16 (1/8 finals) | ✈️ 
+ | FC Mariupol 🇺🇦
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 烏克蘭盃\n球場: Volodymy
+ r Boiko Stadium\, Mariupol\, Donetsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20191030-fc-mariupol-olimpik-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191030T120000Z
+DTEND:20191030T134500Z
+SUMMARY:FC Mariupol 1-0 Olimpik Donetsk
+DESCRIPTION:烏克蘭盃
+LOCATION:Volodymyr Boiko Stadium\, Mariupol\, Donetsk Oblast
+END:VEVENT
+END:VCALENDAR

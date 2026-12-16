@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pallokerho-35 · 芬蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220413-etela-espoon-pallo-pallokerho-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220413
+DTEND;VALUE=DATE:20220414
+SUMMARY:PALLOKERHO-35 | 芬蘭盃 | 第三輪 - Grup 2 | ✈️ | Etelä-Es
+ poon Pallo 🇫🇮
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 芬蘭盃\n球場: Matinkylän
+  Urheilupuisto 1\, Matinkylä\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220413-etela-espoon-pallo-pallokerho-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220413T160000Z
+DTEND:20220413T174500Z
+SUMMARY:Etelä-Espoon Pallo 0-4 Pallokerho-35
+DESCRIPTION:芬蘭盃
+LOCATION:Matinkylän Urheilupuisto 1\, Matinkylä\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-toukolan-teras-pallokerho-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:PALLOKERHO-35 | 芬蘭盃 | 第四輪 - Grup 2 | ✈️ | Toukolan 
+ Teräs 🇫🇮
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 芬蘭盃\n球場: MagneCit Ar
+ eena\, Pihlajamäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-toukolan-teras-pallokerho-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T150000Z
+DTEND:20220503T164500Z
+SUMMARY:Toukolan Teräs 0-4 Pallokerho-35
+DESCRIPTION:芬蘭盃
+LOCATION:MagneCit Areena\, Pihlajamäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-ilves-kissat-pallokerho-35-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:PALLOKERHO-35 | 芬蘭盃 | 第五輪 | ✈️ | Ilves-Kissat 🇫
+ 🇮
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 芬蘭盃\n球場: Kaupin Urhe
+ ilupuisto 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-ilves-kissat-pallokerho-35@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220525T160000Z
+DTEND:20220525T174500Z
+SUMMARY:Ilves-Kissat 2-7 Pallokerho-35
+DESCRIPTION:芬蘭盃
+LOCATION:Kaupin Urheilupuisto 3\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-pallokerho-35-helsingfors-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:PALLOKERHO-35 | 芬蘭盃 | 第3輪 - Grup 1 | 🏟️ | Helsingfor
+ s IFK 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Algeco Areena\, Pihlajamäki\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230426-pallokerho-35-helsingfors-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230426
+DTEND;VALUE=DATE:20230427
+SUMMARY:Pallokerho-35 2-2 Helsingfors IFK
+DESCRIPTION:芬蘭盃\nHelsingfors IFK won 5–3 on penalties.
+LOCATION:Algeco Areena\, Pihlajamäki\, Helsinki
+END:VEVENT
+END:VCALENDAR

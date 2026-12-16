@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Progreso (RdlF) · কোপা আর্জেন্টিন
+ া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-chicoana-progreso-rdlf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:PROGRESO (RDLF) | কোপা আর্জেন্টিনা | 
+ Regional Preliminary Round I | ✈️ | Atlético Chicoana 🇦🇷
+DESCRIPTION:কোপা আর্জেন্টিনা\nস্টেড
+ িয়াম: Roberto Robles\, Chicoana\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-chicoana-progreso-rdlf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Atlético Chicoana 1-2 Progreso (RdlF)
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Roberto Robles\, Chicoana\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-deportivo-tabacal-progreso-rdlf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:PROGRESO (RDLF) | কোপা আর্জেন্টিনা | 
+ Regional Preliminary Round II | ✈️ | Deportivo Tabacal 🇦🇷
+DESCRIPTION:কোপা আর্জেন্টিনা\nস্টেড
+ িয়াম: Dep. Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-deportivo-tabacal-progreso-rdlf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Deportivo Tabacal 3-0 Progreso (RdlF)
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Dep. Tabacal\, Orán\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-progreso-rdlf-atletico-chicoana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:PROGRESO (RDLF) | কোপা আর্জেন্টিনা | 
+ Round II | 🏟️ | Atlético Chicoana 🇦🇷
+DESCRIPTION:কিকঅফ: 01:30 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Municipal Ros
+ ario de la Frontera\, Rosario de la Frontera\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-progreso-rdlf-atletico-chicoana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T003000Z
+DTEND:20141030T021500Z
+SUMMARY:Progreso (RdlF) 3-0 Atlético Chicoana
+DESCRIPTION:কোপা আর্জেন্টিনা
+LOCATION:Municipal Rosario de la Frontera\, Rosario de la Frontera\, Pcia. 
+ de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-mitre-s-progreso-rdlf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:PROGRESO (RDLF) | কোপা আর্জেন্টিনা | 
+ Round III | ✈️ | Mitre (S) 🇦🇷
+DESCRIPTION:কিকঅফ: 02:00 (Europe/Madrid) · কোপা আর
+ ্জেন্টিনা\nস্টেডিয়াম: Miguel Pascua
+ l Soler\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-mitre-s-progreso-rdlf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T010000Z
+DTEND:20141113T024500Z
+SUMMARY:Mitre (S) 2-2 Progreso (RdlF)
+DESCRIPTION:কোপা আর্জেন্টিনা\nMitre (S) won 3
+ –1 on penalties.
+LOCATION:Miguel Pascual Soler\, Salta\, Pcia. de Salta
+END:VEVENT
+END:VCALENDAR

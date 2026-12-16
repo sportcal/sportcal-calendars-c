@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Harrogate Town AFC · মহিলা এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-newcastle-united-harrogate-town-afc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:HARROGATE TOWN AFC | মহিলা এফএ কাপ | First ro
+ und proper | ✈️ | Newcastle United 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Druid Park\, Woolsington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-newcastle-united-harrogate-town-afc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Newcastle United 5-1 Harrogate Town AFC
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Druid Park\, Woolsington
+END:VEVENT
+END:VCALENDAR

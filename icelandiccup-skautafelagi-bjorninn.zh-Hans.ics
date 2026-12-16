@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Skautafélagið Björninn · 冰岛杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20200607-isbjorninn-skautafelagi-bjorninn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200607
+DTEND;VALUE=DATE:20200608
+SUMMARY:SKAUTAFÉLAGIÐ BJÖRNINN | 冰岛杯 | 第一轮 | ✈️ | Ísbj
+ örninn 🇮🇸
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 冰岛杯\n球场: Kórinn Ger
+ vigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200607-isbjorninn-skautafelagi-bjorninn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200607T140000Z
+DTEND:20200607T154500Z
+SUMMARY:Ísbjörninn 4-5 Skautafélagið Björninn
+DESCRIPTION:冰岛杯
+LOCATION:Kórinn Gervigrasvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210423-skautafelagi-bjorninn-knattspyrnufelagi-asvellir-
+ dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:SKAUTAFÉLAGIÐ BJÖRNINN | 冰岛杯 | 第一轮 | 🏟️ | Knatt
+ spyrnufélagið Ásvellir 🇮🇸
+DESCRIPTION:冰岛杯
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210423-skautafelagi-bjorninn-knattspyrnufelagi-asvellir@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210423
+DTEND;VALUE=DATE:20210424
+SUMMARY:Skautafélagið Björninn 0-3 Knattspyrnufélagið Ásvellir
+DESCRIPTION:冰岛杯
+END:VEVENT
+END:VCALENDAR

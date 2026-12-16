@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AVS · ตาซา ดา ลีกา
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20230722-avs-chaves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:AVS | ตาซา ดา ลีกา | รอบแรก | 🏟
+ ️ | Chaves 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ตาซ
+ า ดา ลีกา\nสนาม: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230722-avs-chaves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T170000Z
+DTEND:20230722T184500Z
+SUMMARY:AVS 1-1 Chaves
+DESCRIPTION:ตาซา ดา ลีกา\nAVS won 5–3 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230728-avs-vizela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:AVS | ตาซา ดา ลีกา | รอบที่สอ
+ ง | 🏟️ | Vizela 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ตาซ
+ า ดา ลีกา\nสนาม: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230728-avs-vizela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230728T191500Z
+DTEND:20230728T210000Z
+SUMMARY:AVS 1-0 Vizela
+DESCRIPTION:ตาซา ดา ลีกา
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230926-avs-arouca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:AVS | ตาซา ดา ลีกา | รอบที่สา
+ ม - กลุ่ม B | 🏟️ | Arouca 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ตาซ
+ า ดา ลีกา\nสนาม: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230926-avs-arouca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230926T191500Z
+DTEND:20230926T210000Z
+SUMMARY:AVS 1-2 Arouca
+DESCRIPTION:ตาซา ดา ลีกา
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231221-benfica-avs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231221
+DTEND;VALUE=DATE:20231222
+SUMMARY:AVS | ตาซา ดา ลีกา | รอบที่สา
+ ม - กลุ่ม B | ✈️ | Benfica 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ตาซ
+ า ดา ลีกา\nสนาม: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231221-benfica-avs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231221T201500Z
+DTEND:20231221T220000Z
+SUMMARY:Benfica 4-1 AVS
+DESCRIPTION:ตาซา ดา ลีกา
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+END:VCALENDAR

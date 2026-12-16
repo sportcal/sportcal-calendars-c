@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ruzaevka · 카자흐스탄 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20170330-caspiy-ruzaevka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170330
+DTEND;VALUE=DATE:20170331
+SUMMARY:RUZAEVKA | 카자흐스탄 컵 | Grup stages - C조 | ✈️ | Casp
+ iy 🇰🇿
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: BIIK\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170330-caspiy-ruzaevka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170330T090000Z
+DTEND:20170330T104500Z
+SUMMARY:Caspiy 1-0 Ruzaevka
+DESCRIPTION:카자흐스탄 컵
+LOCATION:BIIK\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170406-ruzaevka-zhetysu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170406
+DTEND;VALUE=DATE:20170407
+SUMMARY:RUZAEVKA | 카자흐스탄 컵 | Grup stages - C조 | 🏟️ | Zhe
+ tysu 🇰🇿
+DESCRIPTION:킥오프: 10:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Ulan\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20170406-ruzaevka-zhetysu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170406T080000Z
+DTEND:20170406T094500Z
+SUMMARY:Ruzaevka 1-2 Zhetysu
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Ulan\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190319-altai-semey-ruzaevka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190319
+DTEND;VALUE=DATE:20190320
+SUMMARY:RUZAEVKA | 카자흐스탄 컵 | Grup stages - A조 | ✈️ | Alta
+ i Semey 🇰🇿
+DESCRIPTION:킥오프: 10:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: Namys Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190319-altai-semey-ruzaevka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190319T090000Z
+DTEND:20190319T104500Z
+SUMMARY:Altai Semey 4-0 Ruzaevka
+DESCRIPTION:카자흐스탄 컵
+LOCATION:Namys Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190322-ruzaevka-kyzylzhar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190322
+DTEND;VALUE=DATE:20190323
+SUMMARY:RUZAEVKA | 카자흐스탄 컵 | Grup stages - A조 | 🏟️ | Kyz
+ ylzhar 🇰🇿
+DESCRIPTION:킥오프: 10:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: BIIK Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190322-ruzaevka-kyzylzhar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190322T090000Z
+DTEND:20190322T104500Z
+SUMMARY:Ruzaevka 0-5 Kyzylzhar
+DESCRIPTION:카자흐스탄 컵
+LOCATION:BIIK Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190325-ekibastuz-ruzaevka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190325
+DTEND;VALUE=DATE:20190326
+SUMMARY:RUZAEVKA | 카자흐스탄 컵 | Grup stages - A조 | ✈️ | Ekib
+ astuz 🇰🇿
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 카자흐스탄 컵\n경기
+ 장: BIIK Stadium\, Shymkent
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20190325-ekibastuz-ruzaevka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190325T110000Z
+DTEND:20190325T124500Z
+SUMMARY:Ekibastuz 2-0 Ruzaevka
+DESCRIPTION:카자흐스탄 컵
+LOCATION:BIIK Stadium\, Shymkent
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV ARC · เคเอ็นวีบี เบเกอร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20250903-vv-una-sv-arc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:SV ARC | เคเอ็นวีบี เบเกอร์ | ร
+ อบเบื้องต้นแรก | ✈️ | VV UNA 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Zeelst
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250903-vv-una-sv-arc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T180000Z
+DTEND:20250903T194500Z
+SUMMARY:VV UNA 1-2 SV ARC
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Zeelst
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250923-3-koninklijke-hfc-sv-arc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:SV ARC | เคเอ็นวีบี เบเกอร์ | ร
+ อบเบื้องต้นที่สอง | ✈️ | Koninklijke
+  HFC 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20250923-3-koninklijke-hfc-sv-arc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250923T180000Z
+DTEND:20250923T194500Z
+SUMMARY:Koninklijke HFC 5-0 SV ARC
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Haarlem
+END:VEVENT
+END:VCALENDAR

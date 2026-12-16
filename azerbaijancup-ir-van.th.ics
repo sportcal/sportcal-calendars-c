@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:İrəvan · ถ้วย อาเซอร์ไบจาน
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20231128-araz-saatl-ir-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231128
+DTEND;VALUE=DATE:20231129
+SUMMARY:İRƏVAN | ถ้วย อาเซอร์ไบจาน | ร
+ อบที่สอง | ✈️ | Araz-Saatlı 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 10:30 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: OIK Stadium\, Saat
+ lı
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231128-araz-saatl-ir-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231128T093000Z
+DTEND:20231128T111500Z
+SUMMARY:Araz-Saatlı 1-4 İrəvan
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:OIK Stadium\, Saatlı
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231219-ir-van-araz-naxc-van-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231219
+DTEND;VALUE=DATE:20231220
+SUMMARY:İRƏVAN | ถ้วย อาเซอร์ไบจาน | Last
+  16 | 🏟️ | Araz-Naxçıvan 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 10:00 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: ASK Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20231219-ir-van-araz-naxc-van@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231219T090000Z
+DTEND:20231219T104500Z
+SUMMARY:İrəvan 2-8 Araz-Naxçıvan
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:ASK Arena\, Baku
+END:VEVENT
+END:VCALENDAR

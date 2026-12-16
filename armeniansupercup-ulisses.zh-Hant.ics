@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ulisses · 亞美尼亞超級盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:ULISSES | 亞美尼亞超級盃 | 決賽 | ✈️ | Mika 🇦🇲
+DESCRIPTION:亞美尼亞超級盃\n球場: Vazgen Sargsyan Republican Stadi
+ um
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:Mika 0-0 Ulisses
+DESCRIPTION:亞美尼亞超級盃
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+END:VCALENDAR

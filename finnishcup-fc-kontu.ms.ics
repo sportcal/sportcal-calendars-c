@@ -7,8 +7,177 @@ X-WR-CALNAME:FC Kontu · Piala Finland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130316
+DTEND;VALUE=DATE:20130317
+SUMMARY:FC KONTU | Piala Finland | Pusingan 4 | 🏟️ | FC KooTeePee 🇫
+ 🇮
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Finland\nStadium: Ta
+ lin jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130316-fc-kontu-fc-kooteepee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130316T120000Z
+DTEND:20130316T134500Z
+SUMMARY:FC Kontu 0-3 FC KooTeePee
+DESCRIPTION:Piala Finland
+LOCATION:Talin jalkapallohalli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150212
+DTEND;VALUE=DATE:20150213
+SUMMARY:FC KONTU | Piala Finland | Pusingan kedua | 🏟️ | LPS 🇫🇮
+DESCRIPTION:Sepak mula: 20:00 (Europe/Madrid) · Piala Finland\nStadium: Pa
+ llomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150212-fc-kontu-lps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150212T190000Z
+DTEND:20150212T204500Z
+SUMMARY:FC Kontu 1-1 LPS
+DESCRIPTION:Piala Finland\nFC Kontu won 5–3 on penalties.
+LOCATION:Pallomylly TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:FC KONTU | Piala Finland | Pusingan ketiga | 🏟️ | FC Myllypuro
+  🇫🇮
+DESCRIPTION:Sepak mula: 09:45 (Europe/Madrid) · Piala Finland\nStadium: Ta
+ li halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150307-fc-kontu-fc-myllypuro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150307T084500Z
+DTEND:20150307T103000Z
+SUMMARY:FC Kontu 1-6 FC Myllypuro
+DESCRIPTION:Piala Finland
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220304
+DTEND;VALUE=DATE:20220305
+SUMMARY:FC KONTU | Piala Finland | Pusingan pertama - Grup 3 | 🏟️ | FC
+  FINNKURD 🇫🇮
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Finland\nStadium: Ka
+ rtano\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220304-fc-kontu-fc-finnkurd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220304T180000Z
+DTEND:20220304T194500Z
+SUMMARY:FC Kontu 5-1 FC FINNKURD
+DESCRIPTION:Piala Finland
+LOCATION:Kartano\, Vuosaari\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220402
+DTEND;VALUE=DATE:20220403
+SUMMARY:FC KONTU | Piala Finland | Pusingan kedua - Grup 2 | ✈️ | EPS/R
+ eservi 🇫🇮
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Finland\nStadium: Es
+ poonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220402-eps-reservi-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220402T140000Z
+DTEND:20220402T154500Z
+SUMMARY:EPS/Reservi 4-0 FC Kontu
+DESCRIPTION:Piala Finland
+LOCATION:Espoonlahden urheilupuisto 2\, Espoonlahti\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:FC KONTU | Piala Finland | Pusingan 1 - Grup 2 | ✈️ | Toukolan 
+ Teräs 🇫🇮
+DESCRIPTION:Piala Finland\nStadium: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230312-toukolan-teras-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230312
+DTEND;VALUE=DATE:20230313
+SUMMARY:Toukolan Teräs 1-0 FC Kontu
+DESCRIPTION:Piala Finland
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:FC KONTU | Piala Finland | Pusingan 1 - Grup 2 | ✈️ | HJK/Töö
+ lön Ihme 🇫🇮
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Finland\nStadium: T
+ öölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240315-hjk-toolon-ihme-fc-kontu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240315T180000Z
+DTEND:20240315T194500Z
+SUMMARY:HJK/Töölön Ihme 0-29 FC Kontu
+DESCRIPTION:Piala Finland
+LOCATION:Töölö PK 6\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240406
+DTEND;VALUE=DATE:20240407
+SUMMARY:FC KONTU | Piala Finland | Pusingan 2 - Grup 1 | 🏟️ | HIFK/2 
+ 🇫🇮
+DESCRIPTION:Sepak mula: 12:00 (Europe/Madrid) · Piala Finland\nStadium: Ta
+ li halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240406-fc-kontu-hifk-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240406T100000Z
+DTEND:20240406T114500Z
+SUMMARY:FC Kontu 4-0 HIFK/2
+DESCRIPTION:Piala Finland
+LOCATION:Tali halli\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240429
+DTEND;VALUE=DATE:20240430
+SUMMARY:FC KONTU | Piala Finland | Pusingan 3 - Grup 1 | 🏟️ | GrIFK 
+ 🇫🇮
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Finland\nStadium: Ko
+ ntula\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240429-fc-kontu-grifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240429T170000Z
+DTEND:20240429T184500Z
+SUMMARY:FC Kontu 0-0 GrIFK
+DESCRIPTION:Piala Finland\nGrIFK won 4–3 on penalties.
+LOCATION:Kontula\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:FC KONTU | Piala Finland | Group 1 (Capital region) | ✈️ | EsPa
@@ -18,7 +187,7 @@ DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Finland\nStadium: Ma
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260218-espa-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260218T180000Z
 DTEND:20260218T194500Z
 SUMMARY:EsPa 0-1 FC Kontu
@@ -27,7 +196,7 @@ LOCATION:Matinkylä 1 TN\, Espoo
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
 SUMMARY:FC KONTU | Piala Finland | Pusingan 2 - Grup 1 | ✈️ | Toukolan 
@@ -37,7 +206,7 @@ DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Finland\nStadium: Ta
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260321-toukolan-teras-fc-kontu@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260321T150000Z
 DTEND:20260321T164500Z
 SUMMARY:Toukolan Teräs 4-1 FC Kontu

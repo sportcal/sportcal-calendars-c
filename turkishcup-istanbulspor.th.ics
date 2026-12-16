@@ -7,8 +7,477 @@ X-WR-CALNAME:İstanbulspor · เตอร์กิชคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170919-diyarbekirspor-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | ✈️ | Diyarbekirspor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170919-diyarbekirspor-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:Diyarbekirspor 0-1 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-istanbulspor-afjet-afyonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Afjet Afyonspor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171025-istanbulspor-afjet-afyonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:İstanbulspor 4-3 Afjet Afyonspor
+DESCRIPTION:เตอร์กิชคัพ\nหลังต่อเว
+ ลาพิเศษ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-kardemir-karabukspor-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่ห้า - เลกแรก | ✈️ | Kardemir Karabükspor 🇹
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Dr. Necmettin Şeyhoğlu\, Karabü
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171129-kardemir-karabukspor-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T133000Z
+DTEND:20171129T151500Z
+SUMMARY:Kardemir Karabükspor 2-1 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Dr. Necmettin Şeyhoğlu\, Karabük
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-istanbulspor-kardemir-karabukspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171214
+DTEND;VALUE=DATE:20171215
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่ห้า - เลกที่สอง | 🏟️ | Kardemir Karabüksp
+ or 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Yusuf Ziya Öniş\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171214-istanbulspor-kardemir-karabukspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171214T110000Z
+DTEND:20171214T124500Z
+SUMMARY:İstanbulspor 1-0 Kardemir Karabükspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Yusuf Ziya Öniş\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171227-fenerbahce-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171227
+DTEND;VALUE=DATE:20171228
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบ 16 
+ ทีม - เลกแรก | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Ülker Şükrü Saracoğlu\, İsta
+ nbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20171227-fenerbahce-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171227T173000Z
+DTEND:20171227T191500Z
+SUMMARY:Fenerbahçe 2-0 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Ülker Şükrü Saracoğlu\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180116-istanbulspor-fenerbahce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180116
+DTEND;VALUE=DATE:20180117
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบ 16 
+ ทีม - เลกที่สอง | 🏟️ | Fenerbahçe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Atatürk Olimpiyat\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180116-istanbulspor-fenerbahce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180116T173000Z
+DTEND:20180116T191500Z
+SUMMARY:İstanbulspor 0-1 Fenerbahçe
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Atatürk Olimpiyat\, İstanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-istanbulspor-elaz-gspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201105
+DTEND;VALUE=DATE:20201106
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | 🏟️ | Elazığspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201105-istanbulspor-elaz-gspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201105T123000Z
+DTEND:20201105T141500Z
+SUMMARY:İstanbulspor 3-2 Elazığspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201125-istanbulspor-tarsus-idman-yurdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201125
+DTEND;VALUE=DATE:20201126
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Tarsus İdman Yurdu 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201125-istanbulspor-tarsus-idman-yurdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201125T113000Z
+DTEND:20201125T131500Z
+SUMMARY:İstanbulspor 0-1 Tarsus İdman Yurdu
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-istanbulspor-ergene-velimese-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | 🏟️ | Ergene Velimeşe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211027-istanbulspor-ergene-velimese@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T110000Z
+DTEND:20211027T124500Z
+SUMMARY:İstanbulspor 5-0 Ergene Velimeşe
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-istanbulspor-afjet-afyonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Afjet Afyonspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-istanbulspor-afjet-afyonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211130T110000Z
+DTEND:20211130T124500Z
+SUMMARY:İstanbulspor 2-3 Afjet Afyonspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-istanbulspor-etimesgut-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221110
+DTEND;VALUE=DATE:20221111
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Etimesgut Belediyespor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221110-istanbulspor-etimesgut-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221110T100000Z
+DTEND:20221110T114500Z
+SUMMARY:İstanbulspor 3-2 Etimesgut Belediyespor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-fenerbahce-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221220
+DTEND;VALUE=DATE:20221221
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่ห้า | ✈️ | Fenerbahçe 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Ülker\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221220-fenerbahce-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221220T180000Z
+DTEND:20221220T194500Z
+SUMMARY:Fenerbahçe 3-1 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Ülker\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-istanbulspor-kepezspor-fas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | 🏟️ | Kepezspor FAŞ 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-istanbulspor-kepezspor-fas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T100000Z
+DTEND:20231101T114500Z
+SUMMARY:İstanbulspor 2-3 Kepezspor FAŞ
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-istanbulspor-kilis-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สาม | 🏟️ | Kilis Belediyespor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241031-istanbulspor-kilis-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241031T143000Z
+DTEND:20241031T161500Z
+SUMMARY:İstanbulspor 4-2 Kilis Belediyespor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-istanbulspor-alanya-1221-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Alanya 1221 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-istanbulspor-alanya-1221@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:İstanbulspor 4-1 Alanya 1221
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-esenler-erokspor-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่ห้า | ✈️ | Esenler Erokspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenler Erokspor\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-esenler-erokspor-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241218T100000Z
+DTEND:20241218T114500Z
+SUMMARY:Esenler Erokspor 1-2 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenler Erokspor\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-gaziantep-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250110
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบแบ
+ ่งกลุ่ม - กลุ่ม B | ✈️ | Gaziantep FK 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Gaziantep\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250109-gaziantep-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250109T150000Z
+DTEND:20250109T164500Z
+SUMMARY:Gaziantep FK 4-0 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Gaziantep\, Gaziantep
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-istanbulspor-kas-mpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบแบ
+ ่งกลุ่ม - กลุ่ม B | 🏟️ | Kasımpaşa 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu\, Istanb
+ ul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250206-istanbulspor-kas-mpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250206T100000Z
+DTEND:20250206T114500Z
+SUMMARY:İstanbulspor 2-0 Kasımpaşa
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-erzurumspor-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบแบ
+ ่งกลุ่ม - กลุ่ม B | ✈️ | Erzurumspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250227-erzurumspor-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250227T130000Z
+DTEND:20250227T144500Z
+SUMMARY:Erzurumspor 0-3 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Erzurum Kazım Karabekir\, Erzurum
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-istanbulspor-sar-yer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
+ ่สี่ | 🏟️ | Sarıyer 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu Stadium\
+ , Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251203-istanbulspor-sar-yer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T103000Z
+DTEND:20251203T121500Z
+SUMMARY:İstanbulspor 6-0 Sarıyer
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251217-fatih-karagumruk-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251217
+DTEND;VALUE=DATE:20251218
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | Groups - กล
+ ุ่ม A | ✈️ | Fatih Karagümrük 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Atatürk Olympic Stadium\, Istanbu
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20251217-fatih-karagumruk-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251217T120000Z
+DTEND:20251217T134500Z
+SUMMARY:Fatih Karagümrük 0-0 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Atatürk Olympic Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260114-istanbulspor-trabzonspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260114
+DTEND;VALUE=DATE:20260115
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | Groups - กล
+ ุ่ม A | 🏟️ | Trabzonspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu Stadium\
+ , Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260114-istanbulspor-trabzonspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260114T150000Z
+DTEND:20260114T164500Z
+SUMMARY:İstanbulspor 1-6 Trabzonspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-galatasaray-istanbulspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | Groups - กล
+ ุ่ม A | ✈️ | Galatasaray 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Rams Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260204-galatasaray-istanbulspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260204T173000Z
+DTEND:20260204T191500Z
+SUMMARY:Galatasaray 3-1 İstanbulspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Rams Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260303-istanbulspor-boluspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | Groups - กล
+ ุ่ม A | 🏟️ | Boluspor 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · เตอ
+ ร์กิชคัพ\nสนาม: Esenyurt Necmi Kadıoğlu Stadium\
+ , Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20260303-istanbulspor-boluspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260303T123000Z
+DTEND:20260303T141500Z
+SUMMARY:İstanbulspor 0-0 Boluspor
+DESCRIPTION:เตอร์กิชคัพ
+LOCATION:Esenyurt Necmi Kadıoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261027-agr-1970-istanbulspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
@@ -18,7 +487,7 @@ DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เตอ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261027-agr-1970-istanbulspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261027T100000Z
 DTEND:20261027T114500Z
 SUMMARY:Ağrı 1970 1-2 İstanbulspor
@@ -27,7 +496,7 @@ LOCATION:Vali Lütfü Yeğenoğlu\, Agri
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-bal-kesirspor-istanbulspor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:İSTANBULSPOR | เตอร์กิชคัพ | รอบที
@@ -37,7 +506,7 @@ DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · เตอ
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-bal-kesirspor-istanbulspor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261201T120000Z
 DTEND:20261201T134500Z
 SUMMARY:Balıkesirspor 3-1 İstanbulspor

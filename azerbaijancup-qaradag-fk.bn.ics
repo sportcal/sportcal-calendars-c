@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Qaradağ FK · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-qaradag-fk-ravan-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:QARADAĞ FK | আজারবাইজান কাপ | দ্ব
+ িতীয় রাউন্ড | 🏟️ | Ravan Baku 🇦🇿
+DESCRIPTION:কিকঅফ: 09:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131204-qaradag-fk-ravan-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131204T080000Z
+DTEND:20131204T094500Z
+SUMMARY:Qaradağ FK 2-5 Ravan Baku
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Bayil Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

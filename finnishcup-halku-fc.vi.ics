@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HAlku/FC · Cúp Phần Lan
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220306-halku-fc-pakkalan-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:HALKU/FC | Cúp Phần Lan | Vòng thứ nhất - Grup 4 | 🏟️ 
+ | Pakkalan Palloseura 🇫🇮
+DESCRIPTION:Giờ bắt đầu: 14:15 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Söderkullan tekonurmi\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-halku-fc-pakkalan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T131500Z
+DTEND:20220306T150000Z
+SUMMARY:HAlku/FC 0-3 Pakkalan Palloseura
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Söderkullan tekonurmi\, Sipoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230305-halku-fc-nups-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:HALKU/FC | Cúp Phần Lan | Vòng 1 - Grup 5 | 🏟️ | NuPS/2 
+ 🇫🇮
+DESCRIPTION:Cúp Phần Lan\nSân vận động: Monitoimihalli\, Järvenp
+ ää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230305-halku-fc-nups-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230305
+DTEND;VALUE=DATE:20230306
+SUMMARY:HAlku/FC 0-7 NuPS/2
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-halku-fc-tobk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240225
+DTEND;VALUE=DATE:20240226
+SUMMARY:HALKU/FC | Cúp Phần Lan | Ronda 0 - Grup 5 | 🏟️ | ToBK 🇫
+ 🇮
+DESCRIPTION:Giờ bắt đầu: 19:20 (Europe/Madrid) · Cúp Phần Lan\nS
+ ân vận động: Monitoimihalli\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240225-halku-fc-tobk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240225T182000Z
+DTEND:20240225T200500Z
+SUMMARY:HAlku/FC 0-5 ToBK
+DESCRIPTION:Cúp Phần Lan
+LOCATION:Monitoimihalli\, Järvenpää
+END:VEVENT
+END:VCALENDAR

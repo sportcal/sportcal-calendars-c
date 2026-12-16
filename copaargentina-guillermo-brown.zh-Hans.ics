@@ -1,0 +1,154 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guillermo Brown · 阿根廷杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20121205-guillermo-brown-boca-rg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | 第四轮 | 🏟️ | Boca (RG) 
+ 🇦🇷
+DESCRIPTION:阿根廷杯
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121205-guillermo-brown-boca-rg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121205
+DTEND;VALUE=DATE:20121206
+SUMMARY:Guillermo Brown 1-0 Boca (RG)
+DESCRIPTION:阿根廷杯
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20130221-olimpo-guillermo-brown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130221
+DTEND;VALUE=DATE:20130222
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | Zone 3 | ✈️ | Olimpo 🇦🇷
+DESCRIPTION:阿根廷杯
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20130221-olimpo-guillermo-brown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130221
+DTEND;VALUE=DATE:20130222
+SUMMARY:Olimpo 2-1 Guillermo Brown
+DESCRIPTION:阿根廷杯
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | Torneo Argentino A Zone | 🏟️ 
+ | CAI 🇦🇷
+DESCRIPTION:阿根廷杯\n球场: Raúl Conti\, Puerto Madryn\, Pcia. de Ch
+ ubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Guillermo Brown 1-2 CAI
+DESCRIPTION:阿根廷杯
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-guillermo-brown-deportivo-madryn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | Round I | 🏟️ | Deportivo Madr
+ yn 🇦🇷
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 阿根廷杯\n球场: Raúl Co
+ nti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-guillermo-brown-deportivo-madryn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T180000Z
+DTEND:20141022T194500Z
+SUMMARY:Guillermo Brown 0-0 Deportivo Madryn
+DESCRIPTION:阿根廷杯\nGuillermo Brown won 3–0 on penalties.
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141105
+DTEND;VALUE=DATE:20141106
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | Round II | 🏟️ | CAI 🇦🇷
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 阿根廷杯\n球场: Raúl Co
+ nti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141105-guillermo-brown-cai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141105T180000Z
+DTEND:20141105T194500Z
+SUMMARY:Guillermo Brown 0-1 CAI
+DESCRIPTION:阿根廷杯
+LOCATION:Raúl Conti\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170706-guillermo-brown-chacarita-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170706
+DTEND;VALUE=DATE:20170707
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | 64强赛 | 🏟️ | Chacarita Jun
+ iors 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Coloso d
+ el Ruca Quimey\, Cutral Có\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170706-guillermo-brown-chacarita-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170706T001000Z
+DTEND:20170706T015500Z
+SUMMARY:Guillermo Brown 1-0 Chacarita Juniors
+DESCRIPTION:阿根廷杯
+LOCATION:Coloso del Ruca Quimey\, Cutral Có\, Pcia. de Neuquén
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170914-guillermo-brown-boca-juniors-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170914
+DTEND;VALUE=DATE:20170915
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | 32强赛 | 🏟️ | Boca Juniors 
+ 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170914-guillermo-brown-boca-juniors@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170913T231000Z
+DTEND:20170914T005500Z
+SUMMARY:Guillermo Brown 0-1 Boca Juniors
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180720-tigre-guillermo-brown-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180720
+DTEND;VALUE=DATE:20180721
+SUMMARY:GUILLERMO BROWN | 阿根廷杯 | 64强赛 | ✈️ | Tigre 🇦🇷
+DESCRIPTION:开赛: 19:30 (Europe/Madrid) · 阿根廷杯\n球场: Nuevo Fr
+ ancisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180720-tigre-guillermo-brown@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180720T173000Z
+DTEND:20180720T191500Z
+SUMMARY:Tigre 1-0 Guillermo Brown
+DESCRIPTION:阿根廷杯
+LOCATION:Nuevo Francisco Urbano\, Morón\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

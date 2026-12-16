@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jette · เบลเยียมคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-raal-la-louviere-jette-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201011
+DTEND;VALUE=DATE:20201012
+SUMMARY:JETTE | เบลเยียมคัพ | รอบที่ห
+ ้า | ✈️ | RAAL La Louvière 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Stade Communal du Tivoli\, La Louv
+ ière
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20201011-raal-la-louviere-jette@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201011T140000Z
+DTEND:20201011T154500Z
+SUMMARY:RAAL La Louvière 2-0 Jette
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Stade Communal du Tivoli\, La Louvière
+END:VEVENT
+END:VCALENDAR

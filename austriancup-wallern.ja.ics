@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wallern · オーストリアカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20120713-kalsdorf-wallern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:WALLERN | オーストリアカップ | 第1ラウンド | ✈️ |
+  Kalsdorf 🇦🇹
+DESCRIPTION:オーストリアカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20120713-kalsdorf-wallern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120713
+DTEND;VALUE=DATE:20120714
+SUMMARY:Kalsdorf 3-1 Wallern
+DESCRIPTION:オーストリアカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-wallern-union-st-florian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140711
+DTEND;VALUE=DATE:20140712
+SUMMARY:WALLERN | オーストリアカップ | 第1ラウンド | 🏟️ 
+ | Union St. Florian 🇦🇹
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · オーストリアカ
+ ップ\nスタジアム: Sportplatz SV Zaunergroup Wallern\, Wallern an de
+ r Trattnach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140711-wallern-union-st-florian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140711T180000Z
+DTEND:20140711T194500Z
+SUMMARY:Wallern 1-1 Union St. Florian
+DESCRIPTION:オーストリアカップ\nWallern won 5–3 on penalties.
+LOCATION:Sportplatz SV Zaunergroup Wallern\, Wallern an der Trattnach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140924-wallern-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:WALLERN | オーストリアカップ | 第2ラウンド | 🏟️ 
+ | Rapid Wien 🇦🇹
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · オーストリアカ
+ ップ\nスタジアム: Waldstadion\, Pasching
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140924-wallern-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T160000Z
+DTEND:20140924T174500Z
+SUMMARY:Wallern 0-1 Rapid Wien
+DESCRIPTION:オーストリアカップ
+LOCATION:Waldstadion\, Pasching
+END:VEVENT
+END:VCALENDAR

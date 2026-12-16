@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gnúpverjar · 冰島盃
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | 🏟️ | Þróttur V. 🇮
+ 🇸
+DESCRIPTION:冰島盃
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20120506-gnupverjar-rottur-v@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120506
+DTEND;VALUE=DATE:20120507
+SUMMARY:Gnúpverjar 0-2 Þróttur V.
+DESCRIPTION:冰島盃
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130430-gnupverjar-elli-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130430
+DTEND;VALUE=DATE:20130501
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | 🏟️ | Elliði 🇮🇸
+DESCRIPTION:開賽: 23:00 (Europe/Madrid) · 冰島盃\n球場: Víkingsvö
+ llur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20130430-gnupverjar-elli-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130430T210000Z
+DTEND:20130430T224500Z
+SUMMARY:Gnúpverjar 1-9 Elliði
+DESCRIPTION:冰島盃
+LOCATION:Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kfg-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140503
+DTEND;VALUE=DATE:20140504
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | ✈️ | KFG 🇮🇸
+DESCRIPTION:開賽: 22:00 (Europe/Madrid) · 冰島盃\n球場: Samsung vö
+ llurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140503-kfg-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140503T200000Z
+DTEND:20140503T214500Z
+SUMMARY:KFG 4-0 Gnúpverjar
+DESCRIPTION:冰島盃
+LOCATION:Samsung völlurinn\, Garðabær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-v-ngir-jupiters-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150501
+DTEND;VALUE=DATE:20150502
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | ✈️ | Vængir Júpiters 
+ 🇮🇸
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 冰島盃\n球場: Fjölnisvö
+ llur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20150501-v-ngir-jupiters-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150501T150000Z
+DTEND:20150501T164500Z
+SUMMARY:Vængir Júpiters 3-1 Gnúpverjar
+DESCRIPTION:冰島盃
+LOCATION:Fjölnisvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | ✈️ | Hvíti riddarinn 
+ 🇮🇸
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 冰島盃\n球場: Tungubakkav
+ öllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-hviti-riddarinn-gnupverjar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Hvíti riddarinn 6-2 Gnúpverjar
+DESCRIPTION:冰島盃
+LOCATION:Tungubakkavöllur\, Mosfellsbær
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-gnupverjar-kfr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170423
+DTEND;VALUE=DATE:20170424
+SUMMARY:GNÚPVERJAR | 冰島盃 | 第一輪 | 🏟️ | KFR 🇮🇸
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 冰島盃\n球場: Fagrilundur
+ \, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20170423-gnupverjar-kfr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170423T140000Z
+DTEND:20170423T154500Z
+SUMMARY:Gnúpverjar 1-2 KFR
+DESCRIPTION:冰島盃
+LOCATION:Fagrilundur\, Kópavogur
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concepción FC · โกปา อาร์เจนติน
+ า
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-concepcion-fc-atletico-concepcion-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:CONCEPCIÓN FC | โกปา อาร์เจนตินา | R
+ egional Preliminary Round II | 🏟️ | Atlético Concepción 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: S
+ tewart Shipton\, Concepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-concepcion-fc-atletico-concepcion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Concepción FC 3-0 Atlético Concepción
+DESCRIPTION:โกปา อาร์เจนตินา
+LOCATION:Stewart Shipton\, Concepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-concepcion-fc-deportivo-aguilares-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:CONCEPCIÓN FC | โกปา อาร์เจนตินา | R
+ egional Preliminary Round III | 🏟️ | Deportivo Aguilares 🇦🇷
+DESCRIPTION:โกปา อาร์เจนตินา\nสนาม: S
+ tewart Shipton\, Concepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-concepcion-fc-deportivo-aguilares@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Concepción FC 1-1 Deportivo Aguilares
+DESCRIPTION:โกปา อาร์เจนตินา\nDeportivo Aguil
+ ares won 5–3 on penalties.
+LOCATION:Stewart Shipton\, Concepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-concepcion-fc-atletico-amalia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:CONCEPCIÓN FC | โกปา อาร์เจนตินา | R
+ ound I | 🏟️ | Atlético Amalia 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Stewart Shipton\, Con
+ cepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-concepcion-fc-atletico-amalia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T000000Z
+DTEND:20141016T014500Z
+SUMMARY:Concepción FC 3-3 Atlético Amalia
+DESCRIPTION:โกปา อาร์เจนตินา\nConcepción FC 
+ won 7–6 on penalties.
+LOCATION:Stewart Shipton\, Concepción\, Pcia. de Tucumán
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-talleres-f-concepcion-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:CONCEPCIÓN FC | โกปา อาร์เจนตินา | R
+ ound II | ✈️ | Talleres (F) 🇦🇷
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · โกป
+ า อาร์เจนตินา\nสนาม: Manuel Misael Castell
+ anos\, Frías\, Pcia. de Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-talleres-f-concepcion-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T201500Z
+DTEND:20141029T220000Z
+SUMMARY:Talleres (F) 1-1 Concepción FC
+DESCRIPTION:โกปา อาร์เจนตินา\nTalleres (F) wo
+ n 5–4 on penalties.
+LOCATION:Manuel Misael Castellanos\, Frías\, Pcia. de Santiago del Estero
+END:VEVENT
+END:VCALENDAR

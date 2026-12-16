@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Edessaikos · 그리스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190825-edessaikos-thermaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:EDESSAIKOS | 그리스컵 | Qualifying rounds | 🏟️ | Thermaiko
+ s 🇬🇷
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 그리스컵\n경기장: Mu
+ nicipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190825-edessaikos-thermaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Edessaikos 1-2 Thermaikos
+DESCRIPTION:그리스컵
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-edessaikos-ethnikos-neo-keramidi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:EDESSAIKOS | 그리스컵 | Qualifying rounds | 🏟️ | Ethnikos 
+ Neo Keramidi 🇬🇷
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 그리스컵\n경기장: Mu
+ nicipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-edessaikos-ethnikos-neo-keramidi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Edessaikos 2-0 Ethnikos Neo Keramidi
+DESCRIPTION:그리스컵
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-edessaikos-aris-avato-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:EDESSAIKOS | 그리스컵 | Qualifying rounds | 🏟️ | Aris Avat
+ o 🇬🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 그리스컵\n경기장: Mu
+ nicipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-edessaikos-aris-avato@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Edessaikos 3-0 Aris Avato
+DESCRIPTION:그리스컵
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-edessaikos-kozani-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:EDESSAIKOS | 그리스컵 | Qualifying rounds | 🏟️ | Kozani 
+ 🇬🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 그리스컵\n경기장: Mu
+ nicipal Stadium of Edessa\, Edessa
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210926-edessaikos-kozani@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210926T130000Z
+DTEND:20210926T144500Z
+SUMMARY:Edessaikos 1-3 Kozani
+DESCRIPTION:그리스컵
+LOCATION:Municipal Stadium of Edessa\, Edessa
+END:VEVENT
+END:VCALENDAR

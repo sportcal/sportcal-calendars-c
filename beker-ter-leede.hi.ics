@@ -1,0 +1,149 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ter Leede · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20130828-de-zouaven-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130828
+DTEND;VALUE=DATE:20130829
+SUMMARY:TER LEEDE | केएनवीबी बेकर | पहला 
+ दौर | ✈️ | De Zouaven 🇳🇱
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: De Kloet\, Grootebroek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20130828-de-zouaven-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130828T160000Z
+DTEND:20130828T174500Z
+SUMMARY:De Zouaven 2-0 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:De Kloet\, Grootebroek
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20170920-vv-katwijk-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:TER LEEDE | केएनवीबी बेकर | पहला 
+ दौर | ✈️ | VV Katwijk 🇳🇱
+DESCRIPTION:किकऑफ़: 19:45 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark de Krom\, Katwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20170920-vv-katwijk-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T174500Z
+DTEND:20170920T193000Z
+SUMMARY:VV Katwijk 4-0 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark de Krom\, Katwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20200829-ter-leede-vv-hoogezand-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:TER LEEDE | केएनवीबी बेकर | पहला 
+ प्रारंभिक दौर | 🏟️ | VV Hoogezand 🇳🇱
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Roodemolen\, Sass
+ enheim
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20200829-ter-leede-vv-hoogezand@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T130000Z
+DTEND:20200829T144500Z
+SUMMARY:Ter Leede 6-2 VV Hoogezand
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Roodemolen\, Sassenheim
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20201006-4-excelsior-maassluis-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201006
+DTEND;VALUE=DATE:20201007
+SUMMARY:TER LEEDE | केएनवीबी बेकर | दूसरा
+  प्रारंभिक दौर | ✈️ | Excelsior Maassluis 🇳
+ 🇱
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Dijkpolder\, Maas
+ sluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20201006-4-excelsior-maassluis-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201006T160000Z
+DTEND:20201006T174500Z
+SUMMARY:Excelsior Maassluis 4-1 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Dijkpolder\, Maassluis
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-5-jos-watergraafsmeer-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210814
+DTEND;VALUE=DATE:20210815
+SUMMARY:TER LEEDE | केएनवीबी बेकर | पहला 
+ प्रारंभिक दौर | ✈️ | JOS Watergraafsmeer 🇳
+ 🇱
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Drieburg\, Amster
+ dam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210814-5-jos-watergraafsmeer-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210814T150000Z
+DTEND:20210814T164500Z
+SUMMARY:JOS Watergraafsmeer 1-5 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Drieburg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210922-gvv-unitas-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210922
+DTEND;VALUE=DATE:20210923
+SUMMARY:TER LEEDE | केएनवीबी बेकर | दूसरा
+  प्रारंभिक दौर | ✈️ | GVV Unitas 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Molenvliet\, Gori
+ nchem
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20210922-gvv-unitas-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210922T180000Z
+DTEND:20210922T194500Z
+SUMMARY:GVV Unitas 1-0 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Molenvliet\, Gorinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20220813-usv-hercules-ter-leede-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220813
+DTEND;VALUE=DATE:20220814
+SUMMARY:TER LEEDE | केएनवीबी बेकर | पहला 
+ प्रारंभिक दौर | ✈️ | USV Hercules 🇳🇱
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Voordorp\, Utrech
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20220813-usv-hercules-ter-leede@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220813T150000Z
+DTEND:20220813T164500Z
+SUMMARY:USV Hercules 5-1 Ter Leede
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Voordorp\, Utrecht
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,141 @@ X-WR-CALNAME:Neman Mosty · बेलारूस कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20100623-neman-mosty-smorgon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:NEMAN MOSTY | बेलारूस कप | पहला दौर
+  | 🏟️ | Smorgon 🇧🇾
+DESCRIPTION:बेलारूस कप\nस्टेडियम: Neman S
+ tadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-neman-mosty-smorgon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Neman Mosty 1-2 Smorgon
+DESCRIPTION:बेलारूस कप
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:NEMAN MOSTY | बेलारूस कप | पहला दौर
+  | 🏟️ | Slutsk 🇧🇾
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-neman-mosty-slutsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T160000Z
+DTEND:20110615T174500Z
+SUMMARY:Neman Mosty 0-4 Slutsk
+DESCRIPTION:बेलारूस कप
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-miory-neman-mosty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:NEMAN MOSTY | बेलारूस कप | पहला दौर
+  | ✈️ | Miory 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Atlant Stadium\, Miory
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-miory-neman-mosty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Miory 0-1 Neman Mosty
+DESCRIPTION:बेलारूस कप
+LOCATION:Atlant Stadium\, Miory
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-neman-mosty-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:NEMAN MOSTY | बेलारूस कप | राउंड ऑफ
+ ़ 32 | 🏟️ | Brest 🇧🇾
+DESCRIPTION:बेलारूस कप\nस्टेडियम: Neman S
+ tadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120721-neman-mosty-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120721
+DTEND;VALUE=DATE:20120722
+SUMMARY:Neman Mosty 1-7 Brest
+DESCRIPTION:बेलारूस कप
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130529-voronovo-a-neman-mosty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130529
+DTEND;VALUE=DATE:20130530
+SUMMARY:NEMAN MOSTY | बेलारूस कप | प्रारंभ
+ िक दौर | ✈️ | Voronovo (A) 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: City Stadium\, Voronovo
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130529-voronovo-a-neman-mosty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130529T150000Z
+DTEND:20130529T164500Z
+SUMMARY:Voronovo (A) 0-9 Neman Mosty
+DESCRIPTION:बेलारूस कप
+LOCATION:City Stadium\, Voronovo
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-neman-mosty-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130612
+DTEND;VALUE=DATE:20130613
+SUMMARY:NEMAN MOSTY | बेलारूस कप | पहला दौर
+  | 🏟️ | Polotsk 🇧🇾
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-neman-mosty-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130612T160000Z
+DTEND:20130612T174500Z
+SUMMARY:Neman Mosty 1-1 Polotsk
+DESCRIPTION:बेलारूस कप\nPolotsk won 3–2 on penalties.
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-ruzhany-a-neman-mosty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140525
+DTEND;VALUE=DATE:20140526
+SUMMARY:NEMAN MOSTY | बेलारूस कप | पहला दौर
+  | ✈️ | Ruzhany (A) 🇧🇾
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Mukhavets Stadium\, Pruzhany
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-ruzhany-a-neman-mosty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140525T110000Z
+DTEND:20140525T124500Z
+SUMMARY:Ruzhany (A) 1-0 Neman Mosty
+DESCRIPTION:बेलारूस कप
+LOCATION:Mukhavets Stadium\, Pruzhany
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260501-neman-mosty-medvedi-ivye-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260501
 DTEND;VALUE=DATE:20260502
 SUMMARY:NEMAN MOSTY | बेलारूस कप | दूसरा दौ
@@ -18,7 +151,7 @@ DESCRIPTION:किकऑफ़: 01:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260501-neman-mosty-medvedi-ivye@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260430T230000Z
 DTEND:20260501T004500Z
 SUMMARY:Neman Mosty 4-0 Medvedi/Ivye
@@ -27,7 +160,7 @@ LOCATION:Neman Stadium\, Masty
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-neman-mosty-niva-dolbizno-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:NEMAN MOSTY | बेलारूस कप | तीसरा दौ
@@ -37,7 +170,7 @@ DESCRIPTION:किकऑफ़: 06:00 (Europe/Madrid) · बेलारू
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-neman-mosty-niva-dolbizno@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260527T040000Z
 DTEND:20260527T054500Z
 SUMMARY:Neman Mosty 1-4 Niva Dolbizno

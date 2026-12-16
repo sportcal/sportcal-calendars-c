@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Porto · ยูฟ่า ซูเปอร์คัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-20110826-fc-barcelona-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110826
+DTEND;VALUE=DATE:20110827
+SUMMARY:PORTO | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ซูเปอร์คัพ\nสนาม: Stade Louis II\, Mona
+ co
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20110826-fc-barcelona-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110826T184500Z
+DTEND:20110826T203000Z
+SUMMARY:FC Barcelona 2-0 Porto
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+END:VCALENDAR

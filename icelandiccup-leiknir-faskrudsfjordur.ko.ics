@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leiknir Fáskrúdsfjördur · 아이슬란드 컵
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140513-leiknir-faskrudsfjordur-fjar-abygg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:LEIKNIR FÁSKRÚDSFJÖRDUR | 아이슬란드 컵 | 두 번째 라
+ 운드 | 🏟️ | Fjarðabyggð 🇮🇸
+DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 아이슬란드 컵\n경기
+ 장: Búđagrund\, Fáskrúðsfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-leiknir-faskrudsfjordur-fjar-abygg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T191500Z
+DTEND:20140513T210000Z
+SUMMARY:Leiknir Fáskrúdsfjördur 1-3 Fjarðabyggð
+DESCRIPTION:아이슬란드 컵
+LOCATION:Búđagrund\, Fáskrúðsfjörður
+END:VEVENT
+END:VCALENDAR

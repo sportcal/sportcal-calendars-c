@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NePa · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160117-nepa-harma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160117
+DTEND;VALUE=DATE:20160118
+SUMMARY:NEPA | ถ้วย ฟินแลนด์ | รอบที่
+ สอง | 🏟️ | Härmä 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Pirkkahalli C\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160117-nepa-harma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160117T160000Z
+DTEND:20160117T174500Z
+SUMMARY:NePa 0-3 Härmä
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Pirkkahalli C\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-lave-kpr-nepa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:NEPA | ถ้วย ฟินแลนด์ | Ronda 0 - Grup 4 | 
+ ✈️ | LaVe/KPR 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Säästöpankki Areena\, Häme
+ enlinna
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240302-lave-kpr-nepa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240302T160000Z
+DTEND:20240302T174500Z
+SUMMARY:LaVe/KPR 5-0 NePa
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Säästöpankki Areena\, Hämeenlinna
+END:VEVENT
+END:VCALENDAR

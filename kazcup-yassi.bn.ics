@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yassi · কাজাখস্তান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220406
+DTEND;VALUE=DATE:20220407
+SUMMARY:YASSI | কাজাখস্তান কাপ | প্রথম 
+ প্রাথমিক পর্ব | 🏟️ | Khan-Tengri 🇰🇿
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220406-yassi-khan-tengri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220406T100000Z
+DTEND:20220406T114500Z
+SUMMARY:Yassi 0-0 Khan-Tengri
+DESCRIPTION:কাজাখস্তান কাপ\nYassi won 2–1 on pe
+ nalties.
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220412
+DTEND;VALUE=DATE:20220413
+SUMMARY:YASSI | কাজাখস্তান কাপ | দ্বিত
+ ীয় প্রাথমিক পর্ব | 🏟️ | Zhas Kyran 
+ 🇰🇿
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220412-yassi-zhas-kyran@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220412T100000Z
+DTEND:20220412T114500Z
+SUMMARY:Yassi 2-0 Zhas Kyran
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Arys
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220504
+DTEND;VALUE=DATE:20220505
+SUMMARY:YASSI | কাজাখস্তান কাপ | তৃতীয
+ ় প্রাথমিক পর্ব | ✈️ | Kaisar 🇰🇿
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Gani Muratbayev Stadi
+ um\, Kyzylorda
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20220504-kaisar-yassi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220504T120000Z
+DTEND:20220504T134500Z
+SUMMARY:Kaisar 3-0 Yassi
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Gani Muratbayev Stadium\, Kyzylorda
+END:VEVENT
+END:VCALENDAR

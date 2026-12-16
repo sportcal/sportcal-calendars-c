@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colegiales (C) · 코파 아르헨티나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110908-colegiales-c-las-heras-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110908
+DTEND;VALUE=DATE:20110909
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Interior Zone | 🏟️ |
+  Las Heras (C) 🇦🇷
+DESCRIPTION:킥오프: 01:30 (Europe/Madrid) · 코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110908-colegiales-c-las-heras-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110907T233000Z
+DTEND:20110908T011500Z
+SUMMARY:Colegiales (C) 0-0 Las Heras (C)
+DESCRIPTION:코파 아르헨티나\nLas Heras (C) won 4–1 on penalties.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-colegiales-c-la-emilia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | 세 번째 라운드 | 
+ 🏟️ | La Emilia 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-colegiales-c-la-emilia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Colegiales (C) 1-0 La Emilia
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-colegiales-c-deportivo-achirense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Regional Preliminary Roun
+ d I | 🏟️ | Deportivo Achirense 🇦🇷
+DESCRIPTION:코파 아르헨티나\n경기장: Libertad de Concordia\, Conc
+ ordia\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-colegiales-c-deportivo-achirense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Colegiales (C) 1-1 Deportivo Achirense
+DESCRIPTION:코파 아르헨티나\nColegiales (C) won 5–3 on penalties.
+LOCATION:Libertad de Concordia\, Concordia\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-viale-fbc-colegiales-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Regional Preliminary Roun
+ d II | ✈️ | Viale FBC 🇦🇷
+DESCRIPTION:코파 아르헨티나\n경기장: Leandro Cecotti\, Viale\, Pc
+ ia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-viale-fbc-colegiales-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Viale FBC 0-0 Colegiales (C)
+DESCRIPTION:코파 아르헨티나\nViale FBC won 4–2 on penalties.
+LOCATION:Leandro Cecotti\, Viale\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141015-colegiales-c-libertad-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141015
+DTEND;VALUE=DATE:20141016
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Round I | 🏟️ | Liber
+ tad (C) 🇦🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Parque Mitre\, Concordia\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141015-colegiales-c-libertad-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141015T190000Z
+DTEND:20141015T204500Z
+SUMMARY:Colegiales (C) 1-1 Libertad (C)
+DESCRIPTION:코파 아르헨티나\nColegiales (C) won 5–4 on penalties.
+LOCATION:Parque Mitre\, Concordia\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-defensores-p-colegiales-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Round II | ✈️ | Defen
+ sores (P) 🇦🇷
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Delio E. Cardozo\, Pronunciamiento\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141030-defensores-p-colegiales-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T000000Z
+DTEND:20141030T014500Z
+SUMMARY:Defensores (P) 0-1 Colegiales (C)
+DESCRIPTION:코파 아르헨티나
+LOCATION:Delio E. Cardozo\, Pronunciamiento\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-viale-foot-ball-club-colegiales-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:COLEGIALES (C) | 코파 아르헨티나 | Round III | ✈️ | Vial
+ e Foot-Ball Club 🇦🇷
+DESCRIPTION:킥오프: 01:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: La Loma\, Viale\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-viale-foot-ball-club-colegiales-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T000000Z
+DTEND:20141113T014500Z
+SUMMARY:Viale Foot-Ball Club 2-1 Colegiales (C)
+DESCRIPTION:코파 아르헨티나
+LOCATION:La Loma\, Viale\, Pcia. de Entre Rios
+END:VEVENT
+END:VCALENDAR

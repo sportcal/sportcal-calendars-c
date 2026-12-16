@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MKS Trzebinia-Siersza · 波兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20140719-mks-trzebinia-siersza-legionovia-legionowo-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:MKS TRZEBINIA-SIERSZA | 波兰杯 | 第一预赛轮 | 🏟️ | Leg
+ ionovia Legionowo 🇵🇱
+DESCRIPTION:波兰杯
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140719-mks-trzebinia-siersza-legionovia-legionowo@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140719
+DTEND;VALUE=DATE:20140720
+SUMMARY:MKS Trzebinia-Siersza 0-2 Legionovia Legionowo
+DESCRIPTION:波兰杯
+END:VEVENT
+END:VCALENDAR

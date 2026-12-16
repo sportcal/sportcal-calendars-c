@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Santa Coloma · ซูเปอร์คัพ อันด
+ อร์รา
+X-WR-CALDESC:Data from Wikipedia (es.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:supercopaad-20160911-fc-santa-coloma-ue-santa-coloma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160911
+DTEND;VALUE=DATE:20160912
+SUMMARY:SANTA COLOMA | ซูเปอร์คัพ อันดอร์
+ รา | รอบชิงชนะเลิศ | 🏟️ | UE Santa Colo
+ ma 🇦🇩
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ อันดอร์รา\nสนาม: Estadi Co
+ munal\, Andorra la Vella
+END:VEVENT
+BEGIN:VEVENT
+UID:supercopaad-20160911-fc-santa-coloma-ue-santa-coloma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160911T160000Z
+DTEND:20160911T174500Z
+SUMMARY:FC Santa Coloma 0-1 UE Santa Coloma
+DESCRIPTION:ซูเปอร์คัพ อันดอร์รา
+LOCATION:Estadi Comunal\, Andorra la Vella
+END:VEVENT
+END:VCALENDAR

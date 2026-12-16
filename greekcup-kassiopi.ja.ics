@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kassiopi · ギリシャカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20121024-kassiopi-anagennisi-giannitsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121024
+DTEND;VALUE=DATE:20121025
+SUMMARY:KASSIOPI | ギリシャカップ | 第1ラウンド | 🏟️ | Ana
+ gennisi Giannitsa 🇬🇷
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · ギリシャカップ
+ \nスタジアム: Aharavi Stadium\, Aharavi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20121024-kassiopi-anagennisi-giannitsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121024T113000Z
+DTEND:20121024T131500Z
+SUMMARY:Kassiopi 2-2 Anagennisi Giannitsa
+DESCRIPTION:ギリシャカップ\nAnagennisi Giannitsa won 3–1 on penalt
+ ies.
+LOCATION:Aharavi Stadium\, Aharavi
+END:VEVENT
+END:VCALENDAR

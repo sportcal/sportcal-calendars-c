@@ -7,8 +7,105 @@ X-WR-CALNAME:Nanjing City · Cúp FA
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:chinesecup-20220822-nanjing-city-qingdao-youth-island-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220822
+DTEND;VALUE=DATE:20220823
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ nhất | 🏟️ | Qingdao You
+ th Island 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 10:00 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Jiangning Football Training Base Stadium\, Nanji
+ ng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20220822-nanjing-city-qingdao-youth-island@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220822T080000Z
+DTEND:20220822T094500Z
+SUMMARY:Nanjing City 0-0 Qingdao Youth Island
+DESCRIPTION:Cúp FA Trung Quốc\nNanjing City won 4–2 on penalties.
+LOCATION:Jiangning Football Training Base Stadium\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221118-nanjing-city-shanghai-port-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221118
+DTEND;VALUE=DATE:20221119
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ hai | 🏟️ | Shanghai Port 
+ 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 07:00 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Jiangning Football Training Base Stadium\, Nanji
+ ng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20221118-nanjing-city-shanghai-port@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221118T060000Z
+DTEND:20221118T074500Z
+SUMMARY:Nanjing City 0-5 Shanghai Port
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Jiangning Football Training Base Stadium\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230531-beijing-bit-nanjing-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230531
+DTEND;VALUE=DATE:20230601
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ hai | ✈️ | Beijing BIT 
+ 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 09:00 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: BIT Eastern Athletic Field\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230531-beijing-bit-nanjing-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230531T070000Z
+DTEND:20230531T084500Z
+SUMMARY:Beijing BIT 0-1 Nanjing City
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:BIT Eastern Athletic Field\, Beijing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-nanjing-city-changchun-yatai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230622
+DTEND;VALUE=DATE:20230623
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ ba | 🏟️ | Changchun Yatai
+  🇨🇳
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Nanjing Youth Olympic Sports Park\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230622-nanjing-city-changchun-yatai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230622T113000Z
+DTEND:20230622T131500Z
+SUMMARY:Nanjing City 3-4 Changchun Yatai
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Nanjing Youth Olympic Sports Park\, Nanjing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-guangzhou-dandelion-alpha-nanjing-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:NANJING CITY | Cúp FA | Vòng thứ hai | ✈️ | Guangzhou Dande
+ lion Alpha 🇨🇳
+DESCRIPTION:Giờ bắt đầu: 09:30 (Europe/Madrid) · Cúp FA Trung Qu
+ ốc\nSân vận động: Zengcheng Kangwei Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20250419-guangzhou-dandelion-alpha-nanjing-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250419T073000Z
+DTEND:20250419T091500Z
+SUMMARY:Guangzhou Dandelion Alpha 1-0 Nanjing City
+DESCRIPTION:Cúp FA Trung Quốc
+LOCATION:Zengcheng Kangwei Stadium\, Guangzhou
+END:VEVENT
+BEGIN:VEVENT
 UID:chinesecup-20260515-qingdao-red-lions-nanjing-city-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:NANJING CITY | Cúp FA | Vòng thứ ba | ✈️ | Qingdao Red Lion
@@ -19,7 +116,7 @@ DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp FA Trung Qu
 END:VEVENT
 BEGIN:VEVENT
 UID:chinesecup-20260515-qingdao-red-lions-nanjing-city@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260515T113000Z
 DTEND:20260515T131500Z
 SUMMARY:Qingdao Red Lions 1-0 Nanjing City

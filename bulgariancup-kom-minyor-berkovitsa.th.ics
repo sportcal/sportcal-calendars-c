@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kom-Minyor Berkovitsa · บัลแกเรียนคั
+ พ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101120-botev-krivodol-kom-minyor-berkovitsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:KOM-MINYOR BERKOVITSA | บัลแกเรียนคัพ | 
+ รอบที่สอง | ✈️ | Botev Krivodol 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-botev-krivodol-kom-minyor-berkovitsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Botev Krivodol 0-2 Kom-Minyor Berkovitsa
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-kom-minyor-berkovitsa-cherno-more-varna-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:KOM-MINYOR BERKOVITSA | บัลแกเรียนคัพ | 
+ รอบที่สาม | 🏟️ | Cherno More Varna 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · บัล
+ แกเรียนคัพ\nสนาม: Mramor\, Berkovitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-kom-minyor-berkovitsa-cherno-more-varna@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101204T110000Z
+DTEND:20101204T124500Z
+SUMMARY:Kom-Minyor Berkovitsa 0-1 Cherno More Varna
+DESCRIPTION:บัลแกเรียนคัพ
+LOCATION:Mramor\, Berkovitsa
+END:VEVENT
+END:VCALENDAR

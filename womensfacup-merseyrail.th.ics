@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Merseyrail · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-fc-united-of-manchester-merseyrail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:MERSEYRAIL | เอฟเอคัพหญิง | First round pro
+ per | ✈️ | FC United of Manchester 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Broadhurst 
+ Park\, Moston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-fc-united-of-manchester-merseyrail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:FC United of Manchester 1-4 Merseyrail
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Broadhurst Park\, Moston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-liverpool-feds-merseyrail-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:MERSEYRAIL | เอฟเอคัพหญิง | Second round pr
+ oper | ✈️ | Liverpool Feds 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Jericho Lan
+ e\, Aigburth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-liverpool-feds-merseyrail@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Liverpool Feds 4-0 Merseyrail
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Jericho Lane\, Aigburth
+END:VEVENT
+END:VCALENDAR

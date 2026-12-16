@@ -7,8 +7,122 @@ X-WR-CALNAME:Galvez · コパ・ド・ブラジル
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20160420-galvez-rio-branco-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:GALVEZ | コパ・ド・ブラジル | 第1ラウンド | 🏟️ |
+  Rio Branco 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Florestão\, Rio 
+ Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160420-galvez-rio-branco@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:Galvez 1-0 Rio Branco
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Florestão\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160429-rio-branco-galvez-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:GALVEZ | コパ・ド・ブラジル | 第1ラウンド | ✈️ | 
+ Rio Branco 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Arena da Floresta
+ \, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160429-rio-branco-galvez@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160429
+DTEND;VALUE=DATE:20160430
+SUMMARY:Rio Branco 1-1 Galvez
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160511-galvez-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:GALVEZ | コパ・ド・ブラジル | 第2ラウンド | 🏟️ |
+  Santos 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Arena da Floresta
+ \, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160511-galvez-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160511
+DTEND;VALUE=DATE:20160512
+SUMMARY:Galvez 0-3 Santos
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-galvez-abc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:GALVEZ | コパ・ド・ブラジル | First Stage | 🏟️ | ABC 
+ 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-galvez-abc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190213T233000Z
+DTEND:20190214T011500Z
+SUMMARY:Galvez 0-1 ABC
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-galvez-vila-nova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:GALVEZ | コパ・ド・ブラジル | First Stage | 🏟️ | Vila
+  Nova 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-galvez-vila-nova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200213T003000Z
+DTEND:20200213T021500Z
+SUMMARY:Galvez 0-1 Vila Nova
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena da Floresta\, Rio Branco
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210317-galvez-atletico-goianiense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210317
+DTEND;VALUE=DATE:20210318
+SUMMARY:GALVEZ | コパ・ド・ブラジル | Matches | 🏟️ | Atlétic
+ o Goianiense 🇧🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20210317-galvez-atletico-goianiense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210317T200000Z
+DTEND:20210317T214500Z
+SUMMARY:Galvez 1-3 Atlético Goianiense
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260219-galvez-guapore-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:GALVEZ | コパ・ド・ブラジル | 第1ラウンド | 🏟️ |
@@ -18,7 +132,7 @@ DESCRIPTION:キックオフ: 01:00 (Europe/Madrid) · コパ・ド・ブラ
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260219-galvez-guapore@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260219T000000Z
 DTEND:20260219T014500Z
 SUMMARY:Galvez 1-1 Guaporé

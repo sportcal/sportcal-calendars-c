@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Academia Viitorul · 摩尔多瓦杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20200808-academia-viitorul-arf-ialoveni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:ACADEMIA VIITORUL | 摩尔多瓦杯 | 预赛轮 | 🏟️ | ARF Ial
+ oveni 🇲🇩
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 摩尔多瓦杯\n球场: CS Re
+ al Succes Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-academia-viitorul-arf-ialoveni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200808T143000Z
+DTEND:20200808T161500Z
+SUMMARY:Academia Viitorul 1-9 ARF Ialoveni
+DESCRIPTION:摩尔多瓦杯
+LOCATION:CS Real Succes Stadium\, Chișinău
+END:VEVENT
+END:VCALENDAR

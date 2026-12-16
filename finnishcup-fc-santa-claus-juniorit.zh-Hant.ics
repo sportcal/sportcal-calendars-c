@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Santa Claus-juniorit · 芬蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:FC SANTA CLAUS-JUNIORIT | 芬蘭盃 | 第1輪 - Grup 10 | 🏟️ |
+  Haukiputaan Pallo 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Ounashalli\, Rovaniemi
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230226-fc-santa-claus-juniorit-haukiputaan-pallo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:FC Santa Claus-juniorit 2-4 Haukiputaan Pallo
+DESCRIPTION:芬蘭盃
+LOCATION:Ounashalli\, Rovaniemi
+END:VEVENT
+END:VCALENDAR

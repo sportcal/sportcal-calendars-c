@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Torre Calcio 2 · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230223-torre-calcio-2-turun-pallo-veikot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230223
+DTEND;VALUE=DATE:20230224
+SUMMARY:TORRE CALCIO 2 | ถ้วย ฟินแลนด์ | Ronda 0 - 
+ Grup 3 | 🏟️ | Turun Pallo-Veikot 🇫🇮
+DESCRIPTION:ถ้วย ฟินแลนด์\nสนาม: Kupittaa T
+ ekonurmi\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230223-torre-calcio-2-turun-pallo-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230223
+DTEND;VALUE=DATE:20230224
+SUMMARY:Torre Calcio 2 0-2 Turun Pallo-Veikot
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kupittaa Tekonurmi\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240303-torre-calcio-2-kuula-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:TORRE CALCIO 2 | ถ้วย ฟินแลนด์ | Ronda 0 - 
+ Grup 3 | 🏟️ | KuuLa 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240303-torre-calcio-2-kuula@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240303T180000Z
+DTEND:20240303T194500Z
+SUMMARY:Torre Calcio 2 0-8 KuuLa
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+END:VCALENDAR

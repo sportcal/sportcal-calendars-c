@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Oviedo · কোপা দে লা রেইনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-atletico-villalonga-real-oviedo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:REAL OVIEDO | কোপা দে লা রেইনা | প্
+ রথম রাউন্ড | ✈️ | Atlético Villalonga 🇪🇸
+DESCRIPTION:কিকঅফ: 18:15 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Novo San Pedro\, V
+ illalonga
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-atletico-villalonga-real-oviedo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T161500Z
+DTEND:20250910T180000Z
+SUMMARY:Atlético Villalonga 0-6 Real Oviedo
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Novo San Pedro\, Villalonga
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251001-sporting-de-gijon-real-oviedo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251002
+SUMMARY:REAL OVIEDO | কোপা দে লা রেইনা | দ্
+ বিতীয় রাউন্ড | ✈️ | Sporting de Gijón 🇪
+ 🇸
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Escuela de Fútbol
+  de Mareo\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251001-sporting-de-gijon-real-oviedo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251001T153000Z
+DTEND:20251001T171500Z
+SUMMARY:Sporting de Gijón 0-1 Real Oviedo
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Escuela de Fútbol de Mareo\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251106-real-oviedo-sevilla-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251106
+DTEND;VALUE=DATE:20251107
+SUMMARY:REAL OVIEDO | কোপা দে লা রেইনা | তৃ
+ তীয় রাউন্ড | 🏟️ | Sevilla FC 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Estadio Carlos Tar
+ tiere\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251106-real-oviedo-sevilla-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251106T200000Z
+DTEND:20251106T214500Z
+SUMMARY:Real Oviedo 2-3 Sevilla FC
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Estadio Carlos Tartiere\, Oviedo
+END:VEVENT
+END:VCALENDAR

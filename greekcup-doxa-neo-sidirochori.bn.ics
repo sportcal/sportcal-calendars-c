@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Doxa Neo Sidirochori · গ্রিক কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20180826-doxa-neo-sidirochori-ao-kardia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180826
+DTEND;VALUE=DATE:20180827
+SUMMARY:DOXA NEO SIDIROCHORI | গ্রিক কাপ | Qualifying round
+ s | 🏟️ | AO Kardia 🇬🇷
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · গ্রিক ক
+ াপ\nস্টেডিয়াম: Komotini Municipal Stadium\, Komot
+ ini
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20180826-doxa-neo-sidirochori-ao-kardia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180826T140000Z
+DTEND:20180826T154500Z
+SUMMARY:Doxa Neo Sidirochori 0-0 AO Kardia
+DESCRIPTION:গ্রিক কাপ\nAO Kardia won 5–4 on penalties.
+LOCATION:Komotini Municipal Stadium\, Komotini
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zhejiang Yiteng · 足总杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170412-shanghai-jiading-boo-king-a-zhejiang-yiteng-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170412
+DTEND;VALUE=DATE:20170413
+SUMMARY:ZHEJIANG YITENG | 足总杯 | 第二轮 | ✈️ | Shanghai Jiading
+  Boo King (A) 🇨🇳
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 中国足协杯\n球场: Jiadi
+ ng Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170412-shanghai-jiading-boo-king-a-zhejiang-yiteng@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170412T110000Z
+DTEND:20170412T124500Z
+SUMMARY:Shanghai Jiading Boo King (A) 1-0 Zhejiang Yiteng
+DESCRIPTION:中国足协杯
+LOCATION:Jiading Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170419-zhejiang-yiteng-jilin-baijia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170419
+DTEND;VALUE=DATE:20170420
+SUMMARY:ZHEJIANG YITENG | 足总杯 | 第二轮 | 🏟️ | Jilin Baijia 
+ 🇨🇳
+DESCRIPTION:开赛: 09:30 (Europe/Madrid) · 中国足协杯\n球场: Shaox
+ ing China Textile City Sports Center outfield\, Shaoxing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170419-zhejiang-yiteng-jilin-baijia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170419T073000Z
+DTEND:20170419T091500Z
+SUMMARY:Zhejiang Yiteng 1-1 Jilin Baijia
+DESCRIPTION:中国足协杯\nJilin Baijia won 5–4 on penalties.
+LOCATION:Shaoxing China Textile City Sports Center outfield\, Shaoxing
+END:VEVENT
+END:VCALENDAR

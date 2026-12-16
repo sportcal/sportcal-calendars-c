@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lokomotiv · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Armenian Cup\, Estonian Cup.
+X-SPORTCAL-COMBINED:armeniancup,estoniancup
+BEGIN:VEVENT
+UID:estoniancup-20140416-lokomotiv-emmaste-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140416
+DTEND;VALUE=DATE:20140417
+SUMMARY:LOKOMOTIV | एस्टोनिया कप | क्वार्
+ टर फाइनल | 🏟️ | Emmaste 🇪🇪
+DESCRIPTION:एस्टोनिया कप\nस्टेडियम: J
+ õhvi linnastaadion\, Jõhvi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20140416-lokomotiv-emmaste@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140416
+DTEND;VALUE=DATE:20140417
+SUMMARY:Lokomotiv 0-1 Emmaste
+DESCRIPTION:एस्टोनिया कप
+LOCATION:Jõhvi linnastaadion\, Jõhvi
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180919-lokomotiv-ararat-yerevan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:LOKOMOTIV | आर्मेनिया कप | पहला द
+ ौर | 🏟️ | Ararat Yerevan 🇦🇲
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · आर्मेन
+ िया कप\nस्टेडियम: Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180919-lokomotiv-ararat-yerevan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180919T110000Z
+DTEND:20180919T124500Z
+SUMMARY:Lokomotiv 1-1 Ararat Yerevan
+DESCRIPTION:आर्मेनिया कप
+LOCATION:Mika Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-yerevan-lokomotiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:LOKOMOTIV | आर्मेनिया कप | पहला द
+ ौर | ✈️ | Ararat Yerevan 🇦🇲
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · आर्मेन
+ िया कप\nस्टेडियम: Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-yerevan-lokomotiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181003T100000Z
+DTEND:20181003T114500Z
+SUMMARY:Ararat Yerevan 3-1 Lokomotiv
+DESCRIPTION:आर्मेनिया कप
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+END:VCALENDAR

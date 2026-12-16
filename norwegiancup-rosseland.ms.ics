@@ -7,8 +7,65 @@ X-WR-CALNAME:Rosseland · Piala Norway
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:norwegiancup-20120501-rosseland-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:ROSSELAND | Piala Norway | Pusingan pertama | 🏟️ | Bryne 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ros
+ selandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-rosseland-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Rosseland 1-4 Bryne
+DESCRIPTION:Piala Norway
+LOCATION:Rosselandsbanen\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220519
+DTEND;VALUE=DATE:20220520
+SUMMARY:ROSSELAND | Piala Norway | Pusingan pertama | 🏟️ | Viking 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ros
+ seland Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20220519-rosseland-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220519T160000Z
+DTEND:20220519T174500Z
+SUMMARY:Rosseland 1-6 Viking
+DESCRIPTION:Piala Norway
+LOCATION:Rosseland Kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rosseland-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:ROSSELAND | Piala Norway | Pusingan pertama | 🏟️ | Bryne 🇳
+ 🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ros
+ seland kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20230524-rosseland-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230524T160000Z
+DTEND:20230524T174500Z
+SUMMARY:Rosseland 1-3 Bryne
+DESCRIPTION:Piala Norway
+LOCATION:Rosseland kunstgress\, Bryne
+END:VEVENT
+BEGIN:VEVENT
 UID:norwegiancup-20260826-rosseland-bryne-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:ROSSELAND | Piala Norway | Pusingan pertama | 🏟️ | Bryne 🇳
@@ -18,7 +75,7 @@ DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Ros
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20260826-rosseland-bryne@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260826T160000Z
 DTEND:20260826T174500Z
 SUMMARY:Rosseland 0-3 Bryne

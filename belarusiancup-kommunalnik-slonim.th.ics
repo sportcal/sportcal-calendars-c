@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kommunalnik Slonim · ถ้วย เบลารุส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-gazovik-vitebsk-a-kommunalnik-slonim-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:KOMMUNALNIK SLONIM | ถ้วย เบลารุส | รอบ
+ แรก | ✈️ | Gazovik Vitebsk (A) 🇧🇾
+DESCRIPTION:ถ้วย เบลารุส\nสนาม: Vitebsky CSK\
+ , Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-gazovik-vitebsk-a-kommunalnik-slonim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Gazovik Vitebsk (A) 2-3 Kommunalnik Slonim
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:Vitebsky CSK\, Vitebsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-kommunalnik-slonim-torpedo-zhodino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:KOMMUNALNIK SLONIM | ถ้วย เบลารุส | รอบ
+  32 ทีม | 🏟️ | Torpedo Zhodino 🇧🇾
+DESCRIPTION:ถ้วย เบลารุส\nสนาม: Yunost Stadiu
+ m\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100718-kommunalnik-slonim-torpedo-zhodino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100718
+DTEND;VALUE=DATE:20100719
+SUMMARY:Kommunalnik Slonim 2-0 Torpedo Zhodino
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-belshina-bobruisk-kommunalnik-slonim-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:KOMMUNALNIK SLONIM | ถ้วย เบลารุส | รอบ
+  16 ทีม | ✈️ | Belshina Bobruisk 🇧🇾
+DESCRIPTION:ถ้วย เบลารุส\nสนาม: Spartak Stadi
+ um\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100922-belshina-bobruisk-kommunalnik-slonim@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Belshina Bobruisk 2-1 Kommunalnik Slonim
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:Spartak Stadium\, Bobruisk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-kommunalnik-slonim-gorodeya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:KOMMUNALNIK SLONIM | ถ้วย เบลารุส | รอบ
+ แรก | 🏟️ | Gorodeya 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส\nสนาม: Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-kommunalnik-slonim-gorodeya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T150000Z
+DTEND:20110615T164500Z
+SUMMARY:Kommunalnik Slonim 0-3 Gorodeya
+DESCRIPTION:ถ้วย เบลารุส
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:KOMMUNALNIK SLONIM | ถ้วย เบลารุส | รอบ
+ แรก | 🏟️ | Polotsk 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส\nสนาม: Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Kommunalnik Slonim 0-0 Polotsk
+DESCRIPTION:ถ้วย เบลารุส\nPolotsk won 5–3 on penalt
+ ies.
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+END:VCALENDAR

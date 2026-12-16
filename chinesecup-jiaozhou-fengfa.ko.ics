@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jiaozhou Fengfa · FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20140330-jiaozhou-fengfa-xinjiang-youth-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140330
+DTEND;VALUE=DATE:20140331
+SUMMARY:JIAOZHOU FENGFA | FA컵 | 첫 번째 라운드 | 🏟️ | Xinjiang
+  Youth 🇨🇳
+DESCRIPTION:킥오프: 09:30 (Europe/Madrid) · 중국 FA컵\n경기장: Ti
+ antai Stadium\, Qingdao
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140330-jiaozhou-fengfa-xinjiang-youth@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140330T073000Z
+DTEND:20140330T091500Z
+SUMMARY:Jiaozhou Fengfa 1-2 Xinjiang Youth
+DESCRIPTION:중국 FA컵
+LOCATION:Tiantai Stadium\, Qingdao
+END:VEVENT
+END:VCALENDAR

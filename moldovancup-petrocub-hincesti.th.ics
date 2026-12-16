@@ -3,68 +3,66 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Petrocub Hîncești · ถ้วย มอลโดวา
+X-WR-CALNAME:Petrocub-Hîncești · ถ้วย มอลโดวา
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:moldovancup-20261027-petrocub-hincesti-edinet-dia@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-SUMMARY:PETROCUB | ถ้วย มอลโดวา | รอบ 16 ที
- ม | 🏟️ | Edineț 🇲🇩
-DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
- ย มอลโดวา\nสนาม: Hîncești Stadium\, Hîncești
+UID:moldovancup-20171025-petrocub-hincesti-socol-copceac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:PETROCUB-HÎNCEȘTI | ถ้วย มอลโดวา | รอ
+ บ 16 ทีม | 🏟️ | Socol Copceac 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 12:30 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Stadionul Orășenesc\, Hînceșt
+ i
 END:VEVENT
 BEGIN:VEVENT
-UID:moldovancup-20261027-petrocub-hincesti-edinet@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART:20261027T140000Z
-DTEND:20261027T154500Z
-SUMMARY:Petrocub Hîncești 8-2 Edineț
+UID:moldovancup-20171025-petrocub-hincesti-socol-copceac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171025T103000Z
+DTEND:20171025T121500Z
+SUMMARY:Petrocub-Hîncești 18-0 Socol Copceac
 DESCRIPTION:ถ้วย มอลโดวา
-LOCATION:Hîncești Stadium\, Hîncești
+LOCATION:Stadionul Orășenesc\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
-UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti-dia@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:PETROCUB | ถ้วย มอลโดวา | รอบก่อ
- นรองชนะเลิศ | ✈️ | Zimbru Chișinău 🇲🇩
-DESCRIPTION:รอยืนยันเวลา · ถ้วย มอล
- โดวา
+UID:moldovancup-20180418-petrocub-hincesti-speranta-nisporeni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:PETROCUB-HÎNCEȘTI | ถ้วย มอลโดวา | รอ
+ บก่อนรองชนะเลิศ | 🏟️ | Speranța Nispor
+ eni 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Stadionul Municipal\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
-UID:moldovancup-20270319-zimbru-chisinau-petrocub-hincesti@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
-SUMMARY:Zimbru Chișinău - Petrocub Hîncești · TBD
-DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
- มแข่งยังไม่เป็นทางการ · ถ้
- วย มอลโดวา
-LOCATION:Zimbru Stadium\, Chișinău
+UID:moldovancup-20180418-petrocub-hincesti-speranta-nisporeni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T123000Z
+DTEND:20180418T141500Z
+SUMMARY:Petrocub-Hîncești 2-0 Speranța Nisporeni
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Stadionul Municipal\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
-UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau-dia@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:PETROCUB | ถ้วย มอลโดวา | รอบก่อ
- นรองชนะเลิศ | 🏟️ | Zimbru Chișinău 🇲🇩
-DESCRIPTION:รอยืนยันเวลา · ถ้วย มอล
- โดวา
+UID:moldovancup-20180509-petrocub-hincesti-milsami-orhei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180509
+DTEND;VALUE=DATE:20180510
+SUMMARY:PETROCUB-HÎNCEȘTI | ถ้วย มอลโดวา | รอ
+ บรองชนะเลิศ | 🏟️ | Milsami Orhei 🇲🇩
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย มอลโดวา\nสนาม: Stadionul Municipal\, Hîncești
 END:VEVENT
 BEGIN:VEVENT
-UID:moldovancup-20270414-petrocub-hincesti-zimbru-chisinau@sportcal
-DTSTAMP:20261212T025307Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:Petrocub Hîncești - Zimbru Chișinău · TBD
-DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
- มแข่งยังไม่เป็นทางการ · ถ้
- วย มอลโดวา
-LOCATION:Hîncești Stadium\, Hîncești
+UID:moldovancup-20180509-petrocub-hincesti-milsami-orhei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180509T160000Z
+DTEND:20180509T174500Z
+SUMMARY:Petrocub-Hîncești 1-2 Milsami Orhei
+DESCRIPTION:ถ้วย มอลโดวา
+LOCATION:Stadionul Municipal\, Hîncești
 END:VEVENT
 END:VCALENDAR

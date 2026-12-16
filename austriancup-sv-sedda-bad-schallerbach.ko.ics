@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV sedda Bad Schallerbach · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20230721-sv-sedda-bad-schallerbach-wsg-tirol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:SV SEDDA BAD SCHALLERBACH | 오스트리아컵 | 첫 번째 라운
+ 드 | 🏟️ | WSG Tirol 🇦🇹
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Sportplatz SV Sedda Bad Schallerbach\, Bad Schallerbach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230721-sv-sedda-bad-schallerbach-wsg-tirol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T090000Z
+DTEND:20230721T104500Z
+SUMMARY:SV sedda Bad Schallerbach 2-3 WSG Tirol
+DESCRIPTION:오스트리아컵
+LOCATION:Sportplatz SV Sedda Bad Schallerbach\, Bad Schallerbach
+END:VEVENT
+END:VCALENDAR

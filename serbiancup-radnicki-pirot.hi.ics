@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radnički Pirot · सर्बियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20170920-radnicki-pirot-novi-pazar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | राउंड
+  ऑफ़ 32 | 🏟️ | Novi Pazar 🇷🇸
+DESCRIPTION:सर्बियाई कप\nस्टेडियम: Piro
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170920-radnicki-pirot-novi-pazar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Radnički Pirot 1-1 Novi Pazar
+DESCRIPTION:सर्बियाई कप\nRadnički Pirot won 6–5 on p
+ enalties.
+LOCATION:Pirot
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171025-napredak-krusevac-radnicki-pirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | राउंड
+  ऑफ़ 16 | ✈️ | Napredak Kruševac 🇷🇸
+DESCRIPTION:सर्बियाई कप\nस्टेडियम: Kru
+ ševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171025-napredak-krusevac-radnicki-pirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171025
+DTEND;VALUE=DATE:20171026
+SUMMARY:Napredak Kruševac 7-2 Radnički Pirot
+DESCRIPTION:सर्बियाई कप
+LOCATION:Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180912-trayal-radnicki-pirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | प्रार
+ ंभिक दौर | ✈️ | Trayal 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion pod Bagdalom\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180912-trayal-radnicki-pirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180912T140000Z
+DTEND:20180912T154500Z
+SUMMARY:Trayal 0-1 Radnički Pirot
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion pod Bagdalom\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-radnik-surdulica-radnicki-pirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | राउंड
+  ऑफ़ 32 | ✈️ | Radnik Surdulica 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20180926-radnik-surdulica-radnicki-pirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180926T140000Z
+DTEND:20180926T154500Z
+SUMMARY:Radnik Surdulica 5-0 Radnički Pirot
+DESCRIPTION:सर्बियाई कप
+LOCATION:City Stadium\, Surdulica
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-radnicki-pirot-proleter-novi-sad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | राउंड
+  ऑफ़ 32 | 🏟️ | Proleter Novi Sad 🇷🇸
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion Dragan Nikolić\, Pirot\,
+  Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20201021-radnicki-pirot-proleter-novi-sad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T123000Z
+DTEND:20201021T141500Z
+SUMMARY:Radnički Pirot 0-2 Proleter Novi Sad
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion Dragan Nikolić\, Pirot\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-zeleznicar-pancevo-radnicki-pirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:RADNIČKI PIROT | सर्बियाई कप | प्रार
+ ंभिक दौर | ✈️ | Železničar Pančevo 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: SC Mladost\, Pančevo\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-zeleznicar-pancevo-radnicki-pirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T140000Z
+DTEND:20210908T154500Z
+SUMMARY:Železničar Pančevo 3-0 Radnički Pirot
+DESCRIPTION:सर्बियाई कप
+LOCATION:SC Mladost\, Pančevo\, Serbia
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,101 @@ X-WR-CALNAME:Crumlin United · ถ้วย Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20121020-oxford-sunnyside-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบที่
+ สอง | ✈️ | Oxford Sunnyside 🇬🇧
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Knockramer Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-oxford-sunnyside-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Oxford Sunnyside 2-3 Crumlin United
+DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Knockramer Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121117-crumlin-united-dromara-village-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121117
+DTEND;VALUE=DATE:20121118
+SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบที่
+ สาม | 🏟️ | Dromara Village 🇬🇧
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Pearse Park\, Crum
+ lin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121117-crumlin-united-dromara-village@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121117
+DTEND;VALUE=DATE:20121118
+SUMMARY:Crumlin United 1-2 Dromara Village
+DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-crumlin-united-draperstown-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบแรก
+  | 🏟️ | Draperstown Celtic 🇬🇧
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Pearse Park\, Crum
+ lin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-crumlin-united-draperstown-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Crumlin United 8-1 Draperstown Celtic
+DESCRIPTION:ถ้วย Northern Ireland
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-crumlin-united-islandmagee-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบที่
+ สอง | 🏟️ | Islandmagee 🇬🇧
+DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Pearse Park\, Crum
+ lin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-crumlin-united-islandmagee@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Crumlin United 4-4 Islandmagee
+DESCRIPTION:ถ้วย Northern Ireland\nหลังต่อเวล
+ าพิเศษ
+LOCATION:Pearse Park\, Crumlin
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-strabane-athletic-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบที่
+ สาม | ✈️ | Strabane Athletic 🇬🇧
+DESCRIPTION:ถ้วย Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131109-strabane-athletic-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131109
+DTEND;VALUE=DATE:20131110
+SUMMARY:Strabane Athletic 2-0 Crumlin United
+DESCRIPTION:ถ้วย Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260808-crumlin-united-chimney-corner-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:CRUMLIN UNITED | ถ้วย Northern Ireland | รอบแรก
@@ -18,7 +111,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Pearse Park\, Crum
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-crumlin-united-chimney-corner@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Crumlin United 1-2 Chimney Corner

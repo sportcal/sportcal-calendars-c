@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Colchester United · महिला एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20110306-west-ham-united-colchester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:COLCHESTER | महिला एफए कप | Fourth round proper
+  | ✈️ | West Ham United 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Shi
+ p Lane\, Thurrock
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20110306-west-ham-united-colchester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110306
+DTEND;VALUE=DATE:20110307
+SUMMARY:West Ham United 4-2 Colchester United
+DESCRIPTION:महिला एफए कप
+LOCATION:Ship Lane\, Thurrock
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-colchester-united-sporting-club-albion-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:COLCHESTER | महिला एफए कप | Second round proper
+  | 🏟️ | Sporting Club Albion 🇬🇧
+DESCRIPTION:महिला एफए कप\nस्टेडियम: Haw
+ thorns\, Stanway
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20130106-colchester-united-sporting-club-albion@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130106
+DTEND;VALUE=DATE:20130107
+SUMMARY:Colchester United 1-5 Sporting Club Albion
+DESCRIPTION:महिला एफए कप
+LOCATION:Hawthorns\, Stanway
+END:VEVENT
+END:VCALENDAR

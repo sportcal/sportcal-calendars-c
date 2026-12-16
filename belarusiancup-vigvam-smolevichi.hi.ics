@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vigvam Smolevichi · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-vigvam-smolevichi-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:VIGVAM SMOLEVICHI | बेलारूस कप | पहला द
+ ौर | 🏟️ | Polotsk 🇧🇾
+DESCRIPTION:बेलारूस कप\nस्टेडियम: BGATU S
+ tadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-vigvam-smolevichi-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Vigvam Smolevichi 0-1 Polotsk
+DESCRIPTION:बेलारूस कप
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-vigvam-smolevichi-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:VIGVAM SMOLEVICHI | बेलारूस कप | पहला द
+ ौर | 🏟️ | Baranovichi 🇧🇾
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-vigvam-smolevichi-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T120000Z
+DTEND:20110615T134500Z
+SUMMARY:Vigvam Smolevichi 0-1 Baranovichi
+DESCRIPTION:बेलारूस कप
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:(RL) JK Raudne Rusikas · এস্তোনিয়া ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20150606-jk-tallinna-kalev-iii-rl-jk-raudne-rusikas-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:(RL) JK RAUDNE RUSIKAS | এস্তোনিয়া কাপ |
+  প্রথম রাউন্ড | ✈️ | JK Tallinna Kalev III 🇪
+ 🇪
+DESCRIPTION:এস্তোনিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20150606-jk-tallinna-kalev-iii-rl-jk-raudne-rusikas@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150606
+DTEND;VALUE=DATE:20150607
+SUMMARY:JK Tallinna Kalev III 3-2 (RL) JK Raudne Rusikas
+DESCRIPTION:এস্তোনিয়া কাপ
+END:VEVENT
+END:VCALENDAR

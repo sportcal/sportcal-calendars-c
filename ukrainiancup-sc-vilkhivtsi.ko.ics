@@ -7,8 +7,27 @@ X-WR-CALNAME:SC Vilkhivtsi · 우크라이나컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:ukrainiancup-20250823-olympia-savyntsi-sc-vilkhivtsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:SC VILKHIVTSI | 우크라이나컵 | 64강전 | ✈️ | Olympia Sa
+ vyntsi 🇺🇦
+DESCRIPTION:킥오프: 11:00 (Europe/Madrid) · 우크라이나컵\n경기
+ 장: Start\, Myrhorod\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-olympia-savyntsi-sc-vilkhivtsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250823T090000Z
+DTEND:20250823T104500Z
+SUMMARY:Olympia Savyntsi 1-1 SC Vilkhivtsi
+DESCRIPTION:우크라이나컵\nOlympia Savyntsi won 3–1 on penalties.
+LOCATION:Start\, Myrhorod\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
 UID:ukrainiancup-20260823-sc-vilkhivtsi-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:SC VILKHIVTSI | 우크라이나컵 | 64강전 | 🏟️ | Chornomor
@@ -18,7 +37,7 @@ DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 우크라이나컵\n경기
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260823-sc-vilkhivtsi-chornomorets-odesa@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260823T130000Z
 DTEND:20260823T144500Z
 SUMMARY:SC Vilkhivtsi 1-0 Chornomorets Odesa
@@ -27,7 +46,7 @@ LOCATION:Vilkhivtsi Arena-Park\, Vilkhivtsi\, Zakarpattia Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260917-sc-vilkhivtsi-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:SC VILKHIVTSI | 우크라이나컵 | 32강전 | 🏟️ | Shakhtar 
@@ -37,7 +56,7 @@ DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 우크라이나컵\n경기
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260917-sc-vilkhivtsi-shakhtar-donetsk@sportcal
-DTSTAMP:20261211T191459Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260917T120000Z
 DTEND:20260917T134500Z
 SUMMARY:SC Vilkhivtsi 0-3 Shakhtar Donetsk

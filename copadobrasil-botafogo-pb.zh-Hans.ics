@@ -7,8 +7,82 @@ X-WR-CALNAME:Botafogo-PB · 巴西杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20250228-portuguesa-botafogo-pb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250228
+DTEND;VALUE=DATE:20250301
+SUMMARY:BOTAFOGO-PB | 巴西杯 | 第一轮 | ✈️ | Portuguesa 🇧🇷
+DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 巴西杯\n球场: Pacamebu\, 
+ São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250228-portuguesa-botafogo-pb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250228T000000Z
+DTEND:20250228T014500Z
+SUMMARY:Portuguesa 1-1 Botafogo-PB
+DESCRIPTION:巴西杯\nBotafogo-PB won 4–3 on penalties.
+LOCATION:Pacamebu\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-botafogo-pb-concordia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:BOTAFOGO-PB | 巴西杯 | 第二轮 | 🏟️ | Concórdia 🇧🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 巴西杯\n球场: Almeidão\,
+  João Pessoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-botafogo-pb-concordia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250312T003000Z
+DTEND:20250312T021500Z
+SUMMARY:Botafogo-PB 4-0 Concórdia
+DESCRIPTION:巴西杯
+LOCATION:Almeidão\, João Pessoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250502-botafogo-pb-flamengo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250502
+DTEND;VALUE=DATE:20250503
+SUMMARY:BOTAFOGO-PB | 巴西杯 | 第三轮 - 首回合 | 🏟️ | Flameng
+ o 🇧🇷
+DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 巴西杯\n球场: Castelão\,
+  São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250502-botafogo-pb-flamengo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250501T230000Z
+DTEND:20250502T004500Z
+SUMMARY:Botafogo-PB 0-1 Flamengo
+DESCRIPTION:巴西杯
+LOCATION:Castelão\, São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-flamengo-botafogo-pb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250522
+DTEND;VALUE=DATE:20250523
+SUMMARY:BOTAFOGO-PB | 巴西杯 | 第三轮 - 次回合 | ✈️ | Flamengo
+  🇧🇷
+DESCRIPTION:开赛: 02:30 (Europe/Madrid) · 巴西杯\n球场: Maracanã\,
+  Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250522-flamengo-botafogo-pb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250522T003000Z
+DTEND:20250522T021500Z
+SUMMARY:Flamengo 4-2 Botafogo-PB
+DESCRIPTION:巴西杯
+LOCATION:Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260226-mixto-botafogo-pb-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:BOTAFOGO-PB | 巴西杯 | 第二轮 | ✈️ | Mixto 🇧🇷
@@ -17,7 +91,7 @@ DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 巴西杯\n球场: Dutrinha\,
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260226-mixto-botafogo-pb@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260226T000000Z
 DTEND:20260226T014500Z
 SUMMARY:Mixto 1-1 Botafogo-PB

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paraná · コパ・アルヘンティーナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20110908-parana-jorge-newbery-vt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110908
+DTEND;VALUE=DATE:20110909
+SUMMARY:PARANÁ | コパ・アルヘンティーナ | Interior Zone | 🏟
+ ️ | Jorge Newbery (VT) 🇦🇷
+DESCRIPTION:キックオフ: 02:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110908-parana-jorge-newbery-vt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110908T000000Z
+DTEND:20110908T014500Z
+SUMMARY:Paraná 1-1 Jorge Newbery (VT)
+DESCRIPTION:コパ・アルヘンティーナ\nParaná won 4–3 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-parana-san-jorge-sf-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:PARANÁ | コパ・アルヘンティーナ | 第3ラウンド | 
+ 🏟️ | San Jorge (SF) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110914-parana-san-jorge-sf@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Paraná 1-0 San Jorge (SF)
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110928-parana-gimnasia-cdu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:PARANÁ | コパ・アルヘンティーナ | 第4ラウンド | 
+ 🏟️ | Gimnasia (CdU) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110928-parana-gimnasia-cdu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:Paraná 2-1 Gimnasia (CdU)
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-juventud-unida-g-parana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:PARANÁ | コパ・アルヘンティーナ | 第3ラウンド | 
+ ✈️ | Juventud Unida (G) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-juventud-unida-g-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Juventud Unida (G) 0-1 Paraná
+DESCRIPTION:コパ・アルヘンティーナ
+END:VEVENT
+END:VCALENDAR

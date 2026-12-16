@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Unitas · เคเอ็นวีบี เบเกอร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20220921-unitas-dem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220921
+DTEND;VALUE=DATE:20220922
+SUMMARY:UNITAS | เคเอ็นวีบี เบเกอร์ | ร
+ อบเบื้องต้นที่สอง | 🏟️ | DEM 🇳
+ 🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark Molen
+ vliet\, Gorinchem
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20220921-unitas-dem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220921T180000Z
+DTEND:20220921T194500Z
+SUMMARY:Unitas 0-0 DEM
+DESCRIPTION:เคเอ็นวีบี เบเกอร์\nDEM won 5
+ –4 on penalties.
+LOCATION:Sportpark Molenvliet\, Gorinchem
+END:VEVENT
+END:VCALENDAR

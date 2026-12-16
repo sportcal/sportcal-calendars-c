@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kidderminster Harriers · 여자 FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20181111-kidderminster-harriers-wolverhampton-wanderers-dia
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | First round proper | 🏟️ | Wolve
+ rhampton Wanderers 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20181111-kidderminster-harriers-wolverhampton-wanderers@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181111
+DTEND;VALUE=DATE:20181112
+SUMMARY:Kidderminster Harriers 1-6 Wolverhampton Wanderers
+DESCRIPTION:여자 FA컵
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-kidderminster-harriers-port-vale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | First round proper | 🏟️ | Port 
+ Vale 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Ag
+ gborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241103-kidderminster-harriers-port-vale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241103T140000Z
+DTEND:20241103T154500Z
+SUMMARY:Kidderminster Harriers 3-1 Port Vale
+DESCRIPTION:여자 FA컵
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241127-kidderminster-harriers-stourbridge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241127
+DTEND;VALUE=DATE:20241128
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | Second round proper | 🏟️ | Stou
+ rbridge 🇬🇧
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 여자 FA컵\n경기장: Ag
+ gborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241127-kidderminster-harriers-stourbridge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241127T193000Z
+DTEND:20241127T211500Z
+SUMMARY:Kidderminster Harriers 1-1 Stourbridge
+DESCRIPTION:여자 FA컵\nKidderminster Harriers won 4–2 on penalties.
+LOCATION:Aggborough Stadium\, Kidderminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241215-kidderminster-harriers-blackburn-rovers-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241215
+DTEND;VALUE=DATE:20241216
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | Third round proper | 🏟️ | Black
+ burn Rovers 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Wa
+ lshes Meadow\, Stourport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20241215-kidderminster-harriers-blackburn-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241215T140000Z
+DTEND:20241215T154500Z
+SUMMARY:Kidderminster Harriers 0-4 Blackburn Rovers
+DESCRIPTION:여자 FA컵
+LOCATION:Walshes Meadow\, Stourport
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-kidderminster-harriers-redditch-borough-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251026
+DTEND;VALUE=DATE:20251027
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | First round proper | 🏟️ | Reddi
+ tch Borough 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Ki
+ ng George V Ground\, Droitwich Spa
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251026-kidderminster-harriers-redditch-borough@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251026T140000Z
+DTEND:20251026T154500Z
+SUMMARY:Kidderminster Harriers 1-0 Redditch Borough
+DESCRIPTION:여자 FA컵
+LOCATION:King George V Ground\, Droitwich Spa
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-afc-fylde-kidderminster-harriers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:KIDDERMINSTER | 여자 FA컵 | Second round proper | ✈️ | AFC F
+ ylde 🇬🇧
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 여자 FA컵\n경기장: Ke
+ llamergh Park\, Bryning-with-Warton
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20251123-afc-fylde-kidderminster-harriers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T140000Z
+DTEND:20251123T154500Z
+SUMMARY:AFC Fylde 4-0 Kidderminster Harriers
+DESCRIPTION:여자 FA컵
+LOCATION:Kellamergh Park\, Bryning-with-Warton
+END:VEVENT
+END:VCALENDAR

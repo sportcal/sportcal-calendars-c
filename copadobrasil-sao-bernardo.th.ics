@@ -7,8 +7,127 @@ X-WR-CALNAME:São Bernardo · โกปา ดู บราซิล
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20130412-sao-bernardo-parana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130412
+DTEND;VALUE=DATE:20130413
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ แรก - เลกแรก | 🏟️ | Paraná 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Primeiro de Maio\, São Berna
+ rdo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130412-sao-bernardo-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130412T003000Z
+DTEND:20130412T021500Z
+SUMMARY:São Bernardo 1-1 Paraná
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Primeiro de Maio\, São Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130425-parana-sao-bernardo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130425
+DTEND;VALUE=DATE:20130426
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ แรก - เลกที่สอง | ✈️ | Paraná 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Eco-Estádio\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130425-parana-sao-bernardo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130424T223000Z
+DTEND:20130425T001500Z
+SUMMARY:Paraná 2-3 São Bernardo
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Eco-Estádio\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130508-sao-bernardo-criciuma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130508
+DTEND;VALUE=DATE:20130509
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ ที่สอง - เลกแรก | 🏟️ | Criciúma 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Primeiro de Maio\, São Berna
+ rdo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130508-sao-bernardo-criciuma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130507T223000Z
+DTEND:20130508T001500Z
+SUMMARY:São Bernardo 1-1 Criciúma
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Primeiro de Maio\, São Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130516-criciuma-sao-bernardo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130516
+DTEND;VALUE=DATE:20130517
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ ที่สอง - เลกที่สอง | ✈️ | Criciúma 🇧
+ 🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Heriberto Hülse\, C
+ riciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130516-criciuma-sao-bernardo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130515T223000Z
+DTEND:20130516T001500Z
+SUMMARY:Criciúma 3-1 São Bernardo
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Heriberto Hülse\, Criciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140320-sao-bernardo-parana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140320
+DTEND;VALUE=DATE:20140321
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ แรก | 🏟️ | Paraná 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio 1º de Maio\, São B
+ ernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140320-sao-bernardo-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140320T223000Z
+DTEND:20140321T001500Z
+SUMMARY:São Bernardo 1-1 Paraná
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio 1º de Maio\, São Bernardo do Campo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140411-parana-sao-bernardo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140411
+DTEND;VALUE=DATE:20140412
+SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
+ แรก | ✈️ | Paraná 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140411-parana-sao-bernardo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140410T223000Z
+DTEND:20140411T001500Z
+SUMMARY:Paraná 3-1 São Bernardo
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Vila Capanema\, Curitiba
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260226-sao-bernardo-atletico-de-alagoinhas-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
@@ -19,7 +138,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260226-sao-bernardo-atletico-de-alagoinhas@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T230000Z
 DTEND:20260226T004500Z
 SUMMARY:São Bernardo 2-0 Atlético de Alagoinhas
@@ -28,7 +147,7 @@ LOCATION:1º de Maio\, São Bernardo do Campo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260310-joinville-sao-bernardo-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260310
 DTEND;VALUE=DATE:20260311
 SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
@@ -38,7 +157,7 @@ DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260310-joinville-sao-bernardo@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260310T223000Z
 DTEND:20260311T001500Z
 SUMMARY:Joinville 0-1 São Bernardo
@@ -47,7 +166,7 @@ LOCATION:Arena Joinville\, Joinville
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260317-sao-bernardo-ceara-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260317
 DTEND;VALUE=DATE:20260318
 SUMMARY:SÃO BERNARDO | โกปา ดู บราซิล | รอบ
@@ -58,7 +177,7 @@ DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260317-sao-bernardo-ceara@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260317T223000Z
 DTEND:20260318T001500Z
 SUMMARY:São Bernardo 0-0 Ceará

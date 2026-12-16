@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SFC Stern · DFB-Pokal nữ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SFC STERN | DFB-Pokal nữ | Vòng thứ nhất | ✈️ | SV Union
+  Meppen 🇩🇪
+DESCRIPTION:Giờ bắt đầu: 11:00 (Europe/Madrid) · DFB-Pokal nữ\nS
+ ân vận động: Waldstadion Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T090000Z
+DTEND:20150823T104500Z
+SUMMARY:SV Union Meppen 6-0 SFC Stern
+DESCRIPTION:DFB-Pokal nữ
+LOCATION:Waldstadion Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:SFC STERN | DFB-Pokal nữ | Vòng thứ nhất | ✈️ | Grün-We
+ iss Brieselang 🇩🇪
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · DFB-Pokal nữ\nS
+ ân vận động: Fichte-Sportplatz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230813T120000Z
+DTEND:20230813T134500Z
+SUMMARY:Grün-Weiss Brieselang 0-1 SFC Stern
+DESCRIPTION:DFB-Pokal nữ
+LOCATION:Fichte-Sportplatz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:SFC STERN | DFB-Pokal nữ | Vòng thứ hai | 🏟️ | 1. FC Köl
+ n 🇩🇪
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · DFB-Pokal nữ\nS
+ ân vận động: Stadion Lichterfelde\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230909T110000Z
+DTEND:20230909T124500Z
+SUMMARY:SFC Stern 0-10 1. FC Köln
+DESCRIPTION:DFB-Pokal nữ
+LOCATION:Stadion Lichterfelde\, Berlin
+END:VEVENT
+END:VCALENDAR

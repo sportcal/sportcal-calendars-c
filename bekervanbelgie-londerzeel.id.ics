@@ -7,8 +7,46 @@ X-WR-CALNAME:Londerzeel · Piala Belgia
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:bekervanbelgie-20150823-londerzeel-lommel-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:LONDERZEEL | Piala Belgia | Babak kelima | 🏟️ | Lommel United 
+ 🇧🇪
+DESCRIPTION:Piala Belgia\nStadion: Burgemeester Albert Lambertsstadion\, Lo
+ nderzeel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-londerzeel-lommel-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Londerzeel 0-1 Lommel United
+DESCRIPTION:Piala Belgia
+LOCATION:Burgemeester Albert Lambertsstadion\, Londerzeel
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-kortrijk-londerzeel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250905
+DTEND;VALUE=DATE:20250906
+SUMMARY:LONDERZEEL | Piala Belgia | Babak keenam | ✈️ | Kortrijk 🇧
+ 🇪
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Piala Belgia\nStadion: Gu
+ ldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250905-kortrijk-londerzeel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250905T183000Z
+DTEND:20250905T201500Z
+SUMMARY:Kortrijk 3-0 Londerzeel
+DESCRIPTION:Piala Belgia
+LOCATION:Guldensporen Stadion\, Kortrijk
+END:VEVENT
+BEGIN:VEVENT
 UID:bekervanbelgie-20260926-londerzeel-mons-dia@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:LONDERZEEL | Piala Belgia | Babak keenam | 🏟️ | Mons 🇧🇪
@@ -17,7 +55,7 @@ DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Belgia\nStadion: Ee
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20260926-londerzeel-mons@sportcal
-DTSTAMP:20261211T112021Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260926T160000Z
 DTEND:20260926T174500Z
 SUMMARY:Londerzeel 0-4 Mons

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Krupki-DRSU-164 · ถ้วย เบลารุส
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20210508-krupki-drsu-164-yedinstvo-dzerzhinsk-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:KRUPKI-DRSU-164 | ถ้วย เบลารุส | รอบเ
+ บื้องต้น | 🏟️ | Yedinstvo Dzerzhinsk 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-krupki-drsu-164-yedinstvo-dzerzhinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Krupki-DRSU-164 2-1 Yedinstvo Dzerzhinsk
+DESCRIPTION:ถ้วย เบลารุส
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-uzda-krupki-drsu-164-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:KRUPKI-DRSU-164 | ถ้วย เบลารุส | รอบแ
+ รก | ✈️ | Uzda 🇧🇾
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย เบลารุส
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-uzda-krupki-drsu-164@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T150000Z
+DTEND:20210523T164500Z
+SUMMARY:Uzda 5-1 Krupki-DRSU-164
+DESCRIPTION:ถ้วย เบลารุส
+END:VEVENT
+END:VCALENDAR

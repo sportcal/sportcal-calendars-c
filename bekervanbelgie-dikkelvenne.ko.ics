@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dikkelvenne · 벨기에컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-beerschot-dikkelvenne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190824
+DTEND;VALUE=DATE:20190825
+SUMMARY:DIKKELVENNE | 벨기에컵 | 다섯 번째 라운드 | ✈️ | Bee
+ rschot 🇧🇪
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨기에컵\n경기장: Ol
+ ympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190824-beerschot-dikkelvenne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190824T140000Z
+DTEND:20190824T154500Z
+SUMMARY:Beerschot 6-1 Dikkelvenne
+DESCRIPTION:벨기에컵
+LOCATION:Olympisch Stadion\, Antwerp
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-raal-la-louviere-dikkelvenne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:DIKKELVENNE | 벨기에컵 | 다섯 번째 라운드 | ✈️ | RAA
+ L La Louvière 🇧🇪
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 벨기에컵
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20210829-raal-la-louviere-dikkelvenne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:RAAL La Louvière 4-2 Dikkelvenne
+DESCRIPTION:벨기에컵
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-deinze-dikkelvenne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:DIKKELVENNE | 벨기에컵 | 여섯 번째 라운드 | ✈️ | Dei
+ nze 🇧🇪
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · 벨기에컵
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-deinze-dikkelvenne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T163000Z
+DTEND:20240908T181500Z
+SUMMARY:Deinze 3-0 Dikkelvenne
+DESCRIPTION:벨기에컵
+END:VEVENT
+END:VCALENDAR

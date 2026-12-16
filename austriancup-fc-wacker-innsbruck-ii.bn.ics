@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Wacker Innsbruck II · অস্ট্রিয়ান 
+ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20100727-fc-wacker-innsbruck-ii-sc-schwaz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:FC WACKER INNSBRUCK II | অস্ট্রিয়ান কা
+ প | প্রাথমিক পর্ব | 🏟️ | SC Schwaz 🇦🇹
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100727-fc-wacker-innsbruck-ii-sc-schwaz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100727
+DTEND;VALUE=DATE:20100728
+SUMMARY:FC Wacker Innsbruck II 5-0 SC Schwaz
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-fc-wacker-innsbruck-ii-sv-grodig-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:FC WACKER INNSBRUCK II | অস্ট্রিয়ান কা
+ প | প্রথম রাউন্ড | 🏟️ | SV Grödig 🇦🇹
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-fc-wacker-innsbruck-ii-sv-grodig@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:FC Wacker Innsbruck II 3-5 SV Grödig
+DESCRIPTION:অস্ট্রিয়ান কাপ
+END:VEVENT
+END:VCALENDAR

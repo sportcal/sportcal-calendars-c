@@ -7,8 +7,46 @@ X-WR-CALNAME:Leicester Celtic · 아일랜드 컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20250518-leicester-celtic-fanad-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:LEICESTER CELTIC | 아일랜드 컵 | 첫 번째 라운드 | 🏟
+ ️ | Fanad United 🇮🇪
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 아일랜드 컵\n경기장
+ : Loreto Park\, Rathfarnham\, Dublin 14
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250518-leicester-celtic-fanad-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250518T130000Z
+DTEND:20250518T144500Z
+SUMMARY:Leicester Celtic 2-1 Fanad United
+DESCRIPTION:아일랜드 컵
+LOCATION:Loreto Park\, Rathfarnham\, Dublin 14
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-cork-city-leicester-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250719
+DTEND;VALUE=DATE:20250720
+SUMMARY:LEICESTER CELTIC | 아일랜드 컵 | 두 번째 라운드 | ✈️
+  | Cork City 🇮🇪
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 아일랜드 컵\n경기장
+ : Turners Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20250719-cork-city-leicester-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250719T110000Z
+DTEND:20250719T124500Z
+SUMMARY:Cork City 3-0 Leicester Celtic
+DESCRIPTION:아일랜드 컵
+LOCATION:Turners Cross\, Turners Cross\, County Cork
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260517-baldoyle-united-leicester-celtic-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260517
 DTEND;VALUE=DATE:20260518
 SUMMARY:LEICESTER CELTIC | 아일랜드 컵 | 첫 번째 라운드 | ✈️
@@ -18,7 +56,7 @@ DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 아일랜드 컵\n경기장
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260517-baldoyle-united-leicester-celtic@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260517T130000Z
 DTEND:20260517T144500Z
 SUMMARY:Baldoyle United 2-0 Leicester Celtic

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Manchester City U21 (ACA) · Trofi EFL
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:efltrophy-20181204-barnsley-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181204
+DTEND;VALUE=DATE:20181205
+SUMMARY:MANCHESTER CITY U21 (ACA) | Trofi EFL | Wilayah utara | ✈️ | Ba
+ rnsley (L1) 🇬🇧
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Trofi EFL\nStadion: Oakwe
+ ll\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20181204-barnsley-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181204T193000Z
+DTEND:20181204T211500Z
+SUMMARY:Barnsley (L1) 3-3 Manchester City U21 (ACA)
+DESCRIPTION:Trofi EFL\nManchester City U21 (ACA) won 5–3 on penalties.
+LOCATION:Oakwell\, Barnsley
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-rochdale-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:MANCHESTER CITY U21 (ACA) | Trofi EFL | Wilayah utara | ✈️ | Ro
+ chdale (L1) 🇬🇧
+DESCRIPTION:Trofi EFL\nStadion: Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190108-rochdale-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190108
+DTEND;VALUE=DATE:20190109
+SUMMARY:Rochdale (L1) 2-4 Manchester City U21 (ACA)
+DESCRIPTION:Trofi EFL
+LOCATION:Spotland Stadium\, Rochdale
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-sunderland-l1-manchester-city-u21-aca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190122
+DTEND;VALUE=DATE:20190123
+SUMMARY:MANCHESTER CITY U21 (ACA) | Trofi EFL | Round 4 / Quarter-finals | 
+ ✈️ | Sunderland (L1) 🇬🇧
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Trofi EFL\nStadion: Stadi
+ um of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:efltrophy-20190122-sunderland-l1-manchester-city-u21-aca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190122T194500Z
+DTEND:20190122T213000Z
+SUMMARY:Sunderland (L1) 2-0 Manchester City U21 (ACA)
+DESCRIPTION:Trofi EFL
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+END:VCALENDAR

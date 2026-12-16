@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AVS · タッサ・ダ・リーガ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20230722-avs-chaves-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:AVS | タッサ・ダ・リーガ | 第1ラウンド | 🏟️ | Ch
+ aves 🇵🇹
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · タッサ・ダ・リ
+ ーガ\nスタジアム: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230722-avs-chaves@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T170000Z
+DTEND:20230722T184500Z
+SUMMARY:AVS 1-1 Chaves
+DESCRIPTION:タッサ・ダ・リーガ\nAVS won 5–3 on penalties.
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230728-avs-vizela-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230728
+DTEND;VALUE=DATE:20230729
+SUMMARY:AVS | タッサ・ダ・リーガ | 第2ラウンド | 🏟️ | Vi
+ zela 🇵🇹
+DESCRIPTION:キックオフ: 21:15 (Europe/Madrid) · タッサ・ダ・リ
+ ーガ\nスタジアム: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230728-avs-vizela@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230728T191500Z
+DTEND:20230728T210000Z
+SUMMARY:AVS 1-0 Vizela
+DESCRIPTION:タッサ・ダ・リーガ
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230926-avs-arouca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230926
+DTEND;VALUE=DATE:20230927
+SUMMARY:AVS | タッサ・ダ・リーガ | 第3ラウンド - グループ
+ B | 🏟️ | Arouca 🇵🇹
+DESCRIPTION:キックオフ: 21:15 (Europe/Madrid) · タッサ・ダ・リ
+ ーガ\nスタジアム: Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20230926-avs-arouca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230926T191500Z
+DTEND:20230926T210000Z
+SUMMARY:AVS 1-2 Arouca
+DESCRIPTION:タッサ・ダ・リーガ
+LOCATION:Estádio do CD Aves\, Vila das Aves
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231221-benfica-avs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231221
+DTEND;VALUE=DATE:20231222
+SUMMARY:AVS | タッサ・ダ・リーガ | 第3ラウンド - グループ
+ B | ✈️ | Benfica 🇵🇹
+DESCRIPTION:キックオフ: 21:15 (Europe/Madrid) · タッサ・ダ・リ
+ ーガ\nスタジアム: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20231221-benfica-avs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231221T201500Z
+DTEND:20231221T220000Z
+SUMMARY:Benfica 4-1 AVS
+DESCRIPTION:タッサ・ダ・リーガ
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+END:VCALENDAR

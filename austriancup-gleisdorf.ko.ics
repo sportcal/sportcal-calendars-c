@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gleisdorf · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20110723-gleisdorf-leoben-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:GLEISDORF | 오스트리아컵 | 예비 라운드 | 🏟️ | Leobe
+ n 🇦🇹
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20110723-gleisdorf-leoben@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110723
+DTEND;VALUE=DATE:20110724
+SUMMARY:Gleisdorf 1-3 Leoben
+DESCRIPTION:오스트리아컵
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140713
+DTEND;VALUE=DATE:20140714
+SUMMARY:GLEISDORF | 오스트리아컵 | 첫 번째 라운드 | 🏟️ | K
+ ufstein 🇦🇹
+DESCRIPTION:킥오프: 10:30 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Solarstadion\, Gleisdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20140713-gleisdorf-kufstein@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140713T083000Z
+DTEND:20140713T101500Z
+SUMMARY:Gleisdorf 1-2 Kufstein
+DESCRIPTION:오스트리아컵
+LOCATION:Solarstadion\, Gleisdorf
+END:VEVENT
+END:VCALENDAR

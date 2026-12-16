@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USV Elinkwijk · KNVBカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20240903-usv-elinkwijk-olde-veste-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:USV ELINKWIJK | KNVBカップ | 第1予備ラウンド | 🏟️ | 
+ Olde Veste 🇳🇱
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · KNVBカップ\nスタ
+ ジアム: Sportpark Zuilen\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-usv-elinkwijk-olde-veste@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T180000Z
+DTEND:20240903T194500Z
+SUMMARY:USV Elinkwijk 1-1 Olde Veste
+DESCRIPTION:KNVBカップ\nOlde Veste won 4–3 on penalties.
+LOCATION:Sportpark Zuilen\, Utrecht
+END:VEVENT
+END:VCALENDAR

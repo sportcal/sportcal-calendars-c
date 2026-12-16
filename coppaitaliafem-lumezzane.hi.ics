@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lumezzane · कोप्पा इटालिया मह
+ िला
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-arezzo-lumezzane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:LUMEZZANE | कोप्पा इटालिया महिल
+ ा | पहला दौर | ✈️ | Arezzo 🇮🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · कोप्पा
+  इटालिया महिला\nस्टेडियम: Stadio C
+ ommunale Bruno Nespoli\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-arezzo-lumezzane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250921T130000Z
+DTEND:20250921T144500Z
+SUMMARY:Arezzo 0-1 Lumezzane
+DESCRIPTION:कोप्पा इटालिया महिला
+LOCATION:Stadio Communale Bruno Nespoli\, Arezzo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-lumezzane-as-roma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:LUMEZZANE | कोप्पा इटालिया महिल
+ ा | दूसरा दौर | 🏟️ | AS Roma 🇮🇹
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · कोप्पा
+  इटालिया महिला\nस्टेडियम: Stadio T
+ ullio Saleri\, Lumezzane
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-lumezzane-as-roma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T123000Z
+DTEND:20251221T141500Z
+SUMMARY:Lumezzane 1-4 AS Roma
+DESCRIPTION:कोप्पा इटालिया महिला
+LOCATION:Stadio Tullio Saleri\, Lumezzane
+END:VEVENT
+END:VCALENDAR

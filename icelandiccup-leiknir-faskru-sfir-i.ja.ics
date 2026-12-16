@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leiknir Fáskrúðsfirði · アイスランドカップ
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | アイスランドカップ | 第1ラ
+ ウンド | 🏟️ | UMF Sindri Höfn 🇮🇸
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · アイスランドカ
+ ップ\nスタジアム: Fjarðabyggðarhöllin\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Leiknir Fáskrúðsfirði 1-3 UMF Sindri Höfn
+DESCRIPTION:アイスランドカップ
+LOCATION:Fjarðabyggðarhöllin\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-leiknir-faskru-sfir-i-einherji-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200613
+DTEND;VALUE=DATE:20200614
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | アイスランドカップ | 第2ラ
+ ウンド | 🏟️ | Einherji 🇮🇸
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · アイスランドカ
+ ップ\nスタジアム: Búðagrund\, Fáskrúðsfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20200613-leiknir-faskru-sfir-i-einherji@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200613T140000Z
+DTEND:20200613T154500Z
+SUMMARY:Leiknir Fáskrúðsfirði 3-1 Einherji
+DESCRIPTION:アイスランドカップ
+LOCATION:Búðagrund\, Fáskrúðsfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210502-leiknir-faskru-sfir-i-hottur-huginn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210502
+DTEND;VALUE=DATE:20210503
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | アイスランドカップ | 第2ラ
+ ウンド | 🏟️ | Höttur/Huginn 🇮🇸
+DESCRIPTION:アイスランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210502-leiknir-faskru-sfir-i-hottur-huginn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210502
+DTEND;VALUE=DATE:20210503
+SUMMARY:Leiknir Fáskrúðsfirði 3-0 Höttur/Huginn
+DESCRIPTION:アイスランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210622-volsungur-leiknir-faskru-sfir-i-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:LEIKNIR FÁSKRÚÐSFIRÐI | アイスランドカップ | Third rou
+ nd (round of 32) | ✈️ | Völsungur 🇮🇸
+DESCRIPTION:アイスランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20210622-volsungur-leiknir-faskru-sfir-i@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:Völsungur 2-1 Leiknir Fáskrúðsfirði
+DESCRIPTION:アイスランドカップ\n延長戦の末。
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pradejón · コパ・デ・ラ・レイナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-pradejon-racing-de-santander-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:PRADEJÓN | コパ・デ・ラ・レイナ | 第1ラウンド | 
+ 🏟️ | Racing de Santander 🇪🇸
+DESCRIPTION:キックオフ: 18:30 (Europe/Madrid) · コパ・デ・ラ・
+ レイナ\nスタジアム: Campo Municipal de Pradejón\, Pradejón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-pradejon-racing-de-santander@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T163000Z
+DTEND:20250910T181500Z
+SUMMARY:Pradejón 0-4 Racing de Santander
+DESCRIPTION:コパ・デ・ラ・レイナ
+LOCATION:Campo Municipal de Pradejón\, Pradejón
+END:VEVENT
+END:VCALENDAR

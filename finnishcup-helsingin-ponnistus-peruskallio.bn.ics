@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Helsingin Ponnistus/Peruskallio · ফিনল্যান্
+ ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220308-helsingin-ponnistus-peruskallio-pk35-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220308
+DTEND;VALUE=DATE:20220309
+SUMMARY:HELSINGIN PONNISTUS/PERUSKALLIO | ফিনল্যান্ড 
+ কাপ | প্রথম রাউন্ড - Grup 3 | 🏟️ | PK35/2
+  🇫🇮
+DESCRIPTION:কিকঅফ: 19:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: HofS Areena\, Helsink
+ i
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220308-helsingin-ponnistus-peruskallio-pk35-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220308T181500Z
+DTEND:20220308T200000Z
+SUMMARY:Helsingin Ponnistus/Peruskallio 0-9 PK35/2
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:HofS Areena\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230226-helsingin-ponnistus-peruskallio-hjk-kantsu-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:HELSINGIN PONNISTUS/PERUSKALLIO | ফিনল্যান্ড 
+ কাপ | Ronda 0 - Grup 2 | 🏟️ | HJK/Kantsu 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ\nস্টেডিয
+ ়াম: Töölön Pallokenttä\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230226-helsingin-ponnistus-peruskallio-hjk-kantsu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230226
+DTEND;VALUE=DATE:20230227
+SUMMARY:Helsingin Ponnistus/Peruskallio 0-9 HJK/Kantsu
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Töölön Pallokenttä\, Helsinki
+END:VEVENT
+END:VCALENDAR

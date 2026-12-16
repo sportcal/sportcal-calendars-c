@@ -7,8 +7,167 @@ X-WR-CALNAME:Polissya Zhytomyr · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Ukrainian Cup\, UPL.
 X-SPORTCAL-COMBINED:ukrainiancup,uplua
 BEGIN:VEVENT
+UID:ukrainiancup-20170709-metalurh-zaporizhya-polissya-zhytomyr-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170709
+DTEND;VALUE=DATE:20170710
+SUMMARY:POLISSYA | यूक्रेनी कप | First Preliminary roun
+ d (1/64) | ✈️ | Metalurh Zaporizhya 🇺🇦
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Kolos\, Chkalove\, Dnipropetrovsk
+  Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170709-metalurh-zaporizhya-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170709T113000Z
+DTEND:20170709T131500Z
+SUMMARY:Metalurh Zaporizhya 0-2 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Kolos\, Chkalove\, Dnipropetrovsk Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170726-scc-demnya-polissya-zhytomyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170726
+DTEND;VALUE=DATE:20170727
+SUMMARY:POLISSYA | यूक्रेनी कप | Second Preliminary rou
+ nd (1/32) | ✈️ | SCC Demnya 🇺🇦
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: imeni Kuziva\, Demnya\, Lviv Obla
+ st
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170726-scc-demnya-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170726T140000Z
+DTEND:20170726T154500Z
+SUMMARY:SCC Demnya 1-0 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप
+LOCATION:imeni Kuziva\, Demnya\, Lviv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-lnz-lebedyn-polissya-zhytomyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180718
+DTEND;VALUE=DATE:20180719
+SUMMARY:POLISSYA | यूक्रेनी कप | First Preliminary roun
+ d (1/64) | ✈️ | LNZ-Lebedyn 🇺🇦
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: LNZ-Arena\, Lebedyn\, Cherkasy Ob
+ last
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180718-lnz-lebedyn-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180718T140000Z
+DTEND:20180718T154500Z
+SUMMARY:LNZ-Lebedyn 0-0 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप\nLNZ-Lebedyn won 4–2 on penal
+ ties.
+LOCATION:LNZ-Arena\, Lebedyn\, Cherkasy Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190820-podillya-khmelnytskyi-polissya-zhytomyr-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190820
+DTEND;VALUE=DATE:20190821
+SUMMARY:POLISSYA | यूक्रेनी कप | First Preliminary roun
+ d (1/64) | ✈️ | Podillya Khmelnytskyi 🇺🇦
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: "Podillia"\, Khmelnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190820-podillya-khmelnytskyi-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190820T140000Z
+DTEND:20190820T154500Z
+SUMMARY:Podillya Khmelnytskyi 1-0 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप
+LOCATION:"Podillia"\, Khmelnytskyi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-polissya-zhytomyr-kryvbas-kryvyi-rih-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:POLISSYA | यूक्रेनी कप | राउंड ऑफ
+ ़ 16 | 🏟️ | Kryvbas Kryvyi Rih 🇺🇦
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Polissia Tsentralnyi Miskyi\, Zhy
+ tomyr
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241030-polissya-zhytomyr-kryvbas-kryvyi-rih@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T133000Z
+DTEND:20241030T151500Z
+SUMMARY:Polissya Zhytomyr 2-1 Kryvbas Kryvyi Rih
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Polissia Tsentralnyi Miskyi\, Zhytomyr
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250402-veres-rivne-polissya-zhytomyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250402
+DTEND;VALUE=DATE:20250403
+SUMMARY:POLISSYA | यूक्रेनी कप | Quarter-finals (1/4) |
+  ✈️ | Veres Rivne 🇺🇦
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250402-veres-rivne-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250402T150000Z
+DTEND:20250402T164500Z
+SUMMARY:Veres Rivne 0-1 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Avanhard\, Rivne
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250423-polissya-zhytomyr-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250423
+DTEND;VALUE=DATE:20250424
+SUMMARY:POLISSYA | यूक्रेनी कप | Semi-finals (1/2) | 
+ 🏟️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Tsentralnyi\, Zhytomyr
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250423-polissya-zhytomyr-shakhtar-donetsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250423T150000Z
+DTEND:20250423T164500Z
+SUMMARY:Polissya Zhytomyr 0-1 Shakhtar Donetsk
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Tsentralnyi\, Zhytomyr
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250924-rukh-lviv-polissya-zhytomyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:POLISSYA | यूक्रेनी कप | राउंड ऑफ
+ ़ 32 | ✈️ | Rukh Lviv 🇺🇦
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250924-rukh-lviv-polissya-zhytomyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250924T150000Z
+DTEND:20250924T164500Z
+SUMMARY:Rukh Lviv 3-0 Polissya Zhytomyr
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
 UID:uplua-20260802-chornomorets-odesa-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:POLISSYA | यूपीएल | मै1 | ✈️ | Chornomorets Ode
@@ -18,7 +177,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260802-chornomorets-odesa-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:Chornomorets Odesa 1-2 Polissya Zhytomyr
@@ -27,7 +186,7 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-polissya-zhytomyr-kharkiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:POLISSYA | यूपीएल | मै2 | 🏟️ | Kharkiv 🇺
@@ -37,7 +196,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-polissya-zhytomyr-kharkiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Polissya Zhytomyr 3-1 Kharkiv
@@ -46,7 +205,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:POLISSYA | यूपीएल | मै3 | 🏟️ | Zorya Luhansk 
@@ -56,7 +215,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260817-polissya-zhytomyr-zorya-luhansk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260817
 DTEND;VALUE=DATE:20260818
 SUMMARY:Polissya Zhytomyr 1-2 Zorya Luhansk
@@ -65,7 +224,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:POLISSYA | यूपीएल | मै4 | ✈️ | Shakhtar Donetsk
@@ -75,7 +234,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-shakhtar-donetsk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Shakhtar Donetsk 0-2 Polissya Zhytomyr
@@ -84,7 +243,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-polissya-zhytomyr-kudrivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:POLISSYA | यूपीएल | मै5 | 🏟️ | Kudrivka 🇺
@@ -94,7 +253,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260904-polissya-zhytomyr-kudrivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:Polissya Zhytomyr 5-1 Kudrivka
@@ -103,7 +262,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-polissya-zhytomyr-fc-kudrivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:POLISSYA | यूक्रेनी कप | राउंड ऑफ
@@ -113,7 +272,7 @@ DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूक्रे
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260909-polissya-zhytomyr-fc-kudrivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260909T150000Z
 DTEND:20260909T164500Z
 SUMMARY:Polissya Zhytomyr 2-0 FC Kudrivka
@@ -122,7 +281,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:POLISSYA | यूपीएल | मै6 | 🏟️ | Livyi Bereh Kyi
@@ -132,7 +291,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260913-polissya-zhytomyr-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:Polissya Zhytomyr 1-0 Livyi Bereh Kyiv
@@ -141,7 +300,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:POLISSYA | यूपीएल | मै7 | 🏟️ | Kryvbas Kryvyi 
@@ -151,7 +310,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260918-polissya-zhytomyr-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260918
 DTEND;VALUE=DATE:20260919
 SUMMARY:Polissya Zhytomyr 1-0 Kryvbas Kryvyi Rih
@@ -160,7 +319,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-bukovyna-chernivtsi-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:POLISSYA | यूपीएल | मै8 | ✈️ | Bukovyna Cherniv
@@ -170,7 +329,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-bukovyna-chernivtsi-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Bukovyna Chernivtsi 2-2 Polissya Zhytomyr
@@ -179,7 +338,7 @@ LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-polissya-zhytomyr-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:POLISSYA | यूपीएल | मै9 | 🏟️ | Dynamo Kyiv 
@@ -189,7 +348,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-polissya-zhytomyr-dynamo-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Polissya Zhytomyr 3-1 Dynamo Kyiv
@@ -198,7 +357,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:POLISSYA | यूपीएल | मै10 | 🏟️ | Obolon Kyiv 
@@ -208,7 +367,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261023-polissya-zhytomyr-obolon-kyiv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:Polissya Zhytomyr 3-0 Obolon Kyiv
@@ -217,7 +376,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261028-polissya-zhytomyr-fc-novyi-rozdil-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:POLISSYA | यूक्रेनी कप | राउंड ऑफ
@@ -227,7 +386,7 @@ DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूक्रे
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261028-polissya-zhytomyr-fc-novyi-rozdil@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T110000Z
 DTEND:20261028T124500Z
 SUMMARY:Polissya Zhytomyr 2-0 FC Novyi Rozdil
@@ -236,7 +395,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-polissya-zhytomyr-veres-rivne-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:POLISSYA | यूपीएल | मै12 | 🏟️ | Veres Rivne 
@@ -246,7 +405,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261106-polissya-zhytomyr-veres-rivne@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Polissya Zhytomyr 2-0 Veres Rivne
@@ -255,7 +414,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261123-lnz-cherkasy-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:POLISSYA | यूपीएल | मै13 | ✈️ | LNZ Cherkasy 
@@ -265,7 +424,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261123-lnz-cherkasy-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:LNZ Cherkasy 1-1 Polissya Zhytomyr
@@ -274,7 +433,7 @@ LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:POLISSYA | यूपीएल | मै14 | ✈️ | Karpaty Lviv 
@@ -284,7 +443,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karpaty Lviv 1-1 Polissya Zhytomyr
@@ -294,7 +453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-polissya-zhytomyr-epitsentr-kamianets-podilskyi-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:POLISSYA | यूपीएल | मै15 | 🏟️ | Epitsentr Kami
@@ -304,7 +463,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-polissya-zhytomyr-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Polissya Zhytomyr 6-0 Epitsentr Kamianets-Podilskyi
@@ -313,7 +472,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:POLISSYA | यूपीएल | मै11 | ✈️ | Kolos Kovalivka
@@ -323,7 +482,7 @@ DESCRIPTION:यूक्रेनी प्रीमियर लीग\n
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kolos-kovalivka-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kolos Kovalivka 1-2 Polissya Zhytomyr
@@ -332,7 +491,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-polissya-zhytomyr-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:POLISSYA | यूपीएल | मै16 | 🏟️ | Chornomorets O
@@ -343,7 +502,7 @@ DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूक्रे
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261213-polissya-zhytomyr-chornomorets-odesa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261213T110000Z
 DTEND:20261213T124500Z
 SUMMARY:Polissya Zhytomyr 2-1 Chornomorets Odesa
@@ -352,7 +511,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kharkiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:POLISSYA | यूपीएल | मै17 | ✈️ | Kharkiv 🇺
@@ -362,7 +521,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-kharkiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Kharkiv - Polissya Zhytomyr · TBD
@@ -373,7 +532,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:POLISSYA | यूपीएल | मै18 | ✈️ | Zorya Luhansk 
@@ -383,7 +542,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-zorya-luhansk-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Zorya Luhansk - Polissya Zhytomyr · TBD
@@ -394,7 +553,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:POLISSYA | यूपीएल | मै19 | 🏟️ | Shakhtar Donet
@@ -404,7 +563,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-polissya-zhytomyr-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Polissya Zhytomyr - Shakhtar Donetsk · TBD
@@ -415,7 +574,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kudrivka-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:POLISSYA | यूपीएल | मै20 | ✈️ | Kudrivka 🇺
@@ -425,7 +584,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-kudrivka-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Kudrivka - Polissya Zhytomyr · TBD
@@ -435,7 +594,7 @@ DESCRIPTION:पुष्टि लंबित है: किकऑफ़
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:POLISSYA | यूपीएल | मै21 | ✈️ | Livyi Bereh Kyi
@@ -445,7 +604,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-livyi-bereh-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Livyi Bereh Kyiv - Polissya Zhytomyr · TBD
@@ -456,7 +615,7 @@ LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:POLISSYA | यूपीएल | मै22 | ✈️ | Kryvbas Kryvyi 
@@ -466,7 +625,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-kryvbas-kryvyi-rih-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Kryvbas Kryvyi Rih - Polissya Zhytomyr · TBD
@@ -477,7 +636,7 @@ LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-polissya-zhytomyr-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:POLISSYA | यूपीएल | मै23 | 🏟️ | Bukovyna Chern
@@ -487,7 +646,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-polissya-zhytomyr-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Polissya Zhytomyr - Bukovyna Chernivtsi · TBD
@@ -498,7 +657,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-dynamo-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:POLISSYA | यूपीएल | मै24 | ✈️ | Dynamo Kyiv 
@@ -508,7 +667,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-dynamo-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Dynamo Kyiv - Polissya Zhytomyr · TBD
@@ -519,7 +678,7 @@ LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:POLISSYA | यूपीएल | मै25 | ✈️ | Obolon Kyiv 
@@ -529,7 +688,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-obolon-kyiv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Obolon Kyiv - Polissya Zhytomyr · TBD
@@ -540,7 +699,7 @@ LOCATION:Obolon Arena
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:POLISSYA | यूपीएल | मै26 | 🏟️ | Kolos Kovalivk
@@ -550,7 +709,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-polissya-zhytomyr-kolos-kovalivka@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Polissya Zhytomyr - Kolos Kovalivka · TBD
@@ -561,7 +720,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-veres-rivne-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:POLISSYA | यूपीएल | मै27 | ✈️ | Veres Rivne 
@@ -571,7 +730,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-veres-rivne-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Veres Rivne - Polissya Zhytomyr · TBD
@@ -582,7 +741,7 @@ LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-polissya-zhytomyr-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:POLISSYA | यूपीएल | मै28 | 🏟️ | LNZ Cherkasy 
@@ -592,7 +751,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-polissya-zhytomyr-lnz-cherkasy@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Polissya Zhytomyr - LNZ Cherkasy · TBD
@@ -603,7 +762,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:POLISSYA | यूपीएल | मै29 | 🏟️ | Karpaty Lviv 
@@ -613,7 +772,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Polissya Zhytomyr - Karpaty Lviv · TBD
@@ -625,7 +784,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-epitsentr-kamianets-podilskyi-polissya-zhytomyr-dia@spor
  tcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:POLISSYA | यूपीएल | मै30 | ✈️ | Epitsentr Kamia
@@ -635,7 +794,7 @@ DESCRIPTION:समय पुष्टि लंबित · यूक्र
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-epitsentr-kamianets-podilskyi-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Epitsentr Kamianets-Podilskyi - Polissya Zhytomyr · TBD

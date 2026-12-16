@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Marvilde · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20180825-hvv-te-werve-sv-marvilde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180825
+DTEND;VALUE=DATE:20180826
+SUMMARY:SV MARVILDE | केएनवीबी बेकर | दूसर
+ ा प्रारंभिक दौर | ✈️ | HVV Te Werve 🇳🇱
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Vredenburch\, Rij
+ swijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180825-hvv-te-werve-sv-marvilde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180825T123000Z
+DTEND:20180825T141500Z
+SUMMARY:HVV Te Werve 3-1 SV Marvilde
+DESCRIPTION:केएनवीबी बेकर
+LOCATION:Sportpark Vredenburch\, Rijswijk
+END:VEVENT
+END:VCALENDAR

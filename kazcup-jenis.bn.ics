@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jenis · কাজাখস্তান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kazcup-20210422-okzhetpes-jenis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:JENIS | কাজাখস্তান কাপ | প্রথম 
+ রাউন্ড | ✈️ | Okzhetpes 🇰🇿
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · কাজাখস্
+ তান কাপ\nস্টেডিয়াম: Okzhetpes Stadium\, K
+ okshetau
+END:VEVENT
+BEGIN:VEVENT
+UID:kazcup-20210422-okzhetpes-jenis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210422T090000Z
+DTEND:20210422T104500Z
+SUMMARY:Okzhetpes 3-1 Jenis
+DESCRIPTION:কাজাখস্তান কাপ
+LOCATION:Okzhetpes Stadium\, Kokshetau
+END:VEVENT
+END:VCALENDAR

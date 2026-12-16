@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayer Leverkusen · ডিএফএল সুপারকা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:dfbsupercup-20240817-bayer-leverkusen-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240817
+DTEND;VALUE=DATE:20240818
+SUMMARY:LEVERKUSEN | ডিএফএল সুপারকাপ | ফা
+ ইনাল | 🏟️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · ডিএফএল 
+ সুপারকাপ\nস্টেডিয়াম: BayArena\, Lever
+ kusen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbsupercup-20240817-bayer-leverkusen-vfb-stuttgart@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240817T183000Z
+DTEND:20240817T201500Z
+SUMMARY:Bayer Leverkusen 2-2 VfB Stuttgart
+DESCRIPTION:ডিএফএল সুপারকাপ\nBayer Leverkusen w
+ on 4–3 on penalties.
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+END:VCALENDAR

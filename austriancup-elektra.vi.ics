@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elektra · Cúp Áo
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170716
+DTEND;VALUE=DATE:20170717
+SUMMARY:ELEKTRA | Cúp Áo | Vòng thứ nhất | 🏟️ | Traiskirchen 
+ 🇦🇹
+DESCRIPTION:Giờ bắt đầu: 09:00 (Europe/Madrid) · Cúp Áo\nSân v
+ ận động: Sportplatz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170716-elektra-traiskirchen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170716T070000Z
+DTEND:20170716T084500Z
+SUMMARY:Elektra 2-1 Traiskirchen
+DESCRIPTION:Cúp Áo
+LOCATION:Sportplatz Elektra\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ELEKTRA | Cúp Áo | Vòng thứ hai | 🏟️ | Rapid Wien 🇦
+ 🇹
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Áo\nSân v
+ ận động: Sportclub-Platz\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-elektra-rapid-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T113000Z
+DTEND:20170920T131500Z
+SUMMARY:Elektra 0-4 Rapid Wien
+DESCRIPTION:Cúp Áo
+LOCATION:Sportclub-Platz\, Vienna
+END:VEVENT
+END:VCALENDAR

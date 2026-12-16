@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Defensores (S) · কোপা আর্জেন্টিন
+ া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20121108-once-tigres-defensores-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:DEFENSORES (S) | কোপা আর্জেন্টিনা | 
+ তৃতীয় রাউন্ড | ✈️ | Once Tigres 🇦🇷
+DESCRIPTION:কোপা আর্জেন্টিনা
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121108-once-tigres-defensores-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121108
+DTEND;VALUE=DATE:20121109
+SUMMARY:Once Tigres 2-1 Defensores (S)
+DESCRIPTION:কোপা আর্জেন্টিনা
+END:VEVENT
+END:VCALENDAR

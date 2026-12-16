@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haiba · Cúp Estonia
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100721-haiba-warrior-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:HAIBA | Cúp Estonia | Vòng thứ nhất | 🏟️ | Warrior 🇪
+ 🇪
+DESCRIPTION:Giờ bắt đầu: 17:45 (Europe/Madrid) · Cúp Estonia\nSân
+  vận động: Saku kunstmuru\, Saku
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100721-haiba-warrior@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100721T154500Z
+DTEND:20100721T173000Z
+SUMMARY:Haiba 0-5 Warrior
+DESCRIPTION:Cúp Estonia
+LOCATION:Saku kunstmuru\, Saku
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110720-infonet-haiba-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110720
+DTEND;VALUE=DATE:20110721
+SUMMARY:HAIBA | Cúp Estonia | Vòng thứ nhất | ✈️ | Infonet 🇪
+ 🇪
+DESCRIPTION:Cúp Estonia
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110720-infonet-haiba@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110720
+DTEND;VALUE=DATE:20110721
+SUMMARY:Infonet 8-0 Haiba
+DESCRIPTION:Cúp Estonia
+END:VEVENT
+END:VCALENDAR

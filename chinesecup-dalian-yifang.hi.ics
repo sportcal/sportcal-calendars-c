@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dalian Yifang · एफए कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170413
+DTEND;VALUE=DATE:20170414
+SUMMARY:DALIAN YIFANG | एफए कप | दूसरा दौर | ✈
+ ️ | Baoding Yingli ETS 🇨🇳
+DESCRIPTION:किकऑफ़: 09:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Baoding People's Stadium\, Baodin
+ g
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170413-baoding-yingli-ets-dalian-yifang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170413T073000Z
+DTEND:20170413T091500Z
+SUMMARY:Baoding Yingli ETS 0-2 Dalian Yifang
+DESCRIPTION:चीनी एफए कप
+LOCATION:Baoding People's Stadium\, Baoding
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170420-jiangsu-yancheng-dingli-dalian-yifang-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170420
+DTEND;VALUE=DATE:20170421
+SUMMARY:DALIAN YIFANG | एफए कप | दूसरा दौर | ✈
+ ️ | Jiangsu Yancheng Dingli 🇨🇳
+DESCRIPTION:किकऑफ़: 09:00 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Yancheng Dafeng Olympic Sports Ce
+ ntre\, Yancheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170420-jiangsu-yancheng-dingli-dalian-yifang@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170420T070000Z
+DTEND:20170420T084500Z
+SUMMARY:Jiangsu Yancheng Dingli 0-0 Dalian Yifang
+DESCRIPTION:चीनी एफए कप\nDalian Yifang won 5–4 on penal
+ ties.
+LOCATION:Yancheng Dafeng Olympic Sports Centre\, Yancheng
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170503-dalian-yifang-tianjin-quanjian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170503
+DTEND;VALUE=DATE:20170504
+SUMMARY:DALIAN YIFANG | एफए कप | तीसरा दौर | 🏟
+ ️ | Tianjin Quanjian 🇨🇳
+DESCRIPTION:किकऑफ़: 09:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Dalian Sports Center Stadium\, Da
+ lian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170503-dalian-yifang-tianjin-quanjian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170503T073000Z
+DTEND:20170503T091500Z
+SUMMARY:Dalian Yifang 0-2 Tianjin Quanjian
+DESCRIPTION:चीनी एफए कप
+LOCATION:Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-dalian-yifang-henan-jianye-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170511
+DTEND;VALUE=DATE:20170512
+SUMMARY:DALIAN YIFANG | एफए कप | तीसरा दौर | 🏟
+ ️ | Henan Jianye 🇨🇳
+DESCRIPTION:किकऑफ़: 09:30 (Europe/Madrid) · चीनी ए
+ फए कप\nस्टेडियम: Dalian Sports Center Stadium\, Da
+ lian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20170511-dalian-yifang-henan-jianye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170511T073000Z
+DTEND:20170511T091500Z
+SUMMARY:Dalian Yifang 2-2 Henan Jianye
+DESCRIPTION:चीनी एफए कप\nHenan Jianye won 4–2 on penalt
+ ies.
+LOCATION:Dalian Sports Center Stadium\, Dalian
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Bettembourg · লাক্সেমবার্গ কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-moutfort-medingen-sc-bettembourg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:SC BETTEMBOURG | লাক্সেমবার্গ কাপ | 
+ দ্বিতীয় রাউন্ড | ✈️ | Moutfort-Medingen 
+ 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-moutfort-medingen-sc-bettembourg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:Moutfort-Medingen 1-4 SC Bettembourg
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-victoria-rosport-sc-bettembourg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:SC BETTEMBOURG | লাক্সেমবার্গ কাপ | 
+ রাউন্ড অব 32 | ✈️ | Victoria Rosport 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: VictoriArena
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241110-victoria-rosport-sc-bettembourg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241110
+DTEND;VALUE=DATE:20241111
+SUMMARY:Victoria Rosport 2-0 SC Bettembourg
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:VictoriArena
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-jeunesse-junglinster-sc-bettembourg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:SC BETTEMBOURG | লাক্সেমবার্গ কাপ | 
+ দ্বিতীয় রাউন্ড | ✈️ | Jeunesse Junglinste
+ r 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Terrain Route de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250921-jeunesse-junglinster-sc-bettembourg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:Jeunesse Junglinster 2-6 SC Bettembourg
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Terrain Route de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-feulen-sc-bettembourg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:SC BETTEMBOURG | লাক্সেমবার্গ কাপ | 
+ রাউন্ড অব 32 | ✈️ | Feulen 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20251109-feulen-sc-bettembourg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251109
+DTEND;VALUE=DATE:20251110
+SUMMARY:Feulen 2-1 SC Bettembourg
+DESCRIPTION:লাক্সেমবার্গ কাপ\nঅতিরি
+ ক্ত সময়ের পর।
+END:VEVENT
+END:VCALENDAR

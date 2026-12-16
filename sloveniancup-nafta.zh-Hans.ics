@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nafta · 斯洛文尼亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:sloveniancup-20100825-brda-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100825
+DTEND;VALUE=DATE:20100826
+SUMMARY:NAFTA | 斯洛文尼亚杯 | 第一轮 | ✈️ | Brda 🇸🇮
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Vi
+ polže Stadium\, Dobrovo
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100825-brda-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100825T143000Z
+DTEND:20100825T161500Z
+SUMMARY:Brda 2-4 Nafta
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Vipolže Stadium\, Dobrovo
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100915-zavrc-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100915
+DTEND;VALUE=DATE:20100916
+SUMMARY:NAFTA | 斯洛文尼亚杯 | 第二轮 | ✈️ | Zavrč 🇸🇮
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Za
+ vrč Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20100915-zavrc-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100915T140000Z
+DTEND:20100915T154500Z
+SUMMARY:Zavrč 0-3 Nafta
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Zavrč Sports Park\, Zavrč
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101020-nafta-maribor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101020
+DTEND;VALUE=DATE:20101021
+SUMMARY:NAFTA | 斯洛文尼亚杯 | First legs | 🏟️ | Maribor 🇸
+ 🇮
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Le
+ ndava Sports Park\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101020-nafta-maribor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101020T160000Z
+DTEND:20101020T174500Z
+SUMMARY:Nafta 1-1 Maribor
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Lendava Sports Park\, Lendava
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101027-maribor-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:NAFTA | 斯洛文尼亚杯 | Second legs | ✈️ | Maribor 🇸
+ 🇮
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Lj
+ udski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20101027-maribor-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T160000Z
+DTEND:20101027T174500Z
+SUMMARY:Maribor 4-0 Nafta
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Ljudski vrt\, Maribor
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110823-krsko-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110823
+DTEND;VALUE=DATE:20110824
+SUMMARY:NAFTA | 斯洛文尼亚杯 | 第一轮 | ✈️ | Krško 🇸🇮
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Ma
+ tija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110823-krsko-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110823T180000Z
+DTEND:20110823T194500Z
+SUMMARY:Krško 0-2 Nafta
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Matija Gubec Stadium\, Krško
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110914-sencur-nafta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:NAFTA | 斯洛文尼亚杯 | 16强赛 | ✈️ | Šenčur 🇸🇮
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 斯洛文尼亚杯\n球场: Š
+ enčur Sports Park\, Šenčur
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20110914-sencur-nafta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110914T140000Z
+DTEND:20110914T154500Z
+SUMMARY:Šenčur 1-0 Nafta
+DESCRIPTION:斯洛文尼亚杯
+LOCATION:Šenčur Sports Park\, Šenčur
+END:VEVENT
+END:VCALENDAR

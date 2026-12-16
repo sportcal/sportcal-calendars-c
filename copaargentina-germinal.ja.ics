@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Germinal · コパ・アルヘンティーナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131113-racing-t-germinal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Regional Preliminary
+  Round II | ✈️ | Racing (T) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: Cayetano Ca
+ stro\, Trelew\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131113-racing-t-germinal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131113
+DTEND;VALUE=DATE:20131114
+SUMMARY:Racing (T) 2-1 Germinal
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Cayetano Castro\, Trelew\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-boxing-club-germinal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Round II | ✈️ | 
+ Boxing Club 🇦🇷
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Provincias Unidas y Rivadavia\, Rio Gallego
+ s\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-boxing-club-germinal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T190000Z
+DTEND:20141029T204500Z
+SUMMARY:Boxing Club 3-3 Germinal
+DESCRIPTION:コパ・アルヘンティーナ\nBoxing Club won 5–3 on pen
+ alties.
+LOCATION:Provincias Unidas y Rivadavia\, Rio Gallegos\, Pcia. de Santa Cruz
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160217-germinal-deportivo-madryn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160217
+DTEND;VALUE=DATE:20160218
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Regional Round - 第
+ 1戦 | 🏟️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: El Fortín\, Rawson\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160217-germinal-deportivo-madryn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160217T200000Z
+DTEND:20160217T214500Z
+SUMMARY:Germinal 0-1 Deportivo Madryn
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:El Fortín\, Rawson\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160220-deportivo-madryn-germinal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160220
+DTEND;VALUE=DATE:20160221
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Regional Round - 第
+ 2戦 | ✈️ | Deportivo Madryn 🇦🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Coliseo del Golfo\, Puerto Madryn\, Pcia. d
+ e Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160220-deportivo-madryn-germinal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160220T200000Z
+DTEND:20160220T214500Z
+SUMMARY:Deportivo Madryn 4-0 Germinal
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Coliseo del Golfo\, Puerto Madryn\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170204-germinal-sol-de-mayo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170204
+DTEND;VALUE=DATE:20170205
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Round I - 第1戦 | 
+ 🏟️ | Sol de Mayo 🇦🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: El Fortín\, Rawson\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170204-germinal-sol-de-mayo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170204T200000Z
+DTEND:20170204T214500Z
+SUMMARY:Germinal 2-1 Sol de Mayo
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:El Fortín\, Rawson\, Pcia. de Chubut
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170211-sol-de-mayo-germinal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170211
+DTEND;VALUE=DATE:20170212
+SUMMARY:GERMINAL | コパ・アルヘンティーナ | Round I - 第2戦 | 
+ ✈️ | Sol de Mayo 🇦🇷
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Sol de Mayo\, Viedma\, Pcia. de Río Negro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170211-sol-de-mayo-germinal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170211T200000Z
+DTEND:20170211T214500Z
+SUMMARY:Sol de Mayo 2-0 Germinal
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Sol de Mayo\, Viedma\, Pcia. de Río Negro
+END:VEVENT
+END:VCALENDAR

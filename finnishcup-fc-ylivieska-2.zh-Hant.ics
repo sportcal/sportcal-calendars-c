@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Ylivieska/2 · 芬蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220218-fc-ylivieska-2-sjk-j-apollo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220218
+DTEND;VALUE=DATE:20220219
+SUMMARY:FC YLIVIESKA/2 | 芬蘭盃 | 第一輪 - Grup 6 | 🏟️ | SJK-j A
+ pollo 🇫🇮
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 芬蘭盃\n球場: Kipparihall
+ i\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220218-fc-ylivieska-2-sjk-j-apollo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220218T183000Z
+DTEND:20220218T201500Z
+SUMMARY:FC Ylivieska/2 0-6 SJK-j Apollo
+DESCRIPTION:芬蘭盃
+LOCATION:Kipparihalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-keminmaan-pallo-fc-ylivieska-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:FC YLIVIESKA/2 | 芬蘭盃 | 第1輪 - Grup 10 | ✈️ | Keminmaan
+  Pallo 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Garam Masala Areena\, Oulu
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-keminmaan-pallo-fc-ylivieska-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Keminmaan Pallo 12-0 FC Ylivieska/2
+DESCRIPTION:芬蘭盃
+LOCATION:Garam Masala Areena\, Oulu
+END:VEVENT
+END:VCALENDAR

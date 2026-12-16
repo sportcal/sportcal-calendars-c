@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Donau · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20240727-sv-donau-ask-voitsberg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SV DONAU | 오스트리아컵 | 첫 번째 라운드 | 🏟️ | AS
+ K Voitsberg 🇦🇹
+DESCRIPTION:오스트리아컵\n경기장: Sportplatz SV Donau\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240727-sv-donau-ask-voitsberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:SV Donau 0-3 ASK Voitsberg
+DESCRIPTION:오스트리아컵
+LOCATION:Sportplatz SV Donau\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250726-fc-lendorf-sv-donau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:SV DONAU | 오스트리아컵 | 첫 번째 라운드 | ✈️ | FC 
+ Lendorf 🇦🇹
+DESCRIPTION:오스트리아컵\n경기장: Thomas Morgenstern Arena\, Lendo
+ rf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250726-fc-lendorf-sv-donau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250726
+DTEND;VALUE=DATE:20250727
+SUMMARY:FC Lendorf 1-2 SV Donau
+DESCRIPTION:오스트리아컵
+LOCATION:Thomas Morgenstern Arena\, Lendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sv-donau-scr-altach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:SV DONAU | 오스트리아컵 | 두 번째 라운드 | 🏟️ | SC
+ R Altach 🇦🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Sportplatz Leobendorf\, Leobendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sv-donau-scr-altach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250827T183000Z
+DTEND:20250827T201500Z
+SUMMARY:SV Donau 1-3 SCR Altach
+DESCRIPTION:오스트리아컵
+LOCATION:Sportplatz Leobendorf\, Leobendorf
+END:VEVENT
+END:VCALENDAR

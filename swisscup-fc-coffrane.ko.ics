@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Coffrane · 스위스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20210824-fc-coffrane-sc-buochs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:FC COFFRANE | 스위스컵 | 1라운드 | 🏟️ | SC Buochs 🇨
+ 🇭
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 스위스컵\n경기장: BE
+ G Stadium\, Coffrane
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210824-fc-coffrane-sc-buochs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T190000Z
+DTEND:20210824T204500Z
+SUMMARY:FC Coffrane 1-4 SC Buochs
+DESCRIPTION:스위스컵
+LOCATION:BEG Stadium\, Coffrane
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Küsnacht · 스위스컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20150815-fc-kusnacht-fc-wohlen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150815
+DTEND;VALUE=DATE:20150816
+SUMMARY:FC KÜSNACHT | 스위스컵 | 1라운드 | 🏟️ | FC Wohlen 🇨
+ 🇭
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 스위스컵\n경기장: He
+ slibach\, Küsnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20150815-fc-kusnacht-fc-wohlen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150815T160000Z
+DTEND:20150815T174500Z
+SUMMARY:FC Küsnacht 2-9 FC Wohlen
+DESCRIPTION:스위스컵
+LOCATION:Heslibach\, Küsnacht
+END:VEVENT
+END:VCALENDAR

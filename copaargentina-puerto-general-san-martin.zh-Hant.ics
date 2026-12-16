@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Puerto General San Martín · 阿根廷盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20141029-sportivo-las-parejas-puerto-general-san-martin-d
+ ia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:PUERTO GENERAL SAN MARTÍN | 阿根廷盃 | Round II | ✈️ | Spo
+ rtivo Las Parejas 🇦🇷
+DESCRIPTION:開賽: 23:00 (Europe/Madrid) · 阿根廷盃\n球場: Fortalez
+ a del Lobo\, Las Parejas\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-sportivo-las-parejas-puerto-general-san-martin@s
+ portcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T220000Z
+DTEND:20141029T234500Z
+SUMMARY:Sportivo Las Parejas 0-5 Puerto General San Martín
+DESCRIPTION:阿根廷盃
+LOCATION:Fortaleza del Lobo\, Las Parejas\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-aprendices-casildenses-puerto-general-san-martin
+ -dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:PUERTO GENERAL SAN MARTÍN | 阿根廷盃 | Round III | ✈️ | Ap
+ rendices Casildenses 🇦🇷
+DESCRIPTION:開賽: 01:00 (Europe/Madrid) · 阿根廷盃\n球場: Aprendic
+ es Casildenses\, Casilda\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-aprendices-casildenses-puerto-general-san-martin
+ @sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T000000Z
+DTEND:20141113T014500Z
+SUMMARY:Aprendices Casildenses 0-1 Puerto General San Martín
+DESCRIPTION:阿根廷盃
+LOCATION:Aprendices Casildenses\, Casilda\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-la-emilia-puerto-general-san-martin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141127
+DTEND;VALUE=DATE:20141128
+SUMMARY:PUERTO GENERAL SAN MARTÍN | 阿根廷盃 | Round IV | ✈️ | La 
+ Emilia 🇦🇷
+DESCRIPTION:開賽: 00:30 (Europe/Madrid) · 阿根廷盃\n球場: Jacinto 
+ López\, La Emilia\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141127-la-emilia-puerto-general-san-martin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141126T233000Z
+DTEND:20141127T011500Z
+SUMMARY:La Emilia 2-1 Puerto General San Martín
+DESCRIPTION:阿根廷盃
+LOCATION:Jacinto López\, La Emilia\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

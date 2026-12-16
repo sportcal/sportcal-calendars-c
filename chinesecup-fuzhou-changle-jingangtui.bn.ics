@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fuzhou Changle Jingangtui · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20230518-fuzhou-changle-jingangtui-beijing-bit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230518
+DTEND;VALUE=DATE:20230519
+SUMMARY:FUZHOU CHANGLE JINGANGTUI | এফএ কাপ | প্রথম 
+ রাউন্ড | 🏟️ | Beijing BIT 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Fuzhou Changle Nanshan Spor
+ ts Center\, Fuzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230518-fuzhou-changle-jingangtui-beijing-bit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230518T073000Z
+DTEND:20230518T091500Z
+SUMMARY:Fuzhou Changle Jingangtui 0-1 Beijing BIT
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Fuzhou Changle Nanshan Sports Center\, Fuzhou
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Barras · 코파 두 브라질
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20110224-barras-abc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:BARRAS | 코파 두 브라질 | First phase - Grup 18 | 🏟️ | A
+ BC 🇧🇷
+DESCRIPTION:코파 두 브라질\n경기장: Estádio Governador Alberto Ta
+ vares Silva (Albertão)\, Teresina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110224-barras-abc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110224
+DTEND;VALUE=DATE:20110225
+SUMMARY:Barras 1-1 ABC
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Governador Alberto Tavares Silva (Albertão)\, Teresina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110302-abc-barras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:BARRAS | 코파 두 브라질 | First phase - Grup 18 | ✈️ | AB
+ C 🇧🇷
+DESCRIPTION:코파 두 브라질\n경기장: Estádio Maria Lamas Farache (
+ Frasqueirão)\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110302-abc-barras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:ABC 2-1 Barras
+DESCRIPTION:코파 두 브라질
+LOCATION:Estádio Maria Lamas Farache (Frasqueirão)\, Natal
+END:VEVENT
+END:VCALENDAR

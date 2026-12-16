@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KP Ostrovia Ostrów Wielkopolski · 폴란드컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:pucharpolski-20140924-kp-ostrovia-ostrow-wielkopolski-ruch-chorzow-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:KP OSTROVIA OSTRÓW WIELKOPOLSKI | 폴란드컵 | 32강전 | 🏟
+ ️ | Ruch Chorzów 🇵🇱
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 폴란드컵\n경기장: St
+ adion Miejski\, Ostrów Wielkopolski
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-kp-ostrovia-ostrow-wielkopolski-ruch-chorzow@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T140000Z
+DTEND:20140924T154500Z
+SUMMARY:KP Ostrovia Ostrów Wielkopolski 2-1 Ruch Chorzów
+DESCRIPTION:폴란드컵
+LOCATION:Stadion Miejski\, Ostrów Wielkopolski
+END:VEVENT
+END:VCALENDAR

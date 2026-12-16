@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UMF Sindri Höfn · 아이슬란드 컵
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandiccup-20140513-umf-sindri-hofn-huginn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140513
+DTEND;VALUE=DATE:20140514
+SUMMARY:UMF SINDRI HÖFN | 아이슬란드 컵 | 두 번째 라운드 | 
+ 🏟️ | Huginn 🇮🇸
+DESCRIPTION:킥오프: 21:15 (Europe/Madrid) · 아이슬란드 컵\n경기
+ 장: Sindravellir\, Höfn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20140513-umf-sindri-hofn-huginn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140513T191500Z
+DTEND:20140513T210000Z
+SUMMARY:UMF Sindri Höfn 4-3 Huginn
+DESCRIPTION:아이슬란드 컵
+LOCATION:Sindravellir\, Höfn
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160430
+DTEND;VALUE=DATE:20160501
+SUMMARY:UMF SINDRI HÖFN | 아이슬란드 컵 | 첫 번째 라운드 | ✈
+ ️ | Leiknir Fáskrúðsfirði 🇮🇸
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · 아이슬란드 컵\n경기
+ 장: Fjarðabyggðarhöllin\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160430-leiknir-faskru-sfir-i-umf-sindri-hofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160430T150000Z
+DTEND:20160430T164500Z
+SUMMARY:Leiknir Fáskrúðsfirði 1-3 UMF Sindri Höfn
+DESCRIPTION:아이슬란드 컵
+LOCATION:Fjarðabyggðarhöllin\, Reyðarfjörður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-fjar-abygg-umf-sindri-hofn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:UMF SINDRI HÖFN | 아이슬란드 컵 | 두 번째 라운드 | ✈
+ ️ | Fjarðabyggð 🇮🇸
+DESCRIPTION:킥오프: 22:00 (Europe/Madrid) · 아이슬란드 컵\n경기
+ 장: Norðfjarðarvöllur\, Neskaupstaður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160510-fjar-abygg-umf-sindri-hofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160510T200000Z
+DTEND:20160510T214500Z
+SUMMARY:Fjarðabyggð 0-1 UMF Sindri Höfn
+DESCRIPTION:아이슬란드 컵
+LOCATION:Norðfjarðarvöllur\, Neskaupstaður
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160525-vi-ir-umf-sindri-hofn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:UMF SINDRI HÖFN | 아이슬란드 컵 | 32강전 | ✈️ | Víði
+ r 🇮🇸
+DESCRIPTION:아이슬란드 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandiccup-20160525-vi-ir-umf-sindri-hofn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160525
+DTEND;VALUE=DATE:20160526
+SUMMARY:Víðir 2-0 UMF Sindri Höfn
+DESCRIPTION:아이슬란드 컵\n연장전 끝에.
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,66 @@ X-WR-CALNAME:Hapoel Afula · State Cup
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:israelstatecup-20210219-hapoel-afula-hapoel-nof-hagalil-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210219
+DTEND;VALUE=DATE:20210220
+SUMMARY:HAPOEL AFULA | State Cup | 여덟 번째 라운드 | 🏟️ | Hapo
+ el Nof HaGalil 🇮🇱
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 이스라엘 스테이트
+ 컵\n경기장: Afula Illit Stadium\, Afula
+END:VEVENT
+BEGIN:VEVENT
+UID:israelstatecup-20210219-hapoel-afula-hapoel-nof-hagalil@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210219T120000Z
+DTEND:20210219T134500Z
+SUMMARY:Hapoel Afula 1-1 Hapoel Nof HaGalil
+DESCRIPTION:이스라엘 스테이트컵\nHapoel Afula won 5–3 on penalti
+ es.
+LOCATION:Afula Illit Stadium\, Afula
+END:VEVENT
+BEGIN:VEVENT
+UID:israelstatecup-20210317-hapoel-kfar-saba-hapoel-afula-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210317
+DTEND;VALUE=DATE:20210318
+SUMMARY:HAPOEL AFULA | State Cup | 16강전 | ✈️ | Hapoel Kfar Saba 
+ 🇮🇱
+DESCRIPTION:킥오프: 17:30 (Europe/Madrid) · 이스라엘 스테이트
+ 컵\n경기장: HaMoshava Stadium\, Petah Tikva
+END:VEVENT
+BEGIN:VEVENT
+UID:israelstatecup-20210317-hapoel-kfar-saba-hapoel-afula@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210317T163000Z
+DTEND:20210317T181500Z
+SUMMARY:Hapoel Kfar Saba 0-3 Hapoel Afula
+DESCRIPTION:이스라엘 스테이트컵
+LOCATION:HaMoshava Stadium\, Petah Tikva
+END:VEVENT
+BEGIN:VEVENT
+UID:israelstatecup-20210422-maccabi-haifa-hapoel-afula-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210422
+DTEND;VALUE=DATE:20210423
+SUMMARY:HAPOEL AFULA | State Cup | 8강전 | ✈️ | Maccabi Haifa 🇮
+ 🇱
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · 이스라엘 스테이트
+ 컵\n경기장: Sammy Ofer Stadium\, Haifa
+END:VEVENT
+BEGIN:VEVENT
+UID:israelstatecup-20210422-maccabi-haifa-hapoel-afula@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210422T173000Z
+DTEND:20210422T191500Z
+SUMMARY:Maccabi Haifa 4-1 Hapoel Afula
+DESCRIPTION:이스라엘 스테이트컵
+LOCATION:Sammy Ofer Stadium\, Haifa
+END:VEVENT
+BEGIN:VEVENT
 UID:israelstatecup-20261026-beitar-nahariya-hapoel-afula-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:HAPOEL AFULA | State Cup | 일곱 번째 라운드 | ✈️ | Beita
@@ -18,7 +76,7 @@ DESCRIPTION:이스라엘 스테이트컵\n경기장: Municipal Stadium\, Na
 END:VEVENT
 BEGIN:VEVENT
 UID:israelstatecup-20261026-beitar-nahariya-hapoel-afula@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Beitar Nahariya 1-3 Hapoel Afula

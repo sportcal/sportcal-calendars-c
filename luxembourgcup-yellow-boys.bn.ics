@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Yellow Boys · লাক্সেমবার্গ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:YELLOW BOYS | লাক্সেমবার্গ কাপ | দ
+ ্বিতীয় রাউন্ড | ✈️ | Young Boys Diekirch 
+ 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231001-young-boys-diekirch-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231001
+DTEND;VALUE=DATE:20231002
+SUMMARY:Young Boys Diekirch 0-4 Yellow Boys
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:YELLOW BOYS | লাক্সেমবার্গ কাপ | র
+ াউন্ড অব 32 | ✈️ | Grevenmacher 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20231028-grevenmacher-yellow-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:Grevenmacher 2-4 Yellow Boys
+DESCRIPTION:লাক্সেমবার্গ কাপ\nঅতিরি
+ ক্ত সময়ের পর।
+LOCATION:Op Flohr StadionGrevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:YELLOW BOYS | লাক্সেমবার্গ কাপ | র
+ াউন্ড অব 16 | 🏟️ | Jeunesse Canach 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240403-yellow-boys-jeunesse-canach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240403
+DTEND;VALUE=DATE:20240404
+SUMMARY:Yellow Boys 3-2 Jeunesse Canach
+DESCRIPTION:লাক্সেমবার্গ কাপ\nঅতিরি
+ ক্ত সময়ের পর।
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:YELLOW BOYS | লাক্সেমবার্গ কাপ | ক
+ োয়ার্টার-ফাইনাল | 🏟️ | UNA Strassen 
+ 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240424-yellow-boys-una-strassen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240424
+DTEND;VALUE=DATE:20240425
+SUMMARY:Yellow Boys 0-2 UNA Strassen
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Am Dieltchen\, Weiler-la-Tour
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shirvan · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-aghstafa-genjlari-shirvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251009
+DTEND;VALUE=DATE:20251010
+SUMMARY:SHIRVAN | আজারবাইজান কাপ | প্রথ
+ ম রাউন্ড | ✈️ | Aghstafa Genjlari 🇦🇿
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Ağstafa Şəhər Sta
+ dionu\, Ağstafa
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-aghstafa-genjlari-shirvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251009T100000Z
+DTEND:20251009T114500Z
+SUMMARY:Aghstafa Genjlari 1-0 Shirvan
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Ağstafa Şəhər Stadionu\, Ağstafa
+END:VEVENT
+END:VCALENDAR

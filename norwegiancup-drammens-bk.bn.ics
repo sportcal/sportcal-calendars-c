@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drammens BK · নরওয়েজিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120501-drammens-bk-b-rum-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120501
+DTEND;VALUE=DATE:20120502
+SUMMARY:DRAMMENS BK | নরওয়েজিয়ান কাপ | প
+ ্রথম রাউন্ড | 🏟️ | Bærum 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Marienlyst Stad
+ ion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120501-drammens-bk-b-rum@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120501T160000Z
+DTEND:20120501T174500Z
+SUMMARY:Drammens BK 0-2 Bærum
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+END:VCALENDAR

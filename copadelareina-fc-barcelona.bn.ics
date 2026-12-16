@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Barcelona · কোপা দে লা রেইনা
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20251221-deportivo-alaves-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:BARÇA | কোপা দে লা রেইনা | রাউন
+ ্ড অব 16 | ✈️ | Deportivo Alavés 🇪🇸
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Ciudad Deportiva J
+ osé Luis Compañón\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251221-deportivo-alaves-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T180000Z
+DTEND:20251221T194500Z
+SUMMARY:Deportivo Alavés 1-6 FC Barcelona
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Ciudad Deportiva José Luis Compañón\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-madrid-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:BARÇA | কোপা দে লা রেইনা | কোয়
+ ার্টার-ফাইনাল | ✈️ | Real Madrid 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Alfredo Di Stéfan
+ o Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260205-real-madrid-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T200000Z
+DTEND:20260205T214500Z
+SUMMARY:Real Madrid 0-4 FC Barcelona
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Alfredo Di Stéfano Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260312-badalona-women-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260312
+DTEND;VALUE=DATE:20260313
+SUMMARY:BARÇA | কোপা দে লা রেইনা | সেমি-
+ ফাইনাল | ✈️ | Badalona Women 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Estadio municipal 
+ de Badalona\, Badalona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260312-badalona-women-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260312T200000Z
+DTEND:20260312T214500Z
+SUMMARY:Badalona Women 0-0 FC Barcelona
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Estadio municipal de Badalona\, Badalona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260318-fc-barcelona-badalona-women-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:BARÇA | কোপা দে লা রেইনা | সেমি-
+ ফাইনাল | 🏟️ | Badalona Women 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Johan Cruyff Stadi
+ um\, Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260318-fc-barcelona-badalona-women@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260318T200000Z
+DTEND:20260318T214500Z
+SUMMARY:FC Barcelona 4-1 Badalona Women
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Johan Cruyff Stadium\, Sant Joan Despí
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260516-fc-barcelona-atletico-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+SUMMARY:BARÇA | কোপা দে লা রেইনা | ফাইন
+ াল | 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপা দে 
+ লা রেইনা\nস্টেডিয়াম: Gran Canaria Stadi
+ um\, Las Palmas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20260516-fc-barcelona-atletico-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260516T190000Z
+DTEND:20260516T204500Z
+SUMMARY:FC Barcelona 3-1 Atlético de Madrid
+DESCRIPTION:কোপা দে লা রেইনা
+LOCATION:Gran Canaria Stadium\, Las Palmas
+END:VEVENT
+END:VCALENDAR

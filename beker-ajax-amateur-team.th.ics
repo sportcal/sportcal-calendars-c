@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ajax (amateur team) · เคเอ็นวีบี เบ
+ เกอร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20200829-oss-20-ajax-amateur-team-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:AJAX (AMATEUR TEAM) | เคเอ็นวีบี เบเก
+ อร์ | รอบเบื้องต้นแรก | ✈️ | Oss '
+ 20 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark de Ru
+ sheuvel\, Oss
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20200829-oss-20-ajax-amateur-team@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T150000Z
+DTEND:20200829T164500Z
+SUMMARY:Oss '20 5-2 Ajax (amateur team)
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark de Rusheuvel\, Oss
+END:VEVENT
+END:VCALENDAR

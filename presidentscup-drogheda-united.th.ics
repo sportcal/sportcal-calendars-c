@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Drogheda United · ซูเปอร์คัพ ไอร์
+ แลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:presidentscup-20250207-shelbourne-drogheda-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250207
+DTEND;VALUE=DATE:20250208
+SUMMARY:DROGHEDA | ซูเปอร์คัพ ไอร์แลนด
+ ์ | Details | ✈️ | Shelbourne 🇮🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ซูเ
+ ปอร์คัพ ไอร์แลนด์\nสนาม: Tolka Par
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:presidentscup-20250207-shelbourne-drogheda-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250207T194500Z
+DTEND:20250207T213000Z
+SUMMARY:Shelbourne 2-0 Drogheda United
+DESCRIPTION:ซูเปอร์คัพ ไอร์แลนด์
+LOCATION:Tolka Park
+END:VEVENT
+END:VCALENDAR

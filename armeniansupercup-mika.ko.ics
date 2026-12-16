@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mika · 아르메니아 슈퍼컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:MIKA | 아르메니아 슈퍼컵 | 결승 | 🏟️ | Ulisses 🇦
+ 🇲
+DESCRIPTION:아르메니아 슈퍼컵\n경기장: Vazgen Sargsyan Republica
+ n Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20120924-mika-ulisses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120924
+DTEND;VALUE=DATE:20120925
+SUMMARY:Mika 0-0 Ulisses
+DESCRIPTION:아르메니아 슈퍼컵
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20150924-pyunik-mika-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:MIKA | 아르메니아 슈퍼컵 | 결승 | ✈️ | Pyunik 🇦
+ 🇲
+DESCRIPTION:아르메니아 슈퍼컵\n경기장: Vazgen Sargsyan Republica
+ n Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniansupercup-20150924-pyunik-mika@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150924
+DTEND;VALUE=DATE:20150925
+SUMMARY:Pyunik 3-0 Mika
+DESCRIPTION:아르메니아 슈퍼컵
+LOCATION:Vazgen Sargsyan Republican Stadium
+END:VEVENT
+END:VCALENDAR

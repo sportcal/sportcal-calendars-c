@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verlaine · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:VERLAINE | बेल्जियन कप | पाँचवाँ 
+ दौर | 🏟️ | Bambrugge 🇧🇪
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T180000Z
+DTEND:20190823T194500Z
+SUMMARY:Verlaine 1-1 Bambrugge
+DESCRIPTION:बेल्जियन कप\nVerlaine won 4–2 on penaltie
+ s.
+LOCATION:Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:VERLAINE | बेल्जियन कप | छठा दौर | 
+ ✈️ | Union SG 🇧🇪
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · बेल्जि
+ यन कप\nस्टेडियम: Stade Joseph Marien\, Forest\, Br
+ ussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Union SG 3-0 Verlaine
+DESCRIPTION:बेल्जियन कप
+LOCATION:Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+END:VCALENDAR

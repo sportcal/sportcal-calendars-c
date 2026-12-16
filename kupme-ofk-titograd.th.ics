@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:OFK Titograd · ถ้วย มอนเตเนโกร
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupme-20181003-petrovac-ofk-titograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:OFK TITOGRAD | ถ้วย มอนเตเนโกร | First 
+ legs | ✈️ | Petrovac 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Stadion pod Malim brdom\
+ , Petrovac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181003-petrovac-ofk-titograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181003T130000Z
+DTEND:20181003T144500Z
+SUMMARY:Petrovac 0-1 OFK Titograd
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Stadion pod Malim brdom\, Petrovac
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181024-ofk-titograd-petrovac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:OFK TITOGRAD | ถ้วย มอนเตเนโกร | Second
+  legs | 🏟️ | Petrovac 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Mladost Stadium\, Podgor
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20181024-ofk-titograd-petrovac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181024T113000Z
+DTEND:20181024T131500Z
+SUMMARY:OFK Titograd 0-1 Petrovac
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20201021-iskra-ofk-titograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:OFK TITOGRAD | ถ้วย มอนเตเนโกร | รอ
+ บแรก | ✈️ | Iskra 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Braća Velašević Stadi
+ um\, Danilovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20201021-iskra-ofk-titograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T160000Z
+DTEND:20201021T174500Z
+SUMMARY:Iskra 3-0 OFK Titograd
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Braća Velašević Stadium\, Danilovgrad
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211027-ofk-titograd-jedinstvo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:OFK TITOGRAD | ถ้วย มอนเตเนโกร | รอ
+ บแรก | 🏟️ | Jedinstvo 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Mladost Stadium\, Podgor
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211027-ofk-titograd-jedinstvo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T120000Z
+DTEND:20211027T134500Z
+SUMMARY:OFK Titograd 1-0 Jedinstvo
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211124-ofk-titograd-decic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211124
+DTEND;VALUE=DATE:20211125
+SUMMARY:OFK TITOGRAD | ถ้วย มอนเตเนโกร | รอ
+ บก่อนรองชนะเลิศ | 🏟️ | Dečić 🇲🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย มอนเตเนโกร\nสนาม: Mladost Stadium\, Podgor
+ ica
+END:VEVENT
+BEGIN:VEVENT
+UID:kupme-20211124-ofk-titograd-decic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211124T130000Z
+DTEND:20211124T144500Z
+SUMMARY:OFK Titograd 0-2 Dečić
+DESCRIPTION:ถ้วย มอนเตเนโกร
+LOCATION:Mladost Stadium\, Podgorica
+END:VEVENT
+END:VCALENDAR

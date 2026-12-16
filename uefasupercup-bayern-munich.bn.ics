@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bayern Munich · উয়েফা সুপার কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130830
+DTEND;VALUE=DATE:20130831
+SUMMARY:BAYERN | উয়েফা সুপার কাপ | ফাই
+ নাল | 🏟️ | Chelsea
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ সুপার কাপ\nস্টেডিয়াম: Eden Arena\, Pr
+ ague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20130830-bayern-munich-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130830T184500Z
+DTEND:20130830T203000Z
+SUMMARY:Bayern Munich 2-2 Chelsea
+DESCRIPTION:উয়েফা সুপার কাপ\nBayern Munich won
+  5–4 on penalties.
+LOCATION:Eden Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20200924-bayern-munich-sevilla-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200924
+DTEND;VALUE=DATE:20200925
+SUMMARY:BAYERN | উয়েফা সুপার কাপ | ফাই
+ নাল | 🏟️ | Sevilla FC
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · উয়েফা 
+ সুপার কাপ\nস্টেডিয়াম: Puskás Aréna\
+ , Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20200924-bayern-munich-sevilla-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200924T190000Z
+DTEND:20200924T204500Z
+SUMMARY:Bayern Munich 2-1 Sevilla FC
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Puskás Aréna\, Budapest
+END:VEVENT
+END:VCALENDAR

@@ -3,61 +3,45 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:St Asaph City · Wales কাপ
+X-WR-CALNAME:St. Asaph City · Wales কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:ST ASAPH CITY | Wales কাপ | প্রথম বাছাই 
- পর্ব | ✈️ | Llanilar 🇬🇧
+UID:welshcup-20160910-mochdre-sports-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:ST. ASAPH CITY | Wales কাপ | দ্বিতীয় বা
+ ছাই পর্ব | ✈️ | Mochdre Sports 🇬🇧
+DESCRIPTION:Wales কাপ\nস্টেডিয়াম: MSA Sports Are
+ na\, Swan Road
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20160910-mochdre-sports-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160910
+DTEND;VALUE=DATE:20160911
+SUMMARY:Mochdre Sports 0-3 St. Asaph City
 DESCRIPTION:Wales কাপ
+LOCATION:MSA Sports Arena\, Swan Road
 END:VEVENT
 BEGIN:VEVENT
-UID:welshcup-20260725-llanilar-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260725
-DTEND;VALUE=DATE:20260726
-SUMMARY:Llanilar 1-4 St Asaph City
+UID:welshcup-20181117-llangefni-town-st-asaph-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:ST. ASAPH CITY | Wales কাপ | দ্বিতীয় রা
+ উন্ড | ✈️ | Llangefni Town 🇬🇧
+DESCRIPTION:Wales কাপ\nস্টেডিয়াম: Cae Bob Parry\
+ , Llangefni
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20181117-llangefni-town-st-asaph-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181117
+DTEND;VALUE=DATE:20181118
+SUMMARY:Llangefni Town 5-1 St. Asaph City
 DESCRIPTION:Wales কাপ
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:ST ASAPH CITY | Wales কাপ | দ্বিতীয় বা
- ছাই পর্ব | ✈️ | Bow Street 🇬🇧
-DESCRIPTION:Wales কাপ
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260822-bow-street-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260822
-DTEND;VALUE=DATE:20260823
-SUMMARY:Bow Street 1-1 St Asaph City
-DESCRIPTION:Wales কাপ\nঅতিরিক্ত সময়ের 
- পর।
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city-dia@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:ST ASAPH CITY | Wales কাপ | প্রথম রাউন্
- ড | ✈️ | Coedpoeth United 🇬🇧
-DESCRIPTION:Wales কাপ\nস্টেডিয়াম: Wern Mynach\, 
- Barmouth
-END:VEVENT
-BEGIN:VEVENT
-UID:welshcup-20260919-coedpoeth-united-st-asaph-city@sportcal
-DTSTAMP:20261215T012532Z
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
-SUMMARY:Coedpoeth United 3-3 St Asaph City
-DESCRIPTION:Wales কাপ\nCoedpoeth United won 4–3 on penalties.
-LOCATION:Wern Mynach\, Barmouth
+LOCATION:Cae Bob Parry\, Llangefni
 END:VEVENT
 END:VCALENDAR

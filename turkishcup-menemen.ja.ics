@@ -7,8 +7,103 @@ X-WR-CALNAME:Menemen · トルコカップ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20231011-menemen-bursa-y-ld-r-mspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231011
+DTEND;VALUE=DATE:20231012
+SUMMARY:MENEMEN | トルコカップ | 第2ラウンド | 🏟️ | Bursa Y
+ ıldırımspor 🇹🇷
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231011-menemen-bursa-y-ld-r-mspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231011T110000Z
+DTEND:20231011T124500Z
+SUMMARY:Menemen 1-0 Bursa Yıldırımspor
+DESCRIPTION:トルコカップ
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-menemen-nevsehir-belediyespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:MENEMEN | トルコカップ | 第3ラウンド | 🏟️ | Nevşeh
+ ir Belediyespor 🇹🇷
+DESCRIPTION:キックオフ: 12:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Tire Gazi Mustafa Kemal Atatürk\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-menemen-nevsehir-belediyespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Menemen 2-0 Nevşehir Belediyespor
+DESCRIPTION:トルコカップ
+LOCATION:Tire Gazi Mustafa Kemal Atatürk\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-bodrum-menemen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:MENEMEN | トルコカップ | 第4ラウンド | ✈️ | Bodrum 
+ 🇹🇷
+DESCRIPTION:キックオフ: 11:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Bodrum İlçe\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-bodrum-menemen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T100000Z
+DTEND:20231206T114500Z
+SUMMARY:Bodrum 2-1 Menemen
+DESCRIPTION:トルコカップ
+LOCATION:Bodrum İlçe\, Mugla
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-menemen-elaz-gspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241204
+DTEND;VALUE=DATE:20241205
+SUMMARY:MENEMEN | トルコカップ | 第4ラウンド | 🏟️ | Elazı
+ ğspor 🇹🇷
+DESCRIPTION:キックオフ: 11:30 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241204-menemen-elaz-gspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241204T103000Z
+DTEND:20241204T121500Z
+SUMMARY:Menemen 3-0 Elazığspor
+DESCRIPTION:トルコカップ
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-menemen-mke-ankaragucu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:MENEMEN | トルコカップ | 第5ラウンド | 🏟️ | MKE Ank
+ aragücü 🇹🇷
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241218-menemen-mke-ankaragucu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241218T150000Z
+DTEND:20241218T164500Z
+SUMMARY:Menemen 2-3 MKE Ankaragücü
+DESCRIPTION:トルコカップ
+LOCATION:Menemen İlçe\, Izmir
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261028-menemen-karacabey-belediyespor-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:MENEMEN | トルコカップ | 第3ラウンド | 🏟️ | Karacab
@@ -18,7 +113,7 @@ DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · トルコカップ\n
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-menemen-karacabey-belediyespor@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Menemen 0-1 Karacabey Belediyespor

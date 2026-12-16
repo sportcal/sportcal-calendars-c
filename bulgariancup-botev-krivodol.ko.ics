@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Botev Krivodol · 불가리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101026-botev-krivodol-lyubimetz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101026
+DTEND;VALUE=DATE:20101027
+SUMMARY:BOTEV KRIVODOL | 불가리아컵 | 첫 번째 라운드 | 🏟️ |
+  Lyubimetz 🇧🇬
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 불가리아컵\n경기장:
+  Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101026-botev-krivodol-lyubimetz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101026T110000Z
+DTEND:20101026T124500Z
+SUMMARY:Botev Krivodol 3-1 Lyubimetz
+DESCRIPTION:불가리아컵
+LOCATION:Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-botev-krivodol-kom-minyor-berkovitsa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:BOTEV KRIVODOL | 불가리아컵 | 두 번째 라운드 | 🏟️ |
+  Kom-Minyor Berkovitsa 🇧🇬
+DESCRIPTION:킥오프: 12:30 (Europe/Madrid) · 불가리아컵\n경기장:
+  Lokomotiv\, Mezdra
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-botev-krivodol-kom-minyor-berkovitsa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Botev Krivodol 0-2 Kom-Minyor Berkovitsa
+DESCRIPTION:불가리아컵
+LOCATION:Lokomotiv\, Mezdra
+END:VEVENT
+END:VCALENDAR

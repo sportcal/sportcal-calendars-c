@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SFC Stern · महिला डीएफबी-पोका
+ ल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SFC STERN | महिला डीएफबी-पोकाल | 
+ पहला दौर | ✈️ | SV Union Meppen 🇩🇪
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Waldstadion 
+ Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20150823-sv-union-meppen-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150823T090000Z
+DTEND:20150823T104500Z
+SUMMARY:SV Union Meppen 6-0 SFC Stern
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Waldstadion Meppen-Esterfeld\, Meppen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:SFC STERN | महिला डीएफबी-पोकाल | 
+ पहला दौर | ✈️ | Grün-Weiss Brieselang 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Fichte-Sport
+ platz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-grun-weiss-brieselang-sfc-stern@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230813T120000Z
+DTEND:20230813T134500Z
+SUMMARY:Grün-Weiss Brieselang 0-1 SFC Stern
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Fichte-Sportplatz\, Brieselang
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230909
+DTEND;VALUE=DATE:20230910
+SUMMARY:SFC STERN | महिला डीएफबी-पोकाल | 
+ दूसरा दौर | 🏟️ | 1. FC Köln 🇩🇪
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Stadion Lich
+ terfelde\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230909-sfc-stern-1-fc-koln@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230909T110000Z
+DTEND:20230909T124500Z
+SUMMARY:SFC Stern 0-10 1. FC Köln
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Stadion Lichterfelde\, Berlin
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gurten · 奥地利杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20170715-vfb-hohenems-gurten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170715
+DTEND;VALUE=DATE:20170716
+SUMMARY:GURTEN | 奥地利杯 | 第一轮 | ✈️ | VfB Hohenems 🇦🇹
+DESCRIPTION:开赛: 11:00 (Europe/Madrid) · 奥地利杯\n球场: Herrenri
+ edstadion\, Hohenems
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170715-vfb-hohenems-gurten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170715T090000Z
+DTEND:20170715T104500Z
+SUMMARY:VfB Hohenems 3-4 Gurten
+DESCRIPTION:奥地利杯
+LOCATION:Herrenriedstadion\, Hohenems
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-gurten-rheindorf-altach-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GURTEN | 奥地利杯 | 第二轮 | 🏟️ | Rheindorf Altach 🇦
+ 🇹
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 奥地利杯\n球场: Park21-A
+ rena Gurten\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170920-gurten-rheindorf-altach@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T100000Z
+DTEND:20170920T114500Z
+SUMMARY:Gurten 3-4 Rheindorf Altach
+DESCRIPTION:奥地利杯
+LOCATION:Park21-Arena Gurten\, Gurten
+END:VEVENT
+END:VCALENDAR

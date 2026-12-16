@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VV Smitshoek · 荷兰杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20240903-vv-smitshoek-fc-lisse-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:VV SMITSHOEK | 荷兰杯 | 第一预赛轮 | 🏟️ | FC Lisse 
+ 🇳🇱
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 荷兰杯\n球场: Sportpark S
+ mitshoek\, Barendrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-vv-smitshoek-fc-lisse@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T180000Z
+DTEND:20240903T194500Z
+SUMMARY:VV Smitshoek 1-1 FC Lisse
+DESCRIPTION:荷兰杯\nFC Lisse won 4–2 on penalties.
+LOCATION:Sportpark Smitshoek\, Barendrecht
+END:VEVENT
+END:VCALENDAR

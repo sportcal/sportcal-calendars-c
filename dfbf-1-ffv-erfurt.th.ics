@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:1. FFV Erfurt · เดเอฟเบโพคาลหญิ
+ ง
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20230813-1-ffv-erfurt-mainz-05-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230813
+DTEND;VALUE=DATE:20230814
+SUMMARY:1. FFV ERFURT | เดเอฟเบโพคาลหญิง | 
+ รอบแรก | 🏟️ | Mainz 05 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง\nสนาม: Sportforum Johannes
+ platz\, Erfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20230813-1-ffv-erfurt-mainz-05@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230813T120000Z
+DTEND:20230813T134500Z
+SUMMARY:1. FFV Erfurt 0-1 Mainz 05
+DESCRIPTION:เดเอฟเบโพคาลหญิง
+LOCATION:Sportforum Johannesplatz\, Erfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-sc-siegelbach-1-ffv-erfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:1. FFV ERFURT | เดเอฟเบโพคาลหญิง | 
+ รอบแรก | ✈️ | SC Siegelbach 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 13:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง\nสนาม: Sportanlage Siegelb
+ ach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240818-sc-siegelbach-1-ffv-erfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240818T113000Z
+DTEND:20240818T131500Z
+SUMMARY:SC Siegelbach 2-5 1. FFV Erfurt
+DESCRIPTION:เดเอฟเบโพคาลหญิง
+LOCATION:Sportanlage Siegelbach\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240911-1-ffv-erfurt-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240911
+DTEND;VALUE=DATE:20240912
+SUMMARY:1. FFV ERFURT | เดเอฟเบโพคาลหญิง | 
+ รอบที่สอง | 🏟️ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง\nสนาม: Steigerwaldstadion\
+ , Erfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20240911-1-ffv-erfurt-eintracht-frankfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240911T163000Z
+DTEND:20240911T181500Z
+SUMMARY:1. FFV Erfurt 0-10 Eintracht Frankfurt
+DESCRIPTION:เดเอฟเบโพคาลหญิง
+LOCATION:Steigerwaldstadion\, Erfurt
+END:VEVENT
+END:VCALENDAR

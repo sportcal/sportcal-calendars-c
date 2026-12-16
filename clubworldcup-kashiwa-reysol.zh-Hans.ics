@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kashiwa Reysol · 世俱杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111208
+DTEND;VALUE=DATE:20111209
+SUMMARY:KASHIWA REYSOL | 世俱杯 | Play-off for quarter-finals | 🏟️ 
+ | Auckland City
+DESCRIPTION:开赛: 11:45 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111208-kashiwa-reysol-auckland-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111208T104500Z
+DTEND:20111208T123000Z
+SUMMARY:Kashiwa Reysol 2-0 Auckland City
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111211
+DTEND;VALUE=DATE:20111212
+SUMMARY:KASHIWA REYSOL | 世俱杯 | 四分之一决赛 | 🏟️ | Monterr
+ ey
+DESCRIPTION:开赛: 11:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111211-kashiwa-reysol-monterrey@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111211T103000Z
+DTEND:20111211T121500Z
+SUMMARY:Kashiwa Reysol 1-1 Monterrey
+DESCRIPTION:FIFA俱乐部世界杯\nKashiwa Reysol won 4–3 on penalties.
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111214
+DTEND;VALUE=DATE:20111215
+SUMMARY:KASHIWA REYSOL | 世俱杯 | 半决赛 | 🏟️ | Santos
+DESCRIPTION:开赛: 11:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111214-kashiwa-reysol-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111214T103000Z
+DTEND:20111214T121500Z
+SUMMARY:Kashiwa Reysol 1-3 Santos
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Toyota Stadium\, Toyota
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111218
+DTEND;VALUE=DATE:20111219
+SUMMARY:KASHIWA REYSOL | 世俱杯 | Match for third place | 🏟️ | Al-S
+ add
+DESCRIPTION:开赛: 08:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20111218-kashiwa-reysol-al-sadd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111218T073000Z
+DTEND:20111218T091500Z
+SUMMARY:Kashiwa Reysol 0-0 Al-Sadd
+DESCRIPTION:FIFA俱乐部世界杯\nAl-Sadd won 5–3 on penalties.
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+END:VCALENDAR

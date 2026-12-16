@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:VV Kolping Boys · เคเอ็นวีบี เบเก
+ อร์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20240903-rksv-hbc-vv-kolping-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:VV KOLPING BOYS | เคเอ็นวีบี เบเกอร
+ ์ | รอบเบื้องต้นแรก | ✈️ | RKSV HBC 
+ 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark De To
+ ekomst\, Heemstede
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-rksv-hbc-vv-kolping-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T180000Z
+DTEND:20240903T194500Z
+SUMMARY:RKSV HBC 3-3 VV Kolping Boys
+DESCRIPTION:เคเอ็นวีบี เบเกอร์\nVV Kolpin
+ g Boys won 6–5 on penalties.
+LOCATION:Sportpark De Toekomst\, Heemstede
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240925-afc-ajax-amateurs-vv-kolping-boys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240925
+DTEND;VALUE=DATE:20240926
+SUMMARY:VV KOLPING BOYS | เคเอ็นวีบี เบเกอร
+ ์ | รอบเบื้องต้นที่สอง | ✈️ | AF
+ C Ajax (amateurs) 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: Sportpark De To
+ ekomst\, Duivendrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240925-afc-ajax-amateurs-vv-kolping-boys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240925T180000Z
+DTEND:20240925T194500Z
+SUMMARY:AFC Ajax (amateurs) 1-2 VV Kolping Boys
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:Sportpark De Toekomst\, Duivendrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20241029-vv-kolping-boys-fc-groningen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:VV KOLPING BOYS | เคเอ็นวีบี เบเกอร
+ ์ | รอบแรก | 🏟️ | FC Groningen 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · เคเ
+ อ็นวีบี เบเกอร์\nสนาม: AFAS Traningsco
+ mplex\, Wijdewormer
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20241029-vv-kolping-boys-fc-groningen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T200000Z
+DTEND:20241029T214500Z
+SUMMARY:VV Kolping Boys 1-5 FC Groningen
+DESCRIPTION:เคเอ็นวีบี เบเกอร์
+LOCATION:AFAS Traningscomplex\, Wijdewormer
+END:VEVENT
+END:VCALENDAR

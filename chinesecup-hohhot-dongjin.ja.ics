@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hohhot Dongjin · FAカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130602-hohhot-dongjin-shanghai-zobon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130602
+DTEND;VALUE=DATE:20130603
+SUMMARY:HOHHOT DONGJIN | FAカップ | 第2ラウンド | 🏟️ | Shangha
+ i Zobon 🇨🇳
+DESCRIPTION:キックオフ: 10:00 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Hohhot City Stadium\, Hohhot
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-hohhot-dongjin-shanghai-zobon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130602T080000Z
+DTEND:20130602T094500Z
+SUMMARY:Hohhot Dongjin 2-0 Shanghai Zobon
+DESCRIPTION:中国FAカップ
+LOCATION:Hohhot City Stadium\, Hohhot
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-changchun-yatai-hohhot-dongjin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130627
+DTEND;VALUE=DATE:20130628
+SUMMARY:HOHHOT DONGJIN | FAカップ | 第3ラウンド | ✈️ | Changchu
+ n Yatai 🇨🇳
+DESCRIPTION:キックオフ: 13:30 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Development Area Stadium\, Changchun
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130627-changchun-yatai-hohhot-dongjin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130627T113000Z
+DTEND:20130627T131500Z
+SUMMARY:Changchun Yatai 2-0 Hohhot Dongjin
+DESCRIPTION:中国FAカップ
+LOCATION:Development Area Stadium\, Changchun
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140407-tongji-university-hohhot-dongjin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140407
+DTEND;VALUE=DATE:20140408
+SUMMARY:HOHHOT DONGJIN | FAカップ | 第1ラウンド | ✈️ | Tongji U
+ niversity 🇨🇳
+DESCRIPTION:キックオフ: 09:00 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Century Park Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140407-tongji-university-hohhot-dongjin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140407T070000Z
+DTEND:20140407T084500Z
+SUMMARY:Tongji University 2-5 Hohhot Dongjin
+DESCRIPTION:中国FAカップ
+LOCATION:Century Park Stadium\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-guangdong-sunray-cave-hohhot-dongjin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:HOHHOT DONGJIN | FAカップ | 第2ラウンド | ✈️ | Guangdon
+ g Sunray Cave 🇨🇳
+DESCRIPTION:キックオフ: 09:30 (Europe/Madrid) · 中国FAカップ\n
+ スタジアム: Dongguan Nancheng Sports Park Stadium\, Dongguan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-guangdong-sunray-cave-hohhot-dongjin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T073000Z
+DTEND:20140424T091500Z
+SUMMARY:Guangdong Sunray Cave 2-0 Hohhot Dongjin
+DESCRIPTION:中国FAカップ
+LOCATION:Dongguan Nancheng Sports Park Stadium\, Dongguan
+END:VEVENT
+END:VCALENDAR

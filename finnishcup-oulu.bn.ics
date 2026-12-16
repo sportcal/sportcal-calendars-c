@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oulu · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20230705-ktp-oulu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230705
+DTEND;VALUE=DATE:20230706
+SUMMARY:OULU | ফিনল্যান্ড কাপ | কোয়া
+ র্টার-ফাইনাল | ✈️ | KTP 🇫🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Arto Tolsa Areena\, K
+ otka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230705-ktp-oulu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230705T153000Z
+DTEND:20230705T171500Z
+SUMMARY:KTP 1-2 Oulu
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Arto Tolsa Areena\, Kotka
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230823-ilves-oulu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:OULU | ফিনল্যান্ড কাপ | সেমি-ফ
+ াইনাল | ✈️ | Ilves 🇫🇮
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Ratina Stadium\, Tamp
+ ere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230823-ilves-oulu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230823T140000Z
+DTEND:20230823T154500Z
+SUMMARY:Ilves 1-0 Oulu
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Ratina Stadium\, Tampere
+END:VEVENT
+END:VCALENDAR

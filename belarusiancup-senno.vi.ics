@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Senno · Cúp Belarus
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20210508-senno-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:SENNO | Cúp Belarus | Vòng sơ loại | 🏟️ | Polotsk 🇧
+ 🇾
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Belarus
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-senno-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Senno 4-2 Polotsk
+DESCRIPTION:Cúp Belarus
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-gorodok-lions-senno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:SENNO | Cúp Belarus | Vòng thứ nhất | ✈️ | Gorodok Lions 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Belarus
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-gorodok-lions-senno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T110000Z
+DTEND:20210523T124500Z
+SUMMARY:Gorodok Lions 0-1 Senno
+DESCRIPTION:Cúp Belarus
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-senno-lokomotiv-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:SENNO | Cúp Belarus | Vòng thứ hai | 🏟️ | Lokomotiv Gomel 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: City Stadium\, Senno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-senno-lokomotiv-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T100000Z
+DTEND:20210529T114500Z
+SUMMARY:Senno 1-6 Lokomotiv Gomel
+DESCRIPTION:Cúp Belarus
+LOCATION:City Stadium\, Senno
+END:VEVENT
+END:VCALENDAR

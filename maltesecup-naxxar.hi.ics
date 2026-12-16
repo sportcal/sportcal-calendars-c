@@ -1,0 +1,102 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Naxxar · माल्टा कप
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20171202-naxxar-floriana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:NAXXAR | माल्टा कप | तीसरा दौर | 
+ 🏟️ | Floriana 🇲🇹
+DESCRIPTION:किकऑफ़: 16:15 (Europe/Madrid) · माल्टा
+  कप\nस्टेडियम: Hibernians Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20171202-naxxar-floriana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171202T151500Z
+DTEND:20171202T170000Z
+SUMMARY:Naxxar 3-1 Floriana
+DESCRIPTION:माल्टा कप
+LOCATION:Hibernians Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180120-balzan-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:NAXXAR | माल्टा कप | चौथा दौर | ✈
+ ️ | Balzan 🇲🇹
+DESCRIPTION:किकऑफ़: 16:15 (Europe/Madrid) · माल्टा
+  कप\nस्टेडियम: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180120-balzan-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T151500Z
+DTEND:20180120T170000Z
+SUMMARY:Balzan 2-0 Naxxar
+DESCRIPTION:माल्टा कप
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250110-naxxar-melita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250110
+DTEND;VALUE=DATE:20250111
+SUMMARY:NAXXAR | माल्टा कप | राउंड ऑफ़ 32 |
+  🏟️ | Melita 🇲🇹
+DESCRIPTION:माल्टा कप\nस्टेडियम: Centenary 
+ Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250110-naxxar-melita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250110
+DTEND;VALUE=DATE:20250111
+SUMMARY:Naxxar 4-2 Melita
+DESCRIPTION:माल्टा कप
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250206-zurrieq-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:NAXXAR | माल्टा कप | राउंड ऑफ़ 16 |
+  ✈️ | Żurrieq 🇲🇹
+DESCRIPTION:माल्टा कप
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250206-zurrieq-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:Żurrieq 0-4 Naxxar
+DESCRIPTION:माल्टा कप
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250306-hibernians-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:NAXXAR | माल्टा कप | क्वार्टर फ
+ ाइनल | ✈️ | Hibernians 🇲🇹
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · माल्टा
+  कप\nस्टेडियम: Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250306-hibernians-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250306T180000Z
+DTEND:20250306T194500Z
+SUMMARY:Hibernians 2-0 Naxxar
+DESCRIPTION:माल्टा कप
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

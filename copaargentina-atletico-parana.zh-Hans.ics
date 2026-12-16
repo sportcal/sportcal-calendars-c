@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Atlético Paraná · 阿根廷杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-parana-atletico-adelante-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Regional Preliminary Round I | 
+ 🏟️ | Atlético Adelante 🇦🇷
+DESCRIPTION:阿根廷杯\n球场: Pedro Mutio\, Paraná\, Pcia. de Entre R
+ íos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131030-atletico-parana-atletico-adelante@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:Atlético Paraná 0-1 Atlético Adelante
+DESCRIPTION:阿根廷杯
+LOCATION:Pedro Mutio\, Paraná\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-atletico-parana-textil-mandiyu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141022
+DTEND;VALUE=DATE:20141023
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round I | 🏟️ | Textil Mandi
+ yú 🇦🇷
+DESCRIPTION:开赛: 22:00 (Europe/Madrid) · 阿根廷杯\n球场: Pedro Mu
+ tio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141022-atletico-parana-textil-mandiyu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141022T200000Z
+DTEND:20141022T214500Z
+SUMMARY:Atlético Paraná 1-0 Textil Mandiyú
+DESCRIPTION:阿根廷杯
+LOCATION:Pedro Mutio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-gimnasia-y-esgrima-cdu-atletico-parana-dia@sport
+ cal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round II | ✈️ | Gimnasia y E
+ sgrima (CdU) 🇦🇷
+DESCRIPTION:开赛: 01:15 (Europe/Madrid) · 阿根廷杯\n球场: Manuel y
+  Ramón Núñez\, Concepción del Uruguay\, Pcia. de Entre Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-gimnasia-y-esgrima-cdu-atletico-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141106T001500Z
+DTEND:20141106T020000Z
+SUMMARY:Gimnasia y Esgrima (CdU) 0-0 Atlético Paraná
+DESCRIPTION:阿根廷杯\nGimnasia y Esgrima (CdU) won 10–9 on penalties.
+LOCATION:Manuel y Ramón Núñez\, Concepción del Uruguay\, Pcia. de Entre
+  Ríos
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160518-union-atletico-parana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160518
+DTEND;VALUE=DATE:20160519
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | 64强赛 | ✈️ | Unión 🇦
+ 🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160518-union-atletico-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160518T001000Z
+DTEND:20160518T015500Z
+SUMMARY:Unión 1-1 Atlético Paraná
+DESCRIPTION:阿根廷杯\nUnión won 4–3 on penalties.
+LOCATION:Estadio Nuevo Monumental\, Rafaela\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190117-atletico-parana-sportivo-las-parejas-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190117
+DTEND;VALUE=DATE:20190118
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round I - 首回合 | 🏟️ | 
+ Sportivo Las Parejas 🇦🇷
+DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 阿根廷杯\n球场: Pedro Mu
+ tio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190117-atletico-parana-sportivo-las-parejas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190117T000000Z
+DTEND:20190117T014500Z
+SUMMARY:Atlético Paraná 1-0 Sportivo Las Parejas
+DESCRIPTION:阿根廷杯
+LOCATION:Pedro Mutio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190121-sportivo-las-parejas-atletico-parana-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190121
+DTEND;VALUE=DATE:20190122
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round I - 次回合 | ✈️ | S
+ portivo Las Parejas 🇦🇷
+DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 阿根廷杯\n球场: La Forta
+ leza del Lobo\, Las Parejas\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190121-sportivo-las-parejas-atletico-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190121T000000Z
+DTEND:20190121T014500Z
+SUMMARY:Sportivo Las Parejas 1-1 Atlético Paraná
+DESCRIPTION:阿根廷杯
+LOCATION:La Fortaleza del Lobo\, Las Parejas\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190124-atletico-parana-defensores-de-belgrano-vr-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190124
+DTEND;VALUE=DATE:20190125
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round II - 首回合 | 🏟️ |
+  Defensores de Belgrano (VR) 🇦🇷
+DESCRIPTION:开赛: 01:00 (Europe/Madrid) · 阿根廷杯\n球场: Pedro Mu
+ tio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190124-atletico-parana-defensores-de-belgrano-vr@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20190124T000000Z
+DTEND:20190124T014500Z
+SUMMARY:Atlético Paraná 1-1 Defensores de Belgrano (VR)
+DESCRIPTION:阿根廷杯
+LOCATION:Pedro Mutio\, Paraná\, Pcia. de Entre Rios
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190127-defensores-de-belgrano-vr-atletico-parana-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190127
+DTEND;VALUE=DATE:20190128
+SUMMARY:ATLÉTICO PARANÁ | 阿根廷杯 | Round II - 次回合 | ✈️ | 
+ Defensores de Belgrano (VR) 🇦🇷
+DESCRIPTION:开赛: 22:00 (Europe/Madrid) · 阿根廷杯\n球场: Salomón
+  Boeseldín\, Villa Ramallo\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190127-defensores-de-belgrano-vr-atletico-parana@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20190127T210000Z
+DTEND:20190127T224500Z
+SUMMARY:Defensores de Belgrano (VR) 0-0 Atlético Paraná
+DESCRIPTION:阿根廷杯
+LOCATION:Salomón Boeseldín\, Villa Ramallo\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

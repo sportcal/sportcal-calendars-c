@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karavas · Cúp Hy Lạp
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20210905-aris-souda-karavas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210905
+DTEND;VALUE=DATE:20210906
+SUMMARY:KARAVAS | Cúp Hy Lạp | Qualifying rounds | ✈️ | Aris Souda 
+ 🇬🇷
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Hy Lạp\nSâ
+ n vận động: Souda National Stadium\, Souda
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210905-aris-souda-karavas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210905T140000Z
+DTEND:20210905T154500Z
+SUMMARY:Aris Souda 3-0 Karavas
+DESCRIPTION:Cúp Hy Lạp
+LOCATION:Souda National Stadium\, Souda
+END:VEVENT
+END:VCALENDAR

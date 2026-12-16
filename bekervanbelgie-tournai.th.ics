@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tournai · เบลเยียมคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-tournai-sint-truidense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:TOURNAI | เบลเยียมคัพ | รอบที่ 6 
+ | 🏟️ | Sint-Truidense 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Stade Luc Varenne\, Tournai
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101027-tournai-sint-truidense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T193000Z
+DTEND:20101027T211500Z
+SUMMARY:Tournai 2-1 Sint-Truidense
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Stade Luc Varenne\, Tournai
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101110-lierse-tournai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:TOURNAI | เบลเยียมคัพ | รอบที่ 7 
+ | ✈️ | Lierse 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20101110-lierse-tournai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101110T193000Z
+DTEND:20101110T211500Z
+SUMMARY:Lierse 4-1 Tournai
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+END:VCALENDAR

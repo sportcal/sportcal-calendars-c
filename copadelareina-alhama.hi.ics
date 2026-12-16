@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alhama · कोपा दे ला रेना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20251105-sport-extremadura-alhama-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:ALHAMA | कोपा दे ला रेना | तीसरा 
+ दौर | ✈️ | Sport Extremadura 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: El Vivero\, Badajoz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-sport-extremadura-alhama@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251105T180000Z
+DTEND:20251105T194500Z
+SUMMARY:Sport Extremadura 1-2 Alhama
+DESCRIPTION:कोपा दे ला रेना
+LOCATION:El Vivero\, Badajoz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251221-alhama-atletico-madrid-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:ALHAMA | कोपा दे ला रेना | राउंड 
+ ऑफ़ 16 | 🏟️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Complejo Deportivo Guad
+ alentín\, Alhama de Murcia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251221-alhama-atletico-madrid@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T180000Z
+DTEND:20251221T194500Z
+SUMMARY:Alhama 1-1 Atlético de Madrid
+DESCRIPTION:कोपा दे ला रेना\nAtlético de Madrid wo
+ n 5–4 on penalties.
+LOCATION:Complejo Deportivo Guadalentín\, Alhama de Murcia
+END:VEVENT
+END:VCALENDAR

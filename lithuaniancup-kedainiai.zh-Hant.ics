@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kėdainiai · 立陶宛盃
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170526-kedainiai-vilniaus-vytis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170526
+DTEND;VALUE=DATE:20170527
+SUMMARY:KĖDAINIAI | 立陶宛盃 | 32強賽 | 🏟️ | Vilniaus Vytis 
+ 🇱🇹
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 立陶宛盃\n球場: Kėdaini
+ ai Stadium second pitch\, Kėdainiai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170526-kedainiai-vilniaus-vytis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170526T163000Z
+DTEND:20170526T181500Z
+SUMMARY:Kėdainiai 1-7 Vilniaus Vytis
+DESCRIPTION:立陶宛盃
+LOCATION:Kėdainiai Stadium second pitch\, Kėdainiai\, Lithuania
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,411 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spartans · স্কটিশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:scottishcup-20111022-culter-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111022
+DTEND;VALUE=DATE:20111023
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Culter 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Crombie Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20111022-culter-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111022T140000Z
+DTEND:20111022T154500Z
+SUMMARY:Culter 0-2 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Crombie Park
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120825-spartans-wick-academy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120825
+DTEND;VALUE=DATE:20120826
+SUMMARY:SPARTANS | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Wick Academy 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20120825-spartans-wick-academy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120825T140000Z
+DTEND:20120825T154500Z
+SUMMARY:Spartans 0-2 Wick Academy
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130914-edinburgh-university-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130914
+DTEND;VALUE=DATE:20130915
+SUMMARY:SPARTANS | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | ✈️ | Edinburgh University 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: East Peffermill\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20130914-edinburgh-university-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130914T140000Z
+DTEND:20130914T154500Z
+SUMMARY:Edinburgh University 0-2 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:East Peffermill\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-albion-rovers-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131005
+DTEND;VALUE=DATE:20131006
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Albion Rovers 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Cliftonhill Stadium\, Coatbridg
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20131005-albion-rovers-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131005T140000Z
+DTEND:20131005T154500Z
+SUMMARY:Albion Rovers 1-0 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Cliftonhill Stadium\, Coatbridge
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-spartans-east-kilbride-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141004
+DTEND;VALUE=DATE:20141005
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | East Kilbride 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141004-spartans-east-kilbride@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141004T140000Z
+DTEND:20141004T154500Z
+SUMMARY:Spartans 3-3 East Kilbride
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141011-east-kilbride-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141011
+DTEND;VALUE=DATE:20141012
+SUMMARY:SPARTANS | স্কটিশ কাপ | Replays | ✈️ | East K
+ ilbride 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: K Park\, East Kilbride
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141011-east-kilbride-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141011T130000Z
+DTEND:20141011T144500Z
+SUMMARY:East Kilbride 1-5 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:K Park\, East Kilbride
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-spartans-clyde-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141101
+DTEND;VALUE=DATE:20141102
+SUMMARY:SPARTANS | স্কটিশ কাপ | তৃতীয় রা
+ উন্ড | 🏟️ | Clyde 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141101-spartans-clyde@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141101T150000Z
+DTEND:20141101T164500Z
+SUMMARY:Spartans 2-0 Clyde
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-spartans-greenock-morton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141129
+DTEND;VALUE=DATE:20141130
+SUMMARY:SPARTANS | স্কটিশ কাপ | চতুর্থ রা
+ উন্ড | 🏟️ | Greenock Morton 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20141129-spartans-greenock-morton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141129T150000Z
+DTEND:20141129T164500Z
+SUMMARY:Spartans 2-1 Greenock Morton
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150207-spartans-berwick-rangers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150207
+DTEND;VALUE=DATE:20150208
+SUMMARY:SPARTANS | স্কটিশ কাপ | পঞ্চম রাউ
+ ন্ড | 🏟️ | Berwick Rangers 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150207-spartans-berwick-rangers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150207T150000Z
+DTEND:20150207T164500Z
+SUMMARY:Spartans 1-1 Berwick Rangers
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150217-berwick-rangers-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150217
+DTEND;VALUE=DATE:20150218
+SUMMARY:SPARTANS | স্কটিশ কাপ | Replay | ✈️ | Berwick
+  Rangers 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Shielfield Park\, Berwick-upon-
+ Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150217-berwick-rangers-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150217T200000Z
+DTEND:20150217T214500Z
+SUMMARY:Berwick Rangers 1-0 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Shielfield Park\, Berwick-upon-Tweed
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150926-spartans-coldstream-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150926
+DTEND;VALUE=DATE:20150927
+SUMMARY:SPARTANS | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Coldstream 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20150926-spartans-coldstream@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150926T140000Z
+DTEND:20150926T154500Z
+SUMMARY:Spartans 5-1 Coldstream
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-elgin-city-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151024
+DTEND;VALUE=DATE:20151025
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Elgin City 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20151024-elgin-city-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151024T140000Z
+DTEND:20151024T154500Z
+SUMMARY:Elgin City 1-0 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Borough Briggs\, Elgin
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-huntly-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161022
+DTEND;VALUE=DATE:20161023
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Huntly 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Christie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161022-huntly-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161022T140000Z
+DTEND:20161022T154500Z
+SUMMARY:Huntly 0-2 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Christie Park\, Huntly
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-st-mirren-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:SPARTANS | স্কটিশ কাপ | তৃতীয় রা
+ উন্ড | ✈️ | St Mirren 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20161129-st-mirren-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161129T200000Z
+DTEND:20161129T214500Z
+SUMMARY:St Mirren 5-1 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:St Mirren Park\, Paisley
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170922-spartans-vale-of-leithen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170922
+DTEND;VALUE=DATE:20170923
+SUMMARY:SPARTANS | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Vale of Leithen 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20170922-spartans-vale-of-leithen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170922T184500Z
+DTEND:20170922T203000Z
+SUMMARY:Spartans 3-0 Vale of Leithen
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-spartans-clachnacuddin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171014
+DTEND;VALUE=DATE:20171015
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | Clachnacuddin 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171014-spartans-clachnacuddin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171014T140000Z
+DTEND:20171014T154500Z
+SUMMARY:Spartans 5-0 Clachnacuddin
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-spartans-fraserburgh-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171118
+DTEND;VALUE=DATE:20171119
+SUMMARY:SPARTANS | স্কটিশ কাপ | তৃতীয় রা
+ উন্ড | 🏟️ | Fraserburgh 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20171118-spartans-fraserburgh@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171118T150000Z
+DTEND:20171118T164500Z
+SUMMARY:Spartans 1-2 Fraserburgh
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-east-kilbride-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181020
+DTEND;VALUE=DATE:20181021
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | East Kilbride 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: K-Park Training Academy\, East 
+ Kilbride
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20181020-east-kilbride-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181020T140000Z
+DTEND:20181020T154500Z
+SUMMARY:East Kilbride 3-1 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:K-Park Training Academy\, East Kilbride
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190921-spartans-deveronvale-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190921
+DTEND;VALUE=DATE:20190922
+SUMMARY:SPARTANS | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Deveronvale 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190921-spartans-deveronvale@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190921T140000Z
+DTEND:20190921T154500Z
+SUMMARY:Spartans 1-1 Deveronvale
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190930-deveronvale-spartans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190930
+DTEND;VALUE=DATE:20191001
+SUMMARY:SPARTANS | স্কটিশ কাপ | Replays | ✈️ | Devero
+ nvale 🇬🇧
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Princess Royal Park\, Banff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20190930-deveronvale-spartans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190930T190000Z
+DTEND:20190930T204500Z
+SUMMARY:Deveronvale 1-2 Spartans
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Princess Royal Park\, Banff
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-spartans-queen-s-park-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191019
+DTEND;VALUE=DATE:20191020
+SUMMARY:SPARTANS | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | Queen's Park 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Ainslie Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20191019-spartans-queen-s-park@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191019T140000Z
+DTEND:20191019T154500Z
+SUMMARY:Spartans 0-2 Queen's Park
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Ainslie Park\, Edinburgh
+END:VEVENT
+END:VCALENDAR

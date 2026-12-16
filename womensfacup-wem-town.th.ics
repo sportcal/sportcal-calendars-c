@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wem Town · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20201220-wem-town-boldmere-st-michaels-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201220
+DTEND;VALUE=DATE:20201221
+SUMMARY:WEM TOWN | เอฟเอคัพหญิง | First round prope
+ r | 🏟️ | Boldmere St Michaels 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Oakengates 
+ Leisure Centre\, Telford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20201220-wem-town-boldmere-st-michaels@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201220
+DTEND;VALUE=DATE:20201221
+SUMMARY:Wem Town 4-3 Boldmere St Michaels
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Oakengates Leisure Centre\, Telford
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-stoke-city-wem-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:WEM TOWN | เอฟเอคัพหญิง | Second round prop
+ er | ✈️ | Stoke City 🇬🇧
+DESCRIPTION:รอยืนยันเวลา · เอฟเอคั
+ พหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210404-stoke-city-wem-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:Stoke City - Wem Town · TBD
+DESCRIPTION:ยังไม่ยืนยัน: เวลาเริ่
+ มแข่งยังไม่เป็นทางการ · เอ
+ ฟเอคัพหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-middlesbrough-wem-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:WEM TOWN | เอฟเอคัพหญิง | Third round prope
+ r | ✈️ | Middlesbrough 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Bedford Ter
+ race\, Billingham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20210411-middlesbrough-wem-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210411
+DTEND;VALUE=DATE:20210412
+SUMMARY:Middlesbrough 4-0 Wem Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Bedford Terrace\, Billingham
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-lye-town-wem-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:WEM TOWN | เอฟเอคัพหญิง | First round prope
+ r | ✈️ | Lye Town 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: The Sports 
+ Ground\, Lye
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-lye-town-wem-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Lye Town 1-4 Wem Town
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:The Sports Ground\, Lye
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-wem-town-nottingham-forest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:WEM TOWN | เอฟเอคัพหญิง | Second round prop
+ er | 🏟️ | Nottingham Forest 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Butler Spor
+ ts Centre\, Wem
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221127-wem-town-nottingham-forest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221127
+DTEND;VALUE=DATE:20221128
+SUMMARY:Wem Town 1-5 Nottingham Forest
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Butler Sports Centre\, Wem
+END:VEVENT
+END:VCALENDAR

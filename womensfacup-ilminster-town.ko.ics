@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ilminster Town · 여자 FA컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20211114-ilminster-town-sherborne-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:ILMINSTER TOWN | 여자 FA컵 | First round proper | 🏟️ | Sher
+ borne Town 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: The Recreation Ground\, Ilminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211114-ilminster-town-sherborne-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211114
+DTEND;VALUE=DATE:20211115
+SUMMARY:Ilminster Town 3-0 Sherborne Town
+DESCRIPTION:여자 FA컵
+LOCATION:The Recreation Ground\, Ilminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-ilminster-town-southampton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:ILMINSTER TOWN | 여자 FA컵 | Second round proper | 🏟️ | Sou
+ thampton 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Archie Gooch Pavilion\, Ilminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20211128-ilminster-town-southampton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211128
+DTEND;VALUE=DATE:20211129
+SUMMARY:Ilminster Town 0-7 Southampton
+DESCRIPTION:여자 FA컵
+LOCATION:Archie Gooch Pavilion\, Ilminster
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231119-plymouth-argyle-ilminster-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:ILMINSTER TOWN | 여자 FA컵 | First round proper | ✈️ | Plymo
+ uth Argyle 🇬🇧
+DESCRIPTION:여자 FA컵\n경기장: Home Park\, Milehouse
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20231119-plymouth-argyle-ilminster-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231119
+DTEND;VALUE=DATE:20231120
+SUMMARY:Plymouth Argyle 13-0 Ilminster Town
+DESCRIPTION:여자 FA컵
+LOCATION:Home Park\, Milehouse
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Banat Zrenjanin · सर्बियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20130904-rfk-novi-sad-banat-zrenjanin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130904
+DTEND;VALUE=DATE:20130905
+SUMMARY:BANAT ZRENJANIN | सर्बियाई कप | प्रार
+ ंभिक दौर | ✈️ | RFK Novi Sad 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion Detelinara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130904-rfk-novi-sad-banat-zrenjanin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130904T140000Z
+DTEND:20130904T154500Z
+SUMMARY:RFK Novi Sad 0-0 Banat Zrenjanin
+DESCRIPTION:सर्बियाई कप\nBanat Zrenjanin won 5–4 on p
+ enalties.
+LOCATION:Stadion Detelinara\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-radnicki-1923-banat-zrenjanin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:BANAT ZRENJANIN | सर्बियाई कप | राउंड
+  ऑफ़ 32 | ✈️ | Radnički 1923 🇷🇸
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · सर्बिय
+ ाई कप\nस्टेडियम: Stadion Čika Dača\, Kragujevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20130925-radnicki-1923-banat-zrenjanin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T140000Z
+DTEND:20130925T154500Z
+SUMMARY:Radnički 1923 1-0 Banat Zrenjanin
+DESCRIPTION:सर्बियाई कप
+LOCATION:Stadion Čika Dača\, Kragujevac
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viikingit/2 · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150214-gnistan-2-viikingit-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150214
+DTEND;VALUE=DATE:20150215
+SUMMARY:VIIKINGIT/2 | ถ้วย ฟินแลนด์ | รอบท
+ ี่สอง | ✈️ | Gnistan/2 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150214-gnistan-2-viikingit-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150214T143000Z
+DTEND:20150214T161500Z
+SUMMARY:Gnistan/2 0-5 Viikingit/2
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Tali halli TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-jfc-viikingit-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150228
+DTEND;VALUE=DATE:20150301
+SUMMARY:VIIKINGIT/2 | ถ้วย ฟินแลนด์ | รอบท
+ ี่สาม | ✈️ | JFC 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 08:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Myyrmäki Stadion\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150228-jfc-viikingit-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150228T073000Z
+DTEND:20150228T091500Z
+SUMMARY:JFC 1-5 Viikingit/2
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Myyrmäki Stadion\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150318-tups-viikingit-2-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150318
+DTEND;VALUE=DATE:20150319
+SUMMARY:VIIKINGIT/2 | ถ้วย ฟินแลนด์ | รอบท
+ ี่สี่ | ✈️ | TuPS 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Tuusula UK TN\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150318-tups-viikingit-2@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150318T183000Z
+DTEND:20150318T201500Z
+SUMMARY:TuPS 2-2 Viikingit/2
+DESCRIPTION:ถ้วย ฟินแลนด์\nViikingit/2 won 7–6 on
+  penalties.
+LOCATION:Tuusula UK TN\, Tuusula
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150327-viikingit-2-pk-35-vantaa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150327
+DTEND;VALUE=DATE:20150328
+SUMMARY:VIIKINGIT/2 | ถ้วย ฟินแลนด์ | รอบท
+ ี่ห้า | 🏟️ | PK-35 Vantaa 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Kartano TN\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150327-viikingit-2-pk-35-vantaa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150327T160000Z
+DTEND:20150327T174500Z
+SUMMARY:Viikingit/2 1-7 PK-35 Vantaa
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Kartano TN\, Helsinki
+END:VEVENT
+END:VCALENDAR

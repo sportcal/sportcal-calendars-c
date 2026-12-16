@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viljandi Tulevik · 爱沙尼亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20170411-viljandi-tulevik-tartu-tammeka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170411
+DTEND;VALUE=DATE:20170412
+SUMMARY:VILJANDI TULEVIK | 爱沙尼亚杯 | 四分之一决赛 | 🏟️ |
+  Tartu Tammeka 🇪🇪
+DESCRIPTION:爱沙尼亚杯\n球场: Viljandi kunstmuruväljak\, Viljandi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20170411-viljandi-tulevik-tartu-tammeka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170411
+DTEND;VALUE=DATE:20170412
+SUMMARY:Viljandi Tulevik 0-1 Tartu Tammeka
+DESCRIPTION:爱沙尼亚杯
+LOCATION:Viljandi kunstmuruväljak\, Viljandi
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180418-flora-u21-viljandi-tulevik-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:VILJANDI TULEVIK | 爱沙尼亚杯 | 四分之一决赛 | ✈️ | 
+ Flora U21 🇪🇪
+DESCRIPTION:爱沙尼亚杯\n球场: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20180418-flora-u21-viljandi-tulevik@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:Flora U21 7-3 Viljandi Tulevik
+DESCRIPTION:爱沙尼亚杯
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+END:VCALENDAR

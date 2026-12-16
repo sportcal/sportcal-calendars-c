@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Verlaine · 比利時盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:VERLAINE | 比利時盃 | 第五輪 | 🏟️ | Bambrugge 🇧🇪
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 比利時盃\n球場: Stade De
+ s Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-verlaine-bambrugge@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T180000Z
+DTEND:20190823T194500Z
+SUMMARY:Verlaine 1-1 Bambrugge
+DESCRIPTION:比利時盃\nVerlaine won 4–2 on penalties.
+LOCATION:Stade Des Six Bonniers\, Verlaine
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:VERLAINE | 比利時盃 | 第六輪 | ✈️ | Union SG 🇧🇪
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 比利時盃\n球場: Stade Jo
+ seph Marien\, Forest\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190925-union-sg-verlaine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T180000Z
+DTEND:20190925T194500Z
+SUMMARY:Union SG 3-0 Verlaine
+DESCRIPTION:比利時盃
+LOCATION:Stade Joseph Marien\, Forest\, Brussels
+END:VEVENT
+END:VCALENDAR

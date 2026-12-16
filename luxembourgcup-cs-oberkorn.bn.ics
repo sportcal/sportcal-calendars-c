@@ -7,8 +7,86 @@ X-WR-CALNAME:CS Oberkorn · লাক্সেমবার্গ কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:luxembourgcup-20240907-cs-oberkorn-norden-02-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:CS OBERKORN | লাক্সেমবার্গ কাপ | প
+ ্রথম রাউন্ড | 🏟️ | Norden 02 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20240907-cs-oberkorn-norden-02@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240907
+DTEND;VALUE=DATE:20240908
+SUMMARY:CS Oberkorn 1-0 Norden 02
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-cs-oberkorn-racing-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:CS OBERKORN | লাক্সেমবার্গ কাপ | দ
+ ্বিতীয় রাউন্ড | 🏟️ | Racing FC 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20241006-cs-oberkorn-racing-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241006
+DTEND;VALUE=DATE:20241007
+SUMMARY:CS Oberkorn 0-1 Racing FC
+DESCRIPTION:লাক্সেমবার্গ কাপ\nঅতিরি
+ ক্ত সময়ের পর।
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-bastendorf-47-cs-oberkorn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:CS OBERKORN | লাক্সেমবার্গ কাপ | প
+ ্রথম রাউন্ড | ✈️ | Bastendorf 47 🇱🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250906-bastendorf-47-cs-oberkorn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:Bastendorf 47 0-3 CS Oberkorn
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade de Luxembourg
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250919-cs-oberkorn-swift-hesperange-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:CS OBERKORN | লাক্সেমবার্গ কাপ | দ
+ ্বিতীয় রাউন্ড | 🏟️ | Swift Hesperange 🇱
+ 🇺
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
+UID:luxembourgcup-20250919-cs-oberkorn-swift-hesperange@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250919
+DTEND;VALUE=DATE:20250920
+SUMMARY:CS Oberkorn 0-3 Swift Hesperange
+DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stade Municipal
+END:VEVENT
+BEGIN:VEVENT
 UID:luxembourgcup-20260906-cs-oberkorn-bastendorf-47-dia@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CS OBERKORN | লাক্সেমবার্গ কাপ | প
@@ -18,7 +96,7 @@ DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260906-cs-oberkorn-bastendorf-47@sportcal
-DTSTAMP:20261215T025830Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
 SUMMARY:CS Oberkorn 1-2 Bastendorf 47

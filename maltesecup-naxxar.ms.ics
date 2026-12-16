@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Naxxar · Piala Malta
+X-WR-CALDESC:Fixtures\, dates\, times and results compiled by Momentum (own
+  CC0 compilation)
+BEGIN:VEVENT
+UID:maltesecup-20171202-naxxar-floriana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171202
+DTEND;VALUE=DATE:20171203
+SUMMARY:NAXXAR | Piala Malta | Pusingan ketiga | 🏟️ | Floriana 🇲
+ 🇹
+DESCRIPTION:Sepak mula: 16:15 (Europe/Madrid) · Piala Malta\nStadium: Hibe
+ rnians Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20171202-naxxar-floriana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171202T151500Z
+DTEND:20171202T170000Z
+SUMMARY:Naxxar 3-1 Floriana
+DESCRIPTION:Piala Malta
+LOCATION:Hibernians Stadium\, Paola
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180120-balzan-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180120
+DTEND;VALUE=DATE:20180121
+SUMMARY:NAXXAR | Piala Malta | Pusingan keempat | ✈️ | Balzan 🇲🇹
+DESCRIPTION:Sepak mula: 16:15 (Europe/Madrid) · Piala Malta\nStadium: Cent
+ enary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20180120-balzan-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180120T151500Z
+DTEND:20180120T170000Z
+SUMMARY:Balzan 2-0 Naxxar
+DESCRIPTION:Piala Malta
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250110-naxxar-melita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250110
+DTEND;VALUE=DATE:20250111
+SUMMARY:NAXXAR | Piala Malta | Pusingan 32 | 🏟️ | Melita 🇲🇹
+DESCRIPTION:Piala Malta\nStadium: Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250110-naxxar-melita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250110
+DTEND;VALUE=DATE:20250111
+SUMMARY:Naxxar 4-2 Melita
+DESCRIPTION:Piala Malta
+LOCATION:Centenary Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250206-zurrieq-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:NAXXAR | Piala Malta | Pusingan 16 | ✈️ | Żurrieq 🇲🇹
+DESCRIPTION:Piala Malta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250206-zurrieq-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250206
+DTEND;VALUE=DATE:20250207
+SUMMARY:Żurrieq 0-4 Naxxar
+DESCRIPTION:Piala Malta
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250306-hibernians-naxxar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250306
+DTEND;VALUE=DATE:20250307
+SUMMARY:NAXXAR | Piala Malta | Suku akhir | ✈️ | Hibernians 🇲🇹
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Piala Malta\nStadium: Ta' 
+ Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:maltesecup-20250306-hibernians-naxxar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250306T180000Z
+DTEND:20250306T194500Z
+SUMMARY:Hibernians 2-0 Naxxar
+DESCRIPTION:Piala Malta
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+END:VCALENDAR

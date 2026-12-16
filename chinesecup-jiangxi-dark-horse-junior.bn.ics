@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jiangxi Dark Horse Junior · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20230520-qujing-eb-jiangxi-dark-horse-junior-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:JIANGXI DARK HORSE JUNIOR | এফএ কাপ | প্রথম 
+ রাউন্ড | ✈️ | Qujing EB 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Qujing Cultural and Sports 
+ Park\, Qujing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230520-qujing-eb-jiangxi-dark-horse-junior@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230520T073000Z
+DTEND:20230520T091500Z
+SUMMARY:Qujing EB 0-1 Jiangxi Dark Horse Junior
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Qujing Cultural and Sports Park\, Qujing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230530-jiangxi-dark-horse-junior-qingdao-west-coast-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:JIANGXI DARK HORSE JUNIOR | এফএ কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Qingdao West Coast 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Dingnan Youth Football Trai
+ ning Center Stadium\, Dingnan
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230530-jiangxi-dark-horse-junior-qingdao-west-coast@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART:20230530T073000Z
+DTEND:20230530T091500Z
+SUMMARY:Jiangxi Dark Horse Junior 1-3 Qingdao West Coast
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Dingnan Youth Football Training Center Stadium\, Dingnan
+END:VEVENT
+END:VCALENDAR

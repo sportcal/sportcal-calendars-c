@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wetteren · 벨기에컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-oud-heverlee-leuven-wetteren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190823
+DTEND;VALUE=DATE:20190824
+SUMMARY:WETTEREN | 벨기에컵 | 다섯 번째 라운드 | ✈️ | Oud-He
+ verlee Leuven 🇧🇪
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · 벨기에컵\n경기장: De
+ n Dreef\, Leuven
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20190823-oud-heverlee-leuven-wetteren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190823T183000Z
+DTEND:20190823T201500Z
+SUMMARY:Oud-Heverlee Leuven 6-0 Wetteren
+DESCRIPTION:벨기에컵
+LOCATION:Den Dreef\, Leuven
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250906-tubize-braine-wetteren-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250906
+DTEND;VALUE=DATE:20250907
+SUMMARY:WETTEREN | 벨기에컵 | 여섯 번째 라운드 | ✈️ | Tubize
+ -Braine 🇧🇪
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 벨기에컵\n경기장: St
+ ade Leburton\, Tubize
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20250906-tubize-braine-wetteren@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250906T180000Z
+DTEND:20250906T194500Z
+SUMMARY:Tubize-Braine 2-1 Wetteren
+DESCRIPTION:벨기에컵
+LOCATION:Stade Leburton\, Tubize
+END:VEVENT
+END:VCALENDAR

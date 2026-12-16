@@ -7,8 +7,116 @@ X-WR-CALNAME:Zarica Kranj · स्लोवेनियाई कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20170816-mura-zarica-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170816
+DTEND;VALUE=DATE:20170817
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | पहल
+ ा दौर | ✈️ | Mura 🇸🇮
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · स्लोवे
+ नियाई कप\nस्टेडियम: Fazanerija\, Murska Sobo
+ ta
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20170816-mura-zarica-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170816T140000Z
+DTEND:20170816T154500Z
+SUMMARY:Mura 5-2 Zarica Kranj
+DESCRIPTION:स्लोवेनियाई कप
+LOCATION:Fazanerija\, Murska Sobota
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-sencur-zarica-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220824
+DTEND;VALUE=DATE:20220825
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | MNZ Goren
+ jske Kranj | ✈️ | Šenčur 🇸🇮
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · स्लोवे
+ नियाई कप\nस्टेडियम: Šenčur Sports Park\, 
+ Šenčur
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220824-sencur-zarica-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220824T150000Z
+DTEND:20220824T164500Z
+SUMMARY:Šenčur 5-2 Zarica Kranj
+DESCRIPTION:स्लोवेनियाई कप
+LOCATION:Šenčur Sports Park\, Šenčur
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230823-velesovo-cerklje-zarica-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | प्र
+ ारंभिक दौर | ✈️ | Velesovo-Cerklje 🇸🇮
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230823-velesovo-cerklje-zarica-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230823
+DTEND;VALUE=DATE:20230824
+SUMMARY:Velesovo-Cerklje 2-6 Zarica Kranj
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-zarica-kranj-triglav-kranj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | पहल
+ ा दौर | 🏟️ | Triglav Kranj 🇸🇮
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20230927-zarica-kranj-triglav-kranj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230927
+DTEND;VALUE=DATE:20230928
+SUMMARY:Zarica Kranj 0-3 Triglav Kranj
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-zarica-kranj-velesovo-cerklje-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | पहल
+ ा दौर | 🏟️ | Velesovo Cerklje 🇸🇮
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20240904-zarica-kranj-velesovo-cerklje@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240904
+DTEND;VALUE=DATE:20240905
+SUMMARY:Zarica Kranj 1-3 Velesovo Cerklje
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250820-zarica-kranj-sobec-lesce-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | MNZ Goren
+ jske Kranj | 🏟️ | Šobec Lesce 🇸🇮
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250820-zarica-kranj-sobec-lesce@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250820
+DTEND;VALUE=DATE:20250821
+SUMMARY:Zarica Kranj 0-1 Šobec Lesce
+DESCRIPTION:स्लोवेनियाई कप
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260902-zarica-kranj-velesovo-cerklje-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:ZARICA KRANJ | स्लोवेनियाई कप | पहल
@@ -19,7 +127,7 @@ DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · स्लोवे
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260902-zarica-kranj-velesovo-cerklje@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T150000Z
 DTEND:20260902T164500Z
 SUMMARY:Zarica Kranj 1-3 Velesovo-Cerklje

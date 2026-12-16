@@ -7,8 +7,46 @@ X-WR-CALNAME:Niğde Belediyesispor · トルコカップ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20241009-nigde-belediyesispor-68-aksarayspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:NIĞDE | トルコカップ | 第2ラウンド | 🏟️ | 68 Aksar
+ ayspor 🇹🇷
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Niğde Ömer Halisdemir Üniversitesi\, Nigde
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-nigde-belediyesispor-68-aksarayspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Niğde Belediyesispor 1-0 68 Aksarayspor
+DESCRIPTION:トルコカップ
+LOCATION:Niğde Ömer Halisdemir Üniversitesi\, Nigde
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-sar-yer-nigde-belediyesispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:NIĞDE | トルコカップ | 第3ラウンド | ✈️ | Sarıyer 
+ 🇹🇷
+DESCRIPTION:キックオフ: 11:30 (Europe/Madrid) · トルコカップ\n
+ スタジアム: Yusuf Ziya Öniş\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241029-sar-yer-nigde-belediyesispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T103000Z
+DTEND:20241029T121500Z
+SUMMARY:Sarıyer 1-0 Niğde Belediyesispor
+DESCRIPTION:トルコカップ
+LOCATION:Yusuf Ziya Öniş\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261007-nigde-belediyesispor-agr-1970-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:NIĞDE | トルコカップ | 第2ラウンド | 🏟️ | Ağrı 1
@@ -18,7 +56,7 @@ DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · トルコカップ\n
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-nigde-belediyesispor-agr-1970@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T110000Z
 DTEND:20261007T124500Z
 SUMMARY:Niğde Belediyesispor 0-2 Ağrı 1970

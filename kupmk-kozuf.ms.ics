@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kožuf · Piala Macedonia Utara
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20230920-kozuf-ap-brera-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230920
+DTEND;VALUE=DATE:20230921
+SUMMARY:KOŽUF | Piala Macedonia Utara | Pusingan pertama | 🏟️ | AP Br
+ era 🇲🇰
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Macedonia Utara\nSta
+ dium: Gradski stadion\, Gevgelija
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20230920-kozuf-ap-brera@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230920T130000Z
+DTEND:20230920T144500Z
+SUMMARY:Kožuf 0-2 AP Brera
+DESCRIPTION:Piala Macedonia Utara
+LOCATION:Gradski stadion\, Gevgelija
+END:VEVENT
+END:VCALENDAR

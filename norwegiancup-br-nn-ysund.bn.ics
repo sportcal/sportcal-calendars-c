@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brønnøysund · নরওয়েজিয়ান কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20240409-br-nn-ysund-bod-glimt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240409
+DTEND;VALUE=DATE:20240410
+SUMMARY:BRØNNØYSUND | নরওয়েজিয়ান কাপ | 
+ প্রথম রাউন্ড | 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · নরওয়েজ
+ িয়ান কাপ\nস্টেডিয়াম: Brønnøysund K
+ unstgress\, Brønnøysund
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20240409-br-nn-ysund-bod-glimt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240409T160000Z
+DTEND:20240409T174500Z
+SUMMARY:Brønnøysund 0-6 Bodø/Glimt
+DESCRIPTION:নরওয়েজিয়ান কাপ
+LOCATION:Brønnøysund Kunstgress\, Brønnøysund
+END:VEVENT
+END:VCALENDAR

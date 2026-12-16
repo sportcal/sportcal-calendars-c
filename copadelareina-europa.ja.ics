@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Europa · コパ・デ・ラ・レイナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:EUROPA | コパ・デ・ラ・レイナ | 第1ラウンド | ✈️
+  | Cornellà 🇪🇸
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · コパ・デ・ラ・
+ レイナ\nスタジアム: Camp Municipal de Cornella\, Cornellà de Llob
+ regat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-cornella-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T184500Z
+DTEND:20250910T203000Z
+SUMMARY:Cornellà 0-6 Europa
+DESCRIPTION:コパ・デ・ラ・レイナ
+LOCATION:Camp Municipal de Cornella\, Cornellà de Llobregat
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:EUROPA | コパ・デ・ラ・レイナ | 第2ラウンド | ✈️
+  | SE AEM 🇪🇸
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · コパ・デ・ラ・
+ レイナ\nスタジアム: Municipal de Recasens\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250930-se-aem-europa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T170000Z
+DTEND:20250930T184500Z
+SUMMARY:SE AEM 1-3 Europa
+DESCRIPTION:コパ・デ・ラ・レイナ
+LOCATION:Municipal de Recasens\, Lleida
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251105
+DTEND;VALUE=DATE:20251106
+SUMMARY:EUROPA | コパ・デ・ラ・レイナ | 第3ラウンド | 🏟
+ ️ | DUX Logroño 🇪🇸
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · コパ・デ・ラ・
+ レイナ\nスタジアム: Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251105-europa-dux-logrono@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251105T180000Z
+DTEND:20251105T194500Z
+SUMMARY:Europa 1-1 DUX Logroño
+DESCRIPTION:コパ・デ・ラ・レイナ\nEuropa won 3–2 on penalties.
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:EUROPA | コパ・デ・ラ・レイナ | ラウンド16 | 🏟️ 
+ | Athletic Club 🇪🇸
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · コパ・デ・ラ・
+ レイナ\nスタジアム: Nou Sardenya\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20251219-europa-athletic-bilbao@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251219T180000Z
+DTEND:20251219T194500Z
+SUMMARY:Europa 0-3 Athletic Club
+DESCRIPTION:コパ・デ・ラ・レイナ
+LOCATION:Nou Sardenya\, Barcelona
+END:VEVENT
+END:VCALENDAR

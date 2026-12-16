@@ -7,8 +7,27 @@ X-WR-CALNAME:Karabük İdman Yurdu · 튀르키예컵
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20241009-karabuk-idman-yurdu-bursa-nilufer-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:KARABÜK | 튀르키예컵 | 두 번째 라운드 | 🏟️ | Bursa
+  Nilüfer 🇹🇷
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 튀르키예컵\n경기장:
+  Dr. Necmettin Şeyhoğlu\, Karabuk
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-karabuk-idman-yurdu-bursa-nilufer@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T110000Z
+DTEND:20241009T124500Z
+SUMMARY:Karabük İdman Yurdu 0-4 Bursa Nilüfer
+DESCRIPTION:튀르키예컵
+LOCATION:Dr. Necmettin Şeyhoğlu\, Karabuk
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20261007-karabuk-idman-yurdu-beykoz-anadoluspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:KARABÜK | 튀르키예컵 | 두 번째 라운드 | 🏟️ | Beyko
@@ -18,7 +37,7 @@ DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 튀르키예컵\n경기장:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261007-karabuk-idman-yurdu-beykoz-anadoluspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T120000Z
 DTEND:20261007T134500Z
 SUMMARY:Karabük İdman Yurdu 1-0 Beykoz Anadoluspor
@@ -27,7 +46,7 @@ LOCATION:Dr. Necmettin Şeyhoğlu\, Karabuk
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-karabuk-idman-yurdu-iskenderunspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:KARABÜK | 튀르키예컵 | 세 번째 라운드 | 🏟️ | İske
@@ -37,7 +56,7 @@ DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 튀르키예컵\n경기장:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261028-karabuk-idman-yurdu-iskenderunspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T120000Z
 DTEND:20261028T134500Z
 SUMMARY:Karabük İdman Yurdu 3-0 İskenderunspor
@@ -46,7 +65,7 @@ LOCATION:Dr. Necmettin Şeyhoğlu\, Karabuk
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-karabuk-idman-yurdu-konyaspor-dia@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:KARABÜK | 튀르키예컵 | 네 번째 라운드 | 🏟️ | Konya
@@ -56,7 +75,7 @@ DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · 튀르키예컵\n경기장:
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20261201-karabuk-idman-yurdu-konyaspor@sportcal
-DTSTAMP:20261211T190046Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261201T173000Z
 DTEND:20261201T191500Z
 SUMMARY:Karabük İdman Yurdu 0-2 Konyaspor

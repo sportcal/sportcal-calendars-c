@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maskun Palloseura · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20120325-maskun-palloseura-eif-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120325
+DTEND;VALUE=DATE:20120326
+SUMMARY:MASKUN PALLOSEURA | 핀란드 컵 | 5라운드 | 🏟️ | EIF 🇫
+ 🇮
+DESCRIPTION:킥오프: 17:45 (Europe/Madrid) · 핀란드 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120325-maskun-palloseura-eif@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120325T154500Z
+DTEND:20120325T173000Z
+SUMMARY:Maskun Palloseura 2-3 EIF
+DESCRIPTION:핀란드 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-maskun-palloseura-abo-ifk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220306
+DTEND;VALUE=DATE:20220307
+SUMMARY:MASKUN PALLOSEURA | 핀란드 컵 | 첫 번째 라운드 - Grup 1 |
+  🏟️ | Åbo IFK 🇫🇮
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 핀란드 컵\n경기장: K
+ arvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220306-maskun-palloseura-abo-ifk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220306T110000Z
+DTEND:20220306T124500Z
+SUMMARY:Maskun Palloseura 0-1 Åbo IFK
+DESCRIPTION:핀란드 컵
+LOCATION:Karvetti\, Naantali
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:MASKUN PALLOSEURA | 핀란드 컵 | 1라운드 - Grup 3 | ✈️ | 
+ Turun Weikot 🇫🇮
+DESCRIPTION:핀란드 컵\n경기장: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230325-turun-weikot-maskun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230325
+DTEND;VALUE=DATE:20230326
+SUMMARY:Turun Weikot 1-1 Maskun Palloseura
+DESCRIPTION:핀란드 컵\nMaskun Palloseura won 4–3 on penalties.
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-tps-m35-35-maskun-palloseura-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:MASKUN PALLOSEURA | 핀란드 컵 | 2라운드 - Grup 2 | ✈️ | 
+ TPS/M35 (+35) 🇫🇮
+DESCRIPTION:핀란드 컵\n경기장: Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230404-tps-m35-35-maskun-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:TPS/M35 (+35) 1-1 Maskun Palloseura
+DESCRIPTION:핀란드 컵\nTPS/M35 (+35) won 9–8 on penalties.
+LOCATION:Kupittaa\, Turku
+END:VEVENT
+END:VCALENDAR

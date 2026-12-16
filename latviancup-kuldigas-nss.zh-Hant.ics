@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kuldīgas NSS · 拉脫維亞盃
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviancup-20140620-fk-dinamo-riga-kuldigas-nss-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140620
+DTEND;VALUE=DATE:20140621
+SUMMARY:KULDĪGAS NSS | 拉脫維亞盃 | 第一輪 | ✈️ | FK Dinamo R
+ īga 🇱🇻
+DESCRIPTION:拉脫維亞盃
+END:VEVENT
+BEGIN:VEVENT
+UID:latviancup-20140620-fk-dinamo-riga-kuldigas-nss@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140620
+DTEND;VALUE=DATE:20140621
+SUMMARY:FK Dinamo Rīga 2-0 Kuldīgas NSS
+DESCRIPTION:拉脫維亞盃
+END:VEVENT
+END:VCALENDAR

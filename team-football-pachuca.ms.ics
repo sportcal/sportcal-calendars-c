@@ -1,0 +1,213 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pachuca · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Intercontinental Cup.
+X-SPORTCAL-COMBINED:clubworldcup,intercontinental
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101210
+DTEND;VALUE=DATE:20101211
+SUMMARY:PACHUCA | Piala Dunia Kelab | Suku akhir | ✈️ | TP Mazembe
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101210-tp-mazembe-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101210T160000Z
+DTEND:20101210T174500Z
+SUMMARY:TP Mazembe 1-0 Pachuca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Mohammed Bin Zayed Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101215
+DTEND;VALUE=DATE:20101216
+SUMMARY:PACHUCA | Piala Dunia Kelab | Match for fifth place | 🏟️ | Al-
+ Wahda
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20101215-pachuca-al-wahda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101215T140000Z
+DTEND:20101215T154500Z
+SUMMARY:Pachuca 2-2 Al-Wahda
+DESCRIPTION:Piala Dunia Kelab FIFA\nPachuca won 4–2 on penalties.
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171209-pachuca-wydad-casablanca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171209
+DTEND;VALUE=DATE:20171210
+SUMMARY:PACHUCA | Piala Dunia Kelab | Pusingan kedua | 🏟️ | Wydad Casa
+ blanca
+DESCRIPTION:Sepak mula: 14:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171209-pachuca-wydad-casablanca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171209T130000Z
+DTEND:20171209T144500Z
+SUMMARY:Pachuca 1-0 Wydad Casablanca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171212-gremio-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171212
+DTEND;VALUE=DATE:20171213
+SUMMARY:PACHUCA | Piala Dunia Kelab | Separuh akhir | ✈️ | Grêmio
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171212-gremio-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171212T170000Z
+DTEND:20171212T184500Z
+SUMMARY:Grêmio 1-0 Pachuca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171216-al-jazira-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171216
+DTEND;VALUE=DATE:20171217
+SUMMARY:PACHUCA | Piala Dunia Kelab | Match for third place | ✈️ | Al-J
+ azira
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20171216-al-jazira-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171216T140000Z
+DTEND:20171216T154500Z
+SUMMARY:Al-Jazira 1-4 Pachuca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241211-botafogo-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241211
+DTEND;VALUE=DATE:20241212
+SUMMARY:PACHUCA | Piala Antara Benua | Pusingan kedua | ✈️ | Botafogo
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Antara Benua FIFA\nS
+ tadium: Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241211-botafogo-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241211T170000Z
+DTEND:20241211T184500Z
+SUMMARY:Botafogo 0-3 Pachuca
+DESCRIPTION:Piala Antara Benua FIFA
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241214-pachuca-al-ahly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241214
+DTEND;VALUE=DATE:20241215
+SUMMARY:PACHUCA | Piala Antara Benua | Play-off | 🏟️ | Al Ahly
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Antara Benua FIFA\nS
+ tadium: Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241214-pachuca-al-ahly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241214T170000Z
+DTEND:20241214T184500Z
+SUMMARY:Pachuca 0-0 Al Ahly
+DESCRIPTION:Piala Antara Benua FIFA\nPachuca won 6–5 on penalties.
+LOCATION:Stadium 974\, Doha
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241218-real-madrid-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241218
+DTEND;VALUE=DATE:20241219
+SUMMARY:PACHUCA | Piala Antara Benua | Akhir | ✈️ | Real Madrid 🇪
+ 🇸
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Antara Benua FIFA\nS
+ tadium: Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20241218-real-madrid-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241218T170000Z
+DTEND:20241218T184500Z
+SUMMARY:Real Madrid 3-0 Pachuca
+DESCRIPTION:Piala Antara Benua FIFA
+LOCATION:Lusail Stadium\, Lusail
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250619-pachuca-red-bull-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250618T220000Z
+DTEND:20250618T234500Z
+SUMMARY:Pachuca 1-2 Red Bull Salzburg
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250619-pachuca-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250619
+DTEND;VALUE=DATE:20250620
+SUMMARY:PACHUCA | Piala Dunia Kelab | Kumpulan H | 🏟️ | Red Bull Salzb
+ urg
+DESCRIPTION:Sepak mula: 00:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: TQL Stadium\, Cincinnati
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-real-madrid-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250622
+DTEND;VALUE=DATE:20250623
+SUMMARY:PACHUCA | Piala Dunia Kelab | Kumpulan H | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Bank of America Stadium\, Charlotte
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250622-real-madrid-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250622T190000Z
+DTEND:20250622T204500Z
+SUMMARY:Real Madrid 3-1 Pachuca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Bank of America Stadium\, Charlotte
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250627-al-hilal-pachuca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250627
+DTEND;VALUE=DATE:20250628
+SUMMARY:PACHUCA | Piala Dunia Kelab | Kumpulan H | ✈️ | Al Hilal
+DESCRIPTION:Sepak mula: 03:00 (Europe/Madrid) · Piala Dunia Kelab FIFA\nSt
+ adium: Geodis Park\, Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20250627-al-hilal-pachuca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250627T010000Z
+DTEND:20250627T024500Z
+SUMMARY:Al Hilal 2-0 Pachuca
+DESCRIPTION:Piala Dunia Kelab FIFA
+LOCATION:Geodis Park\, Nashville
+END:VEVENT
+END:VCALENDAR

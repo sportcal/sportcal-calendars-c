@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chernomorets Pomorie · 불가리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20101027-chernomorets-pomorie-nesebar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:CHERNOMORETS POMORIE | 불가리아컵 | 첫 번째 라운드 | 
+ 🏟️ | Nesebar 🇧🇬
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 불가리아컵\n경기장:
+  Pomorie\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101027-chernomorets-pomorie-nesebar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T110000Z
+DTEND:20101027T124500Z
+SUMMARY:Chernomorets Pomorie 0-0 Nesebar
+DESCRIPTION:불가리아컵\nChernomorets Pomorie won 3–2 on penalties.
+LOCATION:Pomorie\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101120
+DTEND;VALUE=DATE:20101121
+SUMMARY:CHERNOMORETS POMORIE | 불가리아컵 | 두 번째 라운드 | ✈
+ ️ | Topolite 🇧🇬
+DESCRIPTION:킥오프: 12:30 (Europe/Madrid) · 불가리아컵\n경기장:
+  Topoli\, Topoli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101120-topolite-chernomorets-pomorie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101120T113000Z
+DTEND:20101120T131500Z
+SUMMARY:Topolite 0-1 Chernomorets Pomorie
+DESCRIPTION:불가리아컵
+LOCATION:Topoli\, Topoli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-chernomorets-pomorie-litex-lovech-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101204
+DTEND;VALUE=DATE:20101205
+SUMMARY:CHERNOMORETS POMORIE | 불가리아컵 | 세 번째 라운드 | 
+ 🏟️ | Litex Lovech 🇧🇬
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 불가리아컵\n경기장:
+  Pomorie Stadium\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20101204-chernomorets-pomorie-litex-lovech@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101204T110000Z
+DTEND:20101204T124500Z
+SUMMARY:Chernomorets Pomorie 0-2 Litex Lovech
+DESCRIPTION:불가리아컵
+LOCATION:Pomorie Stadium\, Pomorie
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-sportist-svoge-chernomorets-pomorie-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111020
+DTEND;VALUE=DATE:20111021
+SUMMARY:CHERNOMORETS POMORIE | 불가리아컵 | 첫 번째 라운드 | ✈
+ ️ | Sportist Svoge 🇧🇬
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · 불가리아컵\n경기장:
+  Chavdar Tsvetkov\, Svoge
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20111020-sportist-svoge-chernomorets-pomorie@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111020T120000Z
+DTEND:20111020T134500Z
+SUMMARY:Sportist Svoge 3-0 Chernomorets Pomorie
+DESCRIPTION:불가리아컵
+LOCATION:Chavdar Tsvetkov\, Svoge
+END:VEVENT
+END:VCALENDAR

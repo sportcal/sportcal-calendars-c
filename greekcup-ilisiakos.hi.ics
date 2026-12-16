@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ilisiakos · ग्रीक कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20111109-asteras-magoula-ilisiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111109
+DTEND;VALUE=DATE:20111110
+SUMMARY:ILISIAKOS | ग्रीक कप | पहला दौर | ✈
+ ️ | Asteras Magoula 🇬🇷
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · ग्रीक 
+ कप\nस्टेडियम: Eleusina Municipal Stadium\, Eleusina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20111109-asteras-magoula-ilisiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111109T153000Z
+DTEND:20111109T171500Z
+SUMMARY:Asteras Magoula 1-0 Ilisiakos
+DESCRIPTION:ग्रीक कप
+LOCATION:Eleusina Municipal Stadium\, Eleusina
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190828-panthiraikos-ilisiakos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190828
+DTEND;VALUE=DATE:20190829
+SUMMARY:ILISIAKOS | ग्रीक कप | Qualifying rounds | ✈️ | P
+ anthiraikos 🇬🇷
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · ग्रीक 
+ कप\nस्टेडियम: Municipal Panthiraikos Stadium\, Santori
+ ni
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190828-panthiraikos-ilisiakos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190828T140000Z
+DTEND:20190828T154500Z
+SUMMARY:Panthiraikos 3-0 Ilisiakos
+DESCRIPTION:ग्रीक कप
+LOCATION:Municipal Panthiraikos Stadium\, Santorini
+END:VEVENT
+END:VCALENDAR

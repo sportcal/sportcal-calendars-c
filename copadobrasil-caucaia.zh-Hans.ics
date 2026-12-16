@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Caucaia · 巴西杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20200212-caucaia-sao-jose-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200212
+DTEND;VALUE=DATE:20200213
+SUMMARY:CAUCAIA | 巴西杯 | First Stage | 🏟️ | São José 🇧🇷
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 巴西杯\n球场: Estádio Ra
+ imundo de Oliveira\, Caucaia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200212-caucaia-sao-jose@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200212T190000Z
+DTEND:20200212T204500Z
+SUMMARY:Caucaia 1-2 São José
+DESCRIPTION:巴西杯
+LOCATION:Estádio Raimundo de Oliveira\, Caucaia
+END:VEVENT
+END:VCALENDAR

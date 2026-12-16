@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Elsautoise · बेल्जियन कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-rfc-liege-elsautoise-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240908
+DTEND;VALUE=DATE:20240909
+SUMMARY:ELSAUTOISE | बेल्जियन कप | छठा दौर 
+ | ✈️ | RFC Liège 🇧🇪
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बेल्जि
+ यन कप
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20240908-rfc-liege-elsautoise@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240908T140000Z
+DTEND:20240908T154500Z
+SUMMARY:RFC Liège 3-1 Elsautoise
+DESCRIPTION:बेल्जियन कप
+END:VEVENT
+END:VCALENDAR

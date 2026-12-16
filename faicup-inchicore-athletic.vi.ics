@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Inchicore Athletic · Cúp Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20180421-inchicore-athletic-crumlin-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:INCHICORE ATHLETIC | Cúp Ireland | Vòng loại | 🏟️ | Crumli
+ n United 🇮🇪
+DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · Cúp Ireland\nSân
+  vận động: Pearse Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-inchicore-athletic-crumlin-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180421T180000Z
+DTEND:20180421T194500Z
+SUMMARY:Inchicore Athletic 1-1 Crumlin United
+DESCRIPTION:Cúp Ireland\nInchicore Athletic won 4–3 on penalties.
+LOCATION:Pearse Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-inchicore-athletic-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180810
+DTEND;VALUE=DATE:20180811
+SUMMARY:INCHICORE ATHLETIC | Cúp Ireland | Vòng thứ nhất | 🏟️ | 
+ St Patrick's Athletic 🇮🇪
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Cúp Ireland\nSân
+  vận động: Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180810-inchicore-athletic-st-patrick-s-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180810T184500Z
+DTEND:20180810T203000Z
+SUMMARY:Inchicore Athletic 0-5 St Patrick's Athletic
+DESCRIPTION:Cúp Ireland
+LOCATION:Richmond Park\, Inchicore
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220423-villa-fc-inchicore-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:INCHICORE ATHLETIC | Cúp Ireland | Vòng sơ loại | ✈️ | Vil
+ la FC 🇮🇪
+DESCRIPTION:Cúp Ireland\nSân vận động: Ozier Park\, County Waterford
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220423-villa-fc-inchicore-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220423
+DTEND;VALUE=DATE:20220424
+SUMMARY:Villa FC 2-0 Inchicore Athletic
+DESCRIPTION:Cúp Ireland
+LOCATION:Ozier Park\, County Waterford
+END:VEVENT
+END:VCALENDAR

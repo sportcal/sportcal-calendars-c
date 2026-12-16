@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pucklechurch Sports · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-bournemouth-sports-pucklechurch-sports-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:PUCKLECHURCH SPORTS | เอฟเอคัพหญิง | First 
+ round proper | ✈️ | Bournemouth Sports 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Chapel Gate
+ \, Bournemouth
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-bournemouth-sports-pucklechurch-sports@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Bournemouth Sports 5-0 Pucklechurch Sports
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Chapel Gate\, Bournemouth
+END:VEVENT
+END:VCALENDAR

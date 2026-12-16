@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shenyang Shenbei · เอฟเอคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20120718-dalian-aerbin-shenyang-shenbei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120718
+DTEND;VALUE=DATE:20120719
+SUMMARY:SHENYANG SHENBEI | เอฟเอคัพ | รอบที่ส
+ ี่ | ✈️ | Dalian Aerbin 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20120718-dalian-aerbin-shenyang-shenbei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120718T110000Z
+DTEND:20120718T124500Z
+SUMMARY:Dalian Aerbin 2-0 Shenyang Shenbei
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Jinzhou Stadium\, Dalian
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-shenyang-shenbei-shaanxi-laochenggen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130602
+DTEND;VALUE=DATE:20130603
+SUMMARY:SHENYANG SHENBEI | เอฟเอคัพ | รอบที่ส
+ อง | 🏟️ | Shaanxi Laochenggen 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Shenyang Sport University S
+ tadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130602-shenyang-shenbei-shaanxi-laochenggen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130602T070000Z
+DTEND:20130602T084500Z
+SUMMARY:Shenyang Shenbei 2-0 Shaanxi Laochenggen
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Shenyang Sport University Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130626-shanghai-shenxin-shenyang-shenbei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130626
+DTEND;VALUE=DATE:20130627
+SUMMARY:SHENYANG SHENBEI | เอฟเอคัพ | รอบที่ส
+ าม | ✈️ | Shanghai Shenxin 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:40 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Jinshan Sports Centre\, Sha
+ nghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130626-shanghai-shenxin-shenyang-shenbei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130626T074000Z
+DTEND:20130626T092500Z
+SUMMARY:Shanghai Shenxin 2-2 Shenyang Shenbei
+DESCRIPTION:ไชนีส เอฟเอคัพ\nShenyang Shenbei won 
+ 4–2 on penalties.
+LOCATION:Jinshan Sports Centre\, Shanghai
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-shenyang-shenbei-beijing-baxy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140424
+DTEND;VALUE=DATE:20140425
+SUMMARY:SHENYANG SHENBEI | เอฟเอคัพ | รอบที่ส
+ อง | 🏟️ | Beijing Baxy 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 08:30 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Shenyang Sports University 
+ Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140424-shenyang-shenbei-beijing-baxy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140424T063000Z
+DTEND:20140424T081500Z
+SUMMARY:Shenyang Shenbei 0-0 Beijing Baxy
+DESCRIPTION:ไชนีส เอฟเอคัพ\nShenyang Shenbei won 
+ 3–1 on penalties.
+LOCATION:Shenyang Sports University Stadium\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-liaoning-whowin-shenyang-shenbei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140522
+DTEND;VALUE=DATE:20140523
+SUMMARY:SHENYANG SHENBEI | เอฟเอคัพ | รอบที่ส
+ าม | ✈️ | Liaoning Whowin 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Tiexi New District Sports C
+ enter\, Shenyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20140522-liaoning-whowin-shenyang-shenbei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140522T070000Z
+DTEND:20140522T084500Z
+SUMMARY:Liaoning Whowin 1-1 Shenyang Shenbei
+DESCRIPTION:ไชนีส เอฟเอคัพ\nLiaoning Whowin won 4
+ –3 on penalties.
+LOCATION:Tiexi New District Sports Center\, Shenyang
+END:VEVENT
+END:VCALENDAR

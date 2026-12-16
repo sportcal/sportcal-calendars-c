@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tekhnolog Mogilev (A) · 白俄羅斯盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100624-tekhnolog-mogilev-a-molodechno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100624
+DTEND;VALUE=DATE:20100625
+SUMMARY:TEKHNOLOG MOGILEV (A) | 白俄羅斯盃 | 第一輪 | 🏟️ | Mol
+ odechno 🇧🇾
+DESCRIPTION:白俄羅斯盃\n球場: MGUP Stadium\, Mogilev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100624-tekhnolog-mogilev-a-molodechno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100624
+DTEND;VALUE=DATE:20100625
+SUMMARY:Tekhnolog Mogilev (A) 1-4 Molodechno
+DESCRIPTION:白俄羅斯盃
+LOCATION:MGUP Stadium\, Mogilev
+END:VEVENT
+END:VCALENDAR

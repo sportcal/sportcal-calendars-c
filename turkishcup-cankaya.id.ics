@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Çankaya · Piala Turki
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20231101-tuzlaspor-cankaya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:ÇANKAYA | Piala Turki | Babak ketiga | ✈️ | Tuzlaspor 🇹🇷
+DESCRIPTION:Waktu mulai: 12:00 (Europe/Madrid) · Piala Turki\nStadion: San
+ caktepe 15 Temmuz\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-tuzlaspor-cankaya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Tuzlaspor 1-2 Çankaya
+DESCRIPTION:Piala Turki
+LOCATION:Sancaktepe 15 Temmuz\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-umraniyespor-cankaya-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:ÇANKAYA | Piala Turki | Babak keempat | ✈️ | Ümraniyespor 
+ 🇹🇷
+DESCRIPTION:Waktu mulai: 12:00 (Europe/Madrid) · Piala Turki\nStadion: Üm
+ raniye Şehir\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-umraniyespor-cankaya@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Ümraniyespor 2-1 Çankaya
+DESCRIPTION:Piala Turki
+LOCATION:Ümraniye Şehir\, Istanbul
+END:VEVENT
+END:VCALENDAR

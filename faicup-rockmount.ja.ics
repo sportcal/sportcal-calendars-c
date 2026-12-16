@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rockmount · アイルランドカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:ROCKMOUNT | アイルランドカップ | 第2ラウンド | 🏟
+ ️ | New Ross Celtic 🇮🇪
+DESCRIPTION:アイルランドカップ\nスタジアム: Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20110415-rockmount-new-ross-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110415
+DTEND;VALUE=DATE:20110416
+SUMMARY:Rockmount 1-4 New Ross Celtic
+DESCRIPTION:アイルランドカップ
+LOCATION:Rockmount Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170403
+DTEND;VALUE=DATE:20170404
+SUMMARY:ROCKMOUNT | アイルランドカップ | 第1ラウンド | ✈️
+  | Pike Rovers 🇮🇪
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170403-pike-rovers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170403T130000Z
+DTEND:20170403T144500Z
+SUMMARY:Pike Rovers 1-0 Rockmount
+DESCRIPTION:アイルランドカップ
+LOCATION:Pike Rovers Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:ROCKMOUNT | アイルランドカップ | 予選ラウンド | ✈
+ ️ | Maynooth University Town 🇮🇪
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20190419-maynooth-university-town-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190419T180000Z
+DTEND:20190419T194500Z
+SUMMARY:Maynooth University Town 5-1 Rockmount
+DESCRIPTION:アイルランドカップ
+LOCATION:Rathcoffey Road\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:ROCKMOUNT | アイルランドカップ | 予備ラウンド | ✈
+ ️ | Bluebell United 🇮🇪
+DESCRIPTION:アイルランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20220424-bluebell-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220424
+DTEND;VALUE=DATE:20220425
+SUMMARY:Bluebell United 3-1 Rockmount
+DESCRIPTION:アイルランドカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230409
+DTEND;VALUE=DATE:20230410
+SUMMARY:ROCKMOUNT | アイルランドカップ | 予備ラウンド | ✈
+ ️ | Home Farm 🇮🇪
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230409-home-farm-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230409T130000Z
+DTEND:20230409T144500Z
+SUMMARY:Home Farm 0-0 Rockmount
+DESCRIPTION:アイルランドカップ\nRockmount won 4–1 on penalties.
+LOCATION:Whitehall Stadium\, Whitehall
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:ROCKMOUNT | アイルランドカップ | 第1ラウンド | ✈️
+  | Gorey Rangers 🇮🇪
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230722-gorey-rangers-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T140000Z
+DTEND:20230722T154500Z
+SUMMARY:Gorey Rangers 1-2 Rockmount
+DESCRIPTION:アイルランドカップ
+LOCATION:Ramstown\, Gorey
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230818
+DTEND;VALUE=DATE:20230819
+SUMMARY:ROCKMOUNT | アイルランドカップ | 第2ラウンド | ✈️
+  | Bohemians 🇮🇪
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20230818-bohemians-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230818T184500Z
+DTEND:20230818T203000Z
+SUMMARY:Bohemians 6-0 Rockmount
+DESCRIPTION:アイルランドカップ
+LOCATION:Dalymount Park\, Phibsborough
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240519
+DTEND;VALUE=DATE:20240520
+SUMMARY:ROCKMOUNT | アイルランドカップ | 第1ラウンド | ✈️
+  | Ballyfermot United 🇮🇪
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · アイルランドカ
+ ップ\nスタジアム: Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20240519-ballyfermot-united-rockmount@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240519T130000Z
+DTEND:20240519T144500Z
+SUMMARY:Ballyfermot United 3-0 Rockmount
+DESCRIPTION:アイルランドカップ
+LOCATION:Cloverhill Road\, Clondalkin\, County Dublin
+END:VEVENT
+END:VCALENDAR

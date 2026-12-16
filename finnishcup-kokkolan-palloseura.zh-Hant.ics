@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kokkolan Palloseura · 芬蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20220312-hyllykallion-myrsky-kokkolan-palloseura-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220312
+DTEND;VALUE=DATE:20220313
+SUMMARY:KOKKOLAN PALLOSEURA | 芬蘭盃 | 第一輪 - Grup 6 | ✈️ | Hyl
+ lykallion Myrsky 🇫🇮
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 芬蘭盃\n球場: WallSport-A
+ reena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220312-hyllykallion-myrsky-kokkolan-palloseura@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220312T180000Z
+DTEND:20220312T194500Z
+SUMMARY:Hyllykallion Myrsky 1-11 Kokkolan Palloseura
+DESCRIPTION:芬蘭盃
+LOCATION:WallSport-Areena\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220401-kokkolan-palloseura-seinajoen-jalkapallokerho-junio
+ rit-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220401
+DTEND;VALUE=DATE:20220402
+SUMMARY:KOKKOLAN PALLOSEURA | 芬蘭盃 | 第二輪 - Grup 5 | 🏟️ | Se
+ inäjoen Jalkapallokerho-juniorit 🇫🇮
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 芬蘭盃\n球場: Kipparihall
+ i\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220401-kokkolan-palloseura-seinajoen-jalkapallokerho-junio
+ rit@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220401T170000Z
+DTEND:20220401T184500Z
+SUMMARY:Kokkolan Palloseura 1-1 Seinäjoen Jalkapallokerho-juniorit
+DESCRIPTION:芬蘭盃\nKokkolan Palloseura won 8–7 on penalties.
+LOCATION:Kipparihalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220422-kokkolan-palloseura-tornion-pallo-47-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220422
+DTEND;VALUE=DATE:20220423
+SUMMARY:KOKKOLAN PALLOSEURA | 芬蘭盃 | 第三輪 - Grup 3 | 🏟️ | To
+ rnion Pallo-47 🇫🇮
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 芬蘭盃\n球場: Kipparihall
+ i\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220422-kokkolan-palloseura-tornion-pallo-47@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220422T163000Z
+DTEND:20220422T181500Z
+SUMMARY:Kokkolan Palloseura 1-15 Tornion Pallo-47
+DESCRIPTION:芬蘭盃
+LOCATION:Kipparihalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230224-kokkolan-palloseura-alavuden-peli-veikot-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230224
+DTEND;VALUE=DATE:20230225
+SUMMARY:KOKKOLAN PALLOSEURA | 芬蘭盃 | 第1輪 - Grup 9 | 🏟️ | Alav
+ uden Peli-Veikot 🇫🇮
+DESCRIPTION:芬蘭盃\n球場: Kipparihalli\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230224-kokkolan-palloseura-alavuden-peli-veikot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230224
+DTEND;VALUE=DATE:20230225
+SUMMARY:Kokkolan Palloseura 1-4 Alavuden Peli-Veikot
+DESCRIPTION:芬蘭盃
+LOCATION:Kipparihalli\, Kokkola
+END:VEVENT
+END:VCALENDAR

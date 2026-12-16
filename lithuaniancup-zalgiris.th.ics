@@ -7,8 +7,292 @@ X-WR-CALNAME:Žalgiris · ถ้วย ลิทัวเนีย
 X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:lithuaniancup-20131002-atlantas-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบท
+ ี่สี่ | ✈️ | Atlantas 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-atlantas-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:Atlantas 1-2 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-zalgiris-kruoja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | First legs |
+  🏟️ | Kruoja 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131023-zalgiris-kruoja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T160000Z
+DTEND:20131023T174500Z
+SUMMARY:Žalgiris 2-1 Kruoja
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-kruoja-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | Second legs 
+ | ✈️ | Kruoja 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 12:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Pakruojis city stadium\, Pa
+ kruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131106-kruoja-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131106T110000Z
+DTEND:20131106T124500Z
+SUMMARY:Kruoja 1-2 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Pakruojis city stadium\, Pakruojis
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140408-trakai-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140408
+DTEND;VALUE=DATE:20140409
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | First legs |
+  ✈️ | Trakai 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Trakų naujasis stadionas\,
+  Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140408-trakai-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140408T160000Z
+DTEND:20140408T174500Z
+SUMMARY:Trakai 0-1 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Trakų naujasis stadionas\, Trakai
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140429-zalgiris-trakai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140429
+DTEND;VALUE=DATE:20140430
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | Second legs 
+ | 🏟️ | Trakai 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย\nสนาม: LFF Sta
+ dium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140429-zalgiris-trakai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140429
+DTEND;VALUE=DATE:20140430
+SUMMARY:Žalgiris 0-0 Trakai
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:LFF Stadium\, Vilnius
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140517-zalgiris-banga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140517
+DTEND;VALUE=DATE:20140518
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบช
+ ิงชนะเลิศ | 🏟️ | Banga 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย\nสนาม: Utenio 
+ stadionas\, Utena
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20140517-zalgiris-banga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140517
+DTEND;VALUE=DATE:20140518
+SUMMARY:Žalgiris 2-1 Banga
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Utenio stadionas\, Utena
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-banga-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170527
+DTEND;VALUE=DATE:20170528
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 32
+  ทีม | ✈️ | Banga 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Gargždai Stadium\, Gargžd
+ ai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170527-banga-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170527T160000Z
+DTEND:20170527T174500Z
+SUMMARY:Banga 1-1 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย\nŽalgiris won 3–1 o
+ n penalties.
+LOCATION:Gargždai Stadium\, Gargždai\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-zalgiris-atlantas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170624
+DTEND;VALUE=DATE:20170625
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 16
+  ทีม | 🏟️ | Atlantas 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: LFF Stadium\, Vilnius\, Lit
+ huania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170624-zalgiris-atlantas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170624T140000Z
+DTEND:20170624T154500Z
+SUMMARY:Žalgiris 1-0 Atlantas
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170826
+DTEND;VALUE=DATE:20170827
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบก
+ ่อนรองชนะเลิศ | ✈️ | Panerys 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Senvagė Stadium\, Vilnius\
+ , Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170826-panerys-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170826T150000Z
+DTEND:20170826T164500Z
+SUMMARY:Panerys 0-8 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Senvagė Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170909
+DTEND;VALUE=DATE:20170910
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบร
+ องชนะเลิศ | ✈️ | Sūduva 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: ARVI Football Arena\, Marij
+ ampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170909-suduva-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170909T120000Z
+DTEND:20170909T134500Z
+SUMMARY:Sūduva 2-2 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย\nŽalgiris won 4–2 o
+ n penalties.
+LOCATION:ARVI Football Arena\, Marijampolė\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170924
+DTEND;VALUE=DATE:20170925
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบช
+ ิงชนะเลิศ | 🏟️ | Stumbras 🇱🇹
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย ลิทัวเนีย\nสนาม: Aukštaitija Stadium\, Pane
+ vėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170924-zalgiris-stumbras@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170924T130000Z
+DTEND:20170924T144500Z
+SUMMARY:Žalgiris 0-1 Stumbras
+DESCRIPTION:ถ้วย ลิทัวเนีย
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-afk-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 32
+  ทีม | ✈️ | AFK 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230507-afk-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:AFK 0-6 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230524-kauno-zalgiris-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 16
+  ทีม | ✈️ | Kauno Žalgiris 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230524-kauno-zalgiris-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230524
+DTEND;VALUE=DATE:20230525
+SUMMARY:Kauno Žalgiris 3-0 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 32
+  ทีม | 🏟️ | Panevėžys 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240506-zalgiris-panevezys@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240506
+DTEND;VALUE=DATE:20240507
+SUMMARY:Žalgiris 2-1 Panevėžys
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240530-transinvest-zalgiris-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 16
+  ทีม | ✈️ | TransINVEST 🇱🇹
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240530-transinvest-zalgiris@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240530
+DTEND;VALUE=DATE:20240531
+SUMMARY:TransINVEST 2-1 Žalgiris
+DESCRIPTION:ถ้วย ลิทัวเนีย
+END:VEVENT
+BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris-dia@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260421
 DTEND;VALUE=DATE:20260422
 SUMMARY:ŽALGIRIS | ถ้วย ลิทัวเนีย | รอบ 32
@@ -19,7 +303,7 @@ DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:lithuaniancup-20260421-atmosfera-zalgiris@sportcal
-DTSTAMP:20261212T025229Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260421T160000Z
 DTEND:20260421T174500Z
 SUMMARY:Atmosfera 2-1 Žalgiris

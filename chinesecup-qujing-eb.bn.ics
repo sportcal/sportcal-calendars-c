@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Qujing EB · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20230520-qujing-eb-jiangxi-dark-horse-junior-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230520
+DTEND;VALUE=DATE:20230521
+SUMMARY:QUJING EB | এফএ কাপ | প্রথম রাউন্
+ ড | 🏟️ | Jiangxi Dark Horse Junior 🇨🇳
+DESCRIPTION:কিকঅফ: 09:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Qujing Cultural and Sports 
+ Park\, Qujing
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20230520-qujing-eb-jiangxi-dark-horse-junior@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230520T073000Z
+DTEND:20230520T091500Z
+SUMMARY:Qujing EB 0-1 Jiangxi Dark Horse Junior
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Qujing Cultural and Sports Park\, Qujing
+END:VEVENT
+END:VCALENDAR

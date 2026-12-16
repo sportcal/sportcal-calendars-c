@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wolfram FC (RL) · 에스토니아 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20210622-raplamaa-jk-wolfram-fc-rl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:WOLFRAM FC (RL) | 에스토니아 컵 | First round (1/64) | ✈️
+  | Raplamaa JK 🇪🇪
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · 에스토니아 컵\n경기
+ 장: Rapla
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20210622-raplamaa-jk-wolfram-fc-rl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210622T160000Z
+DTEND:20210622T174500Z
+SUMMARY:Raplamaa JK 15-0 Wolfram FC (RL)
+DESCRIPTION:에스토니아 컵
+LOCATION:Rapla
+END:VEVENT
+END:VCALENDAR

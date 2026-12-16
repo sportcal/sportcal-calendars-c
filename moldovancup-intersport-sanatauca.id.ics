@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Intersport Sănătăuca · Piala Moldova
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170722-cruiz-camenca-intersport-sanatauca-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170722
+DTEND;VALUE=DATE:20170723
+SUMMARY:INTERSPORT SĂNĂTĂUCA | Piala Moldova | Babak pendahuluan pertama
+  | ✈️ | Cruiz Camenca 🇲🇩
+DESCRIPTION:Waktu mulai: 16:30 (Europe/Madrid) · Piala Moldova\nStadion: C
+ amenca Stadium\, Camenca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170722-cruiz-camenca-intersport-sanatauca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170722T143000Z
+DTEND:20170722T161500Z
+SUMMARY:Cruiz Camenca 0-4 Intersport Sănătăuca
+DESCRIPTION:Piala Moldova
+LOCATION:Camenca Stadium\, Camenca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-intersport-sanatauca-iskra-ribnita-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:INTERSPORT SĂNĂTĂUCA | Piala Moldova | Babak pertama | 🏟️ |
+  Iskra Rîbnița 🇲🇩
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Piala Moldova\nStadion: S
+ ănătăuca Stadium\, Sănătăuca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-intersport-sanatauca-iskra-ribnita@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170812T140000Z
+DTEND:20170812T154500Z
+SUMMARY:Intersport Sănătăuca 1-0 Iskra Rîbnița
+DESCRIPTION:Piala Moldova
+LOCATION:Sănătăuca Stadium\, Sănătăuca
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170919-granicerul-glodeni-intersport-sanatauca-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:INTERSPORT SĂNĂTĂUCA | Piala Moldova | Babak kedua | ✈️ | Gr
+ ănicerul Glodeni 🇲🇩
+DESCRIPTION:Waktu mulai: 14:30 (Europe/Madrid) · Piala Moldova\nStadion: G
+ lodeni Stadium\, Glodeni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170919-granicerul-glodeni-intersport-sanatauca@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T123000Z
+DTEND:20170919T141500Z
+SUMMARY:Grănicerul Glodeni 3-0 Intersport Sănătăuca
+DESCRIPTION:Piala Moldova
+LOCATION:Glodeni Stadium\, Glodeni
+END:VEVENT
+END:VCALENDAR

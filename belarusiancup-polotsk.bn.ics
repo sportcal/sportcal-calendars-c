@@ -1,0 +1,239 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Polotsk · বেলারুশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20100623-vigvam-smolevichi-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রথম রা
+ উন্ড | ✈️ | Vigvam Smolevichi 🇧🇾
+DESCRIPTION:বেলারুশ কাপ\nস্টেডিয়াম
+ : BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-vigvam-smolevichi-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Vigvam Smolevichi 0-1 Polotsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-polotsk-dsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:POLOTSK | বেলারুশ কাপ | রাউন্ড অ
+ ব 32 | 🏟️ | DSK Gomel 🇧🇾
+DESCRIPTION:বেলারুশ কাপ\nস্টেডিয়াম
+ : Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100717-polotsk-dsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100717
+DTEND;VALUE=DATE:20100718
+SUMMARY:Polotsk 0-1 DSK Gomel
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-nika-minsk-a-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রথম রা
+ উন্ড | ✈️ | Nika Minsk (A) 🇧🇾
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-nika-minsk-a-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T150000Z
+DTEND:20110615T164500Z
+SUMMARY:Nika Minsk (A) 2-9 Polotsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:RCOP-BGU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-polotsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:POLOTSK | বেলারুশ কাপ | রাউন্ড অ
+ ব 32 | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-polotsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T140000Z
+DTEND:20110629T154500Z
+SUMMARY:Polotsk 0-5 Gomel
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রথম রা
+ উন্ড | ✈️ | Kommunalnik Slonim 🇧🇾
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-kommunalnik-slonim-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Kommunalnik Slonim 0-0 Polotsk
+DESCRIPTION:বেলারুশ কাপ\nPolotsk won 5–3 on penalties
+ .
+LOCATION:Yunost Stadium\, Slonim
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120722-polotsk-gomel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120722
+DTEND;VALUE=DATE:20120723
+SUMMARY:POLOTSK | বেলারুশ কাপ | রাউন্ড অ
+ ব 32 | 🏟️ | Gomel 🇧🇾
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120722-polotsk-gomel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120722T150000Z
+DTEND:20120722T164500Z
+SUMMARY:Polotsk 1-1 Gomel
+DESCRIPTION:বেলারুশ কাপ\nGomel won 7–6 on penalties.
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-neman-mosty-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130612
+DTEND;VALUE=DATE:20130613
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রথম রা
+ উন্ড | ✈️ | Neman Mosty 🇧🇾
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-neman-mosty-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130612T160000Z
+DTEND:20130612T174500Z
+SUMMARY:Neman Mosty 1-1 Polotsk
+DESCRIPTION:বেলারুশ কাপ\nPolotsk won 3–2 on penalties
+ .
+LOCATION:Neman Stadium\, Mosty
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-polotsk-volna-pinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130728
+DTEND;VALUE=DATE:20130729
+SUMMARY:POLOTSK | বেলারুশ কাপ | দ্বিতীয
+ ় রাউন্ড | 🏟️ | Volna Pinsk 🇧🇾
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130728-polotsk-volna-pinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130728T090000Z
+DTEND:20130728T104500Z
+SUMMARY:Polotsk 2-1 Volna Pinsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130907-minsk-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:POLOTSK | বেলারুশ কাপ | রাউন্ড অ
+ ব 16 | ✈️ | Minsk 🇧🇾
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130907-minsk-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130907T130000Z
+DTEND:20130907T144500Z
+SUMMARY:Minsk 6-0 Polotsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Torpedo Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-polotsk-molodechno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200516
+DTEND;VALUE=DATE:20200517
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রথম রা
+ উন্ড | 🏟️ | Molodechno 🇧🇾
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-polotsk-molodechno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200516T110000Z
+DTEND:20200516T124500Z
+SUMMARY:Polotsk 2-2 Molodechno
+DESCRIPTION:বেলারুশ কাপ\nPolotsk won 10–9 on penaltie
+ s.
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-polotsk-khimik-svetlogorsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:POLOTSK | বেলারুশ কাপ | দ্বিতীয
+ ় রাউন্ড | 🏟️ | Khimik Svetlogorsk 🇧🇾
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-polotsk-khimik-svetlogorsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T110000Z
+DTEND:20200606T124500Z
+SUMMARY:Polotsk 1-3 Khimik Svetlogorsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Spartak Stadium\, Polotsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-senno-polotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:POLOTSK | বেলারুশ কাপ | প্রাথমি
+ ক পর্ব | ✈️ | Senno 🇧🇾
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বেলারুশ
+  কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-senno-polotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T110000Z
+DTEND:20210508T124500Z
+SUMMARY:Senno 4-2 Polotsk
+DESCRIPTION:বেলারুশ কাপ
+END:VEVENT
+END:VCALENDAR

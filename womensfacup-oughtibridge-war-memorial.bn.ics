@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oughtibridge War Memorial · মহিলা এফএ কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20221113-oughtibridge-war-memorial-nottingham-forest-dia@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:OUGHTIBRIDGE WAR MEMORIAL | মহিলা এফএ কাপ | F
+ irst round proper | 🏟️ | Nottingham Forest 🇬🇧
+DESCRIPTION:মহিলা এফএ কাপ\nস্টেডিয়
+ াম: Oughtibridge War Memorial Sports Ground\, Oughtibridge
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20221113-oughtibridge-war-memorial-nottingham-forest@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221113
+DTEND;VALUE=DATE:20221114
+SUMMARY:Oughtibridge War Memorial 0-6 Nottingham Forest
+DESCRIPTION:মহিলা এফএ কাপ
+LOCATION:Oughtibridge War Memorial Sports Ground\, Oughtibridge
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bashkimi (GJ) · 北馬其頓盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250826
+DTEND;VALUE=DATE:20250827
+SUMMARY:BASHKIMI (GJ) | 北馬其頓盃 | 第一輪 | 🏟️ | Detonit Pla
+ chkovica 🇲🇰
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 北馬其頓盃\n球場: Stadi
+ on Zoran Paunov\, Veles
+END:VEVENT
+BEGIN:VEVENT
+UID:kupmk-20250826-bashkimi-gj-detonit-plachkovica@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250826T140000Z
+DTEND:20250826T154500Z
+SUMMARY:Bashkimi (GJ) 1-4 Detonit Plachkovica
+DESCRIPTION:北馬其頓盃
+LOCATION:Stadion Zoran Paunov\, Veles
+END:VEVENT
+END:VCALENDAR

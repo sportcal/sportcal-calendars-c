@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Honka · ফিনল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160313-lopa-honka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160313
+DTEND;VALUE=DATE:20160314
+SUMMARY:HONKA | ফিনল্যান্ড কাপ | চতুর্
+ থ রাউন্ড | ✈️ | LoPa 🇫🇮
+DESCRIPTION:কিকঅফ: 17:45 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kisakallio TN\, Lohja
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160313-lopa-honka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160313T164500Z
+DTEND:20160313T183000Z
+SUMMARY:LoPa 0-5 Honka
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kisakallio TN\, Lohja
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160323-honka-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160323
+DTEND;VALUE=DATE:20160324
+SUMMARY:HONKA | ফিনল্যান্ড কাপ | পঞ্চম 
+ রাউন্ড | 🏟️ | TPS 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160323-honka-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160323T170000Z
+DTEND:20160323T184500Z
+SUMMARY:Honka 4-4 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nHonka won 6–5 on pe
+ nalties.
+LOCATION:Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-kpv-honka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160419
+DTEND;VALUE=DATE:20160420
+SUMMARY:HONKA | ফিনল্যান্ড কাপ | ষষ্ঠ র
+ াউন্ড | ✈️ | KPV 🇫🇮
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Santahaka\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160419-kpv-honka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160419T143000Z
+DTEND:20160419T161500Z
+SUMMARY:KPV 1-2 Honka
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Santahaka\, Kokkola
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-haka-honka-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160615
+DTEND;VALUE=DATE:20160616
+SUMMARY:HONKA | ফিনল্যান্ড কাপ | কোয়া
+ র্টার-ফাইনাল | ✈️ | FC Haka 🇫🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Tehtaan kenttä\, Val
+ keakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160615-fc-haka-honka@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160615T153000Z
+DTEND:20160615T171500Z
+SUMMARY:FC Haka 2-1 Honka
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karadeniz Ereğli Belediye · तुर्की कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180828-karadeniz-eregli-belediye-1074-cank-r-spor-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180828
+DTEND;VALUE=DATE:20180829
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | पहल
+ ा दौर | 🏟️ | 1074 Çankırıspor 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180828-karadeniz-eregli-belediye-1074-cank-r-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180828
+DTEND;VALUE=DATE:20180829
+SUMMARY:Karadeniz Ereğli Belediye 3-2 1074 Çankırıspor
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-karadeniz-eregli-belediye-gebzespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | दूस
+ रा दौर | 🏟️ | Gebzespor 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-karadeniz-eregli-belediye-gebzespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Karadeniz Ereğli Belediye 2-1 Gebzespor
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-karadeniz-eregli-belediye-antalyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | तीस
+ रा दौर | 🏟️ | Antalyaspor 🇹🇷
+DESCRIPTION:तुर्की कप
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180927-karadeniz-eregli-belediye-antalyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:Karadeniz Ereğli Belediye 2-3 Antalyaspor
+DESCRIPTION:तुर्की कप\nअतिरिक्त समय 
+ के बाद।
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230917-karadeniz-eregli-belediye-bart-nspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230917
+DTEND;VALUE=DATE:20230918
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | प्र
+ ारंभिक दौर | 🏟️ | Bartınspor 🇹🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Şehit Vefa Karakurdu\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20230917-karadeniz-eregli-belediye-bart-nspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230917T120000Z
+DTEND:20230917T134500Z
+SUMMARY:Karadeniz Ereğli Belediye 0-0 Bartınspor
+DESCRIPTION:तुर्की कप\nBartınspor won 5–3 on penalties.
+LOCATION:Şehit Vefa Karakurdu\, Zonguldak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-etimesgutspor-karadeniz-eregli-belediye-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250903
+DTEND;VALUE=DATE:20250904
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | पहल
+ ा दौर | ✈️ | Etimesgutspor 🇹🇷
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Etimesgut Belediyesi Atatürk Stadium\,
+  Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250903-etimesgutspor-karadeniz-eregli-belediye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250903T120000Z
+DTEND:20250903T134500Z
+SUMMARY:Etimesgutspor 0-1 Karadeniz Ereğli Belediye
+DESCRIPTION:तुर्की कप
+LOCATION:Etimesgut Belediyesi Atatürk Stadium\, Ankara
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-karadeniz-eregli-belediye-bursaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:KARADENIZ EREĞLI BELEDIYE | तुर्की कप | दूस
+ रा दौर | 🏟️ | Bursaspor 🇹🇷
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · तुर्की
+  कप\nस्टेडियम: Şehit Vefa Karakurdu Stadium\, Zonguld
+ ak
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250917-karadeniz-eregli-belediye-bursaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T110000Z
+DTEND:20250917T124500Z
+SUMMARY:Karadeniz Ereğli Belediye 1-2 Bursaspor
+DESCRIPTION:तुर्की कप
+LOCATION:Şehit Vefa Karakurdu Stadium\, Zonguldak
+END:VEVENT
+END:VCALENDAR

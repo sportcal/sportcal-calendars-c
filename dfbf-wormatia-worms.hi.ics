@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wormatia Worms · महिला डीएफबी-पोक
+ ाल
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:dfbf-20210829-lok-meiningen-wormatia-worms-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:WORMATIA WORMS | महिला डीएफबी-पोकाल
+  | पहला दौर | ✈️ | Lok Meiningen 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Stadion Maß
+ felder Weg\, Meiningen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210829-lok-meiningen-wormatia-worms@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T120000Z
+DTEND:20210829T134500Z
+SUMMARY:Lok Meiningen 1-6 Wormatia Worms
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Stadion Maßfelder Weg\, Meiningen
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210926-wormatia-worms-karlsruher-sc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210926
+DTEND;VALUE=DATE:20210927
+SUMMARY:WORMATIA WORMS | महिला डीएफबी-पोकाल
+  | दूसरा दौर | 🏟️ | Karlsruher SC 🇩🇪
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ डीएफबी-पोकाल\nस्टेडियम: Wormatia-Sta
+ dion\, Worms
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20210926-wormatia-worms-karlsruher-sc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210926T120000Z
+DTEND:20210926T134500Z
+SUMMARY:Wormatia Worms 0-2 Karlsruher SC
+DESCRIPTION:महिला डीएफबी-पोकाल
+LOCATION:Wormatia-Stadion\, Worms
+END:VEVENT
+END:VCALENDAR

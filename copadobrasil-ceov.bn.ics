@@ -7,8 +7,165 @@ X-WR-CALNAME:CEOV · কোপা দো ব্রাজিল
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20150402-ceov-avai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:CEOV | কোপা দো ব্রাজিল | প্রথম 
+ রাউন্ড | 🏟️ | Avaí 🇧🇷
+DESCRIPTION:কিকঅফ: 02:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena Pantanal\, Cu
+ iabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150402-ceov-avai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150402T003000Z
+DTEND:20150402T021500Z
+SUMMARY:CEOV 0-0 Avaí
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150415-avai-ceov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150415
+DTEND;VALUE=DATE:20150416
+SUMMARY:CEOV | কোপা দো ব্রাজিল | প্রথম 
+ রাউন্ড | ✈️ | Avaí 🇧🇷
+DESCRIPTION:কিকঅফ: 00:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Estádio da Ressaca
+ da\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150415-avai-ceov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150414T223000Z
+DTEND:20150415T001500Z
+SUMMARY:Avaí 3-1 CEOV
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio da Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160421-ceov-avai-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160421
+DTEND;VALUE=DATE:20160422
+SUMMARY:CEOV | কোপা দো ব্রাজিল | প্রথম 
+ রাউন্ড | 🏟️ | Avaí 🇧🇷
+DESCRIPTION:কোপা দো ব্রাজিল\nস্টেডি
+ য়াম: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160421-ceov-avai@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160421
+DTEND;VALUE=DATE:20160422
+SUMMARY:CEOV 1-0 Avaí
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160428-avai-ceov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:CEOV | কোপা দো ব্রাজিল | প্রথম 
+ রাউন্ড | ✈️ | Avaí 🇧🇷
+DESCRIPTION:কোপা দো ব্রাজিল\nস্টেডি
+ য়াম: Estádio da Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160428-avai-ceov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160428
+DTEND;VALUE=DATE:20160429
+SUMMARY:Avaí 2-0 CEOV
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio da Ressacada\, Florianópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-ceov-santa-cruz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:CEOV | কোপা দো ব্রাজিল | First Stage | 
+ 🏟️ | Santa Cruz 🇧🇷
+DESCRIPTION:কিকঅফ: 01:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Arena Pantanal\, Cu
+ iabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-ceov-santa-cruz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200206T003000Z
+DTEND:20200206T021500Z
+SUMMARY:CEOV 0-0 Santa Cruz
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-ceov-sampaio-correa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:CEOV | কোপা দো ব্রাজিল | Matches | 🏟
+ ️ | Sampaio Corrêa 🇧🇷
+DESCRIPTION:কিকঅফ: 21:30 (Europe/Madrid) · কোপা দো 
+ ব্রাজিল\nস্টেডিয়াম: Estádio Municipal 
+ Dito Souza\, Várzea Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-ceov-sampaio-correa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T203000Z
+DTEND:20220302T221500Z
+SUMMARY:CEOV 1-2 Sampaio Corrêa
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Estádio Municipal Dito Souza\, Várzea Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250225-ceov-sport-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250225
+DTEND;VALUE=DATE:20250226
+SUMMARY:CEOV | কোপা দো ব্রাজিল | প্রথম 
+ রাউন্ড | 🏟️ | Sport 🇧🇷
+DESCRIPTION:কোপা দো ব্রাজিল\nস্টেডি
+ য়াম: Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250225-ceov-sport@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250225
+DTEND;VALUE=DATE:20250226
+SUMMARY:CEOV 0-0 Sport
+DESCRIPTION:কোপা দো ব্রাজিল\nCEOV won 4–2 on pe
+ nalties.
+LOCATION:Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250311-ceov-novorizontino-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:CEOV | কোপা দো ব্রাজিল | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Novorizontino 🇧🇷
+DESCRIPTION:কোপা দো ব্রাজিল\nস্টেডি
+ য়াম: Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250311-ceov-novorizontino@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250311
+DTEND;VALUE=DATE:20250312
+SUMMARY:CEOV 0-1 Novorizontino
+DESCRIPTION:কোপা দো ব্রাজিল
+LOCATION:Eurico Gaspar Dutra\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260227-ceov-porto-velho-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260227
 DTEND;VALUE=DATE:20260228
 SUMMARY:CEOV | কোপা দো ব্রাজিল | দ্বিত
@@ -18,7 +175,7 @@ DESCRIPTION:কিকঅফ: 01:00 (Europe/Madrid) · কোপা দো
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260227-ceov-porto-velho@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260227T000000Z
 DTEND:20260227T014500Z
 SUMMARY:CEOV 1-1 Porto Velho

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rtanj · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20170906-rtanj-ofk-beograd-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170906
+DTEND;VALUE=DATE:20170907
+SUMMARY:RTANJ | সার্বিয়ান কাপ | প্রাথ
+ মিক পর্ব | 🏟️ | OFK Beograd 🇷🇸
+DESCRIPTION:সার্বিয়ান কাপ\nস্টেডিয
+ ়াম: Boljevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20170906-rtanj-ofk-beograd@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170906
+DTEND;VALUE=DATE:20170907
+SUMMARY:Rtanj 2-2 OFK Beograd
+DESCRIPTION:সার্বিয়ান কাপ\nRtanj won 5–4 on pe
+ nalties.
+LOCATION:Boljevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171011-rtanj-partizan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171011
+DTEND;VALUE=DATE:20171012
+SUMMARY:RTANJ | সার্বিয়ান কাপ | রাউন্
+ ড অব 32 | 🏟️ | Partizan 🇷🇸
+DESCRIPTION:সার্বিয়ান কাপ\nস্টেডিয
+ ়াম: Boljevac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20171011-rtanj-partizan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171011
+DTEND;VALUE=DATE:20171012
+SUMMARY:Rtanj 0-3 Partizan
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Boljevac
+END:VEVENT
+END:VCALENDAR

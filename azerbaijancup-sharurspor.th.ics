@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sharurspor · ถ้วย อาเซอร์ไบจา
+ น
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-sharurspor-qaradag-lokbatan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:SHARURSPOR | ถ้วย อาเซอร์ไบจาน | 
+ รอบแรก | 🏟️ | Qaradağ Lökbatan 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: Bayil Stadium\, Ba
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-sharurspor-qaradag-lokbatan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151014T150000Z
+DTEND:20151014T164500Z
+SUMMARY:Sharurspor 3-3 Qaradağ Lökbatan
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน\nQaradağ Lö
+ kbatan won 5–4 on penalties.
+LOCATION:Bayil Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-neftchi-baku-sharurspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161202
+DTEND;VALUE=DATE:20161203
+SUMMARY:SHARURSPOR | ถ้วย อาเซอร์ไบจาน | 
+ รอบที่สอง | ✈️ | Neftchi Baku 🇦🇿
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · ถ้ว
+ ย อาเซอร์ไบจาน\nสนาม: Bakcell Arena\, Ba
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20161202-neftchi-baku-sharurspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161202T130000Z
+DTEND:20161202T144500Z
+SUMMARY:Neftchi Baku 2-0 Sharurspor
+DESCRIPTION:ถ้วย อาเซอร์ไบจาน
+LOCATION:Bakcell Arena\, Baku
+END:VEVENT
+END:VCALENDAR

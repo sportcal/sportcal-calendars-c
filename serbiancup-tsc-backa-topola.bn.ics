@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TSC Bačka Topola · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20241030-ofk-vrsac-tsc-backa-topola-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:TSC BAČKA TOPOLA | সার্বিয়ান কাপ | র
+ াউন্ড অব 32 | ✈️ | OFK Vršac 🇷🇸
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Gradski stadion\, Vr
+ šac
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20241030-ofk-vrsac-tsc-backa-topola@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T120000Z
+DTEND:20241030T134500Z
+SUMMARY:OFK Vršac 1-1 TSC Bačka Topola
+DESCRIPTION:সার্বিয়ান কাপ\nTSC Bačka Topola won
+  5–3 on penalties.
+LOCATION:Gradski stadion\, Vršac
+END:VEVENT
+END:VCALENDAR

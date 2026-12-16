@@ -7,8 +7,66 @@ X-WR-CALNAME:Atletico Bălți · मॉल्डोवा कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:moldovancup-20240924-atletico-balti-victoria-chisinau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240924
+DTEND;VALUE=DATE:20240925
+SUMMARY:ATLETICO BĂLȚI | मॉल्डोवा कप | पहला 
+ दौर | 🏟️ | Victoria Chișinău 🇲🇩
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Locomotiv Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20240924-atletico-balti-victoria-chisinau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240924T120000Z
+DTEND:20240924T134500Z
+SUMMARY:Atletico Bălți 2-8 Victoria Chișinău
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Locomotiv Stadium\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-socol-copceac-atletico-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:ATLETICO BĂLȚI | मॉल्डोवा कप | दूसर
+ ा प्रारंभिक दौर | ✈️ | Socol Copceac 🇲
+ 🇩
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250917-socol-copceac-atletico-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250917T130000Z
+DTEND:20250917T144500Z
+SUMMARY:Socol Copceac 1-8 Atletico Bălți
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-real-sireti-atletico-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:ATLETICO BĂLȚI | मॉल्डोवा कप | तीसर
+ ा प्रारंभिक दौर | ✈️ | Real Sireți 🇲🇩
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20250930-real-sireti-atletico-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250930T120000Z
+DTEND:20250930T134500Z
+SUMMARY:Real Sireți 7-2 Atletico Bălți
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Sireți Stadium\, Sireți
+END:VEVENT
+BEGIN:VEVENT
 UID:moldovancup-20260819-olimp-comrat-atletico-balti-dia@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:ATLETICO BĂLȚI | मॉल्डोवा कप | दूसर
@@ -18,7 +76,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · मॉल्डो
 END:VEVENT
 BEGIN:VEVENT
 UID:moldovancup-20260819-olimp-comrat-atletico-balti@sportcal
-DTSTAMP:20261212T025307Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260819T140000Z
 DTEND:20260819T154500Z
 SUMMARY:Olimp Comrat 5-3 Atletico Bălți

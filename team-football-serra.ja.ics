@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serra · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Taça de Portugal.
+X-SPORTCAL-COMBINED:copadobrasil,tacadeportugal
+BEGIN:VEVENT
+UID:copadobrasil-20190214-serra-remo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190213T233000Z
+DTEND:20190214T011500Z
+SUMMARY:Serra 1-0 Remo
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Robertão\, Serra
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190214-serra-remo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190214
+DTEND;VALUE=DATE:20190215
+SUMMARY:SERRA | コパ・ド・ブラジル | First Stage | 🏟️ | Remo 
+ 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Robertão\, Serra
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-serra-vasco-da-gama-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190221
+DTEND;VALUE=DATE:20190222
+SUMMARY:SERRA | コパ・ド・ブラジル | Second Stage | 🏟️ | Vasc
+ o da Gama 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Kléber Andrade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-serra-vasco-da-gama@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190221T003000Z
+DTEND:20190221T021500Z
+SUMMARY:Serra 0-2 Vasco da Gama
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Kléber Andrade\, Cariacica
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-serra-pedrogao-de-sao-pedro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220911
+DTEND;VALUE=DATE:20220912
+SUMMARY:SERRA | タッサ・デ・ポルトガル | 第1ラウンド | 🏟
+ ️ | Pedrógão de São Pedro 🇵🇹
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · タッサ・デ・ポ
+ ルトガル\nスタジアム: Campo da Portela\, Santa Catarina da Serra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20220911-serra-pedrogao-de-sao-pedro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220911T140000Z
+DTEND:20220911T154500Z
+SUMMARY:Serra 5-1 Pedrógão de São Pedro
+DESCRIPTION:タッサ・デ・ポルトガル
+LOCATION:Campo da Portela\, Santa Catarina da Serra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-serra-oliveirense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221002
+DTEND;VALUE=DATE:20221003
+SUMMARY:SERRA | タッサ・デ・ポルトガル | 第2ラウンド | 🏟
+ ️ | Oliveirense 🇵🇹
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · タッサ・デ・ポ
+ ルトガル\nスタジアム: Campo da Portela\, Santa Catarina da Serra
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadeportugal-20221002-serra-oliveirense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221002T140000Z
+DTEND:20221002T154500Z
+SUMMARY:Serra 0-4 Oliveirense
+DESCRIPTION:タッサ・デ・ポルトガル
+LOCATION:Campo da Portela\, Santa Catarina da Serra
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,404 @@ X-WR-CALNAME:SV Horn · 奧地利盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:austriancup-20100730-sv-langenrohr-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:HORN | 奧地利盃 | 預賽輪 | ✈️ | SV Langenrohr 🇦🇹
+DESCRIPTION:奧地利盃
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100730-sv-langenrohr-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100730
+DTEND;VALUE=DATE:20100731
+SUMMARY:SV Langenrohr 0-4 SV Horn
+DESCRIPTION:奧地利盃
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-sv-horn-sk-sturm-graz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:HORN | 奧地利盃 | 第一輪 | 🏟️ | SK Sturm Graz 🇦🇹
+DESCRIPTION:奧地利盃
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20100813-sv-horn-sk-sturm-graz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100813
+DTEND;VALUE=DATE:20100814
+SUMMARY:SV Horn 1-2 SK Sturm Graz
+DESCRIPTION:奧地利盃
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-sv-horn-sc-ritzing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150717
+DTEND;VALUE=DATE:20150718
+SUMMARY:HORN | 奧地利盃 | 第一輪 | 🏟️ | SC Ritzing 🇦🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Waldvier
+ tel-Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150717-sv-horn-sc-ritzing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150717T173000Z
+DTEND:20150717T191500Z
+SUMMARY:SV Horn 2-0 SC Ritzing
+DESCRIPTION:奧地利盃
+LOCATION:Waldviertel-Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150922-sv-horn-rb-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150922
+DTEND;VALUE=DATE:20150923
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Waldvier
+ tel-Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20150922-sv-horn-rb-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150922T173000Z
+DTEND:20150922T191500Z
+SUMMARY:SV Horn 2-3 RB Salzburg
+DESCRIPTION:奧地利盃
+LOCATION:Waldviertel-Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160716-fcm-traiskirchen-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | FCM Traiskirchen 🇦
+ 🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sportzen
+ trum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160716-fcm-traiskirchen-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160716T173000Z
+DTEND:20160716T191500Z
+SUMMARY:FCM Traiskirchen 1-3 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sportzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160920-sv-grodig-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160920
+DTEND;VALUE=DATE:20160921
+SUMMARY:HORN | 奧地利盃 | 第二輪 | ✈️ | SV Grödig 🇦🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 奧地利盃\n球場: Untersbe
+ rg Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20160920-sv-grodig-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160920T170000Z
+DTEND:20160920T184500Z
+SUMMARY:SV Grödig 2-2 SV Horn
+DESCRIPTION:奧地利盃\nSV Grödig won 4–2 on penalties.
+LOCATION:Untersberg Arena\, Grödig
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170714-sv-horn-floridsdorfer-ac-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170714
+DTEND;VALUE=DATE:20170715
+SUMMARY:HORN | 奧地利盃 | 第一輪 | 🏟️ | Floridsdorfer AC 🇦
+ 🇹
+DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 奧地利盃\n球場: Waldvier
+ tler Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170714-sv-horn-floridsdorfer-ac@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170714T103000Z
+DTEND:20170714T121500Z
+SUMMARY:SV Horn 3-1 Floridsdorfer AC
+DESCRIPTION:奧地利盃
+LOCATION:Waldviertler Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170919-sv-horn-tsv-hartberg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170919
+DTEND;VALUE=DATE:20170920
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | TSV Hartberg 🇦🇹
+DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 奧地利盃\n球場: Waldvier
+ tler Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20170919-sv-horn-tsv-hartberg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170919T103000Z
+DTEND:20170919T121500Z
+SUMMARY:SV Horn 3-3 TSV Hartberg
+DESCRIPTION:奧地利盃\nTSV Hartberg won 4–3 on penalties.
+LOCATION:Waldviertler Volksbank Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-fcm-traiskirchen-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190720
+DTEND;VALUE=DATE:20190721
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | FCM Traiskirchen 🇦
+ 🇹
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 奧地利盃\n球場: Sport- u
+ nd Freizeitzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190720-fcm-traiskirchen-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190720T180000Z
+DTEND:20190720T194500Z
+SUMMARY:FCM Traiskirchen 1-5 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sport- und Freizeitzentrum Traiskirchen\, Traiskirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-union-gurten-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:HORN | 奧地利盃 | 第二輪 | ✈️ | Union Gurten 🇦🇹
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 奧地利盃\n球場: Park21-A
+ rena Gurten\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190924-union-gurten-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190924T110000Z
+DTEND:20190924T124500Z
+SUMMARY:Union Gurten 2-0 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Park21-Arena Gurten\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200828-sk-treibach-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200828
+DTEND;VALUE=DATE:20200829
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | SK Treibach 🇦🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 奧地利盃\n球場: Turnerwa
+ ld-Stadion\, Treibach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20200828-sk-treibach-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200828T170000Z
+DTEND:20200828T184500Z
+SUMMARY:SK Treibach 1-2 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Turnerwald-Stadion\, Treibach
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201016
+DTEND;VALUE=DATE:20201017
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | ASK Elektra 🇦🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
+ e Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20201016-sv-horn-ask-elektra@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201016T173000Z
+DTEND:20201016T191500Z
+SUMMARY:SV Horn 0-3 ASK Elektra
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sc-schwaz-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210716
+DTEND;VALUE=DATE:20210717
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | SC Schwaz 🇦🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 奧地利盃\n球場: Silberst
+ adt Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20210716-sc-schwaz-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210716T160000Z
+DTEND:20210716T174500Z
+SUMMARY:SC Schwaz 1-0 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Silberstadt Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-asv-drassburg-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | ASV Drassburg 🇦🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 奧地利盃\n球場: Sportpla
+ tz Draßburg\, Draßburg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-asv-drassburg-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220715T170000Z
+DTEND:20220715T184500Z
+SUMMARY:ASV Drassburg 0-3 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sportplatz Draßburg\, Draßburg
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220830-sv-horn-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | SKN St. Pölten 🇦
+ 🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
+ e Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220830-sv-horn-skn-st-polten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T173000Z
+DTEND:20220830T191500Z
+SUMMARY:SV Horn 3-1 SKN St. Pölten
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20221018-sv-horn-sv-ried-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:HORN | 奧地利盃 | 第三輪 | 🏟️ | SV Ried 🇦🇹
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
+ e Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20221018-sv-horn-sv-ried@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T173000Z
+DTEND:20221018T191500Z
+SUMMARY:SV Horn 2-3 SV Ried
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230722-sv-leobendorf-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230722
+DTEND;VALUE=DATE:20230723
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | SV Leobendorf 🇦🇹
+DESCRIPTION:開賽: 09:30 (Europe/Madrid) · 奧地利盃\n球場: Sportpla
+ tz Leobendorf\, Leobendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20230722-sv-leobendorf-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230722T073000Z
+DTEND:20230722T091500Z
+SUMMARY:SV Leobendorf 3-2 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sportplatz Leobendorf\, Leobendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-asko-kottmannsdorf-sv-horn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:HORN | 奧地利盃 | 第一輪 | ✈️ | ASKÖ Köttmannsdorf 
+ 🇦🇹
+DESCRIPTION:奧地利盃\n球場: Sportplatz\, Köttmannsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240726-asko-kottmannsdorf-sv-horn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240726
+DTEND;VALUE=DATE:20240727
+SUMMARY:ASKÖ Köttmannsdorf 0-2 SV Horn
+DESCRIPTION:奧地利盃
+LOCATION:Sportplatz\, Köttmannsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240827-sv-horn-sku-amstetten-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240827
+DTEND;VALUE=DATE:20240828
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | SKU Amstetten 🇦🇹
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
+ e Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20240827-sv-horn-sku-amstetten@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240827T170000Z
+DTEND:20240827T184500Z
+SUMMARY:SV Horn 3-1 SKU Amstetten
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20241030-sv-horn-austria-wien-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241030
+DTEND;VALUE=DATE:20241031
+SUMMARY:HORN | 奧地利盃 | 16強賽 | 🏟️ | Austria Wien 🇦🇹
+DESCRIPTION:開賽: 18:15 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
+ e Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20241030-sv-horn-austria-wien@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241030T171500Z
+DTEND:20241030T190000Z
+SUMMARY:SV Horn 0-1 Austria Wien
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sv-horn-sk-austria-klagenfurt-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:HORN | 奧地利盃 | 第一輪 | 🏟️ | SK Austria Klagenfurt 
+ 🇦🇹
+DESCRIPTION:奧地利盃\n球場: Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250725-sv-horn-sk-austria-klagenfurt@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250725
+DTEND;VALUE=DATE:20250726
+SUMMARY:SV Horn 2-0 SK Austria Klagenfurt
+DESCRIPTION:奧地利盃
+LOCATION:Sparkasse Horn Arena\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sv-horn-lask-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:HORN | 奧地利盃 | 第二輪 | 🏟️ | LASK 🇦🇹
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 奧地利盃\n球場: Sportpla
+ tz Horn\, Horn
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20250827-sv-horn-lask@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250827T183000Z
+DTEND:20250827T201500Z
+SUMMARY:SV Horn 0-2 LASK
+DESCRIPTION:奧地利盃
+LOCATION:Sportplatz Horn\, Horn
+END:VEVENT
+BEGIN:VEVENT
 UID:austriancup-20260724-sv-horn-floridsdorfer-ac-dia@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:HORN | 奧地利盃 | 第一輪 | 🏟️ | Floridsdorfer AC 🇦
@@ -18,7 +414,7 @@ DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 奧地利盃\n球場: Sparkass
 END:VEVENT
 BEGIN:VEVENT
 UID:austriancup-20260724-sv-horn-floridsdorfer-ac@sportcal
-DTSTAMP:20261211T190045Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260724T173000Z
 DTEND:20260724T191500Z
 SUMMARY:SV Horn 1-1 Floridsdorfer AC

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Zell am See · অস্ট্রিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20190719-union-gurten-fc-zell-am-see-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190719
+DTEND;VALUE=DATE:20190720
+SUMMARY:FC ZELL AM SEE | অস্ট্রিয়ান কাপ | প
+ ্রথম রাউন্ড | ✈️ | Union Gurten 🇦🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · অস্ট্রি
+ য়ান কাপ\nস্টেডিয়াম: Park21-Arena Gurte
+ n\, Gurten
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20190719-union-gurten-fc-zell-am-see@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190719T183000Z
+DTEND:20190719T201500Z
+SUMMARY:Union Gurten 1-0 FC Zell am See
+DESCRIPTION:অস্ট্রিয়ান কাপ
+LOCATION:Park21-Arena Gurten\, Gurten
+END:VEVENT
+END:VCALENDAR

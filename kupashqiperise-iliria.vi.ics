@@ -7,8 +7,100 @@ X-WR-CALNAME:Iliria · Cúp Albania
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:kupashqiperise-20201101-partizani-iliria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201101
+DTEND;VALUE=DATE:20201102
+SUMMARY:ILIRIA | Cúp Albania | Vòng thứ nhất | ✈️ | Partizani 
+ 🇦🇱
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Albania\nSân
+  vận động: Sopoti Stadium\, Librazhd
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20201101-partizani-iliria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201101T123000Z
+DTEND:20201101T141500Z
+SUMMARY:Partizani 5-0 Iliria
+DESCRIPTION:Cúp Albania
+LOCATION:Sopoti Stadium\, Librazhd
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230928-iliria-adriatiku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230928
+DTEND;VALUE=DATE:20230929
+SUMMARY:ILIRIA | Cúp Albania | Vòng sơ loại | 🏟️ | Adriatiku 🇦
+ 🇱
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Albania\nSân
+  vận động: Redi Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20230928-iliria-adriatiku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230928T130000Z
+DTEND:20230928T144500Z
+SUMMARY:Iliria 2-0 Adriatiku
+DESCRIPTION:Cúp Albania
+LOCATION:Redi Maloku Stadium\, Fushë-Krujë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-dinamo-city-iliria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231018
+DTEND;VALUE=DATE:20231019
+SUMMARY:ILIRIA | Cúp Albania | Vòng 1/32 | ✈️ | Dinamo City 🇦🇱
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Albania\nSân
+  vận động: Kompleksi Sportiv FC Dinamo\, Arbanë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20231018-dinamo-city-iliria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231018T113000Z
+DTEND:20231018T131500Z
+SUMMARY:Dinamo City 3-0 Iliria
+DESCRIPTION:Cúp Albania
+LOCATION:Kompleksi Sportiv FC Dinamo\, Arbanë
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-tomori-iliria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241016
+DTEND;VALUE=DATE:20241017
+SUMMARY:ILIRIA | Cúp Albania | Vòng 1/32 | ✈️ | Tomori 🇦🇱
+DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Albania\nSân
+  vận động: Tomori Stadium\, Berat
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241016-tomori-iliria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241016T113000Z
+DTEND:20241016T131500Z
+SUMMARY:Tomori 1-2 Iliria
+DESCRIPTION:Cúp Albania
+LOCATION:Tomori Stadium\, Berat
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-elbasani-iliria-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241120
+DTEND;VALUE=DATE:20241121
+SUMMARY:ILIRIA | Cúp Albania | Vòng 1/16 | ✈️ | Elbasani 🇦🇱
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Albania\nSân
+  vận động: Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
+UID:kupashqiperise-20241120-elbasani-iliria@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241120T120000Z
+DTEND:20241120T134500Z
+SUMMARY:Elbasani 3-1 Iliria
+DESCRIPTION:Cúp Albania
+LOCATION:Elbasan Arena\, Elbasan
+END:VEVENT
+BEGIN:VEVENT
 UID:kupashqiperise-20261007-iliria-veleciku-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:ILIRIA | Cúp Albania | Vòng 1/32 | 🏟️ | Veleçiku 🇦🇱
@@ -17,7 +109,7 @@ DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Albania\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261007-iliria-veleciku@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261007T113000Z
 DTEND:20261007T131500Z
 SUMMARY:Iliria 4-3 Veleçiku
@@ -26,7 +118,7 @@ LOCATION:Tofik Jashari Stadium\, Shijak
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261118-iliria-luftetari-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:ILIRIA | Cúp Albania | Vòng 1/16 | 🏟️ | Luftëtari 🇦🇱
@@ -35,7 +127,7 @@ DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Albania\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20261118-iliria-luftetari@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261118T120000Z
 DTEND:20261118T134500Z
 SUMMARY:Iliria 5-0 Luftëtari
@@ -44,7 +136,7 @@ LOCATION:Internacional Complex\, Pezë Helmës
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20270109-vllaznia-iliria-dia@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ILIRIA | Cúp Albania | Vòng 1/8 | ✈️ | Vllaznia 🇦🇱
@@ -52,7 +144,7 @@ DESCRIPTION:Chờ xác nhận giờ · Cúp Albania
 END:VEVENT
 BEGIN:VEVENT
 UID:kupashqiperise-20270109-vllaznia-iliria@sportcal
-DTSTAMP:20261212T025315Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Vllaznia - Iliria · TBD

@@ -8,7 +8,7 @@ X-WR-CALDESC:Totes les competicions: Europa League\, Ukrainian Cup\, UPL.
 X-SPORTCAL-COMBINED:europa,ukrainiancup,uplua
 BEGIN:VEVENT
 UID:europa-20100916-karpaty-lviv-borussia-dortmund-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:KARPATY | Europa League | V1 | 🏟️ | Borussia Dortmund 🇩🇪
@@ -17,7 +17,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-karpaty-lviv-borussia-dortmund@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:Karpaty Lviv 3-4 Borussia Dortmund
@@ -25,8 +25,27 @@ DESCRIPTION:UEFA Europa League
 LOCATION:Ukraina Stadium\, Lviv
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20100922-hirnyk-sport-komsomolsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Hirnyk-Sport Komsomo
+ lsk 🇺🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Yunist\, Komsomolsk\, Poltava
+  Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20100922-hirnyk-sport-komsomolsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100922
+DTEND;VALUE=DATE:20100923
+SUMMARY:Hirnyk-Sport Komsomolsk 0-5 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Yunist\, Komsomolsk\, Poltava Oblast
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100930-paris-saint-germain-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:KARPATY | Europa League | V2 | ✈️ | Paris Saint-Germain 🇫
@@ -36,7 +55,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-paris-saint-germain-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:Paris Saint-Germain 2-0 Karpaty Lviv
@@ -45,7 +64,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-karpaty-lviv-sevilla-fc-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:KARPATY | Europa League | V3 | 🏟️ | Sevilla FC
@@ -54,7 +73,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-karpaty-lviv-sevilla-fc@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:Karpaty Lviv 0-1 Sevilla FC
@@ -62,8 +81,26 @@ DESCRIPTION:UEFA Europa League
 LOCATION:Ukraina Stadium\, Lviv
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20101027-karpaty-lviv-vorskla-poltava-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | 🏟️ | Vorskla Poltava 🇺
+ 🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101027-karpaty-lviv-vorskla-poltava@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:Karpaty Lviv 3-0 Vorskla Poltava
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101104-sevilla-fc-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:KARPATY | Europa League | V4 | ✈️ | Sevilla FC
@@ -72,7 +109,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-sevilla-fc-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:Sevilla FC 4-0 Karpaty Lviv
@@ -80,8 +117,26 @@ DESCRIPTION:UEFA Europa League
 LOCATION:Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20101110-karpaty-lviv-arsenal-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:KARPATY | Cúp Ukraina | Tứ kết | 🏟️ | Arsenal Kyiv 🇺
+ 🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20101110-karpaty-lviv-arsenal-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101110
+DTEND;VALUE=DATE:20101111
+SUMMARY:Karpaty Lviv 0-2 Arsenal Kyiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20101202-borussia-dortmund-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:KARPATY | Europa League | V5 | ✈️ | Borussia Dortmund 🇩🇪
@@ -90,7 +145,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-borussia-dortmund-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101202T180000Z
 DTEND:20101202T194500Z
 SUMMARY:Borussia Dortmund 3-0 Karpaty Lviv
@@ -99,7 +154,7 @@ LOCATION:Westfalenstadion\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-karpaty-lviv-paris-saint-germain-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:KARPATY | Europa League | V6 | 🏟️ | Paris Saint-Germain 🇫
@@ -109,7 +164,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-karpaty-lviv-paris-saint-germain@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20101215T200500Z
 DTEND:20101215T215000Z
 SUMMARY:Karpaty Lviv 1-1 Paris Saint-Germain
@@ -117,8 +172,465 @@ DESCRIPTION:UEFA Europa League
 LOCATION:Ukraina Stadium\, Lviv
 END:VEVENT
 BEGIN:VEVENT
+UID:ukrainiancup-20110921-fc-poltava-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | FC Poltava 🇺🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Lokomotyv\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20110921-fc-poltava-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110921
+DTEND;VALUE=DATE:20110922
+SUMMARY:FC Poltava 0-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Lokomotyv\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | 🏟️ | Metalist Kharkiv 
+ 🇺🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20111026-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111026
+DTEND;VALUE=DATE:20111027
+SUMMARY:Karpaty Lviv 1-0 Metalist Kharkiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-karpaty-lviv-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:KARPATY | Cúp Ukraina | Tứ kết | 🏟️ | Chornomorets Odesa 
+ 🇺🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120411-karpaty-lviv-chornomorets-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120411
+DTEND;VALUE=DATE:20120412
+SUMMARY:Karpaty Lviv 2-1 Chornomorets Odesa
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:KARPATY | Cúp Ukraina | Bán kết | ✈️ | Metalurh Donetsk 
+ 🇺🇦
+DESCRIPTION:Cúp Ukraina\nSân vận động: Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120428-metalurh-donetsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120428
+DTEND;VALUE=DATE:20120429
+SUMMARY:Metalurh Donetsk 0-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina\nMetalurh Donetsk won 7–6 on penalties.
+LOCATION:Metalurh Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-krymteplytsia-molodizhne-karpaty-lviv-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120923
+DTEND;VALUE=DATE:20120924
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Krymteplytsia Molodi
+ zhne 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Krymteplytsia\, Simferopol\, Autonomous Republic of Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20120923-krymteplytsia-molodizhne-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120923T150000Z
+DTEND:20120923T164500Z
+SUMMARY:Krymteplytsia Molodizhne 0-2 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Krymteplytsia\, Simferopol\, Autonomous Republic of Crimea
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20121031-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | 🏟️ | Metalist Kharkiv 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20121031-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20121031T183000Z
+DTEND:20121031T201500Z
+SUMMARY:Karpaty Lviv 2-1 Metalist Kharkiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130417-shakhtar-donetsk-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:KARPATY | Cúp Ukraina | Tứ kết | ✈️ | Shakhtar Donetsk 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Donbass Arena\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130417-shakhtar-donetsk-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Shakhtar Donetsk 2-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Donbass Arena\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-karpaty-lviv-fc-sevastopol-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130925
+DTEND;VALUE=DATE:20130926
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | 🏟️ | FC Sevastopol 🇺
+ 🇦
+DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20130925-karpaty-lviv-fc-sevastopol@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130925T180000Z
+DTEND:20130925T194500Z
+SUMMARY:Karpaty Lviv 1-0 FC Sevastopol
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-karpaty-lviv-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131030
+DTEND;VALUE=DATE:20131031
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | 🏟️ | Metalist Kharkiv 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20131030-karpaty-lviv-metalist-kharkiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131030T180000Z
+DTEND:20131030T194500Z
+SUMMARY:Karpaty Lviv 0-2 Metalist Kharkiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-chaika-kyiv-sviatoshyn-raion-karpaty-lviv-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140823
+DTEND;VALUE=DATE:20140824
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Chaika Kyiv-Sviatosh
+ yn Raion 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: National University of State Taxation Service of Ukraine\,
+  Irpin\, Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140823-chaika-kyiv-sviatoshyn-raion-karpaty-lviv@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20140823T140000Z
+DTEND:20140823T154500Z
+SUMMARY:Chaika Kyiv-Sviatoshyn Raion 0-4 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:National University of State Taxation Service of Ukraine\, Irpin\,
+  Kyiv Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140927-karpaty-lviv-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140927
+DTEND;VALUE=DATE:20140928
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 - Lượt đi | 🏟️ | Dynamo
+  Kyiv 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20140927-karpaty-lviv-dynamo-kyiv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140927T163000Z
+DTEND:20140927T181500Z
+SUMMARY:Karpaty Lviv 0-1 Dynamo Kyiv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina Stadium\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-dynamo-kyiv-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141028
+DTEND;VALUE=DATE:20141029
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 - Lượt về | ✈️ | Dynamo
+  Kyiv 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20141028-dynamo-kyiv-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141028T170000Z
+DTEND:20141028T184500Z
+SUMMARY:Dynamo Kyiv 1-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:NSC Olimpiyskiy\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-zirka-kirovohrad-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150822
+DTEND;VALUE=DATE:20150823
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Zirka Kirovohrad 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Zirka Stadium\, Kirovohrad
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20150822-zirka-kirovohrad-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150822T130000Z
+DTEND:20150822T144500Z
+SUMMARY:Zirka Kirovohrad 1-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina\nZirka Kirovohrad won 5–4 on penalties.
+LOCATION:Zirka Stadium\, Kirovohrad
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-zhemchuzhyna-odesa-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Zhemchuzhyna Odesa 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Spartak Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20160921-zhemchuzhyna-odesa-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T133000Z
+DTEND:20160921T151500Z
+SUMMARY:Zhemchuzhyna Odesa 0-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina\nKarpaty Lviv won 5–4 on penalties.
+LOCATION:Spartak Stadium\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-fc-poltava-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | ✈️ | FC Poltava 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Lokomotov\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20161026-fc-poltava-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161026T110000Z
+DTEND:20161026T124500Z
+SUMMARY:FC Poltava 2-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Lokomotov\, Poltava
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-prykarpattia-ivano-frankivsk-karpaty-lviv-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Prykarpattia Ivano-F
+ rankivsk 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20170920-prykarpattia-ivano-frankivsk-karpaty-lviv@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T150000Z
+DTEND:20170920T164500Z
+SUMMARY:Prykarpattia Ivano-Frankivsk 2-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Rukh\, Ivano-Frankivsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180925-pfc-sumy-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | PFC Sumy 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Yuvileiny\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20180925-pfc-sumy-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180925T153000Z
+DTEND:20180925T171500Z
+SUMMARY:PFC Sumy 0-3 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Yuvileiny\, Sumy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv-di
+ a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181031
+DTEND;VALUE=DATE:20181101
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | ✈️ | Cherkashchyna-Akademi
+ ya Bilozirya 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Tsentralnyi\, Cherkasy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20181031-cherkashchyna-akademiya-bilozirya-karpaty-lviv@sp
+ ortcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181031T160000Z
+DTEND:20181031T174500Z
+SUMMARY:Cherkashchyna-Akademiya Bilozirya 0-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Tsentralnyi\, Cherkasy
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-inhulets-petrove-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190407
+DTEND;VALUE=DATE:20190408
+SUMMARY:KARPATY | Cúp Ukraina | Tứ kết | ✈️ | Inhulets Petrove 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Nika\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190407-inhulets-petrove-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190407T110000Z
+DTEND:20190407T124500Z
+SUMMARY:Inhulets Petrove 1-1 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina\nInhulets Petrove won 5–4 on penalties.
+LOCATION:Nika\, Oleksandriia\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-inhulets-petrove-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190925
+DTEND;VALUE=DATE:20190926
+SUMMARY:KARPATY | Cúp Ukraina | Round of 32 (1/16 finals) | ✈️ | Inhul
+ ets Petrove 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Inhulets Stadium\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20190925-inhulets-petrove-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190925T140000Z
+DTEND:20190925T154500Z
+SUMMARY:Inhulets Petrove 0-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina\nInhulets Petrove won 7–6 on penalties.
+LOCATION:Inhulets Stadium\, Petrove\, Kirovohrad Oblast
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-karpaty-lviv-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240821
+DTEND;VALUE=DATE:20240822
+SUMMARY:KARPATY | Cúp Ukraina | Third preliminary round (1/16) | 🏟️ |
+  Chornomorets Odesa 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20240821-karpaty-lviv-chornomorets-odesa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240821T150000Z
+DTEND:20240821T164500Z
+SUMMARY:Karpaty Lviv 3-0 Chornomorets Odesa
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241029-rukh-lviv-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241029
+DTEND;VALUE=DATE:20241030
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | ✈️ | Rukh Lviv 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20241029-rukh-lviv-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241029T160000Z
+DTEND:20241029T174500Z
+SUMMARY:Rukh Lviv 1-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Arena Lviv\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250824-penuel-kryvyi-rih-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250824
+DTEND;VALUE=DATE:20250825
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/32 | ✈️ | Penuel Kryvyi Rih 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250824-penuel-kryvyi-rih-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250824T100000Z
+DTEND:20250824T114500Z
+SUMMARY:Penuel Kryvyi Rih 0-8 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Ukraina\, Lviv
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-bukovyna-chernivtsi-karpaty-lviv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Bukovyna Chernivtsi 
+ 🇺🇦
+DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Cúp Ukraina\nSân
+  vận động: Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-bukovyna-chernivtsi-karpaty-lviv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250918T123000Z
+DTEND:20250918T141500Z
+SUMMARY:Bukovyna Chernivtsi 1-0 Karpaty Lviv
+DESCRIPTION:Cúp Ukraina
+LOCATION:Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:KARPATY | UPL | V1 | ✈️ | Kryvbas Kryvyi Rih 🇺🇦
@@ -127,7 +639,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Hirnyk Stadium\, Kr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260801-kryvbas-kryvyi-rih-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Kryvbas Kryvyi Rih 1-4 Karpaty Lviv
@@ -136,7 +648,7 @@ LOCATION:Hirnyk Stadium\, Kryvyi Rih\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:KARPATY | UPL | V2 | 🏟️ | LNZ Cherkasy 🇺🇦
@@ -144,7 +656,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260810-karpaty-lviv-lnz-cherkasy@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Karpaty Lviv 3-0 LNZ Cherkasy
@@ -153,7 +665,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:KARPATY | UPL | V3 | 🏟️ | Bukovyna Chernivtsi 🇺🇦
@@ -161,7 +673,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260815-karpaty-lviv-bukovyna-chernivtsi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:Karpaty Lviv 3-0 Bukovyna Chernivtsi
@@ -170,7 +682,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/32 | 🏟️ | Obolon Kyiv 🇺
@@ -180,7 +692,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260822-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260822T150000Z
 DTEND:20260822T164500Z
 SUMMARY:Karpaty Lviv 2-0 Obolon Kyiv
@@ -189,7 +701,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:KARPATY | UPL | V4 | ✈️ | Livyi Bereh Kyiv 🇺🇦
@@ -198,7 +710,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Arena Livyi Bereh\,
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260829-livyi-bereh-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:Livyi Bereh Kyiv 1-1 Karpaty Lviv
@@ -207,7 +719,7 @@ LOCATION:Arena Livyi Bereh\, Zolochivska
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:KARPATY | UPL | V5 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -215,7 +727,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260905-karpaty-lviv-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Karpaty Lviv 1-2 Shakhtar Donetsk
@@ -224,7 +736,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:KARPATY | UPL | V6 | ✈️ | Kolos Kovalivka 🇺🇦
@@ -232,7 +744,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260911-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:Kolos Kovalivka 0-2 Karpaty Lviv
@@ -241,7 +753,7 @@ LOCATION:Kolos\, Kovalivka
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/16 | ✈️ | Kolos Kovalivka 🇺
@@ -251,7 +763,7 @@ DESCRIPTION:Giờ bắt đầu: 11:00 (Europe/Madrid) · Cúp Ukraina\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20260916-kolos-kovalivka-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260916T090000Z
 DTEND:20260916T104500Z
 SUMMARY:Kolos Kovalivka 2-3 Karpaty Lviv
@@ -260,7 +772,7 @@ LOCATION:Kolos\, Kovalivka\, Kyiv Oblast
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:KARPATY | UPL | V7 | 🏟️ | Veres Rivne 🇺🇦
@@ -268,7 +780,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20260920-karpaty-lviv-veres-rivne@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Karpaty Lviv 1-1 Veres Rivne
@@ -277,7 +789,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:KARPATY | UPL | V8 | ✈️ | Dynamo Kyiv 🇺🇦
@@ -286,7 +798,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Olimpiyskiy Nationa
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261011-dynamo-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Dynamo Kyiv 1-0 Karpaty Lviv
@@ -295,7 +807,7 @@ LOCATION:Olimpiyskiy National Sports Complex\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:KARPATY | UPL | V9 | 🏟️ | Epitsentr Kamianets-Podilskyi 🇺
@@ -304,7 +816,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261018-karpaty-lviv-epitsentr-kamianets-podilskyi@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Karpaty Lviv 2-2 Epitsentr Kamianets-Podilskyi
@@ -313,7 +825,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:KARPATY | UPL | V10 | ✈️ | Chornomorets Odesa 🇺🇦
@@ -322,7 +834,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Chornomorets Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261025-chornomorets-odesa-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Chornomorets Odesa 0-0 Karpaty Lviv
@@ -331,7 +843,7 @@ LOCATION:Chornomorets Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-karpaty-lviv-oleksandriya-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:KARPATY | Cúp Ukraina | Vòng 1/8 | 🏟️ | Oleksandriya 🇺
@@ -341,7 +853,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Ukraina\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:ukrainiancup-20261029-karpaty-lviv-oleksandriya@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261029T160000Z
 DTEND:20261029T174500Z
 SUMMARY:Karpaty Lviv 2-1 Oleksandriya
@@ -350,7 +862,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:KARPATY | UPL | V11 | 🏟️ | Kudrivka 🇺🇦
@@ -358,7 +870,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261102-karpaty-lviv-kudrivka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 SUMMARY:Karpaty Lviv 5-0 Kudrivka
@@ -367,7 +879,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:KARPATY | UPL | V13 | 🏟️ | Zorya Luhansk 🇺🇦
@@ -375,7 +887,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261121-karpaty-lviv-zorya-luhansk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Karpaty Lviv 1-0 Zorya Luhansk
@@ -384,7 +896,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:KARPATY | UPL | V14 | 🏟️ | Polissya Zhytomyr 🇺🇦
@@ -392,7 +904,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261129-karpaty-lviv-polissya-zhytomyr@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Karpaty Lviv 1-1 Polissya Zhytomyr
@@ -401,7 +913,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:KARPATY | UPL | V15 | 🏟️ | Obolon Kyiv 🇺🇦
@@ -409,7 +921,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261205-karpaty-lviv-obolon-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Karpaty Lviv 1-0 Obolon Kyiv
@@ -418,7 +930,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:KARPATY | UPL | V12 | ✈️ | Kharkiv 🇺🇦
@@ -427,7 +939,7 @@ DESCRIPTION:Ngoại hạng Ukraina\nSân vận động: OSC Metalist (pre-w
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261209-kharkiv-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Kharkiv 1-2 Karpaty Lviv
@@ -436,7 +948,7 @@ LOCATION:OSC Metalist (pre-war)Arena Livyi Bereh (currently)
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:KARPATY | UPL | V16 | 🏟️ | Kryvbas Kryvyi Rih 🇺🇦
@@ -445,7 +957,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Ngoại hạng Ukr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20261214-karpaty-lviv-kryvbas-kryvyi-rih@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261214T160000Z
 DTEND:20261214T174500Z
 SUMMARY:Karpaty Lviv 2-2 Kryvbas Kryvyi Rih
@@ -454,7 +966,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:KARPATY | UPL | V17 | ✈️ | LNZ Cherkasy 🇺🇦
@@ -462,7 +974,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270227-lnz-cherkasy-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LNZ Cherkasy - Karpaty Lviv · TBD
@@ -472,7 +984,7 @@ LOCATION:Cherkasy Arena\, Cherkasy
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:KARPATY | UPL | V18 | ✈️ | Bukovyna Chernivtsi 🇺🇦
@@ -480,7 +992,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270306-bukovyna-chernivtsi-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Bukovyna Chernivtsi - Karpaty Lviv · TBD
@@ -490,7 +1002,7 @@ LOCATION:Bukovyna\, Chernivtsi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:KARPATY | UPL | V19 | 🏟️ | Livyi Bereh Kyiv 🇺🇦
@@ -498,7 +1010,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270313-karpaty-lviv-livyi-bereh-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Karpaty Lviv - Livyi Bereh Kyiv · TBD
@@ -508,7 +1020,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:KARPATY | UPL | V20 | ✈️ | Shakhtar Donetsk 🇺🇦
@@ -516,7 +1028,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270320-shakhtar-donetsk-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Shakhtar Donetsk - Karpaty Lviv · TBD
@@ -526,7 +1038,7 @@ LOCATION:Arena Lviv\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:KARPATY | UPL | V21 | 🏟️ | Kolos Kovalivka 🇺🇦
@@ -534,7 +1046,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270403-karpaty-lviv-kolos-kovalivka@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Karpaty Lviv - Kolos Kovalivka · TBD
@@ -544,7 +1056,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:KARPATY | UPL | V22 | ✈️ | Veres Rivne 🇺🇦
@@ -552,7 +1064,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270410-veres-rivne-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Veres Rivne - Karpaty Lviv · TBD
@@ -562,7 +1074,7 @@ LOCATION:Avanhard Stadium\, Rivne
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:KARPATY | UPL | V23 | 🏟️ | Dynamo Kyiv 🇺🇦
@@ -570,7 +1082,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270417-karpaty-lviv-dynamo-kyiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Karpaty Lviv - Dynamo Kyiv · TBD
@@ -580,7 +1092,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:KARPATY | UPL | V24 | ✈️ | Epitsentr Kamianets-Podilskyi 🇺
@@ -589,7 +1101,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270424-epitsentr-kamianets-podilskyi-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Epitsentr Kamianets-Podilskyi - Karpaty Lviv · TBD
@@ -599,7 +1111,7 @@ LOCATION:Tonkocheyev Stadium\, Kamianets-Podilskyi
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:KARPATY | UPL | V25 | 🏟️ | Chornomorets Odesa 🇺🇦
@@ -607,7 +1119,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270501-karpaty-lviv-chornomorets-odesa@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Karpaty Lviv - Chornomorets Odesa · TBD
@@ -617,7 +1129,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:KARPATY | UPL | V26 | ✈️ | Kudrivka 🇺🇦
@@ -625,7 +1137,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270508-kudrivka-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Kudrivka - Karpaty Lviv · TBD
@@ -634,7 +1146,7 @@ DESCRIPTION:Chưa xác nhận: giờ bắt đầu chưa chính thức. · N
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:KARPATY | UPL | V27 | 🏟️ | Kharkiv 🇺🇦
@@ -642,7 +1154,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270515-karpaty-lviv-kharkiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Karpaty Lviv - Kharkiv · TBD
@@ -652,7 +1164,7 @@ LOCATION:Ukraina\, Lviv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:KARPATY | UPL | V28 | ✈️ | Zorya Luhansk 🇺🇦
@@ -660,7 +1172,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270522-zorya-luhansk-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Zorya Luhansk - Karpaty Lviv · TBD
@@ -670,7 +1182,7 @@ LOCATION:Dynamo imeni Lobanovskoho\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:KARPATY | UPL | V29 | ✈️ | Polissya Zhytomyr 🇺🇦
@@ -678,7 +1190,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270529-polissya-zhytomyr-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 SUMMARY:Polissya Zhytomyr - Karpaty Lviv · TBD
@@ -688,7 +1200,7 @@ LOCATION:Tsentralnyi\, Zhytomyr
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:KARPATY | UPL | V30 | ✈️ | Obolon Kyiv 🇺🇦
@@ -696,7 +1208,7 @@ DESCRIPTION:Chờ xác nhận giờ · Ngoại hạng Ukraina
 END:VEVENT
 BEGIN:VEVENT
 UID:uplua-20270604-obolon-kyiv-karpaty-lviv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Obolon Kyiv - Karpaty Lviv · TBD

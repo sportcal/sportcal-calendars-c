@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Costa Rica · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20220303-costa-rica-abc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220303
+DTEND;VALUE=DATE:20220304
+SUMMARY:COSTA RICA | โกปา ดู บราซิล | Matches | 
+ 🏟️ | ABC 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Estádio Municipal Laerte Pae
+ s Coelho\, Costa Rica
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220303-costa-rica-abc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220303T010000Z
+DTEND:20220303T024500Z
+SUMMARY:Costa Rica 0-3 ABC
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Municipal Laerte Paes Coelho\, Costa Rica
+END:VEVENT
+END:VCALENDAR

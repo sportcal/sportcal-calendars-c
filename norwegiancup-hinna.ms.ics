@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hinna · Piala Norway
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20190501-hinna-sola-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190501
+DTEND;VALUE=DATE:20190502
+SUMMARY:HINNA | Piala Norway | Pusingan pertama | 🏟️ | Sola 🇳🇴
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Norway\nStadium: Win
+ tershallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190501-hinna-sola@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190501T130000Z
+DTEND:20190501T144500Z
+SUMMARY:Hinna 2-0 Sola
+DESCRIPTION:Piala Norway
+LOCATION:Wintershallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-hinna-viking-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190523
+DTEND;VALUE=DATE:20190524
+SUMMARY:HINNA | Piala Norway | Pusingan kedua | 🏟️ | Viking 🇳🇴
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Piala Norway\nStadium: Win
+ tershallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20190523-hinna-viking@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190523T160000Z
+DTEND:20190523T174500Z
+SUMMARY:Hinna 1-4 Viking
+DESCRIPTION:Piala Norway
+LOCATION:Wintershallbanen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-hinna-bryne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210724
+DTEND;VALUE=DATE:20210725
+SUMMARY:HINNA | Piala Norway | Pusingan pertama | 🏟️ | Bryne 🇳🇴
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Norway\nStadium: Win
+ tershall Dea-banen\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20210724-hinna-bryne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210724T130000Z
+DTEND:20210724T144500Z
+SUMMARY:Hinna 0-4 Bryne
+DESCRIPTION:Piala Norway
+LOCATION:Wintershall Dea-banen\, Stavanger
+END:VEVENT
+END:VCALENDAR

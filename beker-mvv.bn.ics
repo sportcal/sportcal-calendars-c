@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MVV · কেএনভিবি বেকার
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20131029-mvv-1-ado-den-haag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131029
+DTEND;VALUE=DATE:20131030
+SUMMARY:MVV | কেএনভিবি বেকার | তৃতীয়
+  রাউন্ড | 🏟️ | ADO Den Haag 🇳🇱
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: De Geusselt\, Maastri
+ cht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131029-mvv-1-ado-den-haag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131029T180000Z
+DTEND:20131029T194500Z
+SUMMARY:MVV 2-1 ADO Den Haag
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:De Geusselt\, Maastricht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131218-jvc-cuijk-mvv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131218
+DTEND;VALUE=DATE:20131219
+SUMMARY:MVV | কেএনভিবি বেকার | চতুর্থ
+  রাউন্ড | ✈️ | JVC Cuijk 🇳🇱
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: De Groenendijkse Kamp
+ en\, Cuijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20131218-jvc-cuijk-mvv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131218T190000Z
+DTEND:20131218T204500Z
+SUMMARY:JVC Cuijk 2-1 MVV
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:De Groenendijkse Kampen\, Cuijk
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180927-1-utrecht-mvv-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180927
+DTEND;VALUE=DATE:20180928
+SUMMARY:MVV | কেএনভিবি বেকার | প্রথম 
+ রাউন্ড | ✈️ | FC Utrecht 🇳🇱
+DESCRIPTION:কিকঅফ: 19:45 (Europe/Madrid) · কেএনভিব
+ ি বেকার\nস্টেডিয়াম: Stadion Galgenwaard\,
+  Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20180927-1-utrecht-mvv@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180927T174500Z
+DTEND:20180927T193000Z
+SUMMARY:FC Utrecht 2-0 MVV
+DESCRIPTION:কেএনভিবি বেকার
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+END:VCALENDAR

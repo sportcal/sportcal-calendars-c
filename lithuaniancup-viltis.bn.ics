@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Viltis · লিথুয়ানিয়া কাপ
+X-WR-CALDESC:Data from Wikipedia (lt.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-viltis-atlantas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170528
+DTEND;VALUE=DATE:20170529
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | রাউ
+ ন্ড অব 32 | 🏟️ | Atlantas 🇱🇹
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · লিথুয়া
+ নিয়া কাপ\nস্টেডিয়াম: LFF Stadium\, V
+ ilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20170528-viltis-atlantas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170528T163000Z
+DTEND:20170528T181500Z
+SUMMARY:Viltis 1-13 Atlantas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+LOCATION:LFF Stadium\, Vilnius\, Lithuania
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230425-tauras-taurage-viltis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | Round I |
+  ✈️ | Tauras Tauragė 🇱🇹
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230425-tauras-taurage-viltis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:Tauras Tauragė 1-2 Viltis
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230505-granitas-viltis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230505
+DTEND;VALUE=DATE:20230506
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | রাউ
+ ন্ড অব 32 | ✈️ | Granitas 🇱🇹
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230505-granitas-viltis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230505
+DTEND;VALUE=DATE:20230506
+SUMMARY:Granitas 1-2 Viltis
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230530-viltis-dziugas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | রাউ
+ ন্ড অব 16 | 🏟️ | Džiugas 🇱🇹
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230530-viltis-dziugas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230530
+DTEND;VALUE=DATE:20230531
+SUMMARY:Viltis 1-6 Džiugas
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-fortuna-viltis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | Round I |
+  ✈️ | Fortūna 🇱🇹
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240420-fortuna-viltis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Fortūna 1-2 Viltis
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240508-viltis-nevezis-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:VILTIS | লিথুয়ানিয়া কাপ | রাউ
+ ন্ড অব 32 | 🏟️ | Nevėžis 🇱🇹
+DESCRIPTION:লিথুয়ানিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240508-viltis-nevezis@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240508
+DTEND;VALUE=DATE:20240509
+SUMMARY:Viltis 1-2 Nevėžis
+DESCRIPTION:লিথুয়ানিয়া কাপ\nঅতিরি
+ ক্ত সময়ের পর।
+END:VEVENT
+END:VCALENDAR

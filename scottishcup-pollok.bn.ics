@@ -7,8 +7,217 @@ X-WR-CALNAME:Pollok · স্কটিশ কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:scottishcup-20220827-pollok-girvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220827
+DTEND;VALUE=DATE:20220828
+SUMMARY:POLLOK | স্কটিশ কাপ | প্রাথমিক 
+ পর্ব | 🏟️ | Girvan 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220827-pollok-girvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220827T140000Z
+DTEND:20220827T154500Z
+SUMMARY:Pollok 6-0 Girvan
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220916-pollok-huntly-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220916
+DTEND;VALUE=DATE:20220917
+SUMMARY:POLLOK | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Huntly 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20220916-pollok-huntly@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220916T184500Z
+DTEND:20220916T203000Z
+SUMMARY:Pollok 6-0 Huntly
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221024-pollok-annan-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221024
+DTEND;VALUE=DATE:20221025
+SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | Annan Athletic 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221024-pollok-annan-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221024T184500Z
+DTEND:20221024T203000Z
+SUMMARY:Pollok 4-3 Annan Athletic
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221128-ayr-united-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221128
+DTEND;VALUE=DATE:20221129
+SUMMARY:POLLOK | স্কটিশ কাপ | তৃতীয় রা
+ উন্ড | ✈️ | Ayr United 🇬🇧
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20221128-ayr-united-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221128T194500Z
+DTEND:20221128T213000Z
+SUMMARY:Ayr United 1-0 Pollok
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Somerset Park\, Ayr
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-pollok-benburb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230902
+DTEND;VALUE=DATE:20230903
+SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
+ প্রাথমিক পর্ব | 🏟️ | Benburb 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230902-pollok-benburb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230902T140000Z
+DTEND:20230902T154500Z
+SUMMARY:Pollok 2-2 Benburb
+DESCRIPTION:স্কটিশ কাপ\nPollok won 3–0 on penalties.
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-penicuik-athletic-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230923
+DTEND;VALUE=DATE:20230924
+SUMMARY:POLLOK | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | ✈️ | Penicuik Athletic 🇬🇧
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Montgomery Park\, Penicuik
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20230923-penicuik-athletic-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230923T133000Z
+DTEND:20230923T151500Z
+SUMMARY:Penicuik Athletic 0-6 Pollok
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Montgomery Park\, Penicuik
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-pollok-gala-fairydean-rovers-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231028
+DTEND;VALUE=DATE:20231029
+SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
+ রাউন্ড | 🏟️ | Gala Fairydean Rovers 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231028-pollok-gala-fairydean-rovers@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231028T140000Z
+DTEND:20231028T154500Z
+SUMMARY:Pollok 5-2 Gala Fairydean Rovers
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-brora-rangers-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:POLLOK | স্কটিশ কাপ | তৃতীয় রা
+ উন্ড | ✈️ | Brora Rangers 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20231125-brora-rangers-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231125T150000Z
+DTEND:20231125T164500Z
+SUMMARY:Brora Rangers 1-0 Pollok
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Dudgeon Park\, Brora
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-pollok-darvel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
+ প্রাথমিক পর্ব | 🏟️ | Darvel 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20240831-pollok-darvel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240831T130000Z
+DTEND:20240831T144500Z
+SUMMARY:Pollok 1-3 Darvel
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Newlandsfield Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250829-st-cadoc-s-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
+ প্রাথমিক পর্ব | ✈️ | St Cadoc's 🇬🇧
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: New Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250829-st-cadoc-s-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250829T180000Z
+DTEND:20250829T194500Z
+SUMMARY:St Cadoc's 0-1 Pollok
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:New Tinto Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-tranent-pollok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250927
+DTEND;VALUE=DATE:20250928
+SUMMARY:POLLOK | স্কটিশ কাপ | প্রথম রাউ
+ ন্ড | ✈️ | Tranent 🇬🇧
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ 
+ কাপ\nস্টেডিয়াম: Foresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
+UID:scottishcup-20250927-tranent-pollok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250927T140000Z
+DTEND:20250927T154500Z
+SUMMARY:Tranent 3-0 Pollok
+DESCRIPTION:স্কটিশ কাপ
+LOCATION:Foresters Park\, Tranent
+END:VEVENT
+BEGIN:VEVENT
 UID:scottishcup-20261003-pollok-albion-rovers-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:POLLOK | স্কটিশ কাপ | প্রথম রাউ
@@ -18,7 +227,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261003-pollok-albion-rovers@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261003T140000Z
 DTEND:20261003T154500Z
 SUMMARY:Pollok 4-1 Albion Rovers
@@ -27,7 +236,7 @@ LOCATION:Newlandsfield Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261031-threave-rovers-pollok-dia@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:POLLOK | স্কটিশ কাপ | দ্বিতীয় 
@@ -37,7 +246,7 @@ DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · স্কটিশ
 END:VEVENT
 BEGIN:VEVENT
 UID:scottishcup-20261031-threave-rovers-pollok@sportcal
-DTSTAMP:20261211T190318Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Threave Rovers 6-1 Pollok

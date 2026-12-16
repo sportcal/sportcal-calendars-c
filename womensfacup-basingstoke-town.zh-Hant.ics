@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basingstoke Town · 女子足總盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:BASINGSTOKE TOWN | 女子足總盃 | First round proper | ✈️ | 
+ Plymouth Argyle 🇬🇧
+DESCRIPTION:開賽時間待確認 · 女子足總盃
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20171112-plymouth-argyle-basingstoke-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171112
+DTEND;VALUE=DATE:20171113
+SUMMARY:Plymouth Argyle - Basingstoke Town · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 女子足總
+ 盃
+END:VEVENT
+END:VCALENDAR

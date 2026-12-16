@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Khazar Baku · 亞塞拜然盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-zira-khazar-baku-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:KHAZAR BAKU | 亞塞拜然盃 | 第二輪 | ✈️ | Zira 🇦🇿
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 亞塞拜然盃\n球場: Zira 
+ Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20171129-zira-khazar-baku@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171129T120000Z
+DTEND:20171129T134500Z
+SUMMARY:Zira 3-0 Khazar Baku
+DESCRIPTION:亞塞拜然盃
+LOCATION:Zira Olympic Sport Complex Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

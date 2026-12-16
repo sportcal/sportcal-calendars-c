@@ -7,8 +7,247 @@ X-WR-CALNAME:Penybont · Walesカップ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:welshcup-20210904-penybont-undy-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:PENYBONT | Walesカップ | Southern | 🏟️ | Undy Athletic 🇬
+ 🇧
+DESCRIPTION:Walesカップ\nスタジアム: DragonBet Stadium\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210904-penybont-undy-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210904
+DTEND;VALUE=DATE:20210905
+SUMMARY:Penybont 7-0 Undy Athletic
+DESCRIPTION:Walesカップ
+LOCATION:DragonBet Stadium\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210924-cambrian-clydach-vale-bgc-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:PENYBONT | Walesカップ | 第3ラウンド | ✈️ | Cambrian & 
+ Clydach Vale BGC 🇬🇧
+DESCRIPTION:Walesカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20210924-cambrian-clydach-vale-bgc-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210924
+DTEND;VALUE=DATE:20210925
+SUMMARY:Cambrian & Clydach Vale BGC 1-3 Penybont
+DESCRIPTION:Walesカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20211016-penybont-caernarfon-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:PENYBONT | Walesカップ | 第4ラウンド | 🏟️ | Caernarfon
+  Town 🇬🇧
+DESCRIPTION:Walesカップ\nスタジアム: DragonBet Stadium\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20211016-penybont-caernarfon-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211016
+DTEND;VALUE=DATE:20211017
+SUMMARY:Penybont 0-0 Caernarfon Town
+DESCRIPTION:Walesカップ
+LOCATION:DragonBet Stadium\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220219-penybont-taff-s-well-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220219
+DTEND;VALUE=DATE:20220220
+SUMMARY:PENYBONT | Walesカップ | 準々決勝 | 🏟️ | Taff's Well 
+ 🇬🇧
+DESCRIPTION:キックオフ: 13:45 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Bryntirion Park\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220219-penybont-taff-s-well@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220219T124500Z
+DTEND:20220219T143000Z
+SUMMARY:Penybont 3-2 Taff's Well
+DESCRIPTION:Walesカップ
+LOCATION:Bryntirion Park\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220318-penybont-bala-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220318
+DTEND;VALUE=DATE:20220319
+SUMMARY:PENYBONT | Walesカップ | 準決勝 | 🏟️ | Bala Town 🇬
+ 🇧
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Park Avenue\, Aberystwyth
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220318-penybont-bala-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220318T194500Z
+DTEND:20220318T213000Z
+SUMMARY:Penybont 0-0 Bala Town
+DESCRIPTION:Walesカップ\nPenybont won 5–3 on penalties.
+LOCATION:Park Avenue\, Aberystwyth
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220501-penybont-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220501
+DTEND;VALUE=DATE:20220502
+SUMMARY:PENYBONT | Walesカップ | 決勝 | 🏟️ | The New Saints 🇬
+ 🇧
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20220501-penybont-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220501T150000Z
+DTEND:20220501T164500Z
+SUMMARY:Penybont 2-3 The New Saints
+DESCRIPTION:Walesカップ
+LOCATION:Cardiff City Stadium\, Cardiff
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-risca-united-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221008
+DTEND;VALUE=DATE:20221009
+SUMMARY:PENYBONT | Walesカップ | North | ✈️ | Risca United 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Ty-Isaf Park\, Risca
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221008-risca-united-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221008T130000Z
+DTEND:20221008T144500Z
+SUMMARY:Risca United 1-5 Penybont
+DESCRIPTION:Walesカップ
+LOCATION:Ty-Isaf Park\, Risca
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-conwy-borough-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221112
+DTEND;VALUE=DATE:20221113
+SUMMARY:PENYBONT | Walesカップ | 第3ラウンド | ✈️ | Conwy Borou
+ gh 🇬🇧
+DESCRIPTION:キックオフ: 15:30 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20221112-conwy-borough-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221112T143000Z
+DTEND:20221112T161500Z
+SUMMARY:Conwy Borough 0-3 Penybont
+DESCRIPTION:Walesカップ
+LOCATION:Y Morfa Stadium\, Conwy
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230114-gresford-athletic-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230114
+DTEND;VALUE=DATE:20230115
+SUMMARY:PENYBONT | Walesカップ | 第4ラウンド | ✈️ | Gresford At
+ hletic 🇬🇧
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Clappers Lane\, Gresford
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230114-gresford-athletic-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230114T140000Z
+DTEND:20230114T154500Z
+SUMMARY:Gresford Athletic 0-2 Penybont
+DESCRIPTION:Walesカップ
+LOCATION:Clappers Lane\, Gresford
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230205-penybont-holywell-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230205
+DTEND;VALUE=DATE:20230206
+SUMMARY:PENYBONT | Walesカップ | 第5ラウンド | 🏟️ | Holywell T
+ own 🇬🇧
+DESCRIPTION:キックオフ: 13:45 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Bryntirion Park\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230205-penybont-holywell-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230205T124500Z
+DTEND:20230205T143000Z
+SUMMARY:Penybont 2-1 Holywell Town
+DESCRIPTION:Walesカップ
+LOCATION:Bryntirion Park\, Bridgend
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230304-penybont-the-new-saints-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:PENYBONT | Walesカップ | 準決勝 | 🏟️ | The New Saints 
+ 🇬🇧
+DESCRIPTION:キックオフ: 13:45 (Europe/Madrid) · Walesカップ\nス
+ タジアム: Richmond Park\, Carmarthen
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20230304-penybont-the-new-saints@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230304T124500Z
+DTEND:20230304T143000Z
+SUMMARY:Penybont 0-2 The New Saints
+DESCRIPTION:Walesカップ
+LOCATION:Richmond Park\, Carmarthen
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231014-cwmbran-celtic-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:PENYBONT | Walesカップ | South | ✈️ | Cwmbran Celtic 🇬
+ 🇧
+DESCRIPTION:Walesカップ\nスタジアム: Celtic Park\, Cwmbran|
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231014-cwmbran-celtic-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231014
+DTEND;VALUE=DATE:20231015
+SUMMARY:Cwmbran Celtic 0-3 Penybont
+DESCRIPTION:Walesカップ
+LOCATION:Celtic Park\, Cwmbran|
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231110-llanelli-town-penybont-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231110
+DTEND;VALUE=DATE:20231111
+SUMMARY:PENYBONT | Walesカップ | 第3ラウンド | ✈️ | Llanelli To
+ wn 🇬🇧
+DESCRIPTION:Walesカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:welshcup-20231110-llanelli-town-penybont@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231110
+DTEND;VALUE=DATE:20231111
+SUMMARY:Llanelli Town 3-3 Penybont
+DESCRIPTION:Walesカップ\nLlanelli Town won 4–3 on penalties.
+END:VEVENT
+BEGIN:VEVENT
 UID:welshcup-20261018-afan-lido-penybont-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:PENYBONT | Walesカップ | 第2ラウンド | ✈️ | Afan Lido 
@@ -18,7 +257,7 @@ DESCRIPTION:Walesカップ\nスタジアム: Lido Ground\, Neath Port Talbo
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261018-afan-lido-penybont@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Afan Lido 2-3 Penybont
@@ -27,7 +266,7 @@ LOCATION:Lido Ground\, Neath Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-penybont-cardiff-draconians-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:PENYBONT | Walesカップ | 第3ラウンド | 🏟️ | Cardiff Dr
@@ -36,7 +275,7 @@ DESCRIPTION:Walesカップ\nスタジアム: DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261113-penybont-cardiff-draconians@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Penybont 6-0 Cardiff Draconians
@@ -45,7 +284,7 @@ LOCATION:DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-penybont-holyhead-hotspur-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:PENYBONT | Walesカップ | 第4ラウンド | 🏟️ | Holyhead H
@@ -54,7 +293,7 @@ DESCRIPTION:Walesカップ\nスタジアム: DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20261213-penybont-holyhead-hotspur@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Penybont 6-1 Holyhead Hotspur
@@ -63,7 +302,7 @@ LOCATION:DragonBet Stadium\, Bridgend
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-caernarfon-town-penybont-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:PENYBONT | Walesカップ | 準々決勝 | ✈️ | Caernarfon Town
@@ -72,7 +311,7 @@ DESCRIPTION:開始時刻未確定 · Walesカップ
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20270130-caernarfon-town-penybont@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Caernarfon Town - Penybont · TBD

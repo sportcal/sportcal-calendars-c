@@ -7,8 +7,102 @@ X-WR-CALNAME:Komeetat · Piala Finlandia
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20220415-imatran-palloseura-komeetat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220415
+DTEND;VALUE=DATE:20220416
+SUMMARY:KOMEETAT | Piala Finlandia | Babak ketiga - Grup 4 | ✈️ | Imatr
+ an Palloseura 🇫🇮
+DESCRIPTION:Waktu mulai: 11:15 (Europe/Madrid) · Piala Finlandia\nStadion:
+  Ukonniemi Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220415-imatran-palloseura-komeetat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220415T091500Z
+DTEND:20220415T110000Z
+SUMMARY:Imatran Palloseura 0-6 Komeetat
+DESCRIPTION:Piala Finlandia
+LOCATION:Ukonniemi Areena\, Imatra
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-komeetat-pepo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220503
+DTEND;VALUE=DATE:20220504
+SUMMARY:KOMEETAT | Piala Finlandia | Babak keempat - Grup 4 | 🏟️ | PEP
+ O 🇫🇮
+DESCRIPTION:Waktu mulai: 17:00 (Europe/Madrid) · Piala Finlandia\nStadion:
+  Comets Park\, Keltinmäki\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220503-komeetat-pepo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220503T150000Z
+DTEND:20220503T164500Z
+SUMMARY:Komeetat 1-0 PEPO
+DESCRIPTION:Piala Finlandia
+LOCATION:Comets Park\, Keltinmäki\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-jarvenpaan-palloseura-komeetat-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220525
+DTEND;VALUE=DATE:20220526
+SUMMARY:KOMEETAT | Piala Finlandia | Babak kelima | ✈️ | Järvenpään 
+ Palloseura 🇫🇮
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Piala Finlandia\nStadion:
+  Järvenpään keskusurheilukenttä\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220525-jarvenpaan-palloseura-komeetat@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220525T160000Z
+DTEND:20220525T174500Z
+SUMMARY:Järvenpään Palloseura 3-1 Komeetat
+DESCRIPTION:Piala Finlandia
+LOCATION:Järvenpään keskusurheilukenttä\, Järvenpää
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-komeetat-mp-savu-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:KOMEETAT | Piala Finlandia | Putaran 1 - Grup 7 | 🏟️ | MP/SavU
+  🇫🇮
+DESCRIPTION:Piala Finlandia\nStadion: Vehkalampi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20230318-komeetat-mp-savu@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230318
+DTEND;VALUE=DATE:20230319
+SUMMARY:Komeetat 0-2 MP/SavU
+DESCRIPTION:Piala Finlandia
+LOCATION:Vehkalampi\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-komeetat-vipa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240313
+DTEND;VALUE=DATE:20240314
+SUMMARY:KOMEETAT | Piala Finlandia | Putaran 1 - Grup 7 | 🏟️ | ViPa 
+ 🇫🇮
+DESCRIPTION:Waktu mulai: 18:15 (Europe/Madrid) · Piala Finlandia\nStadion:
+  Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240313-komeetat-vipa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240313T171500Z
+DTEND:20240313T190000Z
+SUMMARY:Komeetat 0-4 ViPa
+DESCRIPTION:Piala Finlandia
+LOCATION:Vehkahalli\, Jyväskylä
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260307-fc-marski-komeetat-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
 SUMMARY:KOMEETAT | Piala Finlandia | Group 7 (Central Finland\, South Savo\
@@ -18,7 +112,7 @@ DESCRIPTION:Waktu mulai: 13:30 (Europe/Madrid) · Piala Finlandia\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260307-fc-marski-komeetat@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260307T123000Z
 DTEND:20260307T141500Z
 SUMMARY:FC Marski 0-4 Komeetat
@@ -27,7 +121,7 @@ LOCATION:Mikkelin jp-halli TN\, Mikkeli
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-komeetat-kajha-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260328
 DTEND;VALUE=DATE:20260329
 SUMMARY:KOMEETAT | Piala Finlandia | Putaran 2 - Grup 5 | 🏟️ | KajHa 
@@ -37,7 +131,7 @@ DESCRIPTION:Waktu mulai: 17:30 (Europe/Madrid) · Piala Finlandia\nStadion:
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260328-komeetat-kajha@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260328T163000Z
 DTEND:20260328T181500Z
 SUMMARY:Komeetat 1-3 KajHa

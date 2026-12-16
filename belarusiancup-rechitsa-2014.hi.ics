@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rechitsa-2014 · बेलारूस कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20140726-granit-mikashevichi-rechitsa-2014-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:RECHITSA-2014 | बेलारूस कप | राउंड ऑ
+ फ़ 32 | ✈️ | Granit Mikashevichi 🇧🇾
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-granit-mikashevichi-rechitsa-2014@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T153000Z
+DTEND:20140726T171500Z
+SUMMARY:Granit Mikashevichi 1-0 Rechitsa-2014
+DESCRIPTION:बेलारूस कप
+LOCATION:Polesye Stadium\, Luninets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-zhlobin-rechitsa-2014-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:RECHITSA-2014 | बेलारूस कप | दूसरा द
+ ौर | ✈️ | Zhlobin 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Lokomotiv Stadium\, Zhlobin
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-zhlobin-rechitsa-2014@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150610T150000Z
+DTEND:20150610T164500Z
+SUMMARY:Zhlobin 1-3 Rechitsa-2014
+DESCRIPTION:बेलारूस कप
+LOCATION:Lokomotiv Stadium\, Zhlobin
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-rechitsa-2014-neman-grodno-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150718
+DTEND;VALUE=DATE:20150719
+SUMMARY:RECHITSA-2014 | बेलारूस कप | राउंड ऑ
+ फ़ 32 - पहला लेग | 🏟️ | Neman Grodno 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Central Stadium\, Rechitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150718-rechitsa-2014-neman-grodno@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150718T150000Z
+DTEND:20150718T164500Z
+SUMMARY:Rechitsa-2014 0-0 Neman Grodno
+DESCRIPTION:बेलारूस कप
+LOCATION:Central Stadium\, Rechitsa
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-neman-grodno-rechitsa-2014-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150801
+DTEND;VALUE=DATE:20150802
+SUMMARY:RECHITSA-2014 | बेलारूस कप | राउंड ऑ
+ फ़ 32 - दूसरा लेग | ✈️ | Neman Grodno 🇧🇾
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · बेलारू
+ स कप\nस्टेडियम: Neman Stadium\, Grodno
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150801-neman-grodno-rechitsa-2014@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150801T150000Z
+DTEND:20150801T164500Z
+SUMMARY:Neman Grodno 6-0 Rechitsa-2014
+DESCRIPTION:बेलारूस कप
+LOCATION:Neman Stadium\, Grodno
+END:VEVENT
+END:VCALENDAR

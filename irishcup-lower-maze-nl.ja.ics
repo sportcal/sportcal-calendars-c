@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lower Maze (NL) · Northern Irelandカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20230916-downshire-young-men-nl-lower-maze-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:LOWER MAZE (NL) | Northern Irelandカップ | 第2ラウンド | 
+ ✈️ | Downshire Young Men (NL) 🇬🇧
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230916-downshire-young-men-nl-lower-maze-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230916
+DTEND;VALUE=DATE:20230917
+SUMMARY:Downshire Young Men (NL) 2-0 Lower Maze (NL)
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-moyola-park-lower-maze-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:LOWER MAZE (NL) | Northern Irelandカップ | 第1ラウンド | 
+ ✈️ | Moyola Park 🇬🇧
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240810-moyola-park-lower-maze-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:Moyola Park 9-0 Lower Maze (NL)
+DESCRIPTION:Northern Irelandカップ
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250913-craigavon-city-nl-lower-maze-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:LOWER MAZE (NL) | Northern Irelandカップ | 第2ラウンド | 
+ ✈️ | Craigavon City (NL) 🇬🇧
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250913-craigavon-city-nl-lower-maze-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250913
+DTEND;VALUE=DATE:20250914
+SUMMARY:Craigavon City (NL) 7-7 Lower Maze (NL)
+DESCRIPTION:Northern Irelandカップ\nLower Maze (NL) won 4–3 on penalti
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20251025-moyola-park-lower-maze-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:LOWER MAZE (NL) | Northern Irelandカップ | 第3ラウンド | 
+ ✈️ | Moyola Park 🇬🇧
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20251025-moyola-park-lower-maze-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:Moyola Park 5-0 Lower Maze (NL)
+DESCRIPTION:Northern Irelandカップ
+LOCATION:Mill Meadow
+END:VEVENT
+END:VCALENDAR

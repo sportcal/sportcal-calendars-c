@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Çayırovaspor · เตอร์กิชคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180829-alt-nova-belediyespor-cay-rovaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:ÇAYIROVASPOR | เตอร์กิชคัพ | รอบแร
+ ก | ✈️ | Altınova Belediyespor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180829-alt-nova-belediyespor-cay-rovaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:Altınova Belediyespor 3-4 Çayırovaspor
+DESCRIPTION:เตอร์กิชคัพ\nหลังต่อเว
+ ลาพิเศษ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180913-bart-nspor-cay-rovaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:ÇAYIROVASPOR | เตอร์กิชคัพ | รอบที
+ ่สอง | ✈️ | Bartınspor 🇹🇷
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180913-bart-nspor-cay-rovaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:Bartınspor 2-1 Çayırovaspor
+DESCRIPTION:เตอร์กิชคัพ
+END:VEVENT
+END:VCALENDAR

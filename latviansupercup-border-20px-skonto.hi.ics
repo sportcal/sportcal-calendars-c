@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:border|20px Skonto · लातविया सुपर क
+ प
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:latviansupercup-20130309-daugava-border-20px-border-20px-skonto-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130309
+DTEND;VALUE=DATE:20130310
+SUMMARY:BORDER|20PX SKONTO | लातविया सुपर कप | 
+ फाइनल | ✈️ | Daugava border|20px 🇱🇻
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · लातविय
+ ा सुपर कप\nस्टेडियम: Celtnieks Stadium\, Dau
+ gavpils
+END:VEVENT
+BEGIN:VEVENT
+UID:latviansupercup-20130309-daugava-border-20px-border-20px-skonto@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20130309T120000Z
+DTEND:20130309T134500Z
+SUMMARY:Daugava border|20px 4-1 border|20px Skonto
+DESCRIPTION:लातविया सुपर कप
+LOCATION:Celtnieks Stadium\, Daugavpils
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Comercial · โกปา ดู บราซิล
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadobrasil-20160420-comercial-joinville-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:COMERCIAL | โกปา ดู บราซิล | รอบแ
+ รก | 🏟️ | Joinville 🇧🇷
+DESCRIPTION:โกปา ดู บราซิล\nสนาม: Estádio 
+ Jacques da Luz\, Campo Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160420-comercial-joinville@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160420
+DTEND;VALUE=DATE:20160421
+SUMMARY:Comercial 1-1 Joinville
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Estádio Jacques da Luz\, Campo Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160504-joinville-comercial-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:COMERCIAL | โกปา ดู บราซิล | รอบแ
+ รก | ✈️ | Joinville 🇧🇷
+DESCRIPTION:โกปา ดู บราซิล\nสนาม: Arena Joi
+ nville\, Joinville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160504-joinville-comercial@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160504
+DTEND;VALUE=DATE:20160505
+SUMMARY:Joinville 1-0 Comercial
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Arena Joinville\, Joinville
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170215-comercial-joinville-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170215
+DTEND;VALUE=DATE:20170216
+SUMMARY:COMERCIAL | โกปา ดู บราซิล | รอบแ
+ รก | 🏟️ | Joinville 🇧🇷
+DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · โกป
+ า ดู บราซิล\nสนาม: Morenão\, Campo Grande
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170215-comercial-joinville@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170215T224500Z
+DTEND:20170216T003000Z
+SUMMARY:Comercial 0-1 Joinville
+DESCRIPTION:โกปา ดู บราซิล
+LOCATION:Morenão\, Campo Grande
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SV Opbacher Fuegen · ऑस्ट्रियाई कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20220715-sv-opbacher-fuegen-rb-salzburg-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:SV OPBACHER FUEGEN | ऑस्ट्रियाई कप | पह
+ ला दौर | 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · ऑस्ट्र
+ ियाई कप\nस्टेडियम: Parkstadion Zell am Ziller\
+ , Zell am Ziller
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20220715-sv-opbacher-fuegen-rb-salzburg@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220715T143000Z
+DTEND:20220715T161500Z
+SUMMARY:SV Opbacher Fuegen 0-3 RB Salzburg
+DESCRIPTION:ऑस्ट्रियाई कप
+LOCATION:Parkstadion Zell am Ziller\, Zell am Ziller
+END:VEVENT
+END:VCALENDAR

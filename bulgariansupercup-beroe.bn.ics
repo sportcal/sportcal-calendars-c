@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beroe · বুলগেরিয়ান সুপার ক
+ াপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariansupercup-20100811-litex-lovech-beroe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100811
+DTEND;VALUE=DATE:20100812
+SUMMARY:BEROE | বুলগেরিয়ান সুপার কাপ
+  | ফাইনাল | ✈️ | Litex Lovech 🇧🇬
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · বুলগেরি
+ য়ান সুপার কাপ\nস্টেডিয়াম: Va
+ sil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20100811-litex-lovech-beroe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100811T180000Z
+DTEND:20100811T194500Z
+SUMMARY:Litex Lovech 2-1 Beroe
+DESCRIPTION:বুলগেরিয়ান সুপার কাপ
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20130710-ludogorets-razgrad-beroe-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130710
+DTEND;VALUE=DATE:20130711
+SUMMARY:BEROE | বুলগেরিয়ান সুপার কাপ
+  | ফাইনাল | ✈️ | Ludogorets Razgrad 🇧🇬
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · বুলগেরি
+ য়ান সুপার কাপ\nস্টেডিয়াম: Va
+ sil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariansupercup-20130710-ludogorets-razgrad-beroe@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130710T183000Z
+DTEND:20130710T201500Z
+SUMMARY:Ludogorets Razgrad 1-1 Beroe
+DESCRIPTION:বুলগেরিয়ান সুপার কাপ\nBe
+ roe won 5–3 on penalties.
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+END:VCALENDAR

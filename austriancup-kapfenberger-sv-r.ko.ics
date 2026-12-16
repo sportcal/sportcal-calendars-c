@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kapfenberger SV (R) · 오스트리아컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:austriancup-20180720-reichenau-a-kapfenberger-sv-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180720
+DTEND;VALUE=DATE:20180721
+SUMMARY:KAPFENBERGER SV (R) | 오스트리아컵 | 첫 번째 라운드 | 
+ ✈️ | Reichenau (A) 🇦🇹
+DESCRIPTION:킥오프: 19:00 (Europe/Madrid) · 오스트리아컵\n경기
+ 장: Kunstrasen Reichenau\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:austriancup-20180720-reichenau-a-kapfenberger-sv-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180720T170000Z
+DTEND:20180720T184500Z
+SUMMARY:Reichenau (A) 3-5 Kapfenberger SV (R)
+DESCRIPTION:오스트리아컵
+LOCATION:Kunstrasen Reichenau\, Innsbruck
+END:VEVENT
+END:VCALENDAR

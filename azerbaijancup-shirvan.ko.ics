@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shirvan · 아제르바이잔 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-aghstafa-genjlari-shirvan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251009
+DTEND;VALUE=DATE:20251010
+SUMMARY:SHIRVAN | 아제르바이잔 컵 | 첫 번째 라운드 | ✈️ | 
+ Aghstafa Genjlari 🇦🇿
+DESCRIPTION:킥오프: 12:00 (Europe/Madrid) · 아제르바이잔 컵\n경
+ 기장: Ağstafa Şəhər Stadionu\, Ağstafa
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251009-aghstafa-genjlari-shirvan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251009T100000Z
+DTEND:20251009T114500Z
+SUMMARY:Aghstafa Genjlari 1-0 Shirvan
+DESCRIPTION:아제르바이잔 컵
+LOCATION:Ağstafa Şəhər Stadionu\, Ağstafa
+END:VEVENT
+END:VCALENDAR

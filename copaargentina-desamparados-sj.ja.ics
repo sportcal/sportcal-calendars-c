@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Desamparados (SJ) · コパ・アルヘンティーナ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20131120-trinidad-desamparados-sj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:DESAMPARADOS (SJ) | コパ・アルヘンティーナ | Regional Pr
+ eliminary Round II | ✈️ | Trinidad 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: San Juan de
+ l Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131120-trinidad-desamparados-sj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131120
+DTEND;VALUE=DATE:20131121
+SUMMARY:Trinidad 1-2 Desamparados (SJ)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:San Juan del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-estudiantes-rc-desamparados-sj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:DESAMPARADOS (SJ) | コパ・アルヘンティーナ | Regional Pr
+ eliminary Round III | ✈️ | Estudiantes (RC) 🇦🇷
+DESCRIPTION:コパ・アルヘンティーナ\nスタジアム: Ciudad de R
+ ío Cuarto\, Río Cuarto\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131127-estudiantes-rc-desamparados-sj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131127
+DTEND;VALUE=DATE:20131128
+SUMMARY:Estudiantes (RC) 3-0 Desamparados (SJ)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Ciudad de Río Cuarto\, Río Cuarto\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-desamparados-sj-sportivo-penarol-ch-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141016
+DTEND;VALUE=DATE:20141017
+SUMMARY:DESAMPARADOS (SJ) | コパ・アルヘンティーナ | Round I | 
+ 🏟️ | Sportivo Peñarol (Ch) 🇦🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: El Serpentario\, San Juan\, Argentina\, Pci
+ a. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141016-desamparados-sj-sportivo-penarol-ch@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141016T003000Z
+DTEND:20141016T021500Z
+SUMMARY:Desamparados (SJ) 2-0 Sportivo Peñarol (Ch)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:El Serpentario\, San Juan\, Argentina\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-independiente-vo-desamparados-sj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:DESAMPARADOS (SJ) | コパ・アルヘンティーナ | Round II | 
+ ✈️ | Independiente (VO) 🇦🇷
+DESCRIPTION:キックオフ: 21:30 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: Estadio del Bicentenario\, San Juan\, Pcia.
+  de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141029-independiente-vo-desamparados-sj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T203000Z
+DTEND:20141029T221500Z
+SUMMARY:Independiente (VO) 0-1 Desamparados (SJ)
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-desamparados-sj-sportivo-del-bono-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141113
+DTEND;VALUE=DATE:20141114
+SUMMARY:DESAMPARADOS (SJ) | コパ・アルヘンティーナ | Round III |
+  🏟️ | Sportivo Del Bono 🇦🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・アルヘン
+ ティーナ\nスタジアム: El Serpentario\, San Juan\, Pcia. de San Ju
+ an
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141113-desamparados-sj-sportivo-del-bono@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141113T003000Z
+DTEND:20141113T021500Z
+SUMMARY:Desamparados (SJ) 1-3 Sportivo Del Bono
+DESCRIPTION:コパ・アルヘンティーナ
+LOCATION:El Serpentario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leeds · Cúp Ireland
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:LEEDS | Cúp Ireland | Vòng loại | 🏟️ | St. Michael's 🇮
+ 🇪
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Ireland\nSân
+  vận động: Leeds Park\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180421T140000Z
+DTEND:20180421T154500Z
+SUMMARY:Leeds 3-1 St. Michael's
+DESCRIPTION:Cúp Ireland
+LOCATION:Leeds Park\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-maynooth-university-town-leeds-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:LEEDS | Cúp Ireland | Vòng thứ nhất | ✈️ | Maynooth Unive
+ rsity Town 🇮🇪
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Ireland\nSân
+  vận động: Maynooth University Astro\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-maynooth-university-town-leeds@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T160000Z
+DTEND:20180811T174500Z
+SUMMARY:Maynooth University Town 2-0 Leeds
+DESCRIPTION:Cúp Ireland
+LOCATION:Maynooth University Astro\, Maynooth
+END:VEVENT
+END:VCALENDAR

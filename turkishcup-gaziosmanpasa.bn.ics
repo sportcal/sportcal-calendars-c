@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gaziosmanpaşa · তুর্কি কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20180829-gaziosmanpasa-edirnespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:GAZIOSMANPAŞA | তুর্কি কাপ | প্রথম র
+ াউন্ড | 🏟️ | Edirnespor 🇹🇷
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180829-gaziosmanpasa-edirnespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180829
+DTEND;VALUE=DATE:20180830
+SUMMARY:Gaziosmanpaşa 1-0 Edirnespor
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-buyukcekmece-tepecikspor-gaziosmanpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:GAZIOSMANPAŞA | তুর্কি কাপ | দ্বিতী
+ য় রাউন্ড | ✈️ | Büyükçekmece Tepecikspor 🇹🇷
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180912-buyukcekmece-tepecikspor-gaziosmanpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180912
+DTEND;VALUE=DATE:20180913
+SUMMARY:Büyükçekmece Tepecikspor 1-3 Gaziosmanpaşa
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-band-rmaspor-gaziosmanpasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:GAZIOSMANPAŞA | তুর্কি কাপ | তৃতীয় 
+ রাউন্ড | ✈️ | Bandırmaspor 🇹🇷
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-band-rmaspor-gaziosmanpasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Bandırmaspor 3-0 Gaziosmanpaşa
+DESCRIPTION:তুর্কি কাপ
+END:VEVENT
+END:VCALENDAR

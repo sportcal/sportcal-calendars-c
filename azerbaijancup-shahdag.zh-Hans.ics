@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shahdag · 阿塞拜疆杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20131023-shusha-shahdag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:SHAHDAG | 阿塞拜疆杯 | 第一轮 | ✈️ | Shusha 🇦🇿
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 阿塞拜疆杯\n球场: Shafa
+  Stadium (IV field)\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20131023-shusha-shahdag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131023T100000Z
+DTEND:20131023T114500Z
+SUMMARY:Shusha 4-2 Shahdag
+DESCRIPTION:阿塞拜疆杯
+LOCATION:Shafa Stadium (IV field)\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-shahdag-shamkir-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151014
+DTEND;VALUE=DATE:20151015
+SUMMARY:SHAHDAG | 阿塞拜疆杯 | 第一轮 | 🏟️ | Shamkir 🇦🇿
+DESCRIPTION:开赛: 11:00 (Europe/Madrid) · 阿塞拜疆杯\n球场: Shovk
+ at Ordukhanov Stadium\, Qusar
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20151014-shahdag-shamkir@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151014T090000Z
+DTEND:20151014T104500Z
+SUMMARY:Shahdag 1-3 Shamkir
+DESCRIPTION:阿塞拜疆杯
+LOCATION:Shovkat Ordukhanov Stadium\, Qusar
+END:VEVENT
+END:VCALENDAR

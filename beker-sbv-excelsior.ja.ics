@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SBV Excelsior · KNVBカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20140924-3-afc-sbv-excelsior-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:SBV EXCELSIOR | KNVBカップ | 第2ラウンド | ✈️ | AFC 
+ 🇳🇱
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · KNVBカップ\nスタ
+ ジアム: Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20140924-3-afc-sbv-excelsior@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T160000Z
+DTEND:20140924T174500Z
+SUMMARY:AFC 0-2 SBV Excelsior
+DESCRIPTION:KNVBカップ
+LOCATION:Sportpark Goed Genoeg\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20170920-sbv-excelsior-sc-heerenveen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:SBV EXCELSIOR | KNVBカップ | 第1ラウンド | 🏟️ | SC Hee
+ renveen 🇳🇱
+DESCRIPTION:キックオフ: 19:45 (Europe/Madrid) · KNVBカップ\nスタ
+ ジアム: Van Donge & De Roo Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20170920-sbv-excelsior-sc-heerenveen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170920T174500Z
+DTEND:20170920T193000Z
+SUMMARY:SBV Excelsior 1-2 SC Heerenveen
+DESCRIPTION:KNVBカップ
+LOCATION:Van Donge & De Roo Stadion\, Rotterdam
+END:VEVENT
+END:VCALENDAR

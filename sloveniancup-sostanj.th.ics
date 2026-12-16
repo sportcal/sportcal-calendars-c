@@ -7,8 +7,80 @@ X-WR-CALNAME:Šoštanj · สโลวีเนียนคัพ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:sloveniancup-20220830-zalec-sostanj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220830
+DTEND;VALUE=DATE:20220831
+SUMMARY:ŠOŠTANJ | สโลวีเนียนคัพ | MNZ Celje | 
+ ✈️ | Žalec 🇸🇮
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · สโล
+ วีเนียนคัพ\nสนาม: Žalec Sports Centre\, Žale
+ c
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20220830-zalec-sostanj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220830T150000Z
+DTEND:20220830T164500Z
+SUMMARY:Žalec 1-1 Šoštanj
+DESCRIPTION:สโลวีเนียนคัพ\nŽalec won 3–1 on pe
+ nalties.
+LOCATION:Žalec Sports Centre\, Žalec
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-sostanj-mons-claudius-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:ŠOŠTANJ | สโลวีเนียนคัพ | MNZ Celje | 
+ 🏟️ | Mons Claudius 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250827-sostanj-mons-claudius@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250827
+DTEND;VALUE=DATE:20250828
+SUMMARY:Šoštanj 4-1 Mons Claudius
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250910-smarje-pri-jelsah-sostanj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:ŠOŠTANJ | สโลวีเนียนคัพ | MNZ Celje | 
+ ✈️ | Šmarje pri Jelšah 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250910-smarje-pri-jelsah-sostanj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:Šmarje pri Jelšah 1-3 Šoštanj
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-dravinja-sostanj-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:ŠOŠTANJ | สโลวีเนียนคัพ | MNZ Celje | 
+ ✈️ | Dravinja 🇸🇮
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
+UID:sloveniancup-20250924-dravinja-sostanj@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250924
+DTEND;VALUE=DATE:20250925
+SUMMARY:Dravinja 5-2 Šoštanj
+DESCRIPTION:สโลวีเนียนคัพ
+END:VEVENT
+BEGIN:VEVENT
 UID:sloveniancup-20260902-unior-zrece-sostanj-dia@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:ŠOŠTANJ | สโลวีเนียนคัพ | รอบแ
@@ -18,7 +90,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · สโล
 END:VEVENT
 BEGIN:VEVENT
 UID:sloveniancup-20260902-unior-zrece-sostanj@sportcal
-DTSTAMP:20261211T191500Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260902T170000Z
 DTEND:20260902T184500Z
 SUMMARY:Unior Zreče 3-1 Šoštanj

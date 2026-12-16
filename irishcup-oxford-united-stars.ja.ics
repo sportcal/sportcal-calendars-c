@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oxford United Stars · Northern Irelandカップ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20120915-oxford-united-stars-brantwood-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:OXFORD UNITED STARS | Northern Irelandカップ | 第1ラウンド 
+ | 🏟️ | Brantwood 🇬🇧
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20120915-oxford-united-stars-brantwood@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:Oxford United Stars 3-2 Brantwood
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-dollingstown-oxford-united-stars-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:OXFORD UNITED STARS | Northern Irelandカップ | 第2ラウンド 
+ | ✈️ | Dollingstown 🇬🇧
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Planters ParkDollin
+ gstown\, County Down
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-dollingstown-oxford-united-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Dollingstown 1-2 Oxford United Stars
+DESCRIPTION:Northern Irelandカップ
+LOCATION:Planters ParkDollingstown\, County Down
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-harland-wolff-welders-oxford-united-stars-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:OXFORD UNITED STARS | Northern Irelandカップ | 第4ラウンド 
+ | ✈️ | Harland & Wolff Welders 🇬🇧
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Blanchflower Park\,
+  Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121208-harland-wolff-welders-oxford-united-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121208
+DTEND;VALUE=DATE:20121209
+SUMMARY:Harland & Wolff Welders 2-0 Oxford United Stars
+DESCRIPTION:Northern Irelandカップ
+LOCATION:Blanchflower Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-st-patrick-s-young-men-oxford-united-stars-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:OXFORD UNITED STARS | Northern Irelandカップ | 第1ラウンド 
+ | ✈️ | St Patrick's Young Men 🇬🇧
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-st-patrick-s-young-men-oxford-united-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:St Patrick's Young Men 2-2 Oxford United Stars
+DESCRIPTION:Northern Irelandカップ\n延長戦の末。
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-carniny-amateurs-oxford-united-stars-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:OXFORD UNITED STARS | Northern Irelandカップ | 第2ラウンド 
+ | ✈️ | Carniny Amateurs 🇬🇧
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-carniny-amateurs-oxford-united-stars@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Carniny Amateurs 1-0 Oxford United Stars
+DESCRIPTION:Northern Irelandカップ
+END:VEVENT
+END:VCALENDAR

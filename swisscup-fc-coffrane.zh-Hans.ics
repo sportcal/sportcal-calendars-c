@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Coffrane · 瑞士杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:swisscup-20210824-fc-coffrane-sc-buochs-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:FC COFFRANE | 瑞士杯 | 第1轮 | 🏟️ | SC Buochs 🇨🇭
+DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 瑞士杯\n球场: BEG Stadium
+ \, Coffrane
+END:VEVENT
+BEGIN:VEVENT
+UID:swisscup-20210824-fc-coffrane-sc-buochs@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T190000Z
+DTEND:20210824T204500Z
+SUMMARY:FC Coffrane 1-4 SC Buochs
+DESCRIPTION:瑞士杯
+LOCATION:BEG Stadium\, Coffrane
+END:VEVENT
+END:VCALENDAR

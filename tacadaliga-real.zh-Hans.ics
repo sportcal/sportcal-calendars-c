@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real · 葡萄牙联赛杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:tacadaliga-20170729-belenenses-real-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170729
+DTEND;VALUE=DATE:20170730
+SUMMARY:REAL | 葡萄牙联赛杯 | 第二轮 | ✈️ | Belenenses 🇵
+ 🇹
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 葡萄牙联赛杯\n球场: Es
+ tádio do Restelo\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:tacadaliga-20170729-belenenses-real@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170729T160000Z
+DTEND:20170729T174500Z
+SUMMARY:Belenenses 0-1 Real
+DESCRIPTION:葡萄牙联赛杯
+LOCATION:Estádio do Restelo\, Lisbon
+END:VEVENT
+END:VCALENDAR

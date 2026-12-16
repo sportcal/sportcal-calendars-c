@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:USV Elinkwijk · केएनवीबी बेकर
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:beker-20240903-usv-elinkwijk-olde-veste-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:USV ELINKWIJK | केएनवीबी बेकर | पहल
+ ा प्रारंभिक दौर | 🏟️ | Olde Veste 🇳🇱
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · केएनवी
+ बी बेकर\nस्टेडियम: Sportpark Zuilen\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:beker-20240903-usv-elinkwijk-olde-veste@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240903T180000Z
+DTEND:20240903T194500Z
+SUMMARY:USV Elinkwijk 1-1 Olde Veste
+DESCRIPTION:केएनवीबी बेकर\nOlde Veste won 4–3 on 
+ penalties.
+LOCATION:Sportpark Zuilen\, Utrecht
+END:VEVENT
+END:VCALENDAR

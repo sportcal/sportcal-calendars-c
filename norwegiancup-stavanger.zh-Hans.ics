@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Stavanger · 挪威杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:norwegiancup-20120502-stavanger-algard-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120502
+DTEND;VALUE=DATE:20120503
+SUMMARY:STAVANGER | 挪威杯 | 第一轮 | 🏟️ | Ålgård 🇳🇴
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 挪威杯\n球场: SIF Stadion
+ \, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20120502-stavanger-algard@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120502T160000Z
+DTEND:20120502T174500Z
+SUMMARY:Stavanger 0-1 Ålgård
+DESCRIPTION:挪威杯
+LOCATION:SIF Stadion\, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-stavanger-vard-haugesund-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130417
+DTEND;VALUE=DATE:20130418
+SUMMARY:STAVANGER | 挪威杯 | 第一轮 | 🏟️ | Vard Haugesund 🇳
+ 🇴
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 挪威杯\n球场: SIF Stadion
+ \, Stavanger
+END:VEVENT
+BEGIN:VEVENT
+UID:norwegiancup-20130417-stavanger-vard-haugesund@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130417T160000Z
+DTEND:20130417T174500Z
+SUMMARY:Stavanger 0-5 Vard Haugesund
+DESCRIPTION:挪威杯
+LOCATION:SIF Stadion\, Stavanger
+END:VEVENT
+END:VCALENDAR

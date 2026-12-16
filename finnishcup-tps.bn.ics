@@ -7,8 +7,383 @@ X-WR-CALNAME:TPS · ফিনল্যান্ড কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20110412-tps-vps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110412
+DTEND;VALUE=DATE:20110413
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  6 | 🏟️ | VPS 🇫🇮
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110412-tps-vps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110412T153000Z
+DTEND:20110412T171500Z
+SUMMARY:TPS 2-2 VPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nTPS won 5–4 on pena
+ lties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110421-fc-lahti-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110421
+DTEND;VALUE=DATE:20110422
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  7 | ✈️ | FC Lahti 🇫🇮
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kisapuiston tekonurmi
+ \, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20110421-fc-lahti-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110421T140000Z
+DTEND:20110421T154500Z
+SUMMARY:FC Lahti 2-0 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kisapuiston tekonurmi\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120425-kups-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120425
+DTEND;VALUE=DATE:20120426
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  7 | ✈️ | KuPS 🇫🇮
+DESCRIPTION:ফিনল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20120425-kups-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120425
+DTEND;VALUE=DATE:20120426
+SUMMARY:KuPS 0-0 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nKuPS won 8–7 on pen
+ alties.
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-tps-ifk-mariehamn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130425
+DTEND;VALUE=DATE:20130426
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  6 | 🏟️ | IFK Mariehamn 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Veritas Stadion\, Tur
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20130425-tps-ifk-mariehamn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130425T150000Z
+DTEND:20130425T164500Z
+SUMMARY:TPS 2-3 IFK Mariehamn
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150306-tpv-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150306
+DTEND;VALUE=DATE:20150307
+SUMMARY:TPS | ফিনল্যান্ড কাপ | তৃতীয়
+  রাউন্ড | ✈️ | TPV 🇫🇮
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150306-tpv-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150306T180000Z
+DTEND:20150306T194500Z
+SUMMARY:TPV 2-4 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Pirkkahalli\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150314
+DTEND;VALUE=DATE:20150315
+SUMMARY:TPS | ফিনল্যান্ড কাপ | চতুর্থ
+  রাউন্ড | 🏟️ | FC Jazz 🇫🇮
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Urheilupuiston yläke
+ nttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150314-tps-fc-jazz@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150314T140000Z
+DTEND:20150314T154500Z
+SUMMARY:TPS 2-0 FC Jazz
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150402-tps-fc-inter-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:TPS | ফিনল্যান্ড কাপ | পঞ্চম 
+ রাউন্ড | 🏟️ | FC Inter 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Urheilupuiston yläke
+ nttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150402-tps-fc-inter@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150402T150000Z
+DTEND:20150402T164500Z
+SUMMARY:TPS 1-3 FC Inter
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Urheilupuiston yläkenttä\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160306-tampere-united-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160306
+DTEND;VALUE=DATE:20160307
+SUMMARY:TPS | ফিনল্যান্ড কাপ | চতুর্থ
+  রাউন্ড | ✈️ | Tampere United 🇫🇮
+DESCRIPTION:কিকঅফ: 17:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Pirkkahalli C\, Tampe
+ re
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160306-tampere-united-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160306T161500Z
+DTEND:20160306T180000Z
+SUMMARY:Tampere United 0-4 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Pirkkahalli C\, Tampere
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160323-honka-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160323
+DTEND;VALUE=DATE:20160324
+SUMMARY:TPS | ফিনল্যান্ড কাপ | পঞ্চম 
+ রাউন্ড | ✈️ | Honka 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160323-honka-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160323T170000Z
+DTEND:20160323T184500Z
+SUMMARY:Honka 4-4 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nHonka won 6–5 on pe
+ nalties.
+LOCATION:Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170120-tps-p-iirot-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170120
+DTEND;VALUE=DATE:20170121
+SUMMARY:TPS | ফিনল্যান্ড কাপ | গ্রুপ 
+ পর্ব - গ্রুপ D | 🏟️ | P-Iirot 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Veritas Stadion\, Tur
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170120-tps-p-iirot@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170120T160000Z
+DTEND:20170120T174500Z
+SUMMARY:TPS 5-0 P-Iirot
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170203-tps-ifk-mariehamn-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170203
+DTEND;VALUE=DATE:20170204
+SUMMARY:TPS | ফিনল্যান্ড কাপ | গ্রুপ 
+ পর্ব - গ্রুপ D | 🏟️ | IFK Mariehamn 🇫🇮
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kupittaa 5 KHT\, Turk
+ u
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170203-tps-ifk-mariehamn@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170203T150000Z
+DTEND:20170203T164500Z
+SUMMARY:TPS 1-1 IFK Mariehamn
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170210
+DTEND;VALUE=DATE:20170211
+SUMMARY:TPS | ফিনল্যান্ড কাপ | গ্রুপ 
+ পর্ব - গ্রুপ D | ✈️ | FC Inter Turku 🇫🇮
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Javenture-Areena\, Tu
+ rku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170210-fc-inter-turku-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170210T120000Z
+DTEND:20170210T134500Z
+SUMMARY:FC Inter Turku 2-2 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Javenture-Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-legirus-inter-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170218
+DTEND;VALUE=DATE:20170219
+SUMMARY:TPS | ফিনল্যান্ড কাপ | গ্রুপ 
+ পর্ব - গ্রুপ D | ✈️ | FC Legirus Inter 🇫🇮
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170218-fc-legirus-inter-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170218T100000Z
+DTEND:20170218T114500Z
+SUMMARY:FC Legirus Inter 2-1 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kalmuuri TN\, Vantaa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170303-tps-ekenas-if-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170303
+DTEND;VALUE=DATE:20170304
+SUMMARY:TPS | ফিনল্যান্ড কাপ | গ্রুপ 
+ পর্ব - গ্রুপ D | 🏟️ | Ekenäs IF 🇫🇮
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Kupittaa 5 KHT\, Turk
+ u
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20170303-tps-ekenas-if@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170303T150000Z
+DTEND:20170303T164500Z
+SUMMARY:TPS 0-3 Ekenäs IF
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Kupittaa 5 KHT\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240416-kaapo-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240416
+DTEND;VALUE=DATE:20240417
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  3 - Grup 2 | ✈️ | KaaPo 🇫🇮
+DESCRIPTION:কিকঅফ: 18:30 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Puuha-areena\, Kaarin
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240416-kaapo-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240416T163000Z
+DTEND:20240416T181500Z
+SUMMARY:KaaPo 0-4 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Puuha-areena\, Kaarina
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240509
+DTEND;VALUE=DATE:20240510
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  4 - Grup 2 | ✈️ | FC Jazz 🇫🇮
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240509-fc-jazz-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240509T120000Z
+DTEND:20240509T134500Z
+SUMMARY:FC Jazz 1-1 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ\nTPS won 7–6 on pena
+ lties.
+LOCATION:Pori Stadium\, Pori
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240615-tps-mp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240615
+DTEND;VALUE=DATE:20240616
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  5 | 🏟️ | MP 🇫🇮
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Veritas Stadion\, Tur
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240615-tps-mp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240615T120000Z
+DTEND:20240615T134500Z
+SUMMARY:TPS 1-0 MP
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240624-sjk-akatemia-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240624
+DTEND;VALUE=DATE:20240625
+SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
+  6 | ✈️ | SJK Akatemia 🇫🇮
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: OmaSP Stadion\, Sein
+ äjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240624-sjk-akatemia-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240624T160000Z
+DTEND:20240624T174500Z
+SUMMARY:SJK Akatemia 0-3 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:OmaSP Stadion\, Seinäjoki
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240703-fc-inter-tps-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+SUMMARY:TPS | ফিনল্যান্ড কাপ | কোয়ার
+ ্টার-ফাইনাল | ✈️ | FC Inter 🇫🇮
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Veritas Stadion\, Tur
+ ku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240703-fc-inter-tps@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240703T150000Z
+DTEND:20240703T164500Z
+SUMMARY:FC Inter 3-2 TPS
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Veritas Stadion\, Turku
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260415-eif-tps-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260415
 DTEND;VALUE=DATE:20260416
 SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
@@ -19,7 +394,7 @@ DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260415-eif-tps@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260415T153000Z
 DTEND:20260415T171500Z
 SUMMARY:EIF 1-2 TPS
@@ -28,7 +403,7 @@ LOCATION:Ekenäs Sparbank Arena TN\, Tammisaari
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260428-salpa-tps-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260428
 DTEND;VALUE=DATE:20260429
 SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
@@ -39,7 +414,7 @@ DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260428-salpa-tps@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260428T150000Z
 DTEND:20260428T164500Z
 SUMMARY:SalPa 1-1 TPS
@@ -49,7 +424,7 @@ LOCATION:Urheilupuisto TN\, Salo
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260513-tps-hjs-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
@@ -60,7 +435,7 @@ DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260513-tps-hjs@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260513T150000Z
 DTEND:20260513T164500Z
 SUMMARY:TPS 3-0 HJS
@@ -69,7 +444,7 @@ LOCATION:Veritas Stadion\, Turku
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260527-ilves-tps-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:TPS | ফিনল্যান্ড কাপ | রাউন্ড
@@ -80,7 +455,7 @@ DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260527-ilves-tps@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260527T153000Z
 DTEND:20260527T171500Z
 SUMMARY:Ilves 1-0 TPS

@@ -7,8 +7,102 @@ X-WR-CALNAME:Ostrovets · বেলারুশ কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20200606-energetik-bgatu-minsk-ostrovets-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:OSTROVETS | বেলারুশ কাপ | দ্বিতীয
+ ় রাউন্ড | ✈️ | Energetik-BGATU Minsk 🇧🇾
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Lokomotiv Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-energetik-bgatu-minsk-ostrovets@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T130000Z
+DTEND:20200606T144500Z
+SUMMARY:Energetik-BGATU Minsk 2-6 Ostrovets
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Lokomotiv Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:OSTROVETS | বেলারুশ কাপ | রাউন্ড 
+ অব 32 | 🏟️ | Minsk 🇧🇾
+DESCRIPTION:বেলারুশ কাপ\nস্টেডিয়াম
+ : City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200905-ostrovets-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200905
+DTEND;VALUE=DATE:20200906
+SUMMARY:Ostrovets 0-3 Minsk
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-ostrovets-slonim-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210509
+DTEND;VALUE=DATE:20210510
+SUMMARY:OSTROVETS | বেলারুশ কাপ | প্রাথমি
+ ক পর্ব | 🏟️ | Slonim City 🇧🇾
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · বেলারুশ
+  কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210509-ostrovets-slonim-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210509T110000Z
+DTEND:20210509T124500Z
+SUMMARY:Ostrovets 11-0 Slonim City
+DESCRIPTION:বেলারুশ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-zhkkh-grodno-ostrovets-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210523
+DTEND;VALUE=DATE:20210524
+SUMMARY:OSTROVETS | বেলারুশ কাপ | প্রথম র
+ াউন্ড | ✈️ | ZhKKh Grodno 🇧🇾
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · বেলারুশ
+  কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210523-zhkkh-grodno-ostrovets@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210523T150000Z
+DTEND:20210523T164500Z
+SUMMARY:ZhKKh Grodno 0-2 Ostrovets
+DESCRIPTION:বেলারুশ কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:OSTROVETS | বেলারুশ কাপ | দ্বিতীয
+ ় রাউন্ড | 🏟️ | Baranovichi 🇧🇾
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T130000Z
+DTEND:20210529T144500Z
+SUMMARY:Ostrovets 1-1 Baranovichi
+DESCRIPTION:বেলারুশ কাপ\nBaranovichi won 4–1 on penal
+ ties.
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260527-krechet-bereza-ostrovets-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:OSTROVETS | বেলারুশ কাপ | তৃতীয় 
@@ -19,7 +113,7 @@ DESCRIPTION:কিকঅফ: 05:00 (Europe/Madrid) · বেলারুশ
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260527-krechet-bereza-ostrovets@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260527T030000Z
 DTEND:20260527T044500Z
 SUMMARY:Krechet Bereza 0-8 Ostrovets
@@ -28,7 +122,7 @@ LOCATION:Youth Sports School Stadium\, Byaroza
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:OSTROVETS | বেলারুশ কাপ | রাউন্ড 
@@ -38,7 +132,7 @@ DESCRIPTION:কিকঅফ: 05:00 (Europe/Madrid) · বেলারুশ
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-ostrovets-vitebsk@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T030000Z
 DTEND:20260718T044500Z
 SUMMARY:Ostrovets 2-3 Vitebsk

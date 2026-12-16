@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Balears · कोपा दे ला रेना
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-balears-se-aem-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:BALEARS | कोपा दे ला रेना | पहला 
+ दौर | 🏟️ | SE AEM 🇪🇸
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · कोपा द
+ े ला रेना\nस्टेडियम: Campo de Son Malferit\,
+  Palma de Mallorca
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-balears-se-aem@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T150000Z
+DTEND:20250910T164500Z
+SUMMARY:Balears 0-2 SE AEM
+DESCRIPTION:कोपा दे ला रेना
+LOCATION:Campo de Son Malferit\, Palma de Mallorca
+END:VEVENT
+END:VCALENDAR

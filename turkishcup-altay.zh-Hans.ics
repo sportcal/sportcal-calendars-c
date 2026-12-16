@@ -7,8 +7,247 @@ X-WR-CALNAME:Altay · 土耳其杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:turkishcup-20170920-altay-bb-erzurumspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | 🏟️ | BB Erzurumspor 🇹
+ 🇷
+DESCRIPTION:土耳其杯
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170920-altay-bb-erzurumspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:Altay 0-0 BB Erzurumspor
+DESCRIPTION:土耳其杯
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-k-rsehir-belediyespor-altay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | ✈️ | Kırşehir Belediyespor
+  🇹🇷
+DESCRIPTION:土耳其杯
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20180926-k-rsehir-belediyespor-altay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180926
+DTEND;VALUE=DATE:20180927
+SUMMARY:Kırşehir Belediyespor 2-3 Altay
+DESCRIPTION:土耳其杯
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181205-altay-kayserispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:ALTAY | 土耳其杯 | 第五轮 - 首回合 | 🏟️ | Kayserispo
+ r 🇹🇷
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 土耳其杯\n球场: İzmir A
+ tatürk\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181205-altay-kayserispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181205T153000Z
+DTEND:20181205T171500Z
+SUMMARY:Altay 1-2 Kayserispor
+DESCRIPTION:土耳其杯
+LOCATION:İzmir Atatürk\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kayserispor-altay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181219
+DTEND;VALUE=DATE:20181220
+SUMMARY:ALTAY | 土耳其杯 | 第五轮 - 次回合 | ✈️ | Kayserispor
+  🇹🇷
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 土耳其杯\n球场: Kayseri 
+ Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20181219-kayserispor-altay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181219T153000Z
+DTEND:20181219T171500Z
+SUMMARY:Kayserispor 4-1 Altay
+DESCRIPTION:土耳其杯
+LOCATION:Kayseri Büyükşehir Belediyesi Kadir Has\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201103-altay-1922-konyaspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201103
+DTEND;VALUE=DATE:20201104
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | 🏟️ | 1922 Konyaspor 🇹
+ 🇷
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 土耳其杯\n球场: Bornova 
+ Aziz Kocaoğlu\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201103-altay-1922-konyaspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201103T123000Z
+DTEND:20201103T141500Z
+SUMMARY:Altay 0-2 1922 Konyaspor
+DESCRIPTION:土耳其杯
+LOCATION:Bornova Aziz Kocaoğlu\, İzmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-altay-belediye-derincespor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | 🏟️ | Belediye Derincespor 
+ 🇹🇷
+DESCRIPTION:开赛: 14:30 (Europe/Madrid) · 土耳其杯\n球场: Bornova 
+ Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211026-altay-belediye-derincespor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T123000Z
+DTEND:20211026T141500Z
+SUMMARY:Altay 5-1 Belediye Derincespor
+DESCRIPTION:土耳其杯
+LOCATION:Bornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-altay-manisa-fk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211130
+DTEND;VALUE=DATE:20211201
+SUMMARY:ALTAY | 土耳其杯 | 第四轮 | 🏟️ | Manisa FK 🇹🇷
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 土耳其杯\n球场: Bornova 
+ Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211130-altay-manisa-fk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211130T120000Z
+DTEND:20211130T134500Z
+SUMMARY:Altay 4-2 Manisa FK
+DESCRIPTION:土耳其杯
+LOCATION:Bornova Aziz Kocaoğlu\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211230-besiktas-altay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211230
+DTEND;VALUE=DATE:20211231
+SUMMARY:ALTAY | 土耳其杯 | 第五轮 | ✈️ | Beşiktaş 🇹🇷
+DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 土耳其杯\n球场: Vodafone
+  Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20211230-besiktas-altay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211230T180000Z
+DTEND:20211230T194500Z
+SUMMARY:Beşiktaş 1-0 Altay
+DESCRIPTION:土耳其杯
+LOCATION:Vodafone Park\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221018-altay-efeler-09-spor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221018
+DTEND;VALUE=DATE:20221019
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | 🏟️ | Efeler 09 Spor 🇹
+ 🇷
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 土耳其杯\n球场: -\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20221018-altay-efeler-09-spor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20221018T110000Z
+DTEND:20221018T124500Z
+SUMMARY:Altay 1-2 Efeler 09 Spor
+DESCRIPTION:土耳其杯
+LOCATION:-\, -
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-altay-aliaga-futbol-a-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231101
+DTEND;VALUE=DATE:20231102
+SUMMARY:ALTAY | 土耳其杯 | 第三轮 | 🏟️ | Aliağa Futbol A.Ş. 
+ 🇹🇷
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 土耳其杯\n球场: Alsancak
+  Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231101-altay-aliaga-futbol-a-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231101T110000Z
+DTEND:20231101T124500Z
+SUMMARY:Altay 2-1 Aliağa Futbol A.Ş.
+DESCRIPTION:土耳其杯
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-altay-k-rklarelispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231206
+DTEND;VALUE=DATE:20231207
+SUMMARY:ALTAY | 土耳其杯 | 第四轮 | 🏟️ | Kırklarelispor 🇹
+ 🇷
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 土耳其杯\n球场: Alsancak
+  Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20231206-altay-k-rklarelispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20231206T110000Z
+DTEND:20231206T124500Z
+SUMMARY:Altay 2-3 Kırklarelispor
+DESCRIPTION:土耳其杯
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-altay-karaman-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241009
+DTEND;VALUE=DATE:20241010
+SUMMARY:ALTAY | 土耳其杯 | 第二轮 | 🏟️ | Karaman 🇹🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 土耳其杯\n球场: Alsancak
+  Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20241009-altay-karaman@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20241009T120000Z
+DTEND:20241009T134500Z
+SUMMARY:Altay 0-1 Karaman
+DESCRIPTION:土耳其杯
+LOCATION:Alsancak Mustafa Denizli\, Izmir
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250902-bursa-y-ld-r-mspor-altay-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250902
+DTEND;VALUE=DATE:20250903
+SUMMARY:ALTAY | 土耳其杯 | 第一轮 | ✈️ | Bursa Yıldırımspor 
+ 🇹🇷
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 土耳其杯\n球场: Minareli
+  Çavuş Spor\, Bursa
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20250902-bursa-y-ld-r-mspor-altay@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250902T120000Z
+DTEND:20250902T134500Z
+SUMMARY:Bursa Yıldırımspor 2-0 Altay
+DESCRIPTION:土耳其杯
+LOCATION:Minareli Çavuş Spor\, Bursa
+END:VEVENT
+BEGIN:VEVENT
 UID:turkishcup-20260915-altay-soke-1970-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:ALTAY | 土耳其杯 | 第一轮 | 🏟️ | Söke 1970 🇹🇷
@@ -17,7 +256,7 @@ DESCRIPTION:开赛: 19:00 (Europe/Madrid) · 土耳其杯\n球场: Alsancak
 END:VEVENT
 BEGIN:VEVENT
 UID:turkishcup-20260915-altay-soke-1970@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260915T170000Z
 DTEND:20260915T184500Z
 SUMMARY:Altay 2-4 Söke 1970

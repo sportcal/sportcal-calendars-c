@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saxan Ceadîr-Lunga · 摩尔多瓦杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20170812-socol-copceac-saxan-ceadir-lunga-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:SAXAN CEADÎR-LUNGA | 摩尔多瓦杯 | 第一轮 | ✈️ | Socol 
+ Copceac 🇲🇩
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 摩尔多瓦杯\n球场: Copce
+ ac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20170812-socol-copceac-saxan-ceadir-lunga@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170812T140000Z
+DTEND:20170812T154500Z
+SUMMARY:Socol Copceac 3-2 Saxan Ceadîr-Lunga
+DESCRIPTION:摩尔多瓦杯
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+END:VCALENDAR

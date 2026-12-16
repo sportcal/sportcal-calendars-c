@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pandramaikos · กรีกคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:greekcup-20190825-megas-alexandros-iasmos-pandramaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190825
+DTEND;VALUE=DATE:20190826
+SUMMARY:PANDRAMAIKOS | กรีกคัพ | Qualifying rounds | ✈️ |
+  Megas Alexandros Iasmos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · กรี
+ กคัพ\nสนาม: Iasmos Municipal Stadium\, Iasmos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190825-megas-alexandros-iasmos-pandramaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190825T140000Z
+DTEND:20190825T154500Z
+SUMMARY:Megas Alexandros Iasmos 0-3 Pandramaikos
+DESCRIPTION:กรีกคัพ
+LOCATION:Iasmos Municipal Stadium\, Iasmos
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190901-pandramaikos-makedonikos-foufas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190901
+DTEND;VALUE=DATE:20190902
+SUMMARY:PANDRAMAIKOS | กรีกคัพ | Qualifying rounds | 🏟️ 
+ | Makedonikos Foufas 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · กรี
+ กคัพ\nสนาม: Drama Municipal Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190901-pandramaikos-makedonikos-foufas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190901T133000Z
+DTEND:20190901T151500Z
+SUMMARY:Pandramaikos 2-1 Makedonikos Foufas
+DESCRIPTION:กรีกคัพ
+LOCATION:Drama Municipal Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190915-pandramaikos-ionikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190915
+DTEND;VALUE=DATE:20190916
+SUMMARY:PANDRAMAIKOS | กรีกคัพ | Qualifying rounds | 🏟️ 
+ | Ionikos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กรี
+ กคัพ\nสนาม: Doxa Drama Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20190915-pandramaikos-ionikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190915T130000Z
+DTEND:20190915T144500Z
+SUMMARY:Pandramaikos 0-3 Ionikos
+DESCRIPTION:กรีกคัพ
+LOCATION:Doxa Drama Stadium\, Drama
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-thyella-sarakinoi-pandramaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210829
+DTEND;VALUE=DATE:20210830
+SUMMARY:PANDRAMAIKOS | กรีกคัพ | Qualifying rounds | ✈️ |
+  Thyella Sarakinoi 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · กรี
+ กคัพ\nสนาม: Sarakinoi Municipal Stadium\, Sarakinoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210829-thyella-sarakinoi-pandramaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210829T140000Z
+DTEND:20210829T154500Z
+SUMMARY:Thyella Sarakinoi 1-3 Pandramaikos
+DESCRIPTION:กรีกคัพ
+LOCATION:Sarakinoi Municipal Stadium\, Sarakinoi
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-kozani-pandramaikos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210912
+DTEND;VALUE=DATE:20210913
+SUMMARY:PANDRAMAIKOS | กรีกคัพ | Qualifying rounds | ✈️ |
+  Kozani 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · กรี
+ กคัพ\nสนาม: Kozani Stadium\, Kozani
+END:VEVENT
+BEGIN:VEVENT
+UID:greekcup-20210912-kozani-pandramaikos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210912T130000Z
+DTEND:20210912T144500Z
+SUMMARY:Kozani 2-0 Pandramaikos
+DESCRIPTION:กรีกคัพ
+LOCATION:Kozani Stadium\, Kozani
+END:VEVENT
+END:VCALENDAR

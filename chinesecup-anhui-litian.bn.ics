@@ -1,0 +1,70 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Anhui Litian · এফএ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20160321-fujian-broncos-anhui-litian-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160321
+DTEND;VALUE=DATE:20160322
+SUMMARY:ANHUI LITIAN | এফএ কাপ | প্রথম রাউন
+ ্ড | ✈️ | Fujian Broncos 🇨🇳
+DESCRIPTION:কিকঅফ: 07:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Jinjiang Zuchang Stadium\, 
+ Quanzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160321-fujian-broncos-anhui-litian@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160321T063000Z
+DTEND:20160321T081500Z
+SUMMARY:Fujian Broncos 0-0 Anhui Litian
+DESCRIPTION:চীনা এফএ কাপ\nAnhui Litian won 3–0 on pen
+ alties.
+LOCATION:Jinjiang Zuchang Stadium\, Quanzhou
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-anhui-litian-harbin-yiteng-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160415
+DTEND;VALUE=DATE:20160416
+SUMMARY:ANHUI LITIAN | এফএ কাপ | দ্বিতীয় র
+ াউন্ড | 🏟️ | Harbin Yiteng 🇨🇳
+DESCRIPTION:কিকঅফ: 13:30 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Hefei Olympic Sports Center
+  Stadium\, Hefei
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160415-anhui-litian-harbin-yiteng@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160415T113000Z
+DTEND:20160415T131500Z
+SUMMARY:Anhui Litian 1-0 Harbin Yiteng
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Hefei Olympic Sports Center Stadium\, Hefei
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-anhui-litian-henan-jianye-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160513
+DTEND;VALUE=DATE:20160514
+SUMMARY:ANHUI LITIAN | এফএ কাপ | তৃতীয় রাউ
+ ন্ড | 🏟️ | Henan Jianye 🇨🇳
+DESCRIPTION:কিকঅফ: 13:35 (Europe/Madrid) · চীনা এফ
+ এ কাপ\nস্টেডিয়াম: Hefei Olympic Sports Center
+  Stadium\, Hefei
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20160513-anhui-litian-henan-jianye@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160513T113500Z
+DTEND:20160513T132000Z
+SUMMARY:Anhui Litian 0-4 Henan Jianye
+DESCRIPTION:চীনা এফএ কাপ
+LOCATION:Hefei Olympic Sports Center Stadium\, Hefei
+END:VEVENT
+END:VCALENDAR

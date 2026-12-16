@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tekirdağspor · Cúp Thổ Nhĩ Kỳ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:turkishcup-20170830-tekirdagspor-ergene-velimese-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:TEKIRDAĞSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ hai | 🏟️ | 
+ Ergene Velimeşe 🇹🇷
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20170830-tekirdagspor-ergene-velimese@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170830
+DTEND;VALUE=DATE:20170831
+SUMMARY:Tekirdağspor 0-2 Ergene Velimeşe
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-tekirdagspor-bayrampasa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201014
+DTEND;VALUE=DATE:20201015
+SUMMARY:TEKIRDAĞSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ nhất | 🏟️
+  | Bayrampaşa 🇹🇷
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Thổ Nhĩ K
+ ỳ\nSân vận động: Namık Kemal\, Tekirdag
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201014-tekirdagspor-bayrampasa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201014T120000Z
+DTEND:20201014T134500Z
+SUMMARY:Tekirdağspor 2-1 Bayrampaşa
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+LOCATION:Namık Kemal\, Tekirdag
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-tekirdagspor-silivrispor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201021
+DTEND;VALUE=DATE:20201022
+SUMMARY:TEKIRDAĞSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ hai | 🏟️ | 
+ Silivrispor 🇹🇷
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Thổ Nhĩ K
+ ỳ\nSân vận động: Namık Kemal\, Tekirdag
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201021-tekirdagspor-silivrispor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201021T120000Z
+DTEND:20201021T134500Z
+SUMMARY:Tekirdağspor 2-1 Silivrispor
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+LOCATION:Namık Kemal\, Tekirdag
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-giresunspor-tekirdagspor-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20201104
+DTEND;VALUE=DATE:20201105
+SUMMARY:TEKIRDAĞSPOR | Cúp Thổ Nhĩ Kỳ | Vòng thứ ba | ✈️ | Gi
+ resunspor 🇹🇷
+DESCRIPTION:Giờ bắt đầu: 11:00 (Europe/Madrid) · Cúp Thổ Nhĩ K
+ ỳ\nSân vận động: Giresun Atatürk\, Giresun
+END:VEVENT
+BEGIN:VEVENT
+UID:turkishcup-20201104-giresunspor-tekirdagspor@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20201104T100000Z
+DTEND:20201104T114500Z
+SUMMARY:Giresunspor 2-0 Tekirdağspor
+DESCRIPTION:Cúp Thổ Nhĩ Kỳ
+LOCATION:Giresun Atatürk\, Giresun
+END:VEVENT
+END:VCALENDAR

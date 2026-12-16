@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sloga Požega · সার্বিয়ান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:serbiancup-20210908-sloga-pozega-kabel-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210908
+DTEND;VALUE=DATE:20210909
+SUMMARY:SLOGA POŽEGA | সার্বিয়ান কাপ | প্
+ রাথমিক পর্ব | 🏟️ | Kabel 🇷🇸
+DESCRIPTION:কিকঅফ: 16:00 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Požega City Stadium\
+ , Požega\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20210908-sloga-pozega-kabel@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210908T140000Z
+DTEND:20210908T154500Z
+SUMMARY:Sloga Požega 4-1 Kabel
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Požega City Stadium\, Požega\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211027-sloga-pozega-rad-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211027
+DTEND;VALUE=DATE:20211028
+SUMMARY:SLOGA POŽEGA | সার্বিয়ান কাপ | রা
+ উন্ড অব 32 | 🏟️ | Rad 🇷🇸
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · সার্বিয
+ ়ান কাপ\nস্টেডিয়াম: Požega City Stadium\
+ , Požega\, Serbia
+END:VEVENT
+BEGIN:VEVENT
+UID:serbiancup-20211027-sloga-pozega-rad@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211027T120000Z
+DTEND:20211027T134500Z
+SUMMARY:Sloga Požega 0-1 Rad
+DESCRIPTION:সার্বিয়ান কাপ
+LOCATION:Požega City Stadium\, Požega\, Serbia
+END:VEVENT
+END:VCALENDAR

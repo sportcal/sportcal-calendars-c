@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wuhan Dongfeng Honda · เอฟเอคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:chinesecup-20130526-guizhou-zhicheng-wuhan-dongfeng-honda-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130526
+DTEND;VALUE=DATE:20130527
+SUMMARY:WUHAN DONGFENG HONDA | เอฟเอคัพ | รอบแร
+ ก | ✈️ | Guizhou Zhicheng 🇨🇳
+DESCRIPTION:เริ่มแข่ง: 09:00 (Europe/Madrid) · ไชน
+ ีส เอฟเอคัพ\nสนาม: Guizhou Provincial Stadium\
+ , Guiyang
+END:VEVENT
+BEGIN:VEVENT
+UID:chinesecup-20130526-guizhou-zhicheng-wuhan-dongfeng-honda@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130526T070000Z
+DTEND:20130526T084500Z
+SUMMARY:Guizhou Zhicheng 4-0 Wuhan Dongfeng Honda
+DESCRIPTION:ไชนีส เอฟเอคัพ
+LOCATION:Guizhou Provincial Stadium\, Guiyang
+END:VEVENT
+END:VCALENDAR

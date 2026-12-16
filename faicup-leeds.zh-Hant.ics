@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Leeds · 愛爾蘭盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180421
+DTEND;VALUE=DATE:20180422
+SUMMARY:LEEDS | 愛爾蘭盃 | 資格賽輪 | 🏟️ | St. Michael's 🇮
+ 🇪
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 愛爾蘭盃\n球場: Leeds Pa
+ rk\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180421-leeds-st-michael-s@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180421T140000Z
+DTEND:20180421T154500Z
+SUMMARY:Leeds 3-1 St. Michael's
+DESCRIPTION:愛爾蘭盃
+LOCATION:Leeds Park\, Ballyvolane
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-maynooth-university-town-leeds-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180811
+DTEND;VALUE=DATE:20180812
+SUMMARY:LEEDS | 愛爾蘭盃 | 第一輪 | ✈️ | Maynooth University Tow
+ n 🇮🇪
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 愛爾蘭盃\n球場: Maynooth
+  University Astro\, Maynooth
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20180811-maynooth-university-town-leeds@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180811T160000Z
+DTEND:20180811T174500Z
+SUMMARY:Maynooth University Town 2-0 Leeds
+DESCRIPTION:愛爾蘭盃
+LOCATION:Maynooth University Astro\, Maynooth
+END:VEVENT
+END:VCALENDAR

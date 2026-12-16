@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Văsieni · मॉल्डोवा कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20200808-vasieni-cricova-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200808
+DTEND;VALUE=DATE:20200809
+SUMMARY:VĂSIENI | मॉल्डोवा कप | प्रारंभ
+ िक दौर | 🏟️ | Cricova 🇲🇩
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200808-vasieni-cricova@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200808T143000Z
+DTEND:20200808T161500Z
+SUMMARY:Văsieni 3-0 Cricova
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-vasieni-cahul-2005-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200815
+DTEND;VALUE=DATE:20200816
+SUMMARY:VĂSIENI | मॉल्डोवा कप | पहला दौर
+  | 🏟️ | Cahul-2005 🇲🇩
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20200815-vasieni-cahul-2005@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200815T143000Z
+DTEND:20200815T161500Z
+SUMMARY:Văsieni 0-5 Cahul-2005
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-vasieni-spartanii-selemet-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210824
+DTEND;VALUE=DATE:20210825
+SUMMARY:VĂSIENI | मॉल्डोवा कप | पहला दौर
+  | 🏟️ | Spartanii Selemet 🇲🇩
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20210824-vasieni-spartanii-selemet@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210824T140000Z
+DTEND:20210824T154500Z
+SUMMARY:Văsieni 0-3 Spartanii Selemet
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Văsieni Stadium\, Văsieni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220907-socol-copceac-vasieni-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220907
+DTEND;VALUE=DATE:20220908
+SUMMARY:VĂSIENI | मॉल्डोवा कप | पहला दौर
+  | ✈️ | Socol Copceac 🇲🇩
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220907-socol-copceac-vasieni@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220907T130000Z
+DTEND:20220907T144500Z
+SUMMARY:Socol Copceac 2-3 Văsieni
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Copceac Stadium\, Copceac
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220914-vasieni-victoria-chisinau-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220914
+DTEND;VALUE=DATE:20220915
+SUMMARY:VĂSIENI | मॉल्डोवा कप | दूसरा दौ
+ र | 🏟️ | Victoria Chișinău 🇲🇩
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · मॉल्डो
+ वा कप\nस्टेडियम: Suruceni Stadium\, Suruceni
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20220914-vasieni-victoria-chisinau@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220914T130000Z
+DTEND:20220914T144500Z
+SUMMARY:Văsieni 0-5 Victoria Chișinău
+DESCRIPTION:मॉल्डोवा कप
+LOCATION:Suruceni Stadium\, Suruceni
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Boyle Celtic · আয়ারল্যান্ড কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:faicup-20170430-killarney-celtic-boyle-celtic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:BOYLE CELTIC | আয়ারল্যান্ড কাপ | প
+ ্রাথমিক পর্ব | ✈️ | Killarney Celtic 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ\nস্টেড
+ িয়াম: Celtic Park\, Killarney\, Kerry
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20170430-killarney-celtic-boyle-celtic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170430
+DTEND;VALUE=DATE:20170501
+SUMMARY:Killarney Celtic 1-0 Boyle Celtic
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Celtic Park\, Killarney\, Kerry
+END:VEVENT
+END:VCALENDAR

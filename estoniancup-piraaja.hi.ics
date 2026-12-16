@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piraaja · एस्टोनिया कप
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:estoniancup-20100721-piraaja-lootus-ii-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100721
+DTEND;VALUE=DATE:20100722
+SUMMARY:PIRAAJA | एस्टोनिया कप | पहला दौ
+ र | 🏟️ | Lootus II 🇪🇪
+DESCRIPTION:किकऑफ़: 17:45 (Europe/Madrid) · एस्टोन
+ िया कप\nस्टेडियम: Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20100721-piraaja-lootus-ii@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100721T154500Z
+DTEND:20100721T173000Z
+SUMMARY:Piraaja 0-1 Lootus II
+DESCRIPTION:एस्टोनिया कप
+LOCATION:Sportland Arena\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110811-leisi-piraaja-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110811
+DTEND;VALUE=DATE:20110812
+SUMMARY:PIRAAJA | एस्टोनिया कप | दूसरा द
+ ौर | ✈️ | Leisi 🇪🇪
+DESCRIPTION:एस्टोनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20110811-leisi-piraaja@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110811
+DTEND;VALUE=DATE:20110812
+SUMMARY:Leisi 2-2 Piraaja
+DESCRIPTION:एस्टोनिया कप\nअतिरिक्त 
+ समय के बाद।
+END:VEVENT
+END:VCALENDAR

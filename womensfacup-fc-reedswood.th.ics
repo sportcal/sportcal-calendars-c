@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Reedswood · เอฟเอคัพหญิง
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:womensfacup-20131201-fc-reedswood-leicester-city-ladies-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:FC REEDSWOOD | เอฟเอคัพหญิง | First round p
+ roper | 🏟️ | Leicester City Ladies 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Long Lane P
+ ark\, Essington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20131201-fc-reedswood-leicester-city-ladies@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131201
+DTEND;VALUE=DATE:20131202
+SUMMARY:FC Reedswood 2-1 Leicester City Ladies
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Long Lane Park\, Essington
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140126-copsewood-coventry-fc-reedswood-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140126
+DTEND;VALUE=DATE:20140127
+SUMMARY:FC REEDSWOOD | เอฟเอคัพหญิง | Second round 
+ proper | ✈️ | Copsewood Coventry 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Allard Way\
+ , Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20140126-copsewood-coventry-fc-reedswood@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140126
+DTEND;VALUE=DATE:20140127
+SUMMARY:Copsewood Coventry 2-1 FC Reedswood
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Allard Way\, Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-leicester-city-ladies-fc-reedswood-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:FC REEDSWOOD | เอฟเอคัพหญิง | First round p
+ roper | ✈️ | Leicester City Ladies 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Leicester R
+ oad\, Hinckley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20141207-leicester-city-ladies-fc-reedswood@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141207
+DTEND;VALUE=DATE:20141208
+SUMMARY:Leicester City Ladies 1-4 FC Reedswood
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Leicester Road\, Hinckley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-chorley-fc-reedswood-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:FC REEDSWOOD | เอฟเอคัพหญิง | Second round 
+ proper | ✈️ | Chorley 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Bishop Raws
+ torne Church of England Academy\, Croston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150111-chorley-fc-reedswood@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150111
+DTEND;VALUE=DATE:20150112
+SUMMARY:Chorley 2-3 FC Reedswood
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Bishop Rawstorne Church of England Academy\, Croston
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150208-bradford-city-fc-reedswood-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150208
+DTEND;VALUE=DATE:20150209
+SUMMARY:FC REEDSWOOD | เอฟเอคัพหญิง | Third round p
+ roper | ✈️ | Bradford City 🇬🇧
+DESCRIPTION:เอฟเอคัพหญิง\nสนาม: Dennyfield\
+ , Thackley
+END:VEVENT
+BEGIN:VEVENT
+UID:womensfacup-20150208-bradford-city-fc-reedswood@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150208
+DTEND;VALUE=DATE:20150209
+SUMMARY:Bradford City 5-0 FC Reedswood
+DESCRIPTION:เอฟเอคัพหญิง
+LOCATION:Dennyfield\, Thackley
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bragado Club · 阿根廷盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copaargentina-20141106-agropecuario-bragado-club-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141106
+DTEND;VALUE=DATE:20141107
+SUMMARY:BRAGADO CLUB | 阿根廷盃 | Round II | ✈️ | Agropecuario 🇦
+ 🇷
+DESCRIPTION:開賽: 00:00 (Europe/Madrid) · 阿根廷盃\n球場: De la Ca
+ lle Carlos Arroyo\, Carlos Casares\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141106-agropecuario-bragado-club@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141105T230000Z
+DTEND:20141106T004500Z
+SUMMARY:Agropecuario 2-2 Bragado Club
+DESCRIPTION:阿根廷盃\nAgropecuario won 5–4 on penalties.
+LOCATION:De la Calle Carlos Arroyo\, Carlos Casares\, Pcia. de Buenos Aires
+END:VEVENT
+END:VCALENDAR

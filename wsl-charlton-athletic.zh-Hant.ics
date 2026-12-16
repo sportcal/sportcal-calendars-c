@@ -1,0 +1,504 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Charlton Athletic · 女子超級聯賽
+X-WR-CALDESC:Women's Super League (England) fixtures and results. Compiled 
+ by Momentum from official WSL Football fixture facts (CC0)\; cross-checked
+  vs Wikipedia (CC BY-SA). Kick-off times Europe/London\; unannounced kick-
+ offs are date-only.
+BEGIN:VEVENT
+UID:wsl-20260906-charlton-athletic-liverpool-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+SUMMARY:CHARLTON | 女子超級聯賽 | 第1輪 | 🏟️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260906-charlton-athletic-liverpool@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260906T130000Z
+DTEND:20260906T144500Z
+SUMMARY:Charlton Athletic 0-4 Liverpool
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-everton-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:CHARLTON | 女子超級聯賽 | 第2輪 | ✈️ | Everton 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Go
+ odison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260913-everton-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260913T130000Z
+DTEND:20260913T144500Z
+SUMMARY:Everton 1-0 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260919-charlton-athletic-london-city-lionesses-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:CHARLTON | 女子超級聯賽 | 第3輪 | 🏟️ | London City Lio
+ nesses 🇬🇧
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260919-charlton-athletic-london-city-lionesses@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260919T113000Z
+DTEND:20260919T131500Z
+SUMMARY:Charlton Athletic 1-4 London City Lionesses
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260926-charlton-athletic-manchester-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:CHARLTON | 女子超級聯賽 | 第4輪 | 🏟️ | Manchester City
+  🇬🇧
+DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20260926-charlton-athletic-manchester-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260926T123000Z
+DTEND:20260926T141500Z
+SUMMARY:Charlton Athletic 0-1 Manchester City
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261004-brighton-hove-albion-fc-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:CHARLTON | 女子超級聯賽 | 第5輪 | ✈️ | Brighton & Hove 
+ Albion FC 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Br
+ oadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261004-brighton-hove-albion-fc-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261004T130000Z
+DTEND:20261004T144500Z
+SUMMARY:Brighton & Hove Albion FC 5-1 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Broadfield Stadium\, Crawley
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261018-charlton-athletic-manchester-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:CHARLTON | 女子超級聯賽 | 第6輪 | 🏟️ | Manchester Unit
+ ed 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261018-charlton-athletic-manchester-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261018T130000Z
+DTEND:20261018T144500Z
+SUMMARY:Charlton Athletic 1-3 Manchester United
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261025-birmingham-city-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:CHARLTON | 女子超級聯賽 | 第7輪 | ✈️ | Birmingham City 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: St
+  Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261025-birmingham-city-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261025T140000Z
+DTEND:20261025T154500Z
+SUMMARY:Birmingham City 1-0 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:St Andrew's\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-charlton-athletic-chelsea-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:CHARLTON | 女子超級聯賽 | 第8輪 | 🏟️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261101-charlton-athletic-chelsea@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261101T143000Z
+DTEND:20261101T161500Z
+SUMMARY:Charlton Athletic 0-6 Chelsea
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-crystal-palace-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:CHARLTON | 女子超級聯賽 | 第9輪 | ✈️ | Crystal Palace 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Ga
+ nder Green Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261108-crystal-palace-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261108T140000Z
+DTEND:20261108T154500Z
+SUMMARY:Crystal Palace 3-2 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Gander Green Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261115-west-ham-united-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:CHARLTON | 女子超級聯賽 | 第10輪 | ✈️ | West Ham United
+  🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Vi
+ ctoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261115-west-ham-united-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261115T140000Z
+DTEND:20261115T154500Z
+SUMMARY:West Ham United 2-0 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Victoria Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261122-charlton-athletic-aston-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:CHARLTON | 女子超級聯賽 | 第11輪 | 🏟️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261122-charlton-athletic-aston-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261122T140000Z
+DTEND:20261122T154500Z
+SUMMARY:Charlton Athletic 1-1 Aston Villa
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261211-tottenham-hotspur-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:CHARLTON | 女子超級聯賽 | 第12輪 | ✈️ | Tottenham Hotsp
+ ur 🇬🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 女子超級聯賽\n球場: Br
+ isbane Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261211-tottenham-hotspur-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261211T190000Z
+DTEND:20261211T204500Z
+SUMMARY:Tottenham Hotspur 1-0 Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Brisbane Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-charlton-athletic-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:CHARLTON | 女子超級聯賽 | 第13輪 | 🏟️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20261220-charlton-athletic-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20261220T120000Z
+DTEND:20261220T134500Z
+SUMMARY:Charlton Athletic - Arsenal
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-charlton-athletic-birmingham-city-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:CHARLTON | 女子超級聯賽 | 第14輪 | 🏟️ | Birmingham Cit
+ y 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270110-charlton-athletic-birmingham-city@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270110T140000Z
+DTEND:20270110T154500Z
+SUMMARY:Charlton Athletic - Birmingham City
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270120-chelsea-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:CHARLTON | 女子超級聯賽 | 第15輪 | ✈️ | Chelsea 🇬
+ 🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 女子超級聯賽\n球場: St
+ amford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270120-chelsea-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270120T190000Z
+DTEND:20270120T204500Z
+SUMMARY:Chelsea - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Stamford Bridge\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-manchester-city-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:CHARLTON | 女子超級聯賽 | 第16輪 | ✈️ | Manchester City
+  🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Ac
+ ademy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270124-manchester-city-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270124T140000Z
+DTEND:20270124T154500Z
+SUMMARY:Manchester City - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Academy Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270131-charlton-athletic-crystal-palace-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:CHARLTON | 女子超級聯賽 | 第17輪 | 🏟️ | Crystal Palace
+  🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270131-charlton-athletic-crystal-palace@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270131T140000Z
+DTEND:20270131T154500Z
+SUMMARY:Charlton Athletic - Crystal Palace
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-aston-villa-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:CHARLTON | 女子超級聯賽 | 第18輪 | ✈️ | Aston Villa 
+ 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Vi
+ lla Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270207-aston-villa-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270207T140000Z
+DTEND:20270207T154500Z
+SUMMARY:Aston Villa - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-charlton-athletic-west-ham-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:CHARLTON | 女子超級聯賽 | 第19輪 | 🏟️ | West Ham Unite
+ d 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270214-charlton-athletic-west-ham-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270214T140000Z
+DTEND:20270214T154500Z
+SUMMARY:Charlton Athletic - West Ham United
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270314-manchester-united-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:CHARLTON | 女子超級聯賽 | 第20輪 | ✈️ | Manchester Unit
+ ed 🇬🇧
+DESCRIPTION:開賽: 14:00 (Europe/Madrid) · 女子超級聯賽\n球場: Le
+ igh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270314-manchester-united-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270314T130000Z
+DTEND:20270314T144500Z
+SUMMARY:Manchester United - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Leigh Sports Village\, Leigh
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-charlton-athletic-everton-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:CHARLTON | 女子超級聯賽 | 第21輪 | 🏟️ | Everton 🇬
+ 🇧
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270317-charlton-athletic-everton@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270317T190000Z
+DTEND:20270317T204500Z
+SUMMARY:Charlton Athletic - Everton
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-charlton-athletic-brighton-hove-albion-fc-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:CHARLTON | 女子超級聯賽 | 第22輪 | 🏟️ | Brighton & Hov
+ e Albion FC 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270328-charlton-athletic-brighton-hove-albion-fc@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270328T130000Z
+DTEND:20270328T144500Z
+SUMMARY:Charlton Athletic - Brighton & Hove Albion FC
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-london-city-lionesses-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:CHARLTON | 女子超級聯賽 | 第23輪 | ✈️ | London City Lio
+ nesses 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Ha
+ yes Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270404-london-city-lionesses-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270404T130000Z
+DTEND:20270404T144500Z
+SUMMARY:London City Lionesses - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:Hayes Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-liverpool-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:CHARLTON | 女子超級聯賽 | 第24輪 | ✈️ | Liverpool 🇬
+ 🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Br
+ ewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270502-liverpool-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270502T130000Z
+DTEND:20270502T144500Z
+SUMMARY:Liverpool - Charlton Athletic
+DESCRIPTION:女子超級聯賽
+LOCATION:BrewDog Stadium\, St Helens
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-charlton-athletic-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:CHARLTON | 女子超級聯賽 | 第25輪 | 🏟️ | Tottenham Hots
+ pur 🇬🇧
+DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 女子超級聯賽\n球場: Th
+ e Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270509-charlton-athletic-tottenham-hotspur@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20270509T130000Z
+DTEND:20270509T144500Z
+SUMMARY:Charlton Athletic - Tottenham Hotspur
+DESCRIPTION:女子超級聯賽
+LOCATION:The Valley\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-arsenal-charlton-athletic-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:CHARLTON | 女子超級聯賽 | 第26輪 | ✈️ | Arsenal 🇬
+ 🇧
+DESCRIPTION:開賽時間待確認 · 女子超級聯賽
+END:VEVENT
+BEGIN:VEVENT
+UID:wsl-20270522-arsenal-charlton-athletic@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Arsenal - Charlton Athletic · TBD
+DESCRIPTION:待確認：開賽時間尚未正式公布。 · 女子超級
+ 聯賽
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

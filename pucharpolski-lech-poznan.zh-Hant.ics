@@ -7,8 +7,1007 @@ X-WR-CALNAME:Lech Poznań · 波蘭盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:pucharpolski-20100921-gks-tychy-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100921
+DTEND;VALUE=DATE:20100922
+SUMMARY:LECH | 波蘭盃 | 第2輪 | ✈️ | GKS Tychy 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Tychy City 
+ Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20100921-gks-tychy-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100921T140000Z
+DTEND:20100921T154500Z
+SUMMARY:GKS Tychy 0-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Tychy City Stadium\, Tychy
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20101027
+DTEND;VALUE=DATE:20101028
+SUMMARY:LECH | 波蘭盃 | 第3輪 | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 波蘭盃\n球場: Józef Pił
+ sudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20101027-cracovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20101027T163000Z
+DTEND:20101027T181500Z
+SUMMARY:Cracovia 1-4 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Józef Piłsudski Stadium\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110220-lech-poznan-polonia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110220
+DTEND;VALUE=DATE:20110221
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 首回合 | 🏟️ | Polonia Warsaw
+  🇵🇱
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110220-lech-poznan-polonia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110220T143000Z
+DTEND:20110220T161500Z
+SUMMARY:Lech Poznań 0-1 Polonia Warsaw
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110302-polonia-warsaw-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110302
+DTEND;VALUE=DATE:20110303
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 次回合 | ✈️ | Polonia Warsaw 
+ 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Pol
+ onii\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110302-polonia-warsaw-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110302T193000Z
+DTEND:20110302T211500Z
+SUMMARY:Polonia Warsaw 1-2 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Polonii\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110405-lech-poznan-podbeskidzie-bielsko-bia-a-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110405
+DTEND;VALUE=DATE:20110406
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 首回合 | 🏟️ | Podbeskidzie B
+ ielsko-Biała 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110405-lech-poznan-podbeskidzie-bielsko-bia-a@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110405T160000Z
+DTEND:20110405T174500Z
+SUMMARY:Lech Poznań 1-1 Podbeskidzie Bielsko-Biała
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110419-podbeskidzie-bielsko-bia-a-lech-poznan-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110419
+DTEND;VALUE=DATE:20110420
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 次回合 | ✈️ | Podbeskidzie Bi
+ elsko-Biała 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski w Bielsku-Białej\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110419-podbeskidzie-bielsko-bia-a-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110419T183000Z
+DTEND:20110419T201500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 2-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski w Bielsku-Białej\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110503
+DTEND;VALUE=DATE:20110504
+SUMMARY:LECH | 波蘭盃 | 決賽 | 🏟️ | Legia Warsaw 🇵🇱
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion im.
+  Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110503-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110503T163000Z
+DTEND:20110503T181500Z
+SUMMARY:Lech Poznań 1-1 Legia Warsaw
+DESCRIPTION:波蘭盃\nLegia Warsaw won 5–4 on penalties.
+LOCATION:Stadion im. Zdzisława Krzyszkowiaka\, Bydgoszcz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110920-chrobry-g-ogow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110920
+DTEND;VALUE=DATE:20110921
+SUMMARY:LECH | 波蘭盃 | 第2輪 | ✈️ | Chrobry Głogów 🇵🇱
+DESCRIPTION:開賽: 15:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion GOS
+ \, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20110920-chrobry-g-ogow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110920T133000Z
+DTEND:20110920T151500Z
+SUMMARY:Chrobry Głogów 0-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion GOS\, Głogów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111025-polonia-bytom-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20111025
+DTEND;VALUE=DATE:20111026
+SUMMARY:LECH | 波蘭盃 | 第3輪 | ✈️ | Polonia Bytom 🇵🇱
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 波蘭盃\n球場: Edward Szym
+ kowiak Stadium\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20111025-polonia-bytom-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20111025T173000Z
+DTEND:20111025T191500Z
+SUMMARY:Polonia Bytom 1-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Edward Szymkowiak Stadium\, Bytom
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120313
+DTEND;VALUE=DATE:20120314
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 首回合 | 🏟️ | Wisła Kraków
+  🇵🇱
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120313-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120313T173000Z
+DTEND:20120313T191500Z
+SUMMARY:Lech Poznań 0-1 Wisła Kraków
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-wis-a-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120320
+DTEND;VALUE=DATE:20120321
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 次回合 | ✈️ | Wisła Kraków 
+ 🇵🇱
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion im.
+  Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120320-wis-a-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120320T173000Z
+DTEND:20120320T191500Z
+SUMMARY:Wisła Kraków 1-0 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120812-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120812
+DTEND;VALUE=DATE:20120813
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Olimpia Grudziądz 🇵🇱
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Cen
+ tralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20120812-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120812T150000Z
+DTEND:20120812T164500Z
+SUMMARY:Olimpia Grudziądz 2-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Centralny\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-termalica-bruk-bet-nieciecza-lech-poznan-dia@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130818
+DTEND;VALUE=DATE:20130819
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Termalica Bruk-Bet Nieciecza
+  🇵🇱
+DESCRIPTION:開賽: 13:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Nie
+ cieczy KS\, Nieciecza
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20130818-termalica-bruk-bet-nieciecza-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130818T110000Z
+DTEND:20130818T124500Z
+SUMMARY:Termalica Bruk-Bet Nieciecza 0-4 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Niecieczy KS\, Nieciecza
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131106-miedz-legnica-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:LECH | 波蘭盃 | 16強賽 | ✈️ | Miedź Legnica 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion im.
+  Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20131106-miedz-legnica-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131106T170000Z
+DTEND:20131106T184500Z
+SUMMARY:Miedź Legnica 2-0 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion im. Orła Białego\, Legnica
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:LECH | 波蘭盃 | 32強賽 | 🏟️ | Wisła Kraków 🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadiu
+ m\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20140924-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T184500Z
+DTEND:20140924T203000Z
+SUMMARY:Lech Poznań 2-0 Wisła Kraków
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141030
+DTEND;VALUE=DATE:20141031
+SUMMARY:LECH | 波蘭盃 | 16強賽 | 🏟️ | Jagiellonia Białystok 🇵
+ 🇱
+DESCRIPTION:開賽: 17:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20141030-lech-poznan-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141030T164500Z
+DTEND:20141030T183000Z
+SUMMARY:Lech Poznań 4-2 Jagiellonia Białystok
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150303-znicz-pruszkow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 首回合 | ✈️ | Znicz Pruszków
+  🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Zni
+ cza\, Pruszków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150303-znicz-pruszkow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T170000Z
+DTEND:20150303T184500Z
+SUMMARY:Znicz Pruszków 1-5 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Znicza\, Pruszków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150318-lech-poznan-znicz-pruszkow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150318
+DTEND;VALUE=DATE:20150319
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 次回合 | 🏟️ | Znicz Pruszkó
+ w 🇵🇱
+DESCRIPTION:開賽: 17:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadiu
+ m\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150318-lech-poznan-znicz-pruszkow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150318T164500Z
+DTEND:20150318T183000Z
+SUMMARY:Lech Poznań 1-0 Znicz Pruszków
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadium\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-b-ekitni-stargard-szczecinski-lech-poznan-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150401
+DTEND;VALUE=DATE:20150402
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 首回合 | ✈️ | Błękitni Star
+ gard Szczeciński 🇵🇱
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150401-b-ekitni-stargard-szczecinski-lech-poznan@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20150401T143000Z
+DTEND:20150401T161500Z
+SUMMARY:Błękitni Stargard Szczeciński 3-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Stargard Szczeciński
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150409-lech-poznan-b-ekitni-stargard-szczecinski-dia@spo
+ rtcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150409
+DTEND;VALUE=DATE:20150410
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 次回合 | 🏟️ | Błękitni Sta
+ rgard Szczeciński 🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150409-lech-poznan-b-ekitni-stargard-szczecinski@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART:20150409T184500Z
+DTEND:20150409T203000Z
+SUMMARY:Lech Poznań 5-1 Błękitni Stargard Szczeciński
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150502
+DTEND;VALUE=DATE:20150503
+SUMMARY:LECH | 波蘭盃 | 決賽 | 🏟️ | Legia Warsaw 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Nar
+ odowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150502T140000Z
+DTEND:20150502T154500Z
+SUMMARY:Lech Poznań 1-2 Legia Warsaw
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150811
+DTEND;VALUE=DATE:20150812
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Olimpia Grudziądz 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Bronisław 
+ Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150811-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150811T160000Z
+DTEND:20150811T174500Z
+SUMMARY:Olimpia Grudziądz 0-2 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150923-lech-poznan-ruch-chorzow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:LECH | 波蘭盃 | 16強賽 | 🏟️ | Ruch Chorzów 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20150923-lech-poznan-ruch-chorzow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T183000Z
+DTEND:20150923T201500Z
+SUMMARY:Lech Poznań 1-0 Ruch Chorzów
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151028-zag-ebie-lubin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151028
+DTEND;VALUE=DATE:20151029
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 首回合 | ✈️ | Zagłębie Lubi
+ n 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Zag
+ łębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151028-zag-ebie-lubin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151028T193000Z
+DTEND:20151028T211500Z
+SUMMARY:Zagłębie Lubin 0-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151119-lech-poznan-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151119
+DTEND;VALUE=DATE:20151120
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 次回合 | 🏟️ | Zagłębie Lub
+ in 🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20151119-lech-poznan-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151119T194500Z
+DTEND:20151119T213000Z
+SUMMARY:Lech Poznań 1-0 Zagłębie Lubin
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160315-lech-poznan-zag-ebie-sosnowiec-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160315
+DTEND;VALUE=DATE:20160316
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 首回合 | 🏟️ | Zagłębie Sos
+ nowiec 🇵🇱
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160315-lech-poznan-zag-ebie-sosnowiec@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160315T173000Z
+DTEND:20160315T191500Z
+SUMMARY:Lech Poznań 1-0 Zagłębie Sosnowiec
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160405-zag-ebie-sosnowiec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160405
+DTEND;VALUE=DATE:20160406
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 次回合 | ✈️ | Zagłębie Sosn
+ owiec 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Lud
+ owy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160405-zag-ebie-sosnowiec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160405T160000Z
+DTEND:20160405T174500Z
+SUMMARY:Zagłębie Sosnowiec 1-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Ludowy\, Sosnowiec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160502
+DTEND;VALUE=DATE:20160503
+SUMMARY:LECH | 波蘭盃 | 決賽 | 🏟️ | Legia Warsaw 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Nar
+ odowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160502-lech-poznan-legia-warsaw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160502T140000Z
+DTEND:20160502T154500Z
+SUMMARY:Lech Poznań 0-1 Legia Warsaw
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-podbeskidzie-bielsko-bia-a-lech-poznan-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160809
+DTEND;VALUE=DATE:20160810
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Podbeskidzie Bielsko-Biała 
+ 🇵🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160809-podbeskidzie-bielsko-bia-a-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160809T170000Z
+DTEND:20160809T184500Z
+SUMMARY:Podbeskidzie Bielsko-Biała 0-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Bielsko-Biała
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160921-ruch-chorzow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:LECH | 波蘭盃 | 16強賽 | ✈️ | Ruch Chorzów 🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20160921-ruch-chorzow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T184500Z
+DTEND:20160921T203000Z
+SUMMARY:Ruch Chorzów 0-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161025-lech-poznan-wis-a-krakow-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161025
+DTEND;VALUE=DATE:20161026
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 首回合 | 🏟️ | Wisła Kraków
+  🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161025-lech-poznan-wis-a-krakow@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161025T184500Z
+DTEND:20161025T203000Z
+SUMMARY:Lech Poznań 1-1 Wisła Kraków
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161130-wis-a-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161130
+DTEND;VALUE=DATE:20161201
+SUMMARY:LECH | 波蘭盃 | 八強賽 - 次回合 | ✈️ | Wisła Kraków 
+ 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20161130-wis-a-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161130T193000Z
+DTEND:20161130T211500Z
+SUMMARY:Wisła Kraków 2-4 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170301-lech-poznan-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170301
+DTEND;VALUE=DATE:20170302
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 首回合 | 🏟️ | Pogoń Szczeci
+ n 🇵🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 波蘭盃\n球場: INEA Stadio
+ n\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170301-lech-poznan-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170301T190000Z
+DTEND:20170301T204500Z
+SUMMARY:Lech Poznań 3-0 Pogoń Szczecin
+DESCRIPTION:波蘭盃
+LOCATION:INEA Stadion\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170405-pogon-szczecin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170405
+DTEND;VALUE=DATE:20170406
+SUMMARY:LECH | 波蘭盃 | 準決賽 - 次回合 | ✈️ | Pogoń Szczecin
+  🇵🇱
+DESCRIPTION:開賽: 20:45 (Europe/Madrid) · 波蘭盃\n球場: Stadion Flo
+ rian Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170405-pogon-szczecin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170405T184500Z
+DTEND:20170405T203000Z
+SUMMARY:Pogoń Szczecin 0-1 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Florian Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170502-lech-poznan-arka-gdynia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170502
+DTEND;VALUE=DATE:20170503
+SUMMARY:LECH | 波蘭盃 | 決賽 | 🏟️ | Arka Gdynia 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Nar
+ odowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170502-lech-poznan-arka-gdynia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170502T140000Z
+DTEND:20170502T154500Z
+SUMMARY:Lech Poznań 1-2 Arka Gdynia
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-pogon-szczecin-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170809
+DTEND;VALUE=DATE:20170810
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20170809-pogon-szczecin-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170809T180000Z
+DTEND:20170809T194500Z
+SUMMARY:Pogoń Szczecin 3-0 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-ks-odz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:LECH | 波蘭盃 | 64強賽 | ✈️ | ŁKS Łódź 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20180925-ks-odz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180925
+DTEND;VALUE=DATE:20180926
+SUMMARY:ŁKS Łódź 0-1 Lech Poznań
+DESCRIPTION:波蘭盃\n加時賽後。
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-rakow-czestochowa-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Raków Częstochowa 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20181030-rakow-czestochowa-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181030
+DTEND;VALUE=DATE:20181031
+SUMMARY:Raków Częstochowa 1-0 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-chrobry-g-ogow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:LECH | 波蘭盃 | 64強賽 | ✈️ | Chrobry Głogów 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20190924-chrobry-g-ogow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190924
+DTEND;VALUE=DATE:20190925
+SUMMARY:Chrobry Głogów 0-2 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-resovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Resovia 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191029-resovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191029
+DTEND;VALUE=DATE:20191030
+SUMMARY:Resovia 0-4 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191204-stal-stalowa-wola-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:LECH | 波蘭盃 | 16強賽 | ✈️ | Stal Stalowa Wola 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20191204-stal-stalowa-wola-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191204
+DTEND;VALUE=DATE:20191205
+SUMMARY:Stal Stalowa Wola 0-2 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200311-stal-mielec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:LECH | 波蘭盃 | 八強賽 | ✈️ | Stal Mielec 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200311-stal-mielec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:Stal Mielec 1-3 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-stal-mielec-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200527
+DTEND;VALUE=DATE:20200528
+SUMMARY:LECH | 波蘭盃 | 八強賽 | ✈️ | Stal Mielec 🇵🇱
+DESCRIPTION:開賽: 21:10 (Europe/Madrid) · 波蘭盃\n球場: Stadion Sta
+ li Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200527-stal-mielec-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200527T191000Z
+DTEND:20200527T205500Z
+SUMMARY:Stal Mielec 1-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Stali Mielec\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200708-lech-poznan-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200708
+DTEND;VALUE=DATE:20200709
+SUMMARY:LECH | 波蘭盃 | 準決賽 | 🏟️ | Lechia Gdańsk 🇵🇱
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20200708-lech-poznan-lechia-gdansk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200708T180000Z
+DTEND:20200708T194500Z
+SUMMARY:Lech Poznań 1-1 Lechia Gdańsk
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210928-skra-czestochowa-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210928
+DTEND;VALUE=DATE:20210929
+SUMMARY:LECH | 波蘭盃 | 64強賽 | ✈️ | Skra Częstochowa 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20210928-skra-czestochowa-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210928T140000Z
+DTEND:20210928T154500Z
+SUMMARY:Skra Częstochowa 0-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211026-unia-skierniewice-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211026
+DTEND;VALUE=DATE:20211027
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Unia Skierniewice 🇵🇱
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
+ jski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211026-unia-skierniewice-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211026T113000Z
+DTEND:20211026T131500Z
+SUMMARY:Unia Skierniewice 0-2 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Miejski\, Skierniewice
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-garbarnia-krakow-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20211201
+DTEND;VALUE=DATE:20211202
+SUMMARY:LECH | 波蘭盃 | 16強賽 | ✈️ | Garbarnia Kraków 🇵🇱
+DESCRIPTION:開賽: 11:45 (Europe/Madrid) · 波蘭盃\n球場: Stadion RKS
+  Garbarnia\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20211201-garbarnia-krakow-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20211201T104500Z
+DTEND:20211201T123000Z
+SUMMARY:Garbarnia Kraków 0-4 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stadion RKS Garbarnia\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-gornik-zabrze-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:LECH | 波蘭盃 | 八強賽 | ✈️ | Górnik Zabrze 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Arena Zabrz
+ e\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220302-gornik-zabrze-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T170000Z
+DTEND:20220302T184500Z
+SUMMARY:Górnik Zabrze 0-2 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Arena Zabrze\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220405-olimpia-grudziadz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220405
+DTEND;VALUE=DATE:20220406
+SUMMARY:LECH | 波蘭盃 | 準決賽 | ✈️ | Olimpia Grudziądz 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 波蘭盃\n球場: Bronisław 
+ Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220405-olimpia-grudziadz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220405T160000Z
+DTEND:20220405T174500Z
+SUMMARY:Olimpia Grudziądz 0-3 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Bronisław Malinowski Stadium\, Grudziądz
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220502-lech-poznan-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220502
+DTEND;VALUE=DATE:20220503
+SUMMARY:LECH | 波蘭盃 | 決賽 | 🏟️ | Raków Częstochowa 🇵🇱
+DESCRIPTION:開賽: 16:00 (Europe/Madrid) · 波蘭盃\n球場: Stadion Nar
+ odowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20220502-lech-poznan-rakow-czestochowa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220502T140000Z
+DTEND:20220502T154500Z
+SUMMARY:Lech Poznań 1-3 Raków Częstochowa
+DESCRIPTION:波蘭盃
+LOCATION:Stadion Narodowy\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:LECH | 波蘭盃 | 32強賽 | 🏟️ | Śląsk Wrocław 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20221019-lech-poznan-slask-wroc-aw@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20221019
+DTEND;VALUE=DATE:20221020
+SUMMARY:Lech Poznań 1-3 Śląsk Wrocław
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231031-zawisza-bydgoszcz-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Zawisza Bydgoszcz 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231031-zawisza-bydgoszcz-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231031
+DTEND;VALUE=DATE:20231101
+SUMMARY:Zawisza Bydgoszcz 0-4 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231207-arka-gdynia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:LECH | 波蘭盃 | 16強賽 | ✈️ | Arka Gdynia 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20231207-arka-gdynia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20231207
+DTEND;VALUE=DATE:20231208
+SUMMARY:Arka Gdynia 0-1 Lech Poznań
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240227-lech-poznan-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:LECH | 波蘭盃 | 八強賽 | 🏟️ | Pogoń Szczecin 🇵🇱
+DESCRIPTION:波蘭盃
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240227-lech-poznan-pogon-szczecin@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240227
+DTEND;VALUE=DATE:20240228
+SUMMARY:Lech Poznań 0-1 Pogoń Szczecin
+DESCRIPTION:波蘭盃\n加時賽後。
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240926-resovia-lech-poznan-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240926
+DTEND;VALUE=DATE:20240927
+SUMMARY:LECH | 波蘭盃 | 第一輪 | ✈️ | Resovia 🇵🇱
+DESCRIPTION:開賽: 17:00 (Europe/Madrid) · 波蘭盃\n球場: Stal Rzesz
+ ów Municipal Stadium\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
+UID:pucharpolski-20240926-resovia-lech-poznan@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240926T150000Z
+DTEND:20240926T164500Z
+SUMMARY:Resovia 1-0 Lech Poznań
+DESCRIPTION:波蘭盃
+LOCATION:Stal Rzeszów Municipal Stadium\, Rzeszów
+END:VEVENT
+BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan-dia@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261028
 DTEND;VALUE=DATE:20261029
 SUMMARY:LECH | 波蘭盃 | 32強賽 | ✈️ | Siarka Tarnobrzeg 🇵🇱
@@ -17,7 +1016,7 @@ DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 波蘭盃\n球場: Stadion Mie
 END:VEVENT
 BEGIN:VEVENT
 UID:pucharpolski-20261028-siarka-tarnobrzeg-lech-poznan@sportcal
-DTSTAMP:20261211T112022Z
+DTSTAMP:20261216T004403Z
 DTSTART:20261028T113000Z
 DTEND:20261028T131500Z
 SUMMARY:Siarka Tarnobrzeg 1-0 Lech Poznań

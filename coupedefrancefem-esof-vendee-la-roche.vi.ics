@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ESOF Vendée La Roche · Cúp bóng đá Pháp nữ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coupedefrancefem-20251123-us-la-gacilly-esof-vendee-la-roche-dia@sportc
+ al
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251123
+DTEND;VALUE=DATE:20251124
+SUMMARY:ESOF VENDÉE LA ROCHE | Cúp bóng đá Pháp nữ | First federal 
+ round | ✈️ | US La Gacilly 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Cúp bóng đá Ph
+ áp nữ\nSân vận động: Stade de la Croix des Archers 1\, La Gacilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20251123-us-la-gacilly-esof-vendee-la-roche@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251123T133000Z
+DTEND:20251123T151500Z
+SUMMARY:US La Gacilly 0-9 ESOF Vendée La Roche
+DESCRIPTION:Cúp bóng đá Pháp nữ
+LOCATION:Stade de la Croix des Archers 1\, La Gacilly
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20251214-esof-vendee-la-roche-fcg-bordeaux-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251214
+DTEND;VALUE=DATE:20251215
+SUMMARY:ESOF VENDÉE LA ROCHE | Cúp bóng đá Pháp nữ | Second federal
+  round | 🏟️ | FCG Bordeaux 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Cúp bóng đá Ph
+ áp nữ\nSân vận động: Stade de Saint-André-d'Ornay 1\, La Roche-s
+ ur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20251214-esof-vendee-la-roche-fcg-bordeaux@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251214T133000Z
+DTEND:20251214T151500Z
+SUMMARY:ESOF Vendée La Roche 2-1 FCG Bordeaux
+DESCRIPTION:Cúp bóng đá Pháp nữ
+LOCATION:Stade de Saint-André-d'Ornay 1\, La Roche-sur-Yon
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20260111-sm-caen-esof-vendee-la-roche-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:ESOF VENDÉE LA ROCHE | Cúp bóng đá Pháp nữ | Vòng 1/16 | 
+ ✈️ | SM Caen 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Cúp bóng đá Ph
+ áp nữ\nSân vận động: Stade de Venoix 1 - Claude-Mercier\, Caen
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20260111-sm-caen-esof-vendee-la-roche@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260111T133000Z
+DTEND:20260111T151500Z
+SUMMARY:SM Caen 2-2 ESOF Vendée La Roche
+DESCRIPTION:Cúp bóng đá Pháp nữ\nSM Caen won 3–2 on penalties.
+LOCATION:Stade de Venoix 1 - Claude-Mercier\, Caen
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Napoli · এমিরেটস কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:emiratescup-20130803-arsenal-napoli-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130803
+DTEND;VALUE=DATE:20130804
+SUMMARY:NAPOLI | এমিরেটস কাপ | Emirates Cup | ✈️ | 
+ Arsenal 🇬🇧
+DESCRIPTION:কিকঅফ: 17:20 (Europe/Madrid) · এমিরেটস
+  কাপ\nস্টেডিয়াম: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130803-arsenal-napoli@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130803T152000Z
+DTEND:20130803T170500Z
+SUMMARY:Arsenal 2-2 Napoli
+DESCRIPTION:এমিরেটস কাপ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-napoli-porto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130804
+DTEND;VALUE=DATE:20130805
+SUMMARY:NAPOLI | এমিরেটস কাপ | Emirates Cup | 🏟️ |
+  Porto 🇬🇧
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · এমিরেটস
+  কাপ\nস্টেডিয়াম: Emirates Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:emiratescup-20130804-napoli-porto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130804T130000Z
+DTEND:20130804T144500Z
+SUMMARY:Napoli 1-3 Porto
+DESCRIPTION:এমিরেটস কাপ
+LOCATION:Emirates Stadium\, London
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Haskovo · 保加利亚杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bulgariancup-20130917-cska-sofia-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:HASKOVO | 保加利亚杯 | First legs | ✈️ | CSKA Sofia 🇧
+ 🇬
+DESCRIPTION:开赛: 16:30 (Europe/Madrid) · 保加利亚杯\n球场: Balga
+ rska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20130917-cska-sofia-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130917T143000Z
+DTEND:20130917T161500Z
+SUMMARY:CSKA Sofia 6-2 Haskovo
+DESCRIPTION:保加利亚杯
+LOCATION:Balgarska Armiya\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-haskovo-cska-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:HASKOVO | 保加利亚杯 | Second legs | 🏟️ | CSKA Sofia 🇧
+ 🇬
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 保加利亚杯\n球场: Grads
+ ki\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20131012-haskovo-cska-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20131012T110000Z
+DTEND:20131012T124500Z
+SUMMARY:Haskovo 1-1 CSKA Sofia
+DESCRIPTION:保加利亚杯
+LOCATION:Gradski\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140924-septemvri-simitli-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140924
+DTEND;VALUE=DATE:20140925
+SUMMARY:HASKOVO | 保加利亚杯 | 第一轮 | ✈️ | Septemvri Simitli 
+ 🇧🇬
+DESCRIPTION:开赛: 15:00 (Europe/Madrid) · 保加利亚杯\n球场: Strum
+ a\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20140924-septemvri-simitli-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140924T130000Z
+DTEND:20140924T144500Z
+SUMMARY:Septemvri Simitli 1-3 Haskovo
+DESCRIPTION:保加利亚杯
+LOCATION:Struma\, Simitli
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-haskovo-bansko-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141029
+DTEND;VALUE=DATE:20141030
+SUMMARY:HASKOVO | 保加利亚杯 | First legs | 🏟️ | Bansko 🇧🇬
+DESCRIPTION:开赛: 13:30 (Europe/Madrid) · 保加利亚杯\n球场: Hasko
+ vo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141029-haskovo-bansko@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141029T123000Z
+DTEND:20141029T141500Z
+SUMMARY:Haskovo 3-0 Bansko
+DESCRIPTION:保加利亚杯
+LOCATION:Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-bansko-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:HASKOVO | 保加利亚杯 | Second legs | ✈️ | Bansko 🇧🇬
+DESCRIPTION:开赛: 12:00 (Europe/Madrid) · 保加利亚杯\n球场: St. P
+ eter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20141203-bansko-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141203T110000Z
+DTEND:20141203T124500Z
+SUMMARY:Bansko 2-0 Haskovo
+DESCRIPTION:保加利亚杯
+LOCATION:St. Peter\, Bansko
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150221
+DTEND;VALUE=DATE:20150222
+SUMMARY:HASKOVO | 保加利亚杯 | First legs | ✈️ | PFC Levski Sofia 
+ 🇧🇬
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 保加利亚杯\n球场: Georg
+ i Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150221-pfc-levski-sofia-haskovo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150221T150000Z
+DTEND:20150221T164500Z
+SUMMARY:PFC Levski Sofia 3-0 Haskovo
+DESCRIPTION:保加利亚杯
+LOCATION:Georgi Asparuhov\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150303
+DTEND;VALUE=DATE:20150304
+SUMMARY:HASKOVO | 保加利亚杯 | Second legs | 🏟️ | PFC Levski Sofi
+ a 🇧🇬
+DESCRIPTION:开赛: 13:00 (Europe/Madrid) · 保加利亚杯\n球场: Hasko
+ vo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20150303-haskovo-pfc-levski-sofia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150303T120000Z
+DTEND:20150303T134500Z
+SUMMARY:Haskovo 1-1 PFC Levski Sofia
+DESCRIPTION:保加利亚杯
+LOCATION:Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-haskovo-spartak-pleven-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251012
+DTEND;VALUE=DATE:20251013
+SUMMARY:HASKOVO | 保加利亚杯 | 预赛轮 | 🏟️ | Spartak Pleven 
+ 🇧🇬
+DESCRIPTION:开赛: 14:00 (Europe/Madrid) · 保加利亚杯\n球场: Stadi
+ on Haskovo\, Haskovo
+END:VEVENT
+BEGIN:VEVENT
+UID:bulgariancup-20251012-haskovo-spartak-pleven@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251012T120000Z
+DTEND:20251012T134500Z
+SUMMARY:Haskovo 0-4 Spartak Pleven
+DESCRIPTION:保加利亚杯
+LOCATION:Stadion Haskovo\, Haskovo
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parma · 女子コッパ・イタリア
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-san-marino-parma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250921
+DTEND;VALUE=DATE:20250922
+SUMMARY:PARMA | 女子コッパ・イタリア | 第1ラウンド | ✈️ 
+ | San Marino 🇮🇹
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · 女子コッパ・イ
+ タリア\nスタジアム: Campo Sportivo Acquaviva\, Acquaviva
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20250921-san-marino-parma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250921T130000Z
+DTEND:20250921T144500Z
+SUMMARY:San Marino 0-4 Parma
+DESCRIPTION:女子コッパ・イタリア
+LOCATION:Campo Sportivo Acquaviva\, Acquaviva
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-parma-s-s-lazio-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:PARMA | 女子コッパ・イタリア | 第2ラウンド | 🏟️
+  | S.S. Lazio 🇮🇹
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · 女子コッパ・イ
+ タリア\nスタジアム: Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitaliafem-20251221-parma-s-s-lazio@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251221T133000Z
+DTEND:20251221T151500Z
+SUMMARY:Parma 0-1 S.S. Lazio
+DESCRIPTION:女子コッパ・イタリア
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+END:VCALENDAR

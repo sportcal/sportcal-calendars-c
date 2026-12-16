@@ -7,8 +7,78 @@ X-WR-CALNAME:Newtowne · Northern Ireland কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20120915-newtowne-moneyslane-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:NEWTOWNE | Northern Ireland কাপ | প্রথম রাউ
+ ন্ড | 🏟️ | Moneyslane 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20120915-newtowne-moneyslane@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:Newtowne 5-1 Moneyslane
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-tandragee-rovers-newtowne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:NEWTOWNE | Northern Ireland কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Tandragee Rovers 🇬🇧
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Tan
+ yard Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-tandragee-rovers-newtowne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Tandragee Rovers 3-1 Newtowne
+DESCRIPTION:Northern Ireland কাপ
+LOCATION:Tanyard Park
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-1st-bangor-old-boys-newtowne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:NEWTOWNE | Northern Ireland কাপ | প্রথম রাউ
+ ন্ড | ✈️ | 1st Bangor Old Boys 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-1st-bangor-old-boys-newtowne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:1st Bangor Old Boys 2-3 Newtowne
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-strabane-athletic-newtowne-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:NEWTOWNE | Northern Ireland কাপ | দ্বিতীয় 
+ রাউন্ড | ✈️ | Strabane Athletic 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20131012-strabane-athletic-newtowne@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20131012
+DTEND;VALUE=DATE:20131013
+SUMMARY:Strabane Athletic 6-2 Newtowne
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:NEWTOWNE | Northern Ireland কাপ | দ্বিতীয় 
@@ -18,7 +88,7 @@ DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: The
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-killyleagh-youth-newtowne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Killyleagh Youth 2-2 Newtowne

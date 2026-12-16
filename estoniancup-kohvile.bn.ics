@@ -7,8 +7,83 @@ X-WR-CALNAME:Kohvile · এস্তোনিয়া কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:estoniancup-20230621-kristiine-kohvile-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:KOHVILE | এস্তোনিয়া কাপ | প্রথ
+ ম রাউন্ড | ✈️ | Kristiine 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230621-kristiine-kohvile@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230621
+DTEND;VALUE=DATE:20230622
+SUMMARY:Kristiine 2-3 Kohvile
+DESCRIPTION:এস্তোনিয়া কাপ\nঅতিরিক্
+ ত সময়ের পর।
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230731-kohvile-viimsi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:KOHVILE | এস্তোনিয়া কাপ | রাউন
+ ্ড অব 64 | 🏟️ | Viimsi 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20230731-kohvile-viimsi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230731
+DTEND;VALUE=DATE:20230801
+SUMMARY:Kohvile 0-3 Viimsi
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-johvi-phoenix-kohvile-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:KOHVILE | এস্তোনিয়া কাপ | রাউন
+ ্ড অব 64 | ✈️ | Jõhvi Phoenix 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20240731-johvi-phoenix-kohvile@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240731
+DTEND;VALUE=DATE:20240801
+SUMMARY:Jõhvi Phoenix 3-1 Kohvile
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Heino Lipp Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:KOHVILE | এস্তোনিয়া কাপ | রাউন
+ ্ড অব 64 | 🏟️ | Tartu Team Helm 🇪🇪
+DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
+ ়াম: Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
+UID:estoniancup-20250801-kohvile-tartu-team-helm@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250801
+DTEND;VALUE=DATE:20250802
+SUMMARY:Kohvile 0-4 Tartu Team Helm
+DESCRIPTION:এস্তোনিয়া কাপ
+LOCATION:Pärnu Rannastaadion
+END:VEVENT
+BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:KOHVILE | এস্তোনিয়া কাপ | রাউন
@@ -18,7 +93,7 @@ DESCRIPTION:এস্তোনিয়া কাপ\nস্টেডিয
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260725-kohvile-rumori-calcio-tallinn@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Kohvile 1-4 Rumori Calcio Tallinn

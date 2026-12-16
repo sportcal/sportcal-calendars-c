@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jäppärä · ถ้วย ฟินแลนด์
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20160109-jappara-honka-academy-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160109
+DTEND;VALUE=DATE:20160110
+SUMMARY:JÄPPÄRÄ | ถ้วย ฟินแลนด์ | รอบแ
+ รก | 🏟️ | Honka Academy 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20160109-jappara-honka-academy@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160109T180000Z
+DTEND:20160109T194500Z
+SUMMARY:Jäppärä 0-14 Honka Academy
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Esport Arena\, Espoo
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-jappara-kumujt-edustus-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220226
+DTEND;VALUE=DATE:20220227
+SUMMARY:JÄPPÄRÄ | ถ้วย ฟินแลนด์ | รอบแ
+ รก - Grup 4 | 🏟️ | KumuJT/Edustus 🇫🇮
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ถ้ว
+ ย ฟินแลนด์\nสนาม: Mukkula\, Lahti
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220226-jappara-kumujt-edustus@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220226T163000Z
+DTEND:20220226T181500Z
+SUMMARY:Jäppärä 1-10 KumuJT/Edustus
+DESCRIPTION:ถ้วย ฟินแลนด์
+LOCATION:Mukkula\, Lahti
+END:VEVENT
+END:VCALENDAR

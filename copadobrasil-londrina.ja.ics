@@ -7,8 +7,426 @@ X-WR-CALNAME:Londrina · コパ・ド・ブラジル
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:copadobrasil-20140319-londrina-criciuma-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140319
+DTEND;VALUE=DATE:20140320
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Criciúma 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140319-londrina-criciuma@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140319T223000Z
+DTEND:20140320T001500Z
+SUMMARY:Londrina 2-0 Criciúma
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140411-criciuma-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140411
+DTEND;VALUE=DATE:20140412
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Criciúma 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Heriberto Hülse\, Criciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140411-criciuma-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140410T223000Z
+DTEND:20140411T001500Z
+SUMMARY:Criciúma 2-1 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Heriberto Hülse\, Criciúma
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140502-londrina-gremio-barueri-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140502
+DTEND;VALUE=DATE:20140503
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第2ラウンド | 🏟️
+  | Grêmio Barueri 🇧🇷
+DESCRIPTION:キックオフ: 02:50 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140502-londrina-gremio-barueri@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140502T005000Z
+DTEND:20140502T023500Z
+SUMMARY:Londrina 0-0 Grêmio Barueri
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140509-gremio-barueri-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140509
+DTEND;VALUE=DATE:20140510
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第2ラウンド | ✈️ 
+ | Grêmio Barueri 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Barueri\, Barueri
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140509-gremio-barueri-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140508T223000Z
+DTEND:20140509T001500Z
+SUMMARY:Grêmio Barueri 3-3 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Barueri\, Barueri
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140801-londrina-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140801
+DTEND;VALUE=DATE:20140802
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第3ラウンド | 🏟️
+  | Santos 🇧🇷
+DESCRIPTION:キックオフ: 02:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140801-londrina-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140801T000000Z
+DTEND:20140801T014500Z
+SUMMARY:Londrina 2-1 Santos
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140815-santos-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140815
+DTEND;VALUE=DATE:20140816
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第3ラウンド | ✈️ 
+ | Santos 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Urbano Caldeira (Vila Belmiro)\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140815-santos-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140814T223000Z
+DTEND:20140815T001500Z
+SUMMARY:Santos 2-0 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Urbano Caldeira (Vila Belmiro)\, Santos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150317-londrina-santos-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150317
+DTEND;VALUE=DATE:20150318
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Santos 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150317-londrina-santos@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150317T223000Z
+DTEND:20150318T001500Z
+SUMMARY:Londrina 0-1 Santos
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150417-santos-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150417
+DTEND;VALUE=DATE:20150418
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Santos 🇧🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Martins Pereira\, São José dos Campos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150417-santos-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150417T003000Z
+DTEND:20150417T021500Z
+SUMMARY:Santos 1-0 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Martins Pereira\, São José dos Campos
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160316-parauapebas-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Parauapebas 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio José Ra
+ imundo Roseno Araújo\, Parauapebas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160316-parauapebas-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160316
+DTEND;VALUE=DATE:20160317
+SUMMARY:Parauapebas 0-1 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio José Raimundo Roseno Araújo\, Parauapebas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160406-londrina-parauapebas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Parauapebas 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Vitorino
+  Gonçalves Dias\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160406-londrina-parauapebas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160406
+DTEND;VALUE=DATE:20160407
+SUMMARY:Londrina 6-0 Parauapebas
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Vitorino Gonçalves Dias\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160510-londrina-cruzeiro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第2ラウンド | 🏟️
+  | Cruzeiro 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio do Café
+ \, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160510-londrina-cruzeiro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160510
+DTEND;VALUE=DATE:20160511
+SUMMARY:Londrina 0-2 Cruzeiro
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170209-gurupi-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170209
+DTEND;VALUE=DATE:20170210
+SUMMARY:LONDRINA | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Gurupi 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Gilberto Resende\, Gurupi
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170209-gurupi-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170208T233000Z
+DTEND:20170209T011500Z
+SUMMARY:Gurupi 2-1 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Gilberto Resende\, Gurupi
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180201-real-ariquemes-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180201
+DTEND;VALUE=DATE:20180202
+SUMMARY:LONDRINA | コパ・ド・ブラジル | First Stage | ✈️ | Rea
+ l Ariquemes 🇧🇷
+DESCRIPTION:キックオフ: 02:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Gentil Valério\, Ariquemes
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180201-real-ariquemes-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180201T010000Z
+DTEND:20180201T024500Z
+SUMMARY:Real Ariquemes 0-1 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Gentil Valério\, Ariquemes
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180221-londrina-ceara-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180221
+DTEND;VALUE=DATE:20180222
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Second Stage | 🏟️ | C
+ eará 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180221-londrina-ceara@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180221T223000Z
+DTEND:20180222T001500Z
+SUMMARY:Londrina 1-2 Ceará
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-americano-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190207
+DTEND;VALUE=DATE:20190208
+SUMMARY:LONDRINA | コパ・ド・ブラジル | First Stage | ✈️ | Ame
+ ricano 🇧🇷
+DESCRIPTION:キックオフ: 22:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Elcyr Resende de Mendonça\, Saquarema
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190207-americano-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190207T213000Z
+DTEND:20190207T231500Z
+SUMMARY:Americano 1-2 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Elcyr Resende de Mendonça\, Saquarema
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190219-londrina-parana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190219
+DTEND;VALUE=DATE:20190220
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Second Stage | 🏟️ | P
+ araná 🇧🇷
+DESCRIPTION:キックオフ: 23:15 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190219-londrina-parana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190219T221500Z
+DTEND:20190220T000000Z
+SUMMARY:Londrina 1-1 Paraná
+DESCRIPTION:コパ・ド・ブラジル\nLondrina won 5–4 on penalties.
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190313-botafogo-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190313
+DTEND;VALUE=DATE:20190314
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Third Stage | ✈️ | Bot
+ afogo 🇧🇷
+DESCRIPTION:キックオフ: 23:15 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Almeidão\, João Pessoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190313-botafogo-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190313T221500Z
+DTEND:20190314T000000Z
+SUMMARY:Botafogo 0-2 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Almeidão\, João Pessoa
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190404-londrina-botafogo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190404
+DTEND;VALUE=DATE:20190405
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Third Stage | 🏟️ | Bo
+ tafogo 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190404-londrina-botafogo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190403T233000Z
+DTEND:20190404T011500Z
+SUMMARY:Londrina 3-3 Botafogo
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190419-bahia-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190419
+DTEND;VALUE=DATE:20190420
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Fourth Stage | ✈️ | Ba
+ hia 🇧🇷
+DESCRIPTION:キックオフ: 01:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190419-bahia-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190418T230000Z
+DTEND:20190419T004500Z
+SUMMARY:Bahia 4-0 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190426-londrina-bahia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190426
+DTEND;VALUE=DATE:20190427
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Fourth Stage | 🏟️ | B
+ ahia 🇧🇷
+DESCRIPTION:キックオフ: 00:15 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190426-londrina-bahia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190425T221500Z
+DTEND:20190426T000000Z
+SUMMARY:Londrina 2-1 Bahia
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio do Café\, Londrina
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-xv-de-piracicaba-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200206
+DTEND;VALUE=DATE:20200207
+SUMMARY:LONDRINA | コパ・ド・ブラジル | First Stage | ✈️ | XV 
+ de Piracicaba 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200206-xv-de-piracicaba-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200205T233000Z
+DTEND:20200206T011500Z
+SUMMARY:XV de Piracicaba 1-0 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Barão da Serra Negra\, Piracicaba
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-ceilandia-londrina-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220302
+DTEND;VALUE=DATE:20220303
+SUMMARY:LONDRINA | コパ・ド・ブラジル | Matches | ✈️ | Ceilân
+ dia 🇧🇷
+DESCRIPTION:キックオフ: 19:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Maria de Lourdes Abadia\, Ceilândia
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220302-ceilandia-londrina@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220302T183000Z
+DTEND:20220302T201500Z
+SUMMARY:Ceilândia 2-0 Londrina
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Maria de Lourdes Abadia\, Ceilândia
+END:VEVENT
+BEGIN:VEVENT
 UID:copadobrasil-20260225-londrina-penedense-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260225
 DTEND;VALUE=DATE:20260226
 SUMMARY:LONDRINA | コパ・ド・ブラジル | 第2ラウンド | 🏟️
@@ -18,7 +436,7 @@ DESCRIPTION:キックオフ: 23:00 (Europe/Madrid) · コパ・ド・ブラ
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260225-londrina-penedense@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260225T220000Z
 DTEND:20260225T234500Z
 SUMMARY:Londrina 1-0 Penedense
@@ -27,7 +445,7 @@ LOCATION:Do Café\, Londrina
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260312-manaus-londrina-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:LONDRINA | コパ・ド・ブラジル | 第3ラウンド | ✈️ 
@@ -37,7 +455,7 @@ DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260312-manaus-londrina@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260312T003000Z
 DTEND:20260312T021500Z
 SUMMARY:Manaus 0-0 Londrina
@@ -46,7 +464,7 @@ LOCATION:Carlos Zamith\, Manaus
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260318-londrina-operario-ferroviario-dia@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
 SUMMARY:LONDRINA | コパ・ド・ブラジル | 第4ラウンド | 🏟️
@@ -56,7 +474,7 @@ DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
 END:VEVENT
 BEGIN:VEVENT
 UID:copadobrasil-20260318-londrina-operario-ferroviario@sportcal
-DTSTAMP:20261211T112019Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260318T003000Z
 DTEND:20260318T021500Z
 SUMMARY:Londrina 0-1 Operário Ferroviário

@@ -4,11 +4,888 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:River Plate · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina.
-X-SPORTCAL-COMBINED:clubworldcup,copaargentina
+X-WR-CALDESC:Totes les competicions: Club World Cup\, Copa Argentina\, Copa
+  do Brasil.
+X-SPORTCAL-COMBINED:clubworldcup,copaargentina,copadobrasil
+BEGIN:VEVENT
+UID:copadobrasil-20110223-river-plate-botafogo-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:RIVER | 巴西杯 | First phase - Grup 25 | 🏟️ | Botafogo 🇧
+ 🇷
+DESCRIPTION:巴西杯\n球场: Estádio Estadual Lourival Baptista (Batist
+ ão)\, Aracaju
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110223-river-plate-botafogo@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:River Plate 1-0 Botafogo
+DESCRIPTION:巴西杯
+LOCATION:Estádio Estadual Lourival Baptista (Batistão)\, Aracaju
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110303-botafogo-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110303
+DTEND;VALUE=DATE:20110304
+SUMMARY:RIVER | 巴西杯 | First phase - Grup 25 | ✈️ | Botafogo 🇧
+ 🇷
+DESCRIPTION:巴西杯\n球场: Estádio Olímpico João Havelange (Engenhã
+ o)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110303-botafogo-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110303
+DTEND;VALUE=DATE:20110304
+SUMMARY:Botafogo 1-0 River Plate
+DESCRIPTION:巴西杯
+LOCATION:Estádio Olímpico João Havelange (Engenhão)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20120604-river-plate-racing@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120603T220000Z
+DTEND:20120603T234500Z
+SUMMARY:River Plate 0-0 Racing
+DESCRIPTION:阿根廷杯\nRacing won 5–4 on penalties.
+LOCATION:Estadio Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20120604-river-plate-racing-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120604
+DTEND;VALUE=DATE:20120605
+SUMMARY:RIVER | 阿根廷杯 | Semifinals and Final | 🏟️ | Racing 🇦
+ 🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Padre Ernesto Martearena\, Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140728-river-plate-ferro-carril-oeste-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140728
+DTEND;VALUE=DATE:20140729
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Ferro Carril Oeste 🇦
+ 🇷
+DESCRIPTION:开赛: 02:30 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140728-river-plate-ferro-carril-oeste@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140728T003000Z
+DTEND:20140728T021500Z
+SUMMARY:River Plate 0-0 Ferro Carril Oeste
+DESCRIPTION:阿根廷杯\nRiver Plate won 6–5 on penalties.
+LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140821-river-plate-colon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140820T233000Z
+DTEND:20140821T011500Z
+SUMMARY:River Plate 0-0 Colón
+DESCRIPTION:阿根廷杯\nRiver Plate won 4–2 on penalties.
+LOCATION:Estadio Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San L
+ uis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20140821-river-plate-colon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140821
+DTEND;VALUE=DATE:20140822
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | 🏟️ | Colón 🇦🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Provincial Juan Gilberto Funes\, La Punta\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141010-river-plate-rosario-central@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20141009T231000Z
+DTEND:20141010T005500Z
+SUMMARY:River Plate 0-0 Rosario Central
+DESCRIPTION:阿根廷杯\nRosario Central won 5–4 on penalties.
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141010-river-plate-rosario-central-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20141010
+DTEND;VALUE=DATE:20141011
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | 🏟️ | Rosario Centr
+ al 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150604-river-plate-liniers-bb-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150604
+DTEND;VALUE=DATE:20150605
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Liniers (BB) 🇦🇷
+DESCRIPTION:开赛: 02:15 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150604-river-plate-liniers-bb@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150604T001500Z
+DTEND:20150604T020000Z
+SUMMARY:River Plate 2-0 Liniers (BB)
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150704-river-plate-rosario-central-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150704
+DTEND;VALUE=DATE:20150705
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Rosario Central 🇦
+ 🇷
+DESCRIPTION:开赛: 03:30 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150704-river-plate-rosario-central@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150704T013000Z
+DTEND:20150704T031500Z
+SUMMARY:River Plate 0-2 Rosario Central
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-sanfrecce-hiroshima-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151216
+DTEND;VALUE=DATE:20151217
+SUMMARY:RIVER | 世俱杯 | 半决赛 | ✈️ | Sanfrecce Hiroshima
+DESCRIPTION:开赛: 11:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151216-sanfrecce-hiroshima-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20151216T103000Z
+DTEND:20151216T121500Z
+SUMMARY:Sanfrecce Hiroshima 0-1 River Plate
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Nagai Stadium\, Osaka
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151220-river-plate-fc-barcelona-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151220
+DTEND;VALUE=DATE:20151221
+SUMMARY:RIVER | 世俱杯 | 决赛 | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:FIFA俱乐部世界杯\n球场: International Stadium Yokohama\
+ , Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20151220-river-plate-fc-barcelona@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20151220
+DTEND;VALUE=DATE:20151221
+SUMMARY:River Plate 0-3 FC Barcelona
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:International Stadium Yokohama\, Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160731-river-plate-sportivo-rivadavia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160731
+DTEND;VALUE=DATE:20160801
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Sportivo Rivadavia 🇦
+ 🇷
+DESCRIPTION:开赛: 23:00 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160731-river-plate-sportivo-rivadavia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160731T210000Z
+DTEND:20160731T224500Z
+SUMMARY:River Plate 3-0 Sportivo Rivadavia
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160808-river-plate-estudiantes-sl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160807T231000Z
+DTEND:20160808T005500Z
+SUMMARY:River Plate 2-1 Estudiantes (SL)
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160808-river-plate-estudiantes-sl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160808
+DTEND;VALUE=DATE:20160809
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Estudiantes (SL) 🇦
+ 🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160923-river-plate-arsenal@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160922T233000Z
+DTEND:20160923T011500Z
+SUMMARY:River Plate 1-0 Arsenal
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160923-river-plate-arsenal-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160923
+DTEND;VALUE=DATE:20160924
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161028-river-plate-union-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161028
+DTEND;VALUE=DATE:20161029
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | 🏟️ | Unión 🇦
+ 🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: José Ma
+ ría Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161028-river-plate-union@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161028T001000Z
+DTEND:20161028T015500Z
+SUMMARY:River Plate 3-0 Unión
+DESCRIPTION:阿根廷杯
+LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161202-river-plate-gimnasia-y-esgrima-lp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161202
+DTEND;VALUE=DATE:20161203
+SUMMARY:RIVER | 阿根廷杯 | 半决赛 | 🏟️ | Gimnasia y Esgrima (LP
+ ) 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161202-river-plate-gimnasia-y-esgrima-lp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161202T001000Z
+DTEND:20161202T015500Z
+SUMMARY:River Plate 2-0 Gimnasia y Esgrima (LP)
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161216-river-plate-rosario-central-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20161216
+DTEND;VALUE=DATE:20161217
+SUMMARY:RIVER | 阿根廷杯 | 决赛 | 🏟️ | Rosario Central 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Estadio 
+ Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20161216-river-plate-rosario-central@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20161216T001000Z
+DTEND:20161216T015500Z
+SUMMARY:River Plate 4-3 Rosario Central
+DESCRIPTION:阿根廷杯
+LOCATION:Estadio Mario Alberto Kempes\, Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170816-river-plate-atlas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170816
+DTEND;VALUE=DATE:20170817
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Atlas 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Padre Er
+ nesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170816-river-plate-atlas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170816T001000Z
+DTEND:20170816T015500Z
+SUMMARY:River Plate 3-0 Atlas
+DESCRIPTION:阿根廷杯
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170821-river-plate-instituto-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170821
+DTEND;VALUE=DATE:20170822
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Instituto 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: José Ma
+ ría Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170821-river-plate-instituto@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170821T001000Z
+DTEND:20170821T015500Z
+SUMMARY:River Plate 4-1 Instituto
+DESCRIPTION:阿根廷杯
+LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171008-river-plate-defensa-y-justicia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171007T220000Z
+DTEND:20171007T234500Z
+SUMMARY:River Plate 3-0 Defensa y Justicia
+DESCRIPTION:阿根廷杯
+LOCATION:Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171008-river-plate-defensa-y-justicia-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171008
+DTEND;VALUE=DATE:20171009
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | 🏟️ | Defensa y Justicia 🇦
+ 🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 阿根廷杯\n球场: Antonio 
+ Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171019-river-plate-atlanta-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171019
+DTEND;VALUE=DATE:20171020
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | 🏟️ | Atlanta 🇦
+ 🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: San Juan
+  del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171019-river-plate-atlanta@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171019T001000Z
+DTEND:20171019T015500Z
+SUMMARY:River Plate 4-1 Atlanta
+DESCRIPTION:阿根廷杯
+LOCATION:San Juan del Bicentenario\, San Juan\, Pcia. de San Juan
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171113-river-plate-deportivo-moron@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171112T233000Z
+DTEND:20171113T011500Z
+SUMMARY:River Plate 3-0 Deportivo Morón
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171113-river-plate-deportivo-moron-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171113
+DTEND;VALUE=DATE:20171114
+SUMMARY:RIVER | 阿根廷杯 | 半决赛 | 🏟️ | Deportivo Morón 🇦
+ 🇷
+DESCRIPTION:开赛: 00:30 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171209-river-plate-atletico-tucuman-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171209
+DTEND;VALUE=DATE:20171210
+SUMMARY:RIVER | 阿根廷杯 | 决赛 | 🏟️ | Atlético Tucumán 🇦
+ 🇷
+DESCRIPTION:开赛: 23:15 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20171209-river-plate-atletico-tucuman@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171209T221500Z
+DTEND:20171210T000000Z
+SUMMARY:River Plate 2-1 Atlético Tucumán
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180722-river-plate-central-norte-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180722
+DTEND;VALUE=DATE:20180723
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Central Norte 🇦🇷
+DESCRIPTION:开赛: 23:00 (Europe/Madrid) · 阿根廷杯\n球场: Brigadie
+ r General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180722-river-plate-central-norte@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180722T210000Z
+DTEND:20180722T224500Z
+SUMMARY:River Plate 7-0 Central Norte
+DESCRIPTION:阿根廷杯
+LOCATION:Brigadier General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180729-river-plate-villa-dalmine@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180728T221000Z
+DTEND:20180728T235500Z
+SUMMARY:River Plate 3-1 Villa Dálmine
+DESCRIPTION:阿根廷杯
+LOCATION:Antonio Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180729-river-plate-villa-dalmine-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180729
+DTEND;VALUE=DATE:20180730
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Villa Dálmine 🇦🇷
+DESCRIPTION:开赛: 00:10 (Europe/Madrid) · 阿根廷杯\n球场: Antonio 
+ Romero\, Formosa\, Pcia. de Formosa
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180913-river-plate-platense@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180912T231000Z
+DTEND:20180913T005500Z
+SUMMARY:River Plate 2-0 Platense
+DESCRIPTION:阿根廷杯
+LOCATION:Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20180913-river-plate-platense-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180913
+DTEND;VALUE=DATE:20180914
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | 🏟️ | Platense 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Ciudad d
+ e Lanús\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20181007-river-plate-sarmiento-r-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181007
+DTEND;VALUE=DATE:20181008
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | 🏟️ | Sarmiento (R)
+  🇦🇷
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20181007-river-plate-sarmiento-r@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181007T183000Z
+DTEND:20181007T201500Z
+SUMMARY:River Plate 3-1 Sarmiento (R)
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20181129-river-plate-gimnasia-y-esgrima-lp-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181129
+DTEND;VALUE=DATE:20181130
+SUMMARY:RIVER | 阿根廷杯 | 半决赛 | 🏟️ | Gimnasia y Esgrima (LP
+ ) 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: José Ma
+ ría Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20181129-river-plate-gimnasia-y-esgrima-lp@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181129T001000Z
+DTEND:20181129T015500Z
+SUMMARY:River Plate 2-2 Gimnasia y Esgrima (LP)
+DESCRIPTION:阿根廷杯\nGimnasia y Esgrima (LP) won 5–4 on penalties.
+LOCATION:José María Minella\, Mar del Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-river-plate-al-ain-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181218
+DTEND;VALUE=DATE:20181219
+SUMMARY:RIVER | 世俱杯 | 半决赛 | 🏟️ | Al Ain
+DESCRIPTION:开赛: 17:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181218-river-plate-al-ain@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181218T163000Z
+DTEND:20181218T181500Z
+SUMMARY:River Plate 2-2 Al Ain
+DESCRIPTION:FIFA俱乐部世界杯\nAl Ain won 5–4 on penalties.
+LOCATION:Hazza bin Zayed Stadium\, Al Ain
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181222-kashima-antlers-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20181222
+DTEND;VALUE=DATE:20181223
+SUMMARY:RIVER | 世俱杯 | Match for third place | ✈️ | Kashima Antler
+ s
+DESCRIPTION:开赛: 14:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20181222-kashima-antlers-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20181222T133000Z
+DTEND:20181222T151500Z
+SUMMARY:Kashima Antlers 0-4 River Plate
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Zayed Sports City Stadium\, Abu Dhabi
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190418-river-plate-argentino-m-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190418
+DTEND;VALUE=DATE:20190419
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Argentino (M) 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Padre Er
+ nesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190418-river-plate-argentino-m@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190418T001000Z
+DTEND:20190418T015500Z
+SUMMARY:River Plate 3-0 Argentino (M)
+DESCRIPTION:阿根廷杯
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190717-gimnasia-y-esgrima-m-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190717
+DTEND;VALUE=DATE:20190718
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | ✈️ | Gimnasia y Esgrima (M) 
+ 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Único d
+ e Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190717-gimnasia-y-esgrima-m-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190717T001000Z
+DTEND:20190717T015500Z
+SUMMARY:Gimnasia y Esgrima (M) 1-1 River Plate
+DESCRIPTION:阿根廷杯\nRiver Plate won 5–4 on penalties.
+LOCATION:Único de Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190919-godoy-cruz-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20190919
+DTEND;VALUE=DATE:20190920
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | ✈️ | Godoy Cruz 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Ciudad d
+ e Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190919-godoy-cruz-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20190919T001000Z
+DTEND:20190919T015500Z
+SUMMARY:Godoy Cruz 0-1 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Ciudad de Lanús – Néstor Díaz Pérez\, Lanús\, Pcia. de Buen
+ os Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191012-river-plate-almagro@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191011T233000Z
+DTEND:20191012T011500Z
+SUMMARY:River Plate 2-0 Almagro
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191012-river-plate-almagro-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191012
+DTEND;VALUE=DATE:20191013
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | 🏟️ | Almagro 🇦
+ 🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191115-river-plate-estudiantes-ba-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191115
+DTEND;VALUE=DATE:20191116
+SUMMARY:RIVER | 阿根廷杯 | 半决赛 | 🏟️ | Estudiantes (BA) 🇦
+ 🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Mario Al
+ berto Kempes\, Córdoba\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191115-river-plate-estudiantes-ba@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191115T001000Z
+DTEND:20191115T015500Z
+SUMMARY:River Plate 2-0 Estudiantes (BA)
+DESCRIPTION:阿根廷杯
+LOCATION:Mario Alberto Kempes\, Córdoba\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191214-central-cordoba-sde-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20191214
+DTEND;VALUE=DATE:20191215
+SUMMARY:RIVER | 阿根廷杯 | 决赛 | ✈️ | Central Córdoba (SdE) 
+ 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20191214-central-cordoba-sde-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20191214T001000Z
+DTEND:20191214T015500Z
+SUMMARY:Central Córdoba (SdE) 0-3 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210211-river-plate-defensores-p-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210211
+DTEND;VALUE=DATE:20210212
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Defensores (P) 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Florenci
+ o Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210211-river-plate-defensores-p@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210211T001000Z
+DTEND:20210211T015500Z
+SUMMARY:River Plate 4-0 Defensores (P)
+DESCRIPTION:阿根廷杯
+LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210408-atletico-tucuman-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210407T233000Z
+DTEND:20210408T011500Z
+SUMMARY:Atlético Tucumán 1-2 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Ciudad de La Plata\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210408-atletico-tucuman-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210408
+DTEND;VALUE=DATE:20210409
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | ✈️ | Atlético Tucumán 🇦
+ 🇷
+DESCRIPTION:开赛: 01:30 (Europe/Madrid) · 阿根廷杯\n球场: Ciudad d
+ e La Plata\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210805-boca-juniors-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210804T220000Z
+DTEND:20210804T234500Z
+SUMMARY:Boca Juniors 0-0 River Plate
+DESCRIPTION:阿根廷杯\nBoca Juniors won 4–1 on penalties.
+LOCATION:Ciudad de La Plata\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20210805-boca-juniors-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210805
+DTEND;VALUE=DATE:20210806
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | ✈️ | Boca Juniors 🇦🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 阿根廷杯\n球场: Ciudad d
+ e La Plata\, La Plata\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220310-river-plate-laferrere-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220310
+DTEND;VALUE=DATE:20220311
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Laferrere 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Padre Er
+ nesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220310-river-plate-laferrere@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220310T001000Z
+DTEND:20220310T015500Z
+SUMMARY:River Plate 5-0 Laferrere
+DESCRIPTION:阿根廷杯
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220714-barracas-central-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220714
+DTEND;VALUE=DATE:20220715
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | ✈️ | Barracas Central 🇦
+ 🇷
+DESCRIPTION:开赛: 02:30 (Europe/Madrid) · 阿根廷杯\n球场: Único d
+ e Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220714-barracas-central-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220714T003000Z
+DTEND:20220714T021500Z
+SUMMARY:Barracas Central 0-3 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Único de Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220901-defensa-y-justicia-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220901
+DTEND;VALUE=DATE:20220902
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | ✈️ | Defensa y Justicia 🇦
+ 🇷
+DESCRIPTION:开赛: 02:30 (Europe/Madrid) · 阿根廷杯\n球场: Centenar
+ io\, Resistencia\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220901-defensa-y-justicia-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220901T003000Z
+DTEND:20220901T021500Z
+SUMMARY:Defensa y Justicia 0-4 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Centenario\, Resistencia\, Pcia. de Chaco
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220929-patronato-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220928T220000Z
+DTEND:20220928T234500Z
+SUMMARY:Patronato 2-2 River Plate
+DESCRIPTION:阿根廷杯\nPatronato won 4–3 on penalties.
+LOCATION:Carlos Augusto Mercado Luna\, La Rioja\, Pcia. de La Rioja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20220929-patronato-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220929
+DTEND;VALUE=DATE:20220930
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | ✈️ | Patronato 🇦
+ 🇷
+DESCRIPTION:开赛: 00:00 (Europe/Madrid) · 阿根廷杯\n球场: Carlos A
+ ugusto Mercado Luna\, La Rioja\, Pcia. de La Rioja
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230309-river-plate-racing-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230309
+DTEND;VALUE=DATE:20230310
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Racing (C) 🇦🇷
+DESCRIPTION:开赛: 01:10 (Europe/Madrid) · 阿根廷杯\n球场: Único M
+ adre de Ciudades\, Santiago del Estero\, Pcia. de Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230309-river-plate-racing-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230309T001000Z
+DTEND:20230309T015500Z
+SUMMARY:River Plate 3-0 Racing (C)
+DESCRIPTION:阿根廷杯
+LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
+  del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230721-river-plate-talleres-c-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Talleres (C) 🇦🇷
+DESCRIPTION:开赛: 03:00 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20230721-river-plate-talleres-c@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20230721T010000Z
+DTEND:20230721T024500Z
+SUMMARY:River Plate 0-1 Talleres (C)
+DESCRIPTION:阿根廷杯
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20240208-river-plate-excursionistas-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240208
+DTEND;VALUE=DATE:20240209
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Excursionistas 🇦🇷
+DESCRIPTION:开赛: 01:45 (Europe/Madrid) · 阿根廷杯\n球场: Brigadie
+ r General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20240208-river-plate-excursionistas@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240208T004500Z
+DTEND:20240208T023000Z
+SUMMARY:River Plate 3-0 Excursionistas
+DESCRIPTION:阿根廷杯
+LOCATION:Brigadier General Estanislao López\, Santa Fe\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20240522-temperley-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240522
+DTEND;VALUE=DATE:20240523
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | ✈️ | Temperley 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20240522-temperley-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240522T001000Z
+DTEND:20240522T015500Z
+SUMMARY:Temperley 1-1 River Plate
+DESCRIPTION:阿根廷杯\nTemperley won 5–4 on penalties.
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20250320-river-plate-ciudad-de-bolivar-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250320
+DTEND;VALUE=DATE:20250321
+SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Ciudad de Bolivar 🇦
+ 🇷
+DESCRIPTION:开赛: 01:15 (Europe/Madrid) · 阿根廷杯\n球场: Único M
+ adre de Ciudades\, Santiago del Estero\, Pcia. de Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20250320-river-plate-ciudad-de-bolivar@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250320T001500Z
+DTEND:20250320T020000Z
+SUMMARY:River Plate 2-0 Ciudad de Bolivar
+DESCRIPTION:阿根廷杯
+LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
+  del Estero
+END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-river-plate-urawa-red-diamonds-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250617
 DTEND;VALUE=DATE:20250618
 SUMMARY:RIVER | 世俱杯 | E组 | 🏟️ | Urawa Red Diamonds
@@ -17,7 +894,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250617-river-plate-urawa-red-diamonds@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250617T190000Z
 DTEND:20250617T204500Z
 SUMMARY:River Plate 3-1 Urawa Red Diamonds
@@ -26,7 +903,7 @@ LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-river-plate-monterrey-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250622
 DTEND;VALUE=DATE:20250623
 SUMMARY:RIVER | 世俱杯 | E组 | 🏟️ | Monterrey
@@ -35,7 +912,7 @@ DESCRIPTION:开赛: 03:00 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250622-river-plate-monterrey@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250622T010000Z
 DTEND:20250622T024500Z
 SUMMARY:River Plate 0-0 Monterrey
@@ -44,7 +921,7 @@ LOCATION:Rose Bowl\, Pasadena
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250626-inter-river-plate-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20250626
 DTEND;VALUE=DATE:20250627
 SUMMARY:RIVER | 世俱杯 | E组 | ✈️ | Inter 🇮🇹
@@ -53,7 +930,7 @@ DESCRIPTION:开赛: 03:00 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20250626-inter-river-plate@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20250626T010000Z
 DTEND:20250626T024500Z
 SUMMARY:Inter 2-0 River Plate
@@ -61,8 +938,83 @@ DESCRIPTION:FIFA俱乐部世界杯
 LOCATION:Lumen Field\, Seattle
 END:VEVENT
 BEGIN:VEVENT
+UID:copaargentina-20250803-san-martin-t-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250803
+DTEND;VALUE=DATE:20250804
+SUMMARY:RIVER | 阿根廷杯 | 32强赛 | ✈️ | San Martín (T) 🇦🇷
+DESCRIPTION:开赛: 02:10 (Europe/Madrid) · 阿根廷杯\n球场: Único M
+ adre de Ciudades\, Santiago del Estero\, Pcia. de Santiago del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20250803-san-martin-t-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250803T001000Z
+DTEND:20250803T015500Z
+SUMMARY:San Martín (T) 0-3 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Único Madre de Ciudades\, Santiago del Estero\, Pcia. de Santiago
+  del Estero
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20250829-union-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:RIVER | 阿根廷杯 | 16强赛 | ✈️ | Unión 🇦🇷
+DESCRIPTION:开赛: 02:15 (Europe/Madrid) · 阿根廷杯\n球场: Malvinas
+  Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20250829-union-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250829T001500Z
+DTEND:20250829T020000Z
+SUMMARY:Unión 0-0 River Plate
+DESCRIPTION:阿根廷杯\nRiver Plate won 4–3 on penalties.
+LOCATION:Malvinas Argentinas\, Mendoza\, Pcia. de Mendoza
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20251002-racing-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251002
+DTEND;VALUE=DATE:20251003
+SUMMARY:RIVER | 阿根廷杯 | 四分之一决赛 | ✈️ | Racing 🇦
+ 🇷
+DESCRIPTION:开赛: 23:00 (Europe/Madrid) · 阿根廷杯\n球场: Gigante 
+ de Arroyito\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20251002-racing-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251002T210000Z
+DTEND:20251002T224500Z
+SUMMARY:Racing 0-1 River Plate
+DESCRIPTION:阿根廷杯
+LOCATION:Gigante de Arroyito\, Rosario\, Pcia. de Santa Fe
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20251025-independiente-rivadavia-river-plate-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251025
+DTEND;VALUE=DATE:20251026
+SUMMARY:RIVER | 阿根廷杯 | 半决赛 | ✈️ | Independiente Rivadavia
+  🇦🇷
+DESCRIPTION:开赛: 03:10 (Europe/Madrid) · 阿根廷杯\n球场: Mario Al
+ berto Kempes\, Córdoba\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20251025-independiente-rivadavia-river-plate@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251025T011000Z
+DTEND:20251025T025500Z
+SUMMARY:Independiente Rivadavia 0-0 River Plate
+DESCRIPTION:阿根廷杯\nIndependiente Rivadavia won 4–3 on penalties.
+LOCATION:Mario Alberto Kempes\, Córdoba\, Pcia. de Córdoba
+END:VEVENT
+BEGIN:VEVENT
 UID:copaargentina-20260218-river-plate-ciudad-de-bolivar-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260218
 DTEND;VALUE=DATE:20260219
 SUMMARY:RIVER | 阿根廷杯 | 64强赛 | 🏟️ | Ciudad de Bolivar 🇦
@@ -72,7 +1024,7 @@ DESCRIPTION:开赛: 02:00 (Europe/Madrid) · 阿根廷杯\n球场: Único d
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260218-river-plate-ciudad-de-bolivar@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260218T010000Z
 DTEND:20260218T024500Z
 SUMMARY:River Plate 1-0 Ciudad de Bolivar
@@ -81,7 +1033,7 @@ LOCATION:Único de Villa Mercedes\, Villa Mercedes\, Pcia. de San Luis
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260718-river-plate-aldosivi-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:RIVER | 阿根廷杯 | 32强赛 | 🏟️ | Aldosivi 🇦🇷
@@ -90,7 +1042,7 @@ DESCRIPTION:开赛: 02:45 (Europe/Madrid) · 阿根廷杯\n球场: Padre Er
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20260718-river-plate-aldosivi@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T004500Z
 DTEND:20260718T023000Z
 SUMMARY:River Plate 1-3 Aldosivi

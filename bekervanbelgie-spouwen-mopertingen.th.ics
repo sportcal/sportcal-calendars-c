@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Spouwen-Mopertingen · เบลเยียมคัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk-dia@
+ sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:SPOUWEN-MOPERTINGEN | เบลเยียมคัพ | รอบ
+ ที่ห้า | 🏟️ | Oosterzonen Oosterwijk 🇧🇪
+DESCRIPTION:เบลเยียมคัพ\nสนาม: Complex Blooks
+ traat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150823-spouwen-mopertingen-oosterzonen-oosterwijk@spor
+ tcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150823
+DTEND;VALUE=DATE:20150824
+SUMMARY:Spouwen-Mopertingen 3-2 Oosterzonen Oosterwijk
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Complex Blookstraat\, Mopertingen
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-anderlecht-spouwen-mopertingen-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:SPOUWEN-MOPERTINGEN | เบลเยียมคัพ | 6th Round
+  | ✈️ | Anderlecht 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · เบล
+ เยียมคัพ\nสนาม: Constant Vanden Stock Stadium\, An
+ derlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:bekervanbelgie-20150923-anderlecht-spouwen-mopertingen@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150923T180000Z
+DTEND:20150923T194500Z
+SUMMARY:Anderlecht 3-1 Spouwen-Mopertingen
+DESCRIPTION:เบลเยียมคัพ
+LOCATION:Constant Vanden Stock Stadium\, Anderlecht
+END:VEVENT
+END:VCALENDAR

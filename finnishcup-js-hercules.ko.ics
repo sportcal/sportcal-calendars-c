@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:JS Hercules · 핀란드 컵
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:finnishcup-20150118-spartak-kajaani-js-hercules-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150118
+DTEND;VALUE=DATE:20150119
+SUMMARY:JS HERCULES | 핀란드 컵 | 두 번째 라운드 | ✈️ | Spart
+ ak Kajaani 🇫🇮
+DESCRIPTION:킥오프: 13:00 (Europe/Madrid) · 핀란드 컵\n경기장: K
+ ajaanin Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20150118-spartak-kajaani-js-hercules@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150118T120000Z
+DTEND:20150118T134500Z
+SUMMARY:Spartak Kajaani 3-0 JS Hercules
+DESCRIPTION:핀란드 컵
+LOCATION:Kajaanin Pallohalli\, Kajaani
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220410-vasa-ifk-js-hercules-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20220410
+DTEND;VALUE=DATE:20220411
+SUMMARY:JS HERCULES | 핀란드 컵 | 세 번째 라운드 - Grup 3 | ✈
+ ️ | Vasa IFK 🇫🇮
+DESCRIPTION:킥오프: 16:30 (Europe/Madrid) · 핀란드 컵\n경기장: E
+ lisa stadion\, Vaasa
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20220410-vasa-ifk-js-hercules@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20220410T143000Z
+DTEND:20220410T161500Z
+SUMMARY:Vasa IFK 2-0 JS Hercules
+DESCRIPTION:핀란드 컵
+LOCATION:Elisa stadion\, Vaasa
+END:VEVENT
+END:VCALENDAR

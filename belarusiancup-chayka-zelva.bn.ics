@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chayka Zelva · বেলারুশ কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:belarusiancup-20200516-chayka-zelva-smiautotrans-smolevichi-dia@sportca
+ l
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200516
+DTEND;VALUE=DATE:20200517
+SUMMARY:CHAYKA ZELVA | বেলারুশ কাপ | প্রথম 
+ রাউন্ড | 🏟️ | SMIautotrans Smolevichi 🇧🇾
+DESCRIPTION:কিকঅফ: 12:00 (Europe/Madrid) · বেলারুশ
+  কাপ\nস্টেডিয়াম: Kolos Stadium\, Zelva
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-chayka-zelva-smiautotrans-smolevichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200516T100000Z
+DTEND:20200516T114500Z
+SUMMARY:Chayka Zelva 0-4 SMIautotrans Smolevichi
+DESCRIPTION:বেলারুশ কাপ
+LOCATION:Kolos Stadium\, Zelva
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-fsk-grodnenskiy-chayka-zelva-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210508
+DTEND;VALUE=DATE:20210509
+SUMMARY:CHAYKA ZELVA | বেলারুশ কাপ | প্রাথম
+ িক পর্ব | ✈️ | FSK Grodnenskiy 🇧🇾
+DESCRIPTION:কিকঅফ: 14:30 (Europe/Madrid) · বেলারুশ
+  কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210508-fsk-grodnenskiy-chayka-zelva@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210508T123000Z
+DTEND:20210508T141500Z
+SUMMARY:FSK Grodnenskiy 1-0 Chayka Zelva
+DESCRIPTION:বেলারুশ কাপ
+END:VEVENT
+END:VCALENDAR

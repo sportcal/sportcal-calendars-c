@@ -8,8 +8,66 @@ X-WR-CALNAME:Mayfield United · আয়ারল্যান্ড কা
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:faicup-20120401-ballymun-united-mayfield-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:MAYFIELD UNITED | আয়ারল্যান্ড কাপ | 
+ প্রথম রাউন্ড | ✈️ | Ballymun United 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ\nস্টেড
+ িয়াম: Ballymun United Soccer Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120401-ballymun-united-mayfield-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120401
+DTEND;VALUE=DATE:20120402
+SUMMARY:Ballymun United 1-2 Mayfield United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Ballymun United Soccer Complex
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-drogheda-united-mayfield-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:MAYFIELD UNITED | আয়ারল্যান্ড কাপ | 
+ দ্বিতীয় রাউন্ড | ✈️ | Drogheda United 
+ 🇮🇪
+DESCRIPTION:আয়ারল্যান্ড কাপ\nস্টেড
+ িয়াম: Hunky Dorys Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20120525-drogheda-united-mayfield-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120525
+DTEND;VALUE=DATE:20120526
+SUMMARY:Drogheda United 6-1 Mayfield United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+LOCATION:Hunky Dorys Park
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150601
+DTEND;VALUE=DATE:20150602
+SUMMARY:MAYFIELD UNITED | আয়ারল্যান্ড কাপ | 
+ দ্বিতীয় রাউন্ড | 🏟️ | Malahide United 
+ 🇮🇪
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · আয়ারল্
+ যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:faicup-20150601-mayfield-united-malahide-united@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150601T130000Z
+DTEND:20150601T144500Z
+SUMMARY:Mayfield United 1-3 Malahide United
+DESCRIPTION:আয়ারল্যান্ড কাপ
+END:VEVENT
+BEGIN:VEVENT
 UID:faicup-20260514-midleton-mayfield-united-dia@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20260515
 SUMMARY:MAYFIELD UNITED | আয়ারল্যান্ড কাপ | 
@@ -20,7 +78,7 @@ DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · আয়ারল্
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20260514-midleton-mayfield-united@sportcal
-DTSTAMP:20261212T025212Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260514T190000Z
 DTEND:20260514T204500Z
 SUMMARY:Midleton 2-0 Mayfield United

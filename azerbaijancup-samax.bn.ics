@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Şamaxı · আজারবাইজান কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-sabail-samax-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:ŞAMAXI | আজারবাইজান কাপ | দ্বি
+ তীয় রাউন্ড | ✈️ | Sabail 🇦🇿
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: ASKO Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251029-sabail-samax@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251029T120000Z
+DTEND:20251029T134500Z
+SUMMARY:Sabail 0-1 Şamaxı
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:ASKO Arena\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251203-samax-baku-sporting-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:ŞAMAXI | আজারবাইজান কাপ | Last 16 | 🏟
+ ️ | Baku Sporting 🇦🇿
+DESCRIPTION:কিকঅফ: 11:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: City Stadium\, Shamak
+ hi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20251203-samax-baku-sporting@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20251203T100000Z
+DTEND:20251203T114500Z
+SUMMARY:Şamaxı 1-0 Baku Sporting
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260205-samax-qarabag-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260206
+SUMMARY:ŞAMAXI | আজারবাইজান কাপ | কোয়
+ ার্টার-ফাইনাল | 🏟️ | Qarabağ 🇦🇿
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: City Stadium\, Shamak
+ hi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260205-samax-qarabag@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260205T103000Z
+DTEND:20260205T121500Z
+SUMMARY:Şamaxı 2-1 Qarabağ
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:City Stadium\, Shamakhi
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260304-qarabag-samax-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20260304
+DTEND;VALUE=DATE:20260305
+SUMMARY:ŞAMAXI | আজারবাইজান কাপ | কোয়
+ ার্টার-ফাইনাল | ✈️ | Qarabağ 🇦🇿
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · আজারবাই
+ জান কাপ\nস্টেডিয়াম: Tofiq Bahramov Republ
+ ican Stadium\, Baku
+END:VEVENT
+BEGIN:VEVENT
+UID:azerbaijancup-20260304-qarabag-samax@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20260304T120000Z
+DTEND:20260304T134500Z
+SUMMARY:Qarabağ 3-1 Şamaxı
+DESCRIPTION:আজারবাইজান কাপ
+LOCATION:Tofiq Bahramov Republican Stadium\, Baku
+END:VEVENT
+END:VCALENDAR

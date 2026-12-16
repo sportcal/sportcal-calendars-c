@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dinamo Tirana · अल्बानिया सुपर क
+ प
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:superkupaal-20100816-besa-kavaje-dinamo-tirana-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100816
+DTEND;VALUE=DATE:20100817
+SUMMARY:DINAMO TIRANA | अल्बानिया सुपर कप | 
+ फाइनल | ✈️ | Besa Kavajë 🇦🇱
+DESCRIPTION:किकऑफ़: 21:30 (Europe/Madrid) · अल्बान
+ िया सुपर कप\nस्टेडियम: Niko Dovana Stadi
+ um\, Durrës
+END:VEVENT
+BEGIN:VEVENT
+UID:superkupaal-20100816-besa-kavaje-dinamo-tirana@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20100816T193000Z
+DTEND:20100816T211500Z
+SUMMARY:Besa Kavajë 3-1 Dinamo Tirana
+DESCRIPTION:अल्बानिया सुपर कप
+LOCATION:Niko Dovana Stadium\, Durrës
+END:VEVENT
+END:VCALENDAR

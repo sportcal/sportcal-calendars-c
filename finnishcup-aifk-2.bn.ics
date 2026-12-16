@@ -7,8 +7,28 @@ X-WR-CALNAME:ÅIFK/2 · ফিনল্যান্ড কাপ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:finnishcup-20240303-aifk-2-jyty-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240303
+DTEND;VALUE=DATE:20240304
+SUMMARY:ÅIFK/2 | ফিনল্যান্ড কাপ | Ronda 0 - Grup
+  3 | 🏟️ | JyTy 🇫🇮
+DESCRIPTION:কিকঅফ: 17:15 (Europe/Madrid) · ফিনল্যা
+ ন্ড কাপ\nস্টেডিয়াম: Turku Energia Areena\
+ , Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:finnishcup-20240303-aifk-2-jyty@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20240303T161500Z
+DTEND:20240303T180000Z
+SUMMARY:ÅIFK/2 0-1 JyTy
+DESCRIPTION:ফিনল্যান্ড কাপ
+LOCATION:Turku Energia Areena\, Turku
+END:VEVENT
+BEGIN:VEVENT
 UID:finnishcup-20260311-aifk-2-kaapo-dia@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260311
 DTEND;VALUE=DATE:20260312
 SUMMARY:ÅIFK/2 | ফিনল্যান্ড কাপ | Group 3 (Turku
@@ -18,7 +38,7 @@ DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিনল্যা
 END:VEVENT
 BEGIN:VEVENT
 UID:finnishcup-20260311-aifk-2-kaapo@sportcal
-DTSTAMP:20261212T025146Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260311T180000Z
 DTEND:20260311T194500Z
 SUMMARY:ÅIFK/2 0-5 KaaPo

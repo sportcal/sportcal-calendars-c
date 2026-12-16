@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zaria Bălți · 摩爾多瓦盃
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:moldovancup-20171024-zaria-balti-singerei-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20171024
+DTEND;VALUE=DATE:20171025
+SUMMARY:ZARIA BĂLȚI | 摩爾多瓦盃 | 16強賽 | 🏟️ | Sîngerei 
+ 🇲🇩
+DESCRIPTION:開賽: 12:30 (Europe/Madrid) · 摩爾多瓦盃\n球場: Stadi
+ onul Orășenesc\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20171024-zaria-balti-singerei@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20171024T103000Z
+DTEND:20171024T121500Z
+SUMMARY:Zaria Bălți 6-1 Sîngerei
+DESCRIPTION:摩爾多瓦盃
+LOCATION:Stadionul Orășenesc\, Bălți
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20180418-zimbru-chisinau-zaria-balti-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:ZARIA BĂLȚI | 摩爾多瓦盃 | 八強賽 | ✈️ | Zimbru Chiș
+ inău 🇲🇩
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 摩爾多瓦盃\n球場: Zimbr
+ u Stadium\, Chișinău
+END:VEVENT
+BEGIN:VEVENT
+UID:moldovancup-20180418-zimbru-chisinau-zaria-balti@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180418T160000Z
+DTEND:20180418T174500Z
+SUMMARY:Zimbru Chișinău 1-0 Zaria Bălți
+DESCRIPTION:摩爾多瓦盃
+LOCATION:Zimbru Stadium\, Chișinău
+END:VEVENT
+END:VCALENDAR

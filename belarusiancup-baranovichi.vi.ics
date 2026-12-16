@@ -7,8 +7,443 @@ X-WR-CALNAME:Baranovichi · Cúp Belarus
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:belarusiancup-20100623-livadiya-dzerzhinsk-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | ✈️ | Livadiya
+  Dzerzhinsk 🇧🇾
+DESCRIPTION:Cúp Belarus\nSân vận động: City Stadium\, Dzerzhinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100623-livadiya-dzerzhinsk-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100623
+DTEND;VALUE=DATE:20100624
+SUMMARY:Livadiya Dzerzhinsk 0-1 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:City Stadium\, Dzerzhinsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100707-baranovichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100707
+DTEND;VALUE=DATE:20100708
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | BATE Borisov 
+ 🇧🇾
+DESCRIPTION:Cúp Belarus\nSân vận động: Lokomotiv Stadium\, Baranovic
+ hi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20100707-baranovichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20100707
+DTEND;VALUE=DATE:20100708
+SUMMARY:Baranovichi 0-3 BATE Borisov
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-vigvam-smolevichi-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110615
+DTEND;VALUE=DATE:20110616
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | ✈️ | Vigvam S
+ molevichi 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110615-vigvam-smolevichi-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110615T120000Z
+DTEND:20110615T134500Z
+SUMMARY:Vigvam Smolevichi 0-1 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-baranovichi-partizan-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20110629
+DTEND;VALUE=DATE:20110630
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | Partizan Minsk 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20110629-baranovichi-partizan-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20110629T150000Z
+DTEND:20110629T164500Z
+SUMMARY:Baranovichi 2-3 Partizan Minsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-baranovichi-volna-pinsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120613
+DTEND;VALUE=DATE:20120614
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | 🏟️ | Volna P
+ insk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20120613-baranovichi-volna-pinsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20120613T150000Z
+DTEND:20120613T164500Z
+SUMMARY:Baranovichi 0-1 Volna Pinsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-baranovichi-gomelzheldortrans-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130612
+DTEND;VALUE=DATE:20130613
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | 🏟️ | Gomelzh
+ eldortrans 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20130612-baranovichi-gomelzheldortrans@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20130612T140000Z
+DTEND:20130612T154500Z
+SUMMARY:Baranovichi 0-2 Gomelzheldortrans
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-baranovichi-luch-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140525
+DTEND;VALUE=DATE:20140526
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | 🏟️ | Luch Mi
+ nsk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140525-baranovichi-luch-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140525T130000Z
+DTEND:20140525T144500Z
+SUMMARY:Baranovichi 2-1 Luch Minsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-baranovichi-bereza-2010-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140611
+DTEND;VALUE=DATE:20140612
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | 🏟️ | Bereza-201
+ 0 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140611-baranovichi-bereza-2010@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140611T140000Z
+DTEND:20140611T154500Z
+SUMMARY:Baranovichi 1-1 Bereza-2010
+DESCRIPTION:Cúp Belarus\nBaranovichi won 3–2 on penalties.
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-baranovichi-dinamo-brest-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20140726
+DTEND;VALUE=DATE:20140727
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | Dinamo Brest 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20140726-baranovichi-dinamo-brest@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20140726T140000Z
+DTEND:20140726T154500Z
+SUMMARY:Baranovichi 1-2 Dinamo Brest
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-zarya-krugloye-a-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150610
+DTEND;VALUE=DATE:20150611
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | ✈️ | Zarya Krugl
+ oye (A) 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: DYuSSh Stadium\, Krugloye
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150610-zarya-krugloye-a-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150610T150000Z
+DTEND:20150610T164500Z
+SUMMARY:Zarya Krugloye (A) 0-3 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:DYuSSh Stadium\, Krugloye
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-baranovichi-slavia-mozyr-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150716
+DTEND;VALUE=DATE:20150717
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 - Lượt đi | 🏟️ | S
+ lavia Mozyr 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150716-baranovichi-slavia-mozyr@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150716T153000Z
+DTEND:20150716T171500Z
+SUMMARY:Baranovichi 1-1 Slavia Mozyr
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150802-slavia-mozyr-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20150802
+DTEND;VALUE=DATE:20150803
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 - Lượt về | ✈️ | S
+ lavia Mozyr 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20150802-slavia-mozyr-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20150802T143000Z
+DTEND:20150802T161500Z
+SUMMARY:Slavia Mozyr 2-0 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:Yunost Stadium\, Mozyr
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160611-dnepr-rogachev-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160611
+DTEND;VALUE=DATE:20160612
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | ✈️ | Dnepr Ro
+ gachev 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Tikhinichi Sportcomplex\, Rogachev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160611-dnepr-rogachev-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160611T140000Z
+DTEND:20160611T154500Z
+SUMMARY:Dnepr Rogachev 2-7 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:Tikhinichi Sportcomplex\, Rogachev
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-baranovichi-belshina-bobruisk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160709
+DTEND;VALUE=DATE:20160710
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | Belshina Bobrui
+ sk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160709-baranovichi-belshina-bobruisk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160709T150000Z
+DTEND:20160709T164500Z
+SUMMARY:Baranovichi 3-2 Belshina Bobruisk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-baranovichi-minsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/8 | 🏟️ | Minsk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20160921-baranovichi-minsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20160921T130000Z
+DTEND:20160921T144500Z
+SUMMARY:Baranovichi 2-3 Minsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170614-energetik-bgatu-minsk-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170614
+DTEND;VALUE=DATE:20170615
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | ✈️ | Energetik-B
+ GATU Minsk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170614-energetik-bgatu-minsk-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170614T153000Z
+DTEND:20170614T171500Z
+SUMMARY:Energetik-BGATU Minsk 1-4 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:BGATU Stadium\, Minsk
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20170708
+DTEND;VALUE=DATE:20170709
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | Naftan Novopolo
+ tsk 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20170708-baranovichi-naftan-novopolotsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20170708T133000Z
+DTEND:20170708T151500Z
+SUMMARY:Baranovichi 0-1 Naftan Novopolotsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180613-smiautotrans-smolevichi-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20180613
+DTEND;VALUE=DATE:20180614
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | ✈️ | SMIautotran
+ s Smolevichi 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: FOK Stadium\, Smolevichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20180613-smiautotrans-smolevichi-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20180613T150000Z
+DTEND:20180613T164500Z
+SUMMARY:SMIautotrans Smolevichi 1-1 Baranovichi
+DESCRIPTION:Cúp Belarus\nSMIautotrans Smolevichi won 4–3 on penalties.
+LOCATION:FOK Stadium\, Smolevichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-sparta-volkovysk-a-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200516
+DTEND;VALUE=DATE:20200517
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ nhất | ✈️ | Sparta V
+ olkovysk (A) 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Tsementnik Stadium\, Krasnaselski
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200516-sparta-volkovysk-a-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200516T130000Z
+DTEND:20200516T144500Z
+SUMMARY:Sparta Volkovysk (A) 1-4 Baranovichi
+DESCRIPTION:Cúp Belarus
+LOCATION:Tsementnik Stadium\, Krasnaselski
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-baranovichi-smorgon-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200606
+DTEND;VALUE=DATE:20200607
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | 🏟️ | Smorgon 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200606-baranovichi-smorgon@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200606T130000Z
+DTEND:20200606T144500Z
+SUMMARY:Baranovichi 1-0 Smorgon
+DESCRIPTION:Cúp Belarus
+LOCATION:Lokomotiv Stadium\, Baranovichi
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-baranovichi-vitebsk-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20200829
+DTEND;VALUE=DATE:20200830
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | 🏟️ | Vitebsk 🇧
+ 🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20200829-baranovichi-vitebsk@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20200829T130000Z
+DTEND:20200829T144500Z
+SUMMARY:Baranovichi 0-6 Vitebsk
+DESCRIPTION:Cúp Belarus
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210529
+DTEND;VALUE=DATE:20210530
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ hai | ✈️ | Ostrovets 
+ 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210529-ostrovets-baranovichi@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210529T130000Z
+DTEND:20210529T144500Z
+SUMMARY:Ostrovets 1-1 Baranovichi
+DESCRIPTION:Cúp Belarus\nBaranovichi won 4–1 on penalties.
+LOCATION:City Stadium\, Ostrovets
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-baranovichi-bate-borisov-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20210622
+DTEND;VALUE=DATE:20210623
+SUMMARY:BARANOVICHI | Cúp Belarus | Vòng thứ ba | 🏟️ | BATE Boriso
+ v 🇧🇾
+DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Belarus\nSân
+  vận động: Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
+UID:belarusiancup-20210622-baranovichi-bate-borisov@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20210622T153000Z
+DTEND:20210622T171500Z
+SUMMARY:Baranovichi 1-6 BATE Borisov
+DESCRIPTION:Cúp Belarus
+LOCATION:Klenovka Arena\, Ivatsevichy
+END:VEVENT
+BEGIN:VEVENT
 UID:belarusiancup-20260718-uni-x-labs-baranovichi-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
 SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/16 | ✈️ | Uni X Labs 🇧
@@ -18,7 +453,7 @@ DESCRIPTION:Giờ bắt đầu: 06:30 (Europe/Madrid) · Cúp Belarus\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260718-uni-x-labs-baranovichi@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260718T043000Z
 DTEND:20260718T061500Z
 SUMMARY:Uni X Labs 1-4 Baranovichi
@@ -27,7 +462,7 @@ LOCATION:Grugany Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-isloch-minsk-raion-baranovichi-dia@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:BARANOVICHI | Cúp Belarus | Vòng 1/8 | ✈️ | Isloch Minsk Raio
@@ -37,7 +472,7 @@ DESCRIPTION:Giờ bắt đầu: 03:00 (Europe/Madrid) · Cúp Belarus\nSân
 END:VEVENT
 BEGIN:VEVENT
 UID:belarusiancup-20260725-isloch-minsk-raion-baranovichi@sportcal
-DTSTAMP:20261212T025301Z
+DTSTAMP:20261216T004403Z
 DTSTART:20260725T010000Z
 DTEND:20260725T024500Z
 SUMMARY:Isloch Minsk Raion 1-1 Baranovichi

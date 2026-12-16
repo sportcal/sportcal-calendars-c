@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Belfast Celtic (NL) · Northern Ireland কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:irishcup-20230812-belfast-celtic-nl-warrenpoint-town-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | প্রথম 
+ রাউন্ড | 🏟️ | Warrenpoint Town 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20230812-belfast-celtic-nl-warrenpoint-town@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20230812
+DTEND;VALUE=DATE:20230813
+SUMMARY:Belfast Celtic (NL) 0-2 Warrenpoint Town
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-belfast-celtic-nl-saintfield-united-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | দ্বিত
+ ীয় রাউন্ড | 🏟️ | Saintfield United (NL) 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20240914-belfast-celtic-nl-saintfield-united-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Belfast Celtic (NL) 2-1 Saintfield United (NL)
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-belfast-celtic-nl-oxford-sunnyside-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | তৃতীয
+ ় রাউন্ড | 🏟️ | Oxford Sunnyside 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241026-belfast-celtic-nl-oxford-sunnyside@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241026
+DTEND;VALUE=DATE:20241027
+SUMMARY:Belfast Celtic (NL) 2-1 Oxford Sunnyside
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241123-portstewart-belfast-celtic-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | চতুর্
+ থ রাউন্ড | ✈️ | Portstewart 🇬🇧
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: The
+  R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20241123-portstewart-belfast-celtic-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Portstewart 0-1 Belfast Celtic (NL)
+DESCRIPTION:Northern Ireland কাপ
+LOCATION:The R Kings Competitions Stadium\, St John's Close
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250114-moyola-park-belfast-celtic-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | পঞ্চম 
+ রাউন্ড | ✈️ | Moyola Park 🇬🇧
+DESCRIPTION:Northern Ireland কাপ\nস্টেডিয়াম: Mil
+ l Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250114-moyola-park-belfast-celtic-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:Moyola Park 0-0 Belfast Celtic (NL)
+DESCRIPTION:Northern Ireland কাপ\nMoyola Park won 7–6 on penalties.
+LOCATION:Mill Meadow
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-ambassadors-nl-belfast-celtic-nl-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:BELFAST CELTIC (NL) | Northern Ireland কাপ | প্রথম 
+ রাউন্ড | ✈️ | Ambassadors (NL) 🇬🇧
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20250809-ambassadors-nl-belfast-celtic-nl@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250809
+DTEND;VALUE=DATE:20250810
+SUMMARY:Ambassadors (NL) 4-1 Belfast Celtic (NL)
+DESCRIPTION:Northern Ireland কাপ
+END:VEVENT
+END:VCALENDAR

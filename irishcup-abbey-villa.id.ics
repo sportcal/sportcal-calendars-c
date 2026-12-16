@@ -7,8 +7,61 @@ X-WR-CALNAME:Abbey Villa · Piala Northern Ireland
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:irishcup-20120915-abbey-villa-shorts-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak pertama | 🏟️ | Sh
+ orts 🇬🇧
+DESCRIPTION:Piala Northern Ireland\nStadion: Adams Park\, Millisle
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20120915-abbey-villa-shorts@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20120915
+DTEND;VALUE=DATE:20120916
+SUMMARY:Abbey Villa 5-1 Shorts
+DESCRIPTION:Piala Northern Ireland
+LOCATION:Adams Park\, Millisle
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-rathfern-rangers-abbey-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak kedua | ✈️ | Rathf
+ ern Rangers 🇬🇧
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20121020-rathfern-rangers-abbey-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20121020
+DTEND;VALUE=DATE:20121021
+SUMMARY:Rathfern Rangers 2-1 Abbey Villa
+DESCRIPTION:Piala Northern Ireland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-rathfriland-rangers-abbey-villa-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak pertama | ✈️ | Rat
+ hfriland Rangers 🇬🇧
+DESCRIPTION:Piala Northern Ireland\nStadion: Iveagh Park\, Rathfriland
+END:VEVENT
+BEGIN:VEVENT
+UID:irishcup-20130907-rathfriland-rangers-abbey-villa@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20130907
+DTEND;VALUE=DATE:20130908
+SUMMARY:Rathfriland Rangers 2-1 Abbey Villa
+DESCRIPTION:Piala Northern Ireland
+LOCATION:Iveagh Park\, Rathfriland
+END:VEVENT
+BEGIN:VEVENT
 UID:irishcup-20260912-dundonald-abbey-villa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak kedua | ✈️ | Dundo
@@ -17,7 +70,7 @@ DESCRIPTION:Piala Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-dundonald-abbey-villa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Dundonald 1-3 Abbey Villa
@@ -25,7 +78,7 @@ DESCRIPTION:Piala Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-albert-foundry-abbey-villa-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak ketiga | ✈️ | Albe
@@ -35,7 +88,7 @@ DESCRIPTION:Piala Northern Ireland\nStadion: Paisley Park Sportsplex\, Belf
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-albert-foundry-abbey-villa@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Albert Foundry 0-3 Abbey Villa
@@ -44,7 +97,7 @@ LOCATION:Paisley Park Sportsplex\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-abbey-villa-ballymacash-rangers-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:ABBEY VILLA | Piala Northern Ireland | Babak keempat | 🏟️ | Ba
@@ -53,7 +106,7 @@ DESCRIPTION:Piala Northern Ireland\nStadion: Adams Park\, Millisle
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261121-abbey-villa-ballymacash-rangers@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T004403Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Abbey Villa 1-3 Ballymacash Rangers

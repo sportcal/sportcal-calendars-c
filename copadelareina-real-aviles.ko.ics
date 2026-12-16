@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Avilés · 코파 데 라 레이나
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:copadelareina-20250910-sporting-de-gijon-real-aviles-dia@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART;VALUE=DATE:20250910
+DTEND;VALUE=DATE:20250911
+SUMMARY:REAL AVILÉS | 코파 데 라 레이나 | 첫 번째 라운드 | 
+ ✈️ | Sporting de Gijón 🇪🇸
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · 코파 데 라 레이나\n
+ 경기장: Escuela de Fútbol de Mareo\, Gijón
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelareina-20250910-sporting-de-gijon-real-aviles@sportcal
+DTSTAMP:20261216T004403Z
+DTSTART:20250910T163000Z
+DTEND:20250910T181500Z
+SUMMARY:Sporting de Gijón 0-0 Real Avilés
+DESCRIPTION:코파 데 라 레이나\nSporting de Gijón won 4–3 on penal
+ ties.
+LOCATION:Escuela de Fútbol de Mareo\, Gijón
+END:VEVENT
+END:VCALENDAR
