@@ -4,12 +4,158 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Anorthosis Famagusta · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Conference League\, First Division\, C
- ypriot Cup.
-X-SPORTCAL-COMBINED:conference,cyfirstdiv,cypriotcup
+X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, First 
+ Division\, Cypriot Cup.
+X-SPORTCAL-COMBINED:champions,conference,cyfirstdiv,cypriotcup
+BEGIN:VEVENT
+UID:champions-19630911-partizan-belgrade-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | Pusingan awal | ✈️ | Partizan B
+ elgrade
+DESCRIPTION:Liga Juara-Juara UEFA\nStadium: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19630911-partizan-belgrade-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19630911
+DTEND;VALUE=DATE:19630912
+SUMMARY:Partizan Belgrade 3-0 Anorthosis Famagusta
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631001-anorthosis-famagusta-partizan-belgrade-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19631001
+DTEND;VALUE=DATE:19631002
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | Pusingan awal | 🏟️ | Partizan 
+ Belgrade
+DESCRIPTION:Liga Juara-Juara UEFA\nStadium: GSE Stadium\, Famagusta
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19631001-anorthosis-famagusta-partizan-belgrade@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19631001
+DTEND;VALUE=DATE:19631002
+SUMMARY:Anorthosis Famagusta 1-3 Partizan Belgrade
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:GSE Stadium\, Famagusta
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080916-werder-bremen-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20080916
+DTEND;VALUE=DATE:20080917
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP1 | ✈️ | Werder Bremen
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20080916-werder-bremen-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20080916T184500Z
+DTEND:20080916T203000Z
+SUMMARY:Werder Bremen 0-0 Anorthosis Famagusta
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081001-anorthosis-famagusta-panathinaikos-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20081001
+DTEND;VALUE=DATE:20081002
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP2 | 🏟️ | Panathinaikos 🇬
+ 🇷
+DESCRIPTION:Sepak mula: 19:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081001-anorthosis-famagusta-panathinaikos@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20081001T174500Z
+DTEND:20081001T193000Z
+SUMMARY:Anorthosis Famagusta 3-1 Panathinaikos
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081022-inter-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20081022
+DTEND;VALUE=DATE:20081023
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP3 | ✈️ | Inter 🇮🇹
+DESCRIPTION:Sepak mula: 20:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081022-inter-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20081022T184500Z
+DTEND:20081022T203000Z
+SUMMARY:Inter 1-0 Anorthosis Famagusta
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081104-anorthosis-famagusta-inter-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20081104
+DTEND;VALUE=DATE:20081105
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP4 | 🏟️ | Inter 🇮🇹
+DESCRIPTION:Sepak mula: 19:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081104-anorthosis-famagusta-inter@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20081104T184500Z
+DTEND:20081104T203000Z
+SUMMARY:Anorthosis Famagusta 3-3 Inter
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081126-anorthosis-famagusta-werder-bremen-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20081126
+DTEND;VALUE=DATE:20081127
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP5 | 🏟️ | Werder Bremen
+DESCRIPTION:Sepak mula: 19:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081126-anorthosis-famagusta-werder-bremen@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20081126T184500Z
+DTEND:20081126T203000Z
+SUMMARY:Anorthosis Famagusta 2-2 Werder Bremen
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081209-panathinaikos-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20081209
+DTEND;VALUE=DATE:20081210
+SUMMARY:ANORTHOSIS | Liga Juara-Juara | HP6 | ✈️ | Panathinaikos 🇬
+ 🇷
+DESCRIPTION:Sepak mula: 19:45 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-20081209-panathinaikos-anorthosis-famagusta@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:20081209T184500Z
+DTEND:20081209T203000Z
+SUMMARY:Panathinaikos 1-0 Anorthosis Famagusta
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210916
 DTEND;VALUE=DATE:20210917
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP1 | 🏟️ | Partizan Belgrade
@@ -17,7 +163,7 @@ DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210916-anorthosis-famagusta-partizan-belgrade@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210916T190000Z
 DTEND:20210916T204500Z
 SUMMARY:Anorthosis Famagusta 0-2 Partizan Belgrade
@@ -25,7 +171,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20210930
 DTEND;VALUE=DATE:20211001
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP2 | ✈️ | KAA Gent 🇧🇪
@@ -34,7 +180,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Konferensi UEFA\nStad
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20210930-kaa-gent-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20210930T164500Z
 DTEND:20210930T183000Z
 SUMMARY:KAA Gent 2-0 Anorthosis Famagusta
@@ -43,7 +189,7 @@ LOCATION:Planet Group Arena\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211021
 DTEND;VALUE=DATE:20211022
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP3 | 🏟️ | FC Flora
@@ -51,7 +197,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211021-anorthosis-famagusta-fc-flora@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211021T164500Z
 DTEND:20211021T183000Z
 SUMMARY:Anorthosis Famagusta 2-2 FC Flora
@@ -59,7 +205,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211104
 DTEND;VALUE=DATE:20211105
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP4 | ✈️ | FC Flora
@@ -67,7 +213,7 @@ DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211104-fc-flora-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211104T153000Z
 DTEND:20211104T171500Z
 SUMMARY:FC Flora 2-2 Anorthosis Famagusta
@@ -75,7 +221,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211125
 DTEND;VALUE=DATE:20211126
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP5 | 🏟️ | KAA Gent 🇧🇪
@@ -83,7 +229,7 @@ DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211125-anorthosis-famagusta-kaa-gent@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211125T200000Z
 DTEND:20211125T214500Z
 SUMMARY:Anorthosis Famagusta 1-0 KAA Gent
@@ -91,7 +237,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20211209
 DTEND;VALUE=DATE:20211210
 SUMMARY:ANORTHOSIS | Liga Konferensi | HP6 | ✈️ | Partizan Belgrade
@@ -99,7 +245,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:conference-20211209-partizan-belgrade-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20211209T174500Z
 DTEND:20211209T193000Z
 SUMMARY:Partizan Belgrade 1-1 Anorthosis Famagusta
@@ -107,7 +253,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP1 | ✈️ | AEL Limassol 🇨
@@ -116,7 +262,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260830-ael-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:AEL Limassol 2-0 Anorthosis Famagusta
@@ -125,7 +271,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP2 | ✈️ | Apollon Limassol 
@@ -134,7 +280,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260905-apollon-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Apollon Limassol 3-1 Anorthosis Famagusta
@@ -143,7 +289,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP3 | 🏟️ | APOEL 🇨🇾
@@ -151,7 +297,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260912-anorthosis-famagusta-apoel@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Anorthosis Famagusta 2-1 APOEL
@@ -161,7 +307,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-nea-salamis-famagusta-anorthosis-famagusta-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP4 | ✈️ | Nea Salamis Famagust
@@ -170,7 +316,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20260919-nea-salamis-famagusta-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:Nea Salamis Famagusta 3-0 Anorthosis Famagusta
@@ -179,7 +325,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP5 | 🏟️ | Pafos 🇨🇾
@@ -187,7 +333,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261011-anorthosis-famagusta-pafos@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:Anorthosis Famagusta 1-3 Pafos
@@ -196,7 +342,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP6 | ✈️ | Omonia 29M 🇨🇾
@@ -204,7 +350,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261018-omonia-29m-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:Omonia 29M 1-0 Anorthosis Famagusta
@@ -213,7 +359,7 @@ LOCATION:Katokopia Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261024-anorthosis-famagusta-omonia-aradippou-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP7 | 🏟️ | Omonia Aradippou 
@@ -222,7 +368,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261024-anorthosis-famagusta-omonia-aradippou@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Anorthosis Famagusta 2-0 Omonia Aradippou
@@ -231,7 +377,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-aris-limassol-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP8 | ✈️ | Aris Limassol 🇨
@@ -240,7 +386,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261101-aris-limassol-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Aris Limassol 2-1 Anorthosis Famagusta
@@ -249,7 +395,7 @@ LOCATION:GSO Stadium\, Limassol
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP9 | 🏟️ | Omonia Nicosia 🇨
@@ -258,7 +404,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261108-anorthosis-famagusta-omonia-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Anorthosis Famagusta 0-2 Omonia Nicosia
@@ -268,7 +414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261123-krasava-eny-ypsonas-anorthosis-famagusta-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP10 | ✈️ | Krasava ENY Ypsonas
@@ -278,7 +424,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: Stelios Chari Stadium\, Ypson
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261123-krasava-eny-ypsonas-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Krasava ENY Ypsonas 1-2 Anorthosis Famagusta
@@ -288,7 +434,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-anorthosis-famagusta-karmiotissa-pano-polemidia-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP11 | 🏟️ | Karmiotissa Pano P
@@ -298,7 +444,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261128-anorthosis-famagusta-karmiotissa-pano-polemidia@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:Anorthosis Famagusta 3-1 Karmiotissa Pano Polemidia
@@ -308,7 +454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-olympiakos-nicosia-anorthosis-famagusta-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP12 | ✈️ | Olympiakos Nicosia 
@@ -317,7 +463,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261202-olympiakos-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Olympiakos Nicosia 0-3 Anorthosis Famagusta
@@ -326,7 +472,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-anorthosis-famagusta-aek-larnaca-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP13 | 🏟️ | AEK Larnaca 🇨
@@ -335,7 +481,7 @@ DESCRIPTION:Bahagian Pertama Cyprus\nStadium: GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261207-anorthosis-famagusta-aek-larnaca@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Anorthosis Famagusta 2-3 AEK Larnaca
@@ -344,7 +490,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP14 | 🏟️ | AEL Limassol 🇨
@@ -354,7 +500,7 @@ DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261213-anorthosis-famagusta-ael-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261213T140000Z
 DTEND:20261213T154500Z
 SUMMARY:Anorthosis Famagusta 1-0 AEL Limassol
@@ -363,7 +509,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP15 | 🏟️ | Apollon Limassol 
@@ -373,7 +519,7 @@ DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20261219-anorthosis-famagusta-apollon-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261219T170000Z
 DTEND:20261219T184500Z
 SUMMARY:Anorthosis Famagusta - Apollon Limassol
@@ -382,7 +528,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP16 | ✈️ | APOEL 🇨🇾
@@ -391,7 +537,7 @@ DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270102-apoel-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:APOEL - Anorthosis Famagusta
@@ -401,7 +547,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-anorthosis-famagusta-nea-salamis-famagusta-dia@spor
  tcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP17 | 🏟️ | Nea Salamis Famagu
@@ -411,7 +557,7 @@ DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270108-anorthosis-famagusta-nea-salamis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270108T170000Z
 DTEND:20270108T184500Z
 SUMMARY:Anorthosis Famagusta - Nea Salamis Famagusta
@@ -420,7 +566,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP18 | ✈️ | Pafos 🇨🇾
@@ -429,7 +575,7 @@ DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270112-pafos-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270112T160000Z
 DTEND:20270112T174500Z
 SUMMARY:Pafos - Anorthosis Famagusta
@@ -438,7 +584,7 @@ LOCATION:Stelios Kyriakides Stadium\, Paphos
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP19 | 🏟️ | Omonia 29M 🇨
@@ -448,7 +594,7 @@ DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270117-anorthosis-famagusta-omonia-29m@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270117T140000Z
 DTEND:20270117T154500Z
 SUMMARY:Anorthosis Famagusta - Omonia 29M
@@ -457,7 +603,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:ANORTHOSIS | Piala Cyprus | Pusingan kedua | ✈️ | AEK Larnaca 
@@ -466,7 +612,7 @@ DESCRIPTION:Masa belum disahkan · Piala Cyprus
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270120-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD
@@ -475,7 +621,7 @@ LOCATION:GSZ Stadium\, Larnaca
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-aradippou-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP20 | ✈️ | Omonia Aradippou 
@@ -485,7 +631,7 @@ DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270124-omonia-aradippou-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270124T140000Z
 DTEND:20270124T154500Z
 SUMMARY:Omonia Aradippou - Anorthosis Famagusta
@@ -494,7 +640,7 @@ LOCATION:Aradippou Municipal Stadium\, Aradhippou
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270129-anorthosis-famagusta-aris-limassol-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP21 | 🏟️ | Aris Limassol 🇨
@@ -504,7 +650,7 @@ DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Bahagian Pertama Cyprus\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270129-anorthosis-famagusta-aris-limassol@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270129T170000Z
 DTEND:20270129T184500Z
 SUMMARY:Anorthosis Famagusta - Aris Limassol
@@ -513,7 +659,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP22 | ✈️ | Omonia Nicosia 🇨
@@ -522,7 +668,7 @@ DESCRIPTION:Masa belum disahkan · Bahagian Pertama Cyprus
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270205-omonia-nicosia-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Omonia Nicosia - Anorthosis Famagusta · TBD
@@ -533,7 +679,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-anorthosis-famagusta-krasava-eny-ypsonas-dia@sportc
  al
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP23 | 🏟️ | Krasava ENY Ypsona
@@ -542,7 +688,7 @@ DESCRIPTION:Masa belum disahkan · Bahagian Pertama Cyprus
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270212-anorthosis-famagusta-krasava-eny-ypsonas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Anorthosis Famagusta - Krasava ENY Ypsonas · TBD
@@ -553,7 +699,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-karmiotissa-pano-polemidia-anorthosis-famagusta-dia
  @sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP24 | ✈️ | Karmiotissa Pano Po
@@ -563,7 +709,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270219-karmiotissa-pano-polemidia-anorthosis-famagusta@spo
  rtcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Karmiotissa Pano Polemidia - Anorthosis Famagusta · TBD
@@ -574,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-anorthosis-famagusta-olympiakos-nicosia-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP25 | 🏟️ | Olympiakos Nicosia
@@ -583,7 +729,7 @@ DESCRIPTION:Masa belum disahkan · Bahagian Pertama Cyprus
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270226-anorthosis-famagusta-olympiakos-nicosia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Anorthosis Famagusta - Olympiakos Nicosia · TBD
@@ -593,7 +739,7 @@ LOCATION:GSE Stadium\, Agios Ioannis
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-aek-larnaca-anorthosis-famagusta-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ANORTHOSIS | Bahagian Pertama | HP26 | ✈️ | AEK Larnaca 🇨
@@ -602,7 +748,7 @@ DESCRIPTION:Masa belum disahkan · Bahagian Pertama Cyprus
 END:VEVENT
 BEGIN:VEVENT
 UID:cyfirstdiv-20270305-aek-larnaca-anorthosis-famagusta@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:AEK Larnaca - Anorthosis Famagusta · TBD

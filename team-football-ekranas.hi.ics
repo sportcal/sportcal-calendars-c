@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ekranas · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Champions\, Lithuanian Cup.
+X-SPORTCAL-COMBINED:champions,lithuaniancup
+BEGIN:VEVENT
+UID:champions-19930818-ekranas-floriana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930818
+DTEND;VALUE=DATE:19930819
+SUMMARY:EKRANAS | चैंपियंस लीग | प्रारं
+ भिक दौर | 🏟️ | Floriana
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  चैंपियंस लीग\nस्टेडियम: Aukštaitij
+ os stadionas\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-ekranas-floriana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930818T150000Z
+DTEND:19930818T164500Z
+SUMMARY:Ekranas 0-1 Floriana
+DESCRIPTION:यूईएफए चैंपियंस लीग
+LOCATION:Aukštaitijos stadionas\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-floriana-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930901
+DTEND;VALUE=DATE:19930902
+SUMMARY:EKRANAS | चैंपियंस लीग | प्रारं
+ भिक दौर | ✈️ | Floriana
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  चैंपियंस लीग\nस्टेडियम: National St
+ adium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-floriana-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930901T150000Z
+DTEND:19930901T164500Z
+SUMMARY:Floriana 1-0 Ekranas
+DESCRIPTION:यूईएफए चैंपियंस लीग
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-siauliai-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:EKRANAS | लिथुआनिया कप | चौथा दौ
+ र | ✈️ | Šiauliai 🇱🇹
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20131002-siauliai-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20131002
+DTEND;VALUE=DATE:20131003
+SUMMARY:Šiauliai 1-0 Ekranas
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230425-baltijos-futbolo-akademija-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:EKRANAS | लिथुआनिया कप | Round I | ✈️ | B
+ altijos Futbolo Akademija 🇱🇹
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20230425-baltijos-futbolo-akademija-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20230425
+DTEND;VALUE=DATE:20230426
+SUMMARY:Baltijos Futbolo Akademija 2-0 Ekranas
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240421-nadruvis-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:EKRANAS | लिथुआनिया कप | Round I | ✈️ | N
+ adruvis 🇱🇹
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240421-nadruvis-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240421
+DTEND;VALUE=DATE:20240422
+SUMMARY:Nadruvis 0-13 Ekranas
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-be1-nfa-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:EKRANAS | लिथुआनिया कप | राउंड ऑ
+ फ़ 32 | ✈️ | Be1 NFA 🇱🇹
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240507-be1-nfa-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240507
+DTEND;VALUE=DATE:20240508
+SUMMARY:Be1 NFA 0-1 Ekranas
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240528-nevezis-ekranas-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240528
+DTEND;VALUE=DATE:20240529
+SUMMARY:EKRANAS | लिथुआनिया कप | राउंड ऑ
+ फ़ 16 | ✈️ | Nevėžis 🇱🇹
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+BEGIN:VEVENT
+UID:lithuaniancup-20240528-nevezis-ekranas@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:20240528
+DTEND;VALUE=DATE:20240529
+SUMMARY:Nevėžis 2-1 Ekranas
+DESCRIPTION:लिथुआनिया कप
+END:VEVENT
+END:VCALENDAR

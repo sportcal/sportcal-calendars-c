@@ -4,12 +4,844 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Linfield · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Irish Cup\, NIFL Premiership\, NI Leag
- ue Cup.
-X-SPORTCAL-COMBINED:irishcup,niflprem,nileaguecup
+X-WR-CALDESC:Totes les competicions: Champions\, Irish Cup\, NIFL Premiersh
+ ip\, NI League Cup.
+X-SPORTCAL-COMBINED:champions,irishcup,niflprem,nileaguecup
+BEGIN:VEVENT
+UID:champions-19590909-linfield-ifk-goteborg-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19590909
+DTEND;VALUE=DATE:19590910
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | 🏟️ | IFK Göteborg
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19590909-linfield-ifk-goteborg@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19590909T210000Z
+DTEND:19590909T224500Z
+SUMMARY:Linfield 2-1 IFK Göteborg
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19590923-ifk-goteborg-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19590923
+DTEND;VALUE=DATE:19590924
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | ✈️ | IFK Göteborg
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Nya Ullevi\,
+  Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19590923-ifk-goteborg-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19590923T200000Z
+DTEND:19590923T214500Z
+SUMMARY:IFK Göteborg 6-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Nya Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610830-vorwarts-berlin-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19610830
+DTEND;VALUE=DATE:19610831
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | ✈️ | Vorwärts Berlin
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Friedrich-Lu
+ dwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19610830-vorwarts-berlin-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19610830T170000Z
+DTEND:19610830T184500Z
+SUMMARY:Vorwärts Berlin 3-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Friedrich-Ludwig-Jahn-Sportpark\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620905-linfield-esbjerg-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19620905
+DTEND;VALUE=DATE:19620906
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | 🏟️ | Esbjerg
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620905-linfield-esbjerg@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19620905
+DTEND;VALUE=DATE:19620906
+SUMMARY:Linfield 1-2 Esbjerg
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-esbjerg-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | ✈️ | Esbjerg
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Esbjerg Stadion\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19620919-esbjerg-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19620919
+DTEND;VALUE=DATE:19620920
+SUMMARY:Esbjerg 0-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Esbjerg Stadion\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660907-aris-bonnevoie-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660907
+DTEND;VALUE=DATE:19660908
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Aris Bonnevoie
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Municipal Stadium\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660907-aris-bonnevoie-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660907
+DTEND;VALUE=DATE:19660908
+SUMMARY:Aris Bonnevoie 3-3 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Municipal Stadium\, Luxembourg City
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660914-linfield-aris-bonnevoie-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660914
+DTEND;VALUE=DATE:19660915
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Aris Bonnevoie
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19660914-linfield-aris-bonnevoie@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19660914
+DTEND;VALUE=DATE:19660915
+SUMMARY:Linfield 6-1 Aris Bonnevoie
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661025-valerenga-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19661025
+DTEND;VALUE=DATE:19661026
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบท
+ ี่สอง | ✈️ | Vålerenga
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661025-valerenga-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19661025
+DTEND;VALUE=DATE:19661026
+SUMMARY:Vålerenga 1-4 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Bislett Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661108-linfield-valerenga-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19661108
+DTEND;VALUE=DATE:19661109
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบท
+ ี่สอง | 🏟️ | Vålerenga
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19661108-linfield-valerenga@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19661108
+DTEND;VALUE=DATE:19661109
+SUMMARY:Linfield 1-1 Vålerenga
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670301-linfield-cska-sofia-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบก
+ ่อนรองชนะเลิศ | 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670301-linfield-cska-sofia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19670301
+DTEND;VALUE=DATE:19670302
+SUMMARY:Linfield 2-2 CSKA Sofia
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670315-cska-sofia-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19670315
+DTEND;VALUE=DATE:19670316
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบก
+ ่อนรองชนะเลิศ | ✈️ | CSKA Sofia 🇧🇬
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Narodna Army Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19670315-cska-sofia-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19670315
+DTEND;VALUE=DATE:19670316
+SUMMARY:CSKA Sofia 1-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Narodna Army Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690917-red-star-belgrade-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Stadion Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690917-red-star-belgrade-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:Red Star Belgrade 8-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Stadion Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19691001-linfield-red-star-belgrade-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19691001-linfield-red-star-belgrade@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Linfield 2-4 Red Star Belgrade
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710915-standard-liege-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Standard Liège
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710915-standard-liege-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Standard Liège 2-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-linfield-standard-liege-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Standard Liège
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19710929-linfield-standard-liege@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Linfield 2-3 Standard Liège
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750917-linfield-psv-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | PSV 🇳🇱
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750917-linfield-psv@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:Linfield 1-2 PSV
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19751001-psv-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | PSV 🇳🇱
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19751001-psv-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:PSV 8-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-linfield-lillestr-m-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Lillestrøm
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780913-linfield-lillestr-m@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Linfield 0-0 Lillestrøm
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-lillestr-m-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Lillestrøm
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19780927-lillestr-m-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Lillestrøm 1-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790829-dundalk-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790829
+DTEND;VALUE=DATE:19790830
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | ✈️ | Dundalk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790829-dundalk-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790829
+DTEND;VALUE=DATE:19790830
+SUMMARY:Dundalk 1-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790905-linfield-dundalk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790905
+DTEND;VALUE=DATE:19790906
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | 🏟️ | Dundalk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Haarlem Stadion\, Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790905-linfield-dundalk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19790905
+DTEND;VALUE=DATE:19790906
+SUMMARY:Linfield 0-2 Dundalk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Haarlem Stadion\, Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800916-linfield-nantes-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Nantes
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Haarlem Stadion\, Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800916-linfield-nantes@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:Linfield 0-1 Nantes
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Haarlem Stadion\, Haarlem
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-nantes-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Nantes
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Stade Marcel Saupin. Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-nantes-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Nantes 2-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Stade Marcel Saupin. Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-kf-tirana-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | KF Tirana
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Stadiumi Kombëtar Qemal Stafa\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820915-kf-tirana-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:KF Tirana 1-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Stadiumi Kombëtar Qemal Stafa\, Tirana
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-linfield-kf-tirana-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | KF Tirana
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19820929-linfield-kf-tirana@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:Linfield 2-1 KF Tirana
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-benfica-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Benfica 🇵🇹
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830914-benfica-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:Benfica 3-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-linfield-benfica-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19830928-linfield-benfica@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:Linfield 2-3 Benfica
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-linfield-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Shamrock Rovers
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-linfield-shamrock-rovers@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19840919T190000Z
+DTEND:19840919T204500Z
+SUMMARY:Linfield 0-0 Shamrock Rovers
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-shamrock-rovers-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Shamrock Rovers
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Glenmalure P
+ ark\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-shamrock-rovers-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19841003T133000Z
+DTEND:19841003T151500Z
+SUMMARY:Shamrock Rovers 1-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Glenmalure Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841024-panathinaikos-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19841024
+DTEND;VALUE=DATE:19841025
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบท
+ ี่สอง | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Olympiako St
+ adio O.A.K.A.\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841024-panathinaikos-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19841024T170000Z
+DTEND:19841024T184500Z
+SUMMARY:Panathinaikos 2-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Olympiako Stadio O.A.K.A.\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841107-linfield-panathinaikos-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19841107
+DTEND;VALUE=DATE:19841108
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบท
+ ี่สอง | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841107-linfield-panathinaikos@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19841107T200000Z
+DTEND:19841107T214500Z
+SUMMARY:Linfield 3-3 Panathinaikos
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-linfield-servette-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Servette
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-linfield-servette@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Linfield 2-2 Servette
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-servette-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Servette
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Stade des Charmilles\, Geneve
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-servette-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Servette 2-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Stade des Charmilles\, Geneve
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-rosenborg-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Rosenborg
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Lerkendal St
+ adion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-rosenborg-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19860917T160000Z
+DTEND:19860917T174500Z
+SUMMARY:Rosenborg 1-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-linfield-rosenborg-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Rosenborg
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-linfield-rosenborg@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19861001T163000Z
+DTEND:19861001T181500Z
+SUMMARY:Linfield 1-1 Rosenborg
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-lillestr-m-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Lillestrøm
+DESCRIPTION:เริ่มแข่ง: 17:45 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Åråsen Sta
+ dion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870916-lillestr-m-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870916T154500Z
+DTEND:19870916T173000Z
+SUMMARY:Lillestrøm 1-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Åråsen Stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-linfield-lillestr-m-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Lillestrøm
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19870930-linfield-lillestr-m@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19870930T173000Z
+DTEND:19870930T191500Z
+SUMMARY:Linfield 2-4 Lillestrøm
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-linfield-dnipro-dnipropetrovsk-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | Dnipro Dnipropetrovsk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-linfield-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:Linfield 1-2 Dnipro Dnipropetrovsk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Racecourse Ground\, Wrexham
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-dnipro-dnipropetrovsk-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | Dnipro Dnipropetrovsk
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก\nสน
+ าม: Meteor Stadium\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-dnipro-dnipropetrovsk-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Dnipro Dnipropetrovsk 1-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Meteor Stadium\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-dinamo-tbilisi-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930818
+DTEND;VALUE=DATE:19930819
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | ✈️ | Dinamo Tbilisi
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Boris Paicha
+ dze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930818-dinamo-tbilisi-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930818T150000Z
+DTEND:19930818T164500Z
+SUMMARY:Dinamo Tbilisi 2-1 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-linfield-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930901
+DTEND;VALUE=DATE:19930902
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบเ
+ บื้องต้น | 🏟️ | Dinamo Tbilisi
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930901-linfield-dinamo-tbilisi@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930901T190000Z
+DTEND:19930901T204500Z
+SUMMARY:Linfield 1-1 Dinamo Tbilisi
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930916-linfield-fc-kopenhagen-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930916
+DTEND;VALUE=DATE:19930917
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | 🏟️ | FC Kopenhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Windsor Park
+ \, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930916-linfield-fc-kopenhagen@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930916T180000Z
+DTEND:19930916T194500Z
+SUMMARY:Linfield 3-0 FC Kopenhagen
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-fc-kopenhagen-linfield-dia@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:LINFIELD | แชมเปียนส์ลีก | รอบแ
+ รก | ✈️ | FC Kopenhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า แชมเปียนส์ลีก\nสนาม: Parken Stadi
+ um\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-fc-kopenhagen-linfield@sportcal
+DTSTAMP:20261216T151230Z
+DTSTART:19930929T180000Z
+DTEND:19930929T194500Z
+SUMMARY:FC Kopenhagen 4-0 Linfield
+DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130112-linfield-crusaders-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130112
 DTEND;VALUE=DATE:20130113
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่ห้
@@ -18,7 +850,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130112-linfield-crusaders@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130112
 DTEND;VALUE=DATE:20130113
 SUMMARY:Linfield 2-2 Crusaders
@@ -26,7 +858,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130122-crusaders-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130122
 DTEND;VALUE=DATE:20130123
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | Replays | ✈️ | Crusa
@@ -36,7 +868,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: Rugby League Park\
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130122-crusaders-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130122
 DTEND;VALUE=DATE:20130123
 SUMMARY:Crusaders 2-1 Linfield
@@ -45,7 +877,7 @@ LOCATION:Rugby League Park\, Canterbury Region
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20130826-linfield-knockbreda-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130826
 DTEND;VALUE=DATE:20130827
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่สอ
@@ -54,7 +886,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20130826-linfield-knockbreda@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20130826
 DTEND;VALUE=DATE:20130827
 SUMMARY:Linfield 2-0 Knockbreda
@@ -62,7 +894,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131008-glentoran-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131008
 DTEND;VALUE=DATE:20131009
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่สา
@@ -71,7 +903,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131008-glentoran-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131008
 DTEND;VALUE=DATE:20131009
 SUMMARY:Glentoran 0-0 Linfield
@@ -80,7 +912,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131112-linfield-crusaders-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20131112
 DTEND;VALUE=DATE:20131113
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบก่อนร
@@ -90,7 +922,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20131112-linfield-crusaders@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20131112T194500Z
 DTEND:20131112T213000Z
 SUMMARY:Linfield 1-1 Crusaders
@@ -100,7 +932,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140111-linfield-dergview-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140111
 DTEND;VALUE=DATE:20140112
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่ห้
@@ -110,7 +942,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140111-linfield-dergview@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140111T150000Z
 DTEND:20140111T164500Z
 SUMMARY:Linfield 5-0 Dergview
@@ -119,7 +951,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140208-linfield-ballymena-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140208
 DTEND;VALUE=DATE:20140209
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่หก
@@ -129,7 +961,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20140208-linfield-ballymena-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20140208T150000Z
 DTEND:20140208T164500Z
 SUMMARY:Linfield 1-2 Ballymena United
@@ -138,7 +970,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20140825-ballyclare-comrades-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่สอ
@@ -147,7 +979,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20140825-ballyclare-comrades-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20140825
 DTEND;VALUE=DATE:20140826
 SUMMARY:Ballyclare Comrades 1-0 Linfield
@@ -155,7 +987,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240106-linfield-warrenpoint-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่ห้
@@ -164,7 +996,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240106-linfield-warrenpoint-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240106
 DTEND;VALUE=DATE:20240107
 SUMMARY:Linfield 4-2 Warrenpoint Town
@@ -172,7 +1004,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240203-linfield-ballymena-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่หก
@@ -181,7 +1013,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240203-linfield-ballymena-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240203
 DTEND;VALUE=DATE:20240204
 SUMMARY:Linfield 2-0 Ballymena United
@@ -189,7 +1021,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240303-institute-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบก่อนร
@@ -198,7 +1030,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240303-institute-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240303
 DTEND;VALUE=DATE:20240304
 SUMMARY:Institute 1-3 Linfield
@@ -206,7 +1038,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240329-glentoran-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบรองชน
@@ -215,7 +1047,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240329-glentoran-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240329
 DTEND;VALUE=DATE:20240330
 SUMMARY:Glentoran 1-3 Linfield
@@ -224,7 +1056,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240504-cliftonville-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20240504
 DTEND;VALUE=DATE:20240505
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบชิงชน
@@ -234,7 +1066,7 @@ DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20240504-cliftonville-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20240504T133000Z
 DTEND:20240504T151500Z
 SUMMARY:Cliftonville 3-1 Linfield
@@ -243,7 +1075,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250104-linfield-wellington-recreation-nl-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250104
 DTEND;VALUE=DATE:20250105
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่ห้
@@ -252,7 +1084,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250104-linfield-wellington-recreation-nl@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250104
 DTEND;VALUE=DATE:20250105
 SUMMARY:Linfield 4-0 Wellington Recreation (NL)
@@ -260,7 +1092,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250131-glentoran-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250131
 DTEND;VALUE=DATE:20250201
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่หก
@@ -269,7 +1101,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20250131-glentoran-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20250131
 DTEND;VALUE=DATE:20250201
 SUMMARY:Glentoran 2-1 Linfield
@@ -279,7 +1111,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260110-linfield-bangor-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่ห้
@@ -288,7 +1120,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260110-linfield-bangor@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
 SUMMARY:Linfield 1-0 Bangor
@@ -296,7 +1128,7 @@ DESCRIPTION:ถ้วย Northern Ireland
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260206-limavady-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่หก
@@ -306,7 +1138,7 @@ DESCRIPTION:ถ้วย Northern Ireland\nสนาม: The Showgrounds\,
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260206-limavady-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260206
 DTEND;VALUE=DATE:20260207
 SUMMARY:Limavady United 1-0 Linfield
@@ -315,7 +1147,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260808-linfield-ballymena-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:LINFIELD | NIFL Premiership | นัด1 | 🏟️ | Ballymena Unit
@@ -325,7 +1157,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260808-linfield-ballymena-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260808T140000Z
 DTEND:20260808T154500Z
 SUMMARY:Linfield 0-3 Ballymena United
@@ -334,7 +1166,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260815-linfield-glentoran-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:LINFIELD | NIFL Premiership | นัด2 | 🏟️ | Glentoran 🇬
@@ -344,7 +1176,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260815-linfield-glentoran@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260815T140000Z
 DTEND:20260815T154500Z
 SUMMARY:Linfield 2-1 Glentoran
@@ -353,7 +1185,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260821-linfield-cliftonville-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822
 SUMMARY:LINFIELD | NIFL Premiership | นัด3 | 🏟️ | Cliftonville 
@@ -363,7 +1195,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260821-linfield-cliftonville@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260821T184500Z
 DTEND:20260821T203000Z
 SUMMARY:Linfield 1-0 Cliftonville
@@ -372,7 +1204,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260829-limavady-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260829
 DTEND;VALUE=DATE:20260830
 SUMMARY:LINFIELD | NIFL Premiership | นัด4 | ✈️ | Limavady United
@@ -382,7 +1214,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260829-limavady-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260829T140000Z
 DTEND:20260829T154500Z
 SUMMARY:Limavady United 0-2 Linfield
@@ -391,7 +1223,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260905-linfield-carrick-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:LINFIELD | NIFL Premiership | นัด5 | 🏟️ | Carrick Ranger
@@ -401,7 +1233,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260905-linfield-carrick-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260905T140000Z
 DTEND:20260905T154500Z
 SUMMARY:Linfield 1-0 Carrick Rangers
@@ -410,7 +1242,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260912-dungannon-swifts-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:LINFIELD | NIFL Premiership | นัด6 | ✈️ | Dungannon Swift
@@ -420,7 +1252,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260912-dungannon-swifts-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260912T170000Z
 DTEND:20260912T184500Z
 SUMMARY:Dungannon Swifts 0-1 Linfield
@@ -429,7 +1261,7 @@ LOCATION:Stangmore Park\, Dungannon
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260915-portadown-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:LINFIELD | NIFL Premiership | นัด7 | ✈️ | Portadown 🇬
@@ -439,7 +1271,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260915-portadown-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260915T184500Z
 DTEND:20260915T203000Z
 SUMMARY:Portadown 1-1 Linfield
@@ -448,7 +1280,7 @@ LOCATION:Shamrock Park\, Portadown
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260919-linfield-crusaders-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:LINFIELD | NIFL Premiership | นัด8 | 🏟️ | Crusaders 🇬
@@ -458,7 +1290,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260919-linfield-crusaders@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260919T140000Z
 DTEND:20260919T154500Z
 SUMMARY:Linfield 1-0 Crusaders
@@ -467,7 +1299,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260925-coleraine-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:LINFIELD | NIFL Premiership | นัด9 | ✈️ | Coleraine 🇬
@@ -477,7 +1309,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20260925-coleraine-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20260925T184500Z
 DTEND:20260925T203000Z
 SUMMARY:Coleraine 1-3 Linfield
@@ -486,7 +1318,7 @@ LOCATION:The Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261010-linfield-bangor-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:LINFIELD | NIFL Premiership | นัด11 | 🏟️ | Bangor 🇬
@@ -496,7 +1328,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261010-linfield-bangor@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261010T140000Z
 DTEND:20261010T154500Z
 SUMMARY:Linfield 2-0 Bangor
@@ -505,7 +1337,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261017-carrick-rangers-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:LINFIELD | NIFL Premiership | นัด12 | ✈️ | Carrick Ranger
@@ -515,7 +1347,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261017-carrick-rangers-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261017T140000Z
 DTEND:20261017T154500Z
 SUMMARY:Carrick Rangers 2-2 Linfield
@@ -524,7 +1356,7 @@ LOCATION:Taylors Avenue\, Carrickfergus
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261020-larne-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:LINFIELD | NIFL Premiership | นัด10 | ✈️ | Larne 🇬🇧
@@ -533,7 +1365,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261020-larne-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261020T184500Z
 DTEND:20261020T203000Z
 SUMMARY:Larne 1-2 Linfield
@@ -542,7 +1374,7 @@ LOCATION:Inver Park\, Larne
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261023-portadown-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:LINFIELD | NIFL Premiership | นัด13 | ✈️ | Portadown 🇬
@@ -552,7 +1384,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261023-portadown-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261023T184500Z
 DTEND:20261023T203000Z
 SUMMARY:Portadown 1-2 Linfield
@@ -561,7 +1393,7 @@ LOCATION:Shamrock Park\, Portadown
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261031-linfield-dungannon-swifts-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LINFIELD | NIFL Premiership | นัด14 | 🏟️ | Dungannon Swi
@@ -571,7 +1403,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261031-linfield-dungannon-swifts@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261031T150000Z
 DTEND:20261031T164500Z
 SUMMARY:Linfield 1-1 Dungannon Swifts
@@ -580,7 +1412,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261107-linfield-coleraine-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:LINFIELD | NIFL Premiership | นัด15 | 🏟️ | Coleraine 
@@ -590,7 +1422,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261107-linfield-coleraine@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261107T180000Z
 DTEND:20261107T194500Z
 SUMMARY:Linfield 3-0 Coleraine
@@ -599,7 +1431,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261113-ballymena-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:LINFIELD | NIFL Premiership | นัด16 | ✈️ | Ballymena Unit
@@ -609,7 +1441,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261113-ballymena-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261113T194500Z
 DTEND:20261113T213000Z
 SUMMARY:Ballymena United 0-3 Linfield
@@ -618,7 +1450,7 @@ LOCATION:Ballymena Showgrounds\, Ballymena
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261121-linfield-limavady-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:LINFIELD | NIFL Premiership | นัด17 | 🏟️ | Limavady Unit
@@ -628,7 +1460,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261121-linfield-limavady-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261121T150000Z
 DTEND:20261121T164500Z
 SUMMARY:Linfield 5-0 Limavady United
@@ -637,7 +1469,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-harland-wolff-welders-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบ 16 ทีม |
@@ -647,7 +1479,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261124-harland-wolff-welders-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261124T194500Z
 DTEND:20261124T213000Z
 SUMMARY:Harland & Wolff Welders 0-1 Linfield
@@ -656,7 +1488,7 @@ LOCATION:Blanchflower Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261128-crusaders-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:LINFIELD | NIFL Premiership | นัด18 | ✈️ | Crusaders 🇬
@@ -666,7 +1498,7 @@ DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261128-crusaders-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261128T140000Z
 DTEND:20261128T154500Z
 SUMMARY:Crusaders 0-3 Linfield
@@ -675,7 +1507,7 @@ LOCATION:Rugby League Park\, Canterbury Region
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261205-linfield-larne-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:LINFIELD | NIFL Premiership | นัด19 | 🏟️ | Larne 🇬
@@ -685,7 +1517,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261205-linfield-larne@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261205T180000Z
 DTEND:20261205T194500Z
 SUMMARY:Linfield 2-0 Larne
@@ -694,7 +1526,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261211-bangor-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:LINFIELD | NIFL Premiership | นัด20 | ✈️ | Bangor 🇬
@@ -704,7 +1536,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261211-bangor-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261211T194500Z
 DTEND:20261211T213000Z
 SUMMARY:Bangor 1-1 Linfield
@@ -713,7 +1545,7 @@ LOCATION:Clandeboye Park\, Bangor
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-ballymena-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบก่อนร
@@ -723,7 +1555,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:nileaguecup-20261215-ballymena-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261215T194500Z
 DTEND:20261215T213000Z
 SUMMARY:Ballymena United - Linfield
@@ -732,7 +1564,7 @@ LOCATION:Ballymena Showgrounds\, Ballymena
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261219-linfield-cliftonville-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:LINFIELD | NIFL Premiership | นัด21 | 🏟️ | Cliftonville 
@@ -742,7 +1574,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261219-linfield-cliftonville@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261219T150000Z
 DTEND:20261219T164500Z
 SUMMARY:Linfield - Cliftonville
@@ -751,7 +1583,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261226-glentoran-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:LINFIELD | NIFL Premiership | นัด22 | ✈️ | Glentoran 🇬
@@ -761,7 +1593,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261226-glentoran-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261226T150000Z
 DTEND:20261226T164500Z
 SUMMARY:Glentoran - Linfield
@@ -770,7 +1602,7 @@ LOCATION:The Oval\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261229-linfield-coleraine-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:LINFIELD | NIFL Premiership | นัด23 | 🏟️ | Coleraine 
@@ -780,7 +1612,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20261229-linfield-coleraine@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20261229T194500Z
 DTEND:20261229T213000Z
 SUMMARY:Linfield - Coleraine
@@ -789,7 +1621,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270102-crusaders-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:LINFIELD | NIFL Premiership | นัด24 | ✈️ | Crusaders 🇬
@@ -799,7 +1631,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270102-crusaders-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270102T150000Z
 DTEND:20270102T164500Z
 SUMMARY:Crusaders - Linfield
@@ -808,7 +1640,7 @@ LOCATION:Rugby League Park\, Canterbury Region
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-ballymena-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:LINFIELD | ถ้วย Northern Ireland | รอบที่หก
@@ -818,7 +1650,7 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย Northern I
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20270109-ballymena-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Ballymena United - Linfield · TBD
@@ -829,7 +1661,7 @@ LOCATION:Ballymena Showgrounds\, Ballymena
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270116-limavady-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:LINFIELD | NIFL Premiership | นัด25 | ✈️ | Limavady Unite
@@ -839,7 +1671,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270116-limavady-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270116T180000Z
 DTEND:20270116T194500Z
 SUMMARY:Limavady United - Linfield
@@ -848,7 +1680,7 @@ LOCATION:The Showgrounds\, Limavady County Londonderry
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270123-ballymena-united-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:LINFIELD | NIFL Premiership | นัด26 | ✈️ | Ballymena Unit
@@ -858,7 +1690,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270123-ballymena-united-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270123T150000Z
 DTEND:20270123T164500Z
 SUMMARY:Ballymena United - Linfield
@@ -867,7 +1699,7 @@ LOCATION:Ballymena Showgrounds\, Ballymena
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270130-linfield-bangor-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LINFIELD | NIFL Premiership | นัด27 | 🏟️ | Bangor 🇬
@@ -877,7 +1709,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270130-linfield-bangor@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270130T150000Z
 DTEND:20270130T164500Z
 SUMMARY:Linfield - Bangor
@@ -886,7 +1718,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270206-cliftonville-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:LINFIELD | NIFL Premiership | นัด28 | ✈️ | Cliftonville 
@@ -896,7 +1728,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270206-cliftonville-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270206T180000Z
 DTEND:20270206T194500Z
 SUMMARY:Cliftonville - Linfield
@@ -905,7 +1737,7 @@ LOCATION:Solitude\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270220-linfield-carrick-rangers-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LINFIELD | NIFL Premiership | นัด29 | 🏟️ | Carrick Range
@@ -915,7 +1747,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270220-linfield-carrick-rangers@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270220T150000Z
 DTEND:20270220T164500Z
 SUMMARY:Linfield - Carrick Rangers
@@ -924,7 +1756,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270227-dungannon-swifts-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LINFIELD | NIFL Premiership | นัด30 | ✈️ | Dungannon Swif
@@ -934,7 +1766,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270227-dungannon-swifts-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270227T180000Z
 DTEND:20270227T194500Z
 SUMMARY:Dungannon Swifts - Linfield
@@ -943,7 +1775,7 @@ LOCATION:Stangmore Park\, Dungannon
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270306-linfield-larne-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LINFIELD | NIFL Premiership | นัด31 | 🏟️ | Larne 🇬
@@ -953,7 +1785,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270306-linfield-larne@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270306T180000Z
 DTEND:20270306T194500Z
 SUMMARY:Linfield - Larne
@@ -962,7 +1794,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270320-linfield-portadown-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LINFIELD | NIFL Premiership | นัด32 | 🏟️ | Portadown 
@@ -972,7 +1804,7 @@ DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270320-linfield-portadown@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270320T150000Z
 DTEND:20270320T164500Z
 SUMMARY:Linfield - Portadown
@@ -981,7 +1813,7 @@ LOCATION:Windsor Park\, Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270326-glentoran-linfield-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:LINFIELD | NIFL Premiership | นัด33 | ✈️ | Glentoran 🇬
@@ -991,7 +1823,7 @@ DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · NIFL Prem
 END:VEVENT
 BEGIN:VEVENT
 UID:niflprem-20270326-glentoran-linfield@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T151230Z
 DTSTART:20270326T194500Z
 DTEND:20270326T213000Z
 SUMMARY:Glentoran - Linfield
