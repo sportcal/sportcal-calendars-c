@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nottingham Forest · ยูฟ่า ซูเปอร์ค
+ ัพ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19800130-nottingham-forest-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800130
+DTEND;VALUE=DATE:19800131
+SUMMARY:FOREST | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกแรก | 🏟️ | FC Barcelo
+ na 🇪🇸
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: C
+ ity Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800130-nottingham-forest-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800130
+DTEND;VALUE=DATE:19800131
+SUMMARY:Nottingham Forest 1-0 FC Barcelona
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800205-fc-barcelona-nottingham-forest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800205
+DTEND;VALUE=DATE:19800206
+SUMMARY:FOREST | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกที่สอง | ✈️ | FC
+  Barcelona 🇪🇸
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: C
+ amp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800205-fc-barcelona-nottingham-forest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800205
+DTEND;VALUE=DATE:19800206
+SUMMARY:FC Barcelona 1-1 Nottingham Forest
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801125-nottingham-forest-valencia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801125
+DTEND;VALUE=DATE:19801126
+SUMMARY:FOREST | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกแรก | 🏟️ | Valencia
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: C
+ ity Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801125-nottingham-forest-valencia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801125
+DTEND;VALUE=DATE:19801126
+SUMMARY:Nottingham Forest 2-1 Valencia
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801217-valencia-nottingham-forest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801217
+DTEND;VALUE=DATE:19801218
+SUMMARY:FOREST | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกที่สอง | ✈️ | Va
+ lencia
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: E
+ stadi Luis Casanova\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19801217-valencia-nottingham-forest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19801217
+DTEND;VALUE=DATE:19801218
+SUMMARY:Valencia 1-0 Nottingham Forest
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:Estadi Luis Casanova\, Valencia
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Porto · इंटरकॉन्टिनेंटल क
+ प
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-19871213-fc-porto-penarol-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871213
+DTEND;VALUE=DATE:19871214
+SUMMARY:PORTO | इंटरकॉन्टिनेंटल कप | फ
+ ाइनल | 🏟️ | Peñarol
+DESCRIPTION:फीफा इंटरकॉन्टिनेंटल क
+ प\nस्टेडियम: National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19871213-fc-porto-penarol@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19871213
+DTEND;VALUE=DATE:19871214
+SUMMARY:FC Porto 2-1 Peñarol
+DESCRIPTION:फीफा इंटरकॉन्टिनेंटल क
+ प
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20041212-fc-porto-once-caldas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20041212
+DTEND;VALUE=DATE:20041213
+SUMMARY:PORTO | इंटरकॉन्टिनेंटल कप | फ
+ ाइनल | 🏟️ | Once Caldas
+DESCRIPTION:किकऑफ़: 11:10 (Europe/Madrid) · फीफा इ
+ ंटरकॉन्टिनेंटल कप\nस्टेडिय
+ म: International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-20041212-fc-porto-once-caldas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20041212T101000Z
+DTEND:20041212T115500Z
+SUMMARY:FC Porto 0-0 Once Caldas
+DESCRIPTION:फीफा इंटरकॉन्टिनेंटल क
+ प\nFC Porto won 8–7 on penalties.
+LOCATION:International Stadium Yokohama
+END:VEVENT
+END:VCALENDAR

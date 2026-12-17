@@ -7,8 +7,231 @@ X-WR-CALNAME:FC Barcelona · Siêu cúp UEFA
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:uefasupercup-19800130-nottingham-forest-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800130
+DTEND;VALUE=DATE:19800131
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt đi | ✈️ | Not
+ tingham Forest
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800130-nottingham-forest-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800130
+DTEND;VALUE=DATE:19800131
+SUMMARY:Nottingham Forest 1-0 FC Barcelona
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800205-fc-barcelona-nottingham-forest-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800205
+DTEND;VALUE=DATE:19800206
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt về | 🏟️ | N
+ ottingham Forest
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19800205-fc-barcelona-nottingham-forest@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19800205
+DTEND;VALUE=DATE:19800206
+SUMMARY:FC Barcelona 1-1 Nottingham Forest
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830119-fc-barcelona-aston-villa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830119
+DTEND;VALUE=DATE:19830120
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt đi | 🏟️ | As
+ ton Villa 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830119-fc-barcelona-aston-villa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830119T194500Z
+DTEND:19830119T213000Z
+SUMMARY:FC Barcelona 1-0 Aston Villa
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830126-aston-villa-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830126
+DTEND;VALUE=DATE:19830127
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt về | ✈️ | As
+ ton Villa 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830126-aston-villa-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830126T193000Z
+DTEND:19830126T211500Z
+SUMMARY:Aston Villa 3-0 FC Barcelona
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19891123-fc-barcelona-ac-milan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891123
+DTEND;VALUE=DATE:19891124
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt đi | 🏟️ | AC
+  Milan 🇮🇹
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19891123-fc-barcelona-ac-milan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19891123T200000Z
+DTEND:19891123T214500Z
+SUMMARY:FC Barcelona 1-1 AC Milan
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19891207-ac-milan-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19891207
+DTEND;VALUE=DATE:19891208
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt về | ✈️ | AC
+  Milan 🇮🇹
+DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19891207-ac-milan-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19891207T190000Z
+DTEND:19891207T204500Z
+SUMMARY:AC Milan 1-0 FC Barcelona
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930210-werder-bremen-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930210
+DTEND;VALUE=DATE:19930211
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt đi | ✈️ | Wer
+ der Bremen
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930210-werder-bremen-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930210
+DTEND;VALUE=DATE:19930211
+SUMMARY:Werder Bremen 1-1 FC Barcelona
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930310-fc-barcelona-werder-bremen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930310
+DTEND;VALUE=DATE:19930311
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt về | 🏟️ | W
+ erder Bremen
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: Camp Nou
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930310-fc-barcelona-werder-bremen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930310
+DTEND;VALUE=DATE:19930311
+SUMMARY:FC Barcelona 2-1 Werder Bremen
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Camp Nou
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19980108-fc-barcelona-borussia-dortmund-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19980108
+DTEND;VALUE=DATE:19980109
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt đi | 🏟️ | Bo
+ russia Dortmund 🇩🇪
+DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19980108-fc-barcelona-borussia-dortmund@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19980108T200000Z
+DTEND:19980108T214500Z
+SUMMARY:FC Barcelona 2-0 Borussia Dortmund
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19980311-borussia-dortmund-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19980311
+DTEND;VALUE=DATE:19980312
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết - Lượt về | ✈️ | Bo
+ russia Dortmund 🇩🇪
+DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19980311-borussia-dortmund-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19980311T190000Z
+DTEND:19980311T204500Z
+SUMMARY:Borussia Dortmund 1-1 FC Barcelona
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Westfalenstadion\, Dortmund
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20060825-fc-barcelona-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20060825
+DTEND;VALUE=DATE:20060826
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết | 🏟️ | Sevilla FC
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20060825-fc-barcelona-sevilla-fc@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20060825T184500Z
+DTEND:20060825T203000Z
+SUMMARY:FC Barcelona 0-3 Sevilla FC
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20090828-fc-barcelona-shakhtar-donetsk-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20090828
+DTEND;VALUE=DATE:20090829
+SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết | 🏟️ | Shakhtar Donetsk
+  🇺🇦
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Siêu cúp UEFA\nS
+ ân vận động: Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-20090828-fc-barcelona-shakhtar-donetsk@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20090828T184500Z
+DTEND:20090828T203000Z
+SUMMARY:FC Barcelona 1-0 Shakhtar Donetsk
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+BEGIN:VEVENT
 UID:uefasupercup-20110826-fc-barcelona-porto-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110826
 DTEND;VALUE=DATE:20110827
 SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết | 🏟️ | Porto
@@ -17,7 +240,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Siêu cúp UEFA\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:uefasupercup-20110826-fc-barcelona-porto@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110826T184500Z
 DTEND:20110826T203000Z
 SUMMARY:FC Barcelona 2-0 Porto
@@ -26,7 +249,7 @@ LOCATION:Stade Louis II\, Monaco
 END:VEVENT
 BEGIN:VEVENT
 UID:uefasupercup-20150811-fc-barcelona-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150811
 DTEND;VALUE=DATE:20150812
 SUMMARY:BARÇA | Siêu cúp UEFA | Chung kết | 🏟️ | Sevilla FC
@@ -35,7 +258,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · Siêu cúp UEFA\nS
 END:VEVENT
 BEGIN:VEVENT
 UID:uefasupercup-20150811-fc-barcelona-sevilla-fc@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150811T184500Z
 DTEND:20150811T203000Z
 SUMMARY:FC Barcelona 5-4 Sevilla FC

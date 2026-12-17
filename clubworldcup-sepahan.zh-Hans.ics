@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sepahan · 世俱杯
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20071207-sepahan-waitakere-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071207
+DTEND;VALUE=DATE:20071208
+SUMMARY:SEPAHAN | 世俱杯 | Play-off for quarter-finals | 🏟️ | Waita
+ kere United
+DESCRIPTION:开赛: 11:45 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071207-sepahan-waitakere-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071207T104500Z
+DTEND:20071207T123000Z
+SUMMARY:Sepahan 3-1 Waitakere United
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:National Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071210-sepahan-urawa-red-diamonds-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071210
+DTEND;VALUE=DATE:20071211
+SUMMARY:SEPAHAN | 世俱杯 | 四分之一决赛 | 🏟️ | Urawa Red Diam
+ onds
+DESCRIPTION:开赛: 11:30 (Europe/Madrid) · FIFA俱乐部世界杯\n球场
+ : Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071210-sepahan-urawa-red-diamonds@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071210T103000Z
+DTEND:20071210T121500Z
+SUMMARY:Sepahan 1-3 Urawa Red Diamonds
+DESCRIPTION:FIFA俱乐部世界杯
+LOCATION:Toyota Stadium
+END:VEVENT
+END:VCALENDAR

@@ -7,8 +7,68 @@ X-WR-CALNAME:América · क्लब विश्व कप
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:clubworldcup-20061211-jeonbuk-hyundai-motors-america-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20061211
+DTEND;VALUE=DATE:20061212
+SUMMARY:AMÉRICA | क्लब विश्व कप | क्वार्
+ टर फाइनल | ✈️ | Jeonbuk Hyundai Motors
+DESCRIPTION:किकऑफ़: 11:20 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: Olympic Stadiu
+ m\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20061211-jeonbuk-hyundai-motors-america@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20061211T102000Z
+DTEND:20061211T120500Z
+SUMMARY:Jeonbuk Hyundai Motors 0-1 América
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:Olympic Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20061214-america-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20061214
+DTEND;VALUE=DATE:20061215
+SUMMARY:AMÉRICA | क्लब विश्व कप | सेमीफा
+ इनल | 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:किकऑफ़: 11:20 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: International 
+ Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20061214-america-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20061214T102000Z
+DTEND:20061214T120500Z
+SUMMARY:América 0-4 FC Barcelona
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20061217-al-ahly-america-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20061217
+DTEND;VALUE=DATE:20061218
+SUMMARY:AMÉRICA | क्लब विश्व कप | Match for third pl
+ ace | ✈️ | Al Ahly
+DESCRIPTION:किकऑफ़: 08:20 (Europe/Madrid) · फीफा क
+ ्लब विश्व कप\nस्टेडियम: International 
+ Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20061217-al-ahly-america@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20061217T072000Z
+DTEND:20061217T090500Z
+SUMMARY:Al Ahly 2-1 América
+DESCRIPTION:फीफा क्लब विश्व कप
+LOCATION:International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20151213-america-guangzhou-evergrande-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151213
 DTEND;VALUE=DATE:20151214
 SUMMARY:AMÉRICA | क्लब विश्व कप | क्वार्
@@ -19,7 +79,7 @@ DESCRIPTION:किकऑफ़: 08:00 (Europe/Madrid) · फीफा क
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151213-america-guangzhou-evergrande@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151213T070000Z
 DTEND:20151213T084500Z
 SUMMARY:América 1-2 Guangzhou Evergrande
@@ -28,7 +88,7 @@ LOCATION:Nagai Stadium\, Osaka
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151216-america-tp-mazembe-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151216
 DTEND;VALUE=DATE:20151217
 SUMMARY:AMÉRICA | क्लब विश्व कप | Match for fifth pl
@@ -39,7 +99,7 @@ DESCRIPTION:किकऑफ़: 08:30 (Europe/Madrid) · फीफा क
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20151216-america-tp-mazembe@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151216T073000Z
 DTEND:20151216T091500Z
 SUMMARY:América 2-1 TP Mazembe
@@ -48,7 +108,7 @@ LOCATION:Nagai Stadium\, Osaka
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161211
 DTEND;VALUE=DATE:20161212
 SUMMARY:AMÉRICA | क्लब विश्व कप | दूसरा 
@@ -59,7 +119,7 @@ DESCRIPTION:किकऑफ़: 08:00 (Europe/Madrid) · फीफा क
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161211-jeonbuk-hyundai-motors-america@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161211T070000Z
 DTEND:20161211T084500Z
 SUMMARY:Jeonbuk Hyundai Motors 1-2 América
@@ -68,7 +128,7 @@ LOCATION:Suita City Football Stadium\, Osaka
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161215-america-real-madrid-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161215
 DTEND;VALUE=DATE:20161216
 SUMMARY:AMÉRICA | क्लब विश्व कप | सेमीफा
@@ -79,7 +139,7 @@ DESCRIPTION:किकऑफ़: 11:30 (Europe/Madrid) · फीफा क
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161215-america-real-madrid@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161215T103000Z
 DTEND:20161215T121500Z
 SUMMARY:América 0-2 Real Madrid
@@ -88,7 +148,7 @@ LOCATION:International Stadium Yokohama\, Yokohama
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161218-america-atletico-nacional-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161218
 DTEND;VALUE=DATE:20161219
 SUMMARY:AMÉRICA | क्लब विश्व कप | Match for third pl
@@ -99,7 +159,7 @@ DESCRIPTION:किकऑफ़: 08:00 (Europe/Madrid) · फीफा क
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20161218-america-atletico-nacional@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161218T070000Z
 DTEND:20161218T084500Z
 SUMMARY:América 2-2 Atlético Nacional

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AC Milan · ฟุตบอลชิงแชมป์สโ
+ มสรโลก
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20071213-urawa-red-diamonds-ac-milan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071213
+DTEND;VALUE=DATE:20071214
+SUMMARY:AC MILAN | ฟุตบอลชิงแชมป์สโมส
+ รโลก | รอบรองชนะเลิศ | ✈️ | Urawa Re
+ d Diamonds
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071213-urawa-red-diamonds-ac-milan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071213T103000Z
+DTEND:20071213T121500Z
+SUMMARY:Urawa Red Diamonds 0-1 AC Milan
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071216-boca-juniors-ac-milan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20071216
+DTEND;VALUE=DATE:20071217
+SUMMARY:AC MILAN | ฟุตบอลชิงแชมป์สโมส
+ รโลก | รอบชิงชนะเลิศ | ✈️ | Boca Jun
+ iors
+DESCRIPTION:เริ่มแข่ง: 11:30 (Europe/Madrid) · ฟีฟ
+ ่า ฟุตบอลชิงแชมป์สโมสรโลก\
+ nสนาม: International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20071216-boca-juniors-ac-milan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20071216T103000Z
+DTEND:20071216T121500Z
+SUMMARY:Boca Juniors 2-4 AC Milan
+DESCRIPTION:ฟีฟ่า ฟุตบอลชิงแชมป์ส
+ โมสรโลก
+LOCATION:International Stadium Yokohama
+END:VEVENT
+END:VCALENDAR

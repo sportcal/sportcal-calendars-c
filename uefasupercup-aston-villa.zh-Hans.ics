@@ -7,8 +7,46 @@ X-WR-CALNAME:Aston Villa · 欧洲超级杯
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:uefasupercup-19830119-fc-barcelona-aston-villa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830119
+DTEND;VALUE=DATE:19830120
+SUMMARY:VILLA | 欧洲超级杯 | 决赛 - 首回合 | ✈️ | FC Barcelon
+ a 🇪🇸
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 欧洲超级杯\n球场: Camp 
+ Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830119-fc-barcelona-aston-villa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830119T194500Z
+DTEND:19830119T213000Z
+SUMMARY:FC Barcelona 1-0 Aston Villa
+DESCRIPTION:欧洲超级杯
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830126-aston-villa-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19830126
+DTEND;VALUE=DATE:19830127
+SUMMARY:VILLA | 欧洲超级杯 | 决赛 - 次回合 | 🏟️ | FC Barcelo
+ na 🇪🇸
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 欧洲超级杯\n球场: Villa
+  Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19830126-aston-villa-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19830126T193000Z
+DTEND:19830126T211500Z
+SUMMARY:Aston Villa 3-0 FC Barcelona
+DESCRIPTION:欧洲超级杯
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
 UID:uefasupercup-20260812-paris-saint-germain-aston-villa-dia@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260812
 DTEND;VALUE=DATE:20260813
 SUMMARY:VILLA | 欧洲超级杯 | 决赛 | ✈️ | Paris Saint-Germain 
@@ -18,7 +56,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲超级杯\n球场: Red B
 END:VEVENT
 BEGIN:VEVENT
 UID:uefasupercup-20260812-paris-saint-germain-aston-villa@sportcal
-DTSTAMP:20261211T112023Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260812T190000Z
 DTEND:20260812T204500Z
 SUMMARY:Paris Saint-Germain 2-1 Aston Villa

@@ -7,8 +7,68 @@ X-WR-CALNAME:Al-Ittihad · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Antonio Puerta\, Club World Cup.
 X-SPORTCAL-COMBINED:antoniopuerta,clubworldcup
 BEGIN:VEVENT
+UID:clubworldcup-20051211-al-ittihad-al-ahly-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051211
+DTEND;VALUE=DATE:20051212
+SUMMARY:AL-ITTIHAD | ক্লাব বিশ্বকাপ | কোয
+ ়ার্টার-ফাইনাল | 🏟️ | Al Ahly
+DESCRIPTION:কিকঅফ: 11:20 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Olympi
+ c Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051211-al-ittihad-al-ahly@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051211T102000Z
+DTEND:20051211T120500Z
+SUMMARY:Al-Ittihad 1-0 Al Ahly
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Olympic Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051214-al-ittihad-sao-paulo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:AL-ITTIHAD | ক্লাব বিশ্বকাপ | সেম
+ ি-ফাইনাল | 🏟️ | São Paulo
+DESCRIPTION:কিকঅফ: 11:20 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Olympi
+ c Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051214-al-ittihad-sao-paulo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051214T102000Z
+DTEND:20051214T120500Z
+SUMMARY:Al-Ittihad 2-3 São Paulo
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Olympic Stadium\, Tokyo
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051218-al-ittihad-saprissa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20051218
+DTEND;VALUE=DATE:20051219
+SUMMARY:AL-ITTIHAD | ক্লাব বিশ্বকাপ | Match for t
+ hird place | 🏟️ | Saprissa
+DESCRIPTION:কিকঅফ: 08:20 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Intern
+ ational Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20051218-al-ittihad-saprissa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20051218T072000Z
+DTEND:20051218T090500Z
+SUMMARY:Al-Ittihad 2-3 Saprissa
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
 UID:clubworldcup-20231212-al-ittihad-auckland-city-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231212
 DTEND;VALUE=DATE:20231213
 SUMMARY:AL-ITTIHAD | ক্লাব বিশ্বকাপ | প্র
@@ -19,7 +79,7 @@ DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিফা ক্
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20231212-al-ittihad-auckland-city@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231212T180000Z
 DTEND:20231212T194500Z
 SUMMARY:Al-Ittihad 3-0 Auckland City
@@ -28,7 +88,7 @@ LOCATION:King Abdullah Sports City Stadium\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20231215-al-ahly-al-ittihad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231215
 DTEND;VALUE=DATE:20231216
 SUMMARY:AL-ITTIHAD | ক্লাব বিশ্বকাপ | দ্ব
@@ -39,7 +99,7 @@ DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · ফিফা ক্
 END:VEVENT
 BEGIN:VEVENT
 UID:clubworldcup-20231215-al-ahly-al-ittihad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231215T180000Z
 DTEND:20231215T194500Z
 SUMMARY:Al Ahly 3-1 Al-Ittihad
@@ -48,7 +108,7 @@ LOCATION:King Abdullah Sports City Stadium\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:antoniopuerta-20240726-sevilla-fc-al-ittihad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20240726
 DTEND;VALUE=DATE:20240727
 SUMMARY:AL-ITTIHAD | আন্তোনিও পুয়ের্তা |
@@ -58,7 +118,7 @@ DESCRIPTION:কিকঅফ: 22:00 (Europe/Madrid) · Trofeo Antonio Puerta
 END:VEVENT
 BEGIN:VEVENT
 UID:antoniopuerta-20240726-sevilla-fc-al-ittihad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261217T075950Z
 DTSTART:20240726T200000Z
 DTEND:20240726T214500Z
 SUMMARY:Sevilla FC 1-0 Al-Ittihad

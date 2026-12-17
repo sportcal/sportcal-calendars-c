@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sampdoria · উয়েফা সুপার কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19901010-sampdoria-ac-milan-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901010
+DTEND;VALUE=DATE:19901011
+SUMMARY:SAMPDORIA | উয়েফা সুপার কাপ | ফা
+ ইনাল - প্রথম লেগ | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · উয়েফা 
+ সুপার কাপ\nস্টেডিয়াম: Stadio Luigi Fe
+ rraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19901010-sampdoria-ac-milan@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901010T193000Z
+DTEND:19901010T211500Z
+SUMMARY:Sampdoria 1-1 AC Milan
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19901129-ac-milan-sampdoria-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19901129
+DTEND;VALUE=DATE:19901130
+SUMMARY:SAMPDORIA | উয়েফা সুপার কাপ | ফা
+ ইনাল - দ্বিতীয় লেগ | ✈️ | AC Milan 🇮
+ 🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · উয়েফা 
+ সুপার কাপ\nস্টেডিয়াম: Stadio Renato D
+ all'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19901129-ac-milan-sampdoria@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19901129T193000Z
+DTEND:19901129T211500Z
+SUMMARY:AC Milan 2-0 Sampdoria
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+END:VCALENDAR

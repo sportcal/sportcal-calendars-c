@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dynamo Kyiv · উয়েফা সুপার কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19750909-bayern-munchen-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750909
+DTEND;VALUE=DATE:19750910
+SUMMARY:DYNAMO KYIV | উয়েফা সুপার কাপ | ফা
+ ইনাল - প্রথম লেগ | ✈️ | Bayern München 🇩
+ 🇪
+DESCRIPTION:উয়েফা সুপার কাপ\nস্টেড
+ িয়াম: Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19750909-bayern-munchen-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19750909
+DTEND;VALUE=DATE:19750910
+SUMMARY:Bayern München 0-1 Dynamo Kyiv
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19751006-dynamo-kyiv-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751006
+DTEND;VALUE=DATE:19751007
+SUMMARY:DYNAMO KYIV | উয়েফা সুপার কাপ | ফা
+ ইনাল - দ্বিতীয় লেগ | 🏟️ | Bayern Münc
+ hen 🇩🇪
+DESCRIPTION:উয়েফা সুপার কাপ\nস্টেড
+ িয়াম: Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19751006-dynamo-kyiv-bayern-munchen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19751006
+DTEND;VALUE=DATE:19751007
+SUMMARY:Dynamo Kyiv 2-0 Bayern München
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19870224-fcsb-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19870224
+DTEND;VALUE=DATE:19870225
+SUMMARY:DYNAMO KYIV | উয়েফা সুপার কাপ | ফা
+ ইনাল | ✈️ | FCSB
+DESCRIPTION:কিকঅফ: 20:15 (Europe/Madrid) · উয়েফা 
+ সুপার কাপ\nস্টেডিয়াম: Stade Louis II\
+ , Monaco
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19870224-fcsb-dynamo-kyiv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:19870224T191500Z
+DTEND:19870224T210000Z
+SUMMARY:FCSB 1-0 Dynamo Kyiv
+DESCRIPTION:উয়েফা সুপার কাপ
+LOCATION:Stade Louis II\, Monaco
+END:VEVENT
+END:VCALENDAR

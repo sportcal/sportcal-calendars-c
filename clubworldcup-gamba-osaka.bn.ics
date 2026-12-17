@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gamba Osaka · ক্লাব বিশ্বকাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20081214-adelaide-united-gamba-osaka-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081214
+DTEND;VALUE=DATE:20081215
+SUMMARY:GAMBA OSAKA | ক্লাব বিশ্বকাপ | কোয
+ ়ার্টার-ফাইনাল | ✈️ | Adelaide United
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Toyota
+  Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20081214-adelaide-united-gamba-osaka@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081214T103000Z
+DTEND:20081214T121500Z
+SUMMARY:Adelaide United 0-1 Gamba Osaka
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Toyota Stadium
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20081218-gamba-osaka-manchester-united-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081218
+DTEND;VALUE=DATE:20081219
+SUMMARY:GAMBA OSAKA | ক্লাব বিশ্বকাপ | সেম
+ ি-ফাইনাল | 🏟️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 11:30 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Intern
+ ational Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20081218-gamba-osaka-manchester-united@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081218T103000Z
+DTEND:20081218T121500Z
+SUMMARY:Gamba Osaka 3-5 Manchester United
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:International Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20081221-pachuca-gamba-osaka-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20081221
+DTEND;VALUE=DATE:20081222
+SUMMARY:GAMBA OSAKA | ক্লাব বিশ্বকাপ | Match for 
+ third place | ✈️ | Pachuca
+DESCRIPTION:কিকঅফ: 08:30 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Intern
+ ational Stadium Yokohama
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20081221-pachuca-gamba-osaka@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20081221T073000Z
+DTEND:20081221T091500Z
+SUMMARY:Pachuca 0-1 Gamba Osaka
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:International Stadium Yokohama
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Werder Bremen · ยูฟ่า ซูเปอร์คั
+ พ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19930210-werder-bremen-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930210
+DTEND;VALUE=DATE:19930211
+SUMMARY:WERDER | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกแรก | 🏟️ | FC Barcelo
+ na 🇪🇸
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: W
+ eserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930210-werder-bremen-fc-barcelona@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930210
+DTEND;VALUE=DATE:19930211
+SUMMARY:Werder Bremen 1-1 FC Barcelona
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930310-fc-barcelona-werder-bremen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930310
+DTEND;VALUE=DATE:19930311
+SUMMARY:WERDER | ยูฟ่า ซูเปอร์คัพ | รอบ
+ ชิงชนะเลิศ - เลกที่สอง | ✈️ | FC
+  Barcelona 🇪🇸
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ\nสนาม: C
+ amp Nou
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19930310-fc-barcelona-werder-bremen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19930310
+DTEND;VALUE=DATE:19930311
+SUMMARY:FC Barcelona 2-1 Werder Bremen
+DESCRIPTION:ยูฟ่า ซูเปอร์คัพ
+LOCATION:Camp Nou
+END:VEVENT
+END:VCALENDAR

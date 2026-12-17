@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Borussia Mönchengladbach · ইন্টারকন্টি
+ নেন্টাল কাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:intercontinental-19780321-boca-juniors-borussia-monchengladbach-dia@spo
+ rtcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780321
+DTEND;VALUE=DATE:19780322
+SUMMARY:GLADBACH | ইন্টারকন্টিনেন্টাল 
+ কাপ | ফাইনাল - প্রথম লেগ | ✈️ | Boca
+  Juniors
+DESCRIPTION:ফিফা ইন্টারকন্টিনেন্ট
+ াল কাপ\nস্টেডিয়াম: La Bombonera\, Buenos Ai
+ res
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19780321-boca-juniors-borussia-monchengladbach@sportca
+ l
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780321
+DTEND;VALUE=DATE:19780322
+SUMMARY:Boca Juniors 2-2 Borussia Mönchengladbach
+DESCRIPTION:ফিফা ইন্টারকন্টিনেন্ট
+ াল কাপ
+LOCATION:La Bombonera\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19780801-borussia-monchengladbach-boca-juniors-dia@spo
+ rtcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780801
+DTEND;VALUE=DATE:19780802
+SUMMARY:GLADBACH | ইন্টারকন্টিনেন্টাল 
+ কাপ | ফাইনাল - দ্বিতীয় লেগ | 🏟
+ ️ | Boca Juniors
+DESCRIPTION:ফিফা ইন্টারকন্টিনেন্ট
+ াল কাপ\nস্টেডিয়াম: Wildparkstadion\, Karlsr
+ uhe
+END:VEVENT
+BEGIN:VEVENT
+UID:intercontinental-19780801-borussia-monchengladbach-boca-juniors@sportca
+ l
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19780801
+DTEND;VALUE=DATE:19780802
+SUMMARY:Borussia Mönchengladbach 0-3 Boca Juniors
+DESCRIPTION:ফিফা ইন্টারকন্টিনেন্ট
+ াল কাপ
+LOCATION:Wildparkstadion\, Karlsruhe
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Melbourne · ক্লাব বিশ্বকাপ
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:clubworldcup-20000106-vasco-da-gama-south-melbourne-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000106
+DTEND;VALUE=DATE:20000107
+SUMMARY:SOUTH MELBOURNE | ক্লাব বিশ্বকাপ | গ্
+ রুপ B | ✈️ | Vasco da Gama
+DESCRIPTION:কিকঅফ: 23:45 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Estád
+ io do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000106-vasco-da-gama-south-melbourne@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000106T224500Z
+DTEND:20000107T003000Z
+SUMMARY:Vasco da Gama 2-0 South Melbourne
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000108-south-melbourne-necaxa-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000108
+DTEND;VALUE=DATE:20000109
+SUMMARY:SOUTH MELBOURNE | ক্লাব বিশ্বকাপ | গ্
+ রুপ B | 🏟️ | Necaxa
+DESCRIPTION:কিকঅফ: 23:45 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Estád
+ io do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000108-south-melbourne-necaxa@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000108T224500Z
+DTEND:20000109T003000Z
+SUMMARY:South Melbourne 1-3 Necaxa
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000111-manchester-united-south-melbourne-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20000111
+DTEND;VALUE=DATE:20000112
+SUMMARY:SOUTH MELBOURNE | ক্লাব বিশ্বকাপ | গ্
+ রুপ B | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 21:15 (Europe/Madrid) · ফিফা ক্
+ লাব বিশ্বকাপ\nস্টেডিয়াম: Estád
+ io do Maracanã\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:clubworldcup-20000111-manchester-united-south-melbourne@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20000111T201500Z
+DTEND:20000111T220000Z
+SUMMARY:Manchester United 2-0 South Melbourne
+DESCRIPTION:ফিফা ক্লাব বিশ্বকাপ
+LOCATION:Estádio do Maracanã\, Rio de Janeiro
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mechelen · Siêu cúp UEFA
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:MECHELEN | Siêu cúp UEFA | Chung kết - Lượt đi | 🏟️ | 
+ PSV 🇳🇱
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: Argosstadion Achter de Kaz
+ erne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890201-mechelen-psv@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890201
+DTEND;VALUE=DATE:19890202
+SUMMARY:Mechelen 3-0 PSV
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Argosstadion Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:MECHELEN | Siêu cúp UEFA | Chung kết - Lượt về | ✈️ | 
+ PSV 🇳🇱
+DESCRIPTION:Siêu cúp UEFA\nSân vận động: Philips Stadion\, Eindhove
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:uefasupercup-19890208-psv-mechelen@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:19890208
+DTEND;VALUE=DATE:19890209
+SUMMARY:PSV 1-0 Mechelen
+DESCRIPTION:Siêu cúp UEFA
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+END:VCALENDAR
