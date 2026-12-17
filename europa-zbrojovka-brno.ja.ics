@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zbrojovka Brno · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19790919-zbrojovka-brno-esbjerg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第1ラウンド | 🏟️ |
+  Esbjerg
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Městský fotbal
+ ový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-zbrojovka-brno-esbjerg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Zbrojovka Brno 6-0 Esbjerg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-esbjerg-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第1ラウンド | ✈️ | 
+ Esbjerg
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Esbjerg Stadium\
+ , Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-esbjerg-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Esbjerg 1-1 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Esbjerg Stadium\, Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-zbrojovka-brno-keflavik-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第2ラウンド | 🏟️ |
+  Keflavík
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Městský fotbal
+ ový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-zbrojovka-brno-keflavik@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Zbrojovka Brno 3-1 Keflavík
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791108-keflavik-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791108
+DTEND;VALUE=DATE:19791109
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第2ラウンド | ✈️ | 
+ Keflavík
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Laugardalsvöllu
+ r\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791108-keflavik-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791108
+DTEND;VALUE=DATE:19791109
+SUMMARY:Keflavík 1-2 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第3ラウンド | ✈️ | 
+ Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stade Maurice Du
+ frasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:Standard Liège 1-2 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第3ラウンド | 🏟️ |
+  Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Městský fotbal
+ ový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:Zbrojovka Brno 3-2 Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800305-eintracht-frankfurt-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 準々決勝 | ✈️ | Eint
+ racht Frankfurt 🇩🇪
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Waldstadion\, Fr
+ ankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800305-eintracht-frankfurt-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:Eintracht Frankfurt 4-1 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800319-zbrojovka-brno-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 準々決勝 | 🏟️ | Ein
+ tracht Frankfurt 🇩🇪
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Městský fotbal
+ ový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800319-zbrojovka-brno-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:Zbrojovka Brno 3-2 Eintracht Frankfurt
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-zbrojovka-brno-voest-linz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第1ラウンド | 🏟️ |
+  VOEST Linz
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Za Lužánkami S
+ tadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-zbrojovka-brno-voest-linz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Zbrojovka Brno 3-1 VOEST Linz
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-voest-linz-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第1ラウンド | ✈️ | 
+ VOEST Linz
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Linzer Stadion\,
+  Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-voest-linz-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:VOEST Linz 0-2 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第2ラウンド | 🏟️ |
+  Real Sociedad 🇪🇸
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Za Lužánkami S
+ tadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-zbrojovka-brno-real-sociedad@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Zbrojovka Brno 1-1 Real Sociedad
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Za Lužánkami Stadium\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:ZBROJOVKA | ヨーロッパリーグ | 第2ラウンド | ✈️ | 
+ Real Sociedad 🇪🇸
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Atotxa Stadium\,
+  San Sebastián
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-real-sociedad-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Real Sociedad 2-1 Zbrojovka Brno
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Atotxa Stadium\, San Sebastián
+END:VEVENT
+END:VCALENDAR

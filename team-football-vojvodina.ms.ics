@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vojvodina · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Fairs Cup\, Serbian Cup\, 
- SuperLiga.
-X-SPORTCAL-COMBINED:champions,fairscup,serbiancup,superligars
+X-WR-CALDESC:Totes les competicions: Champions\, Europa League\, Fairs Cup\
+ , Serbian Cup\, SuperLiga.
+X-SPORTCAL-COMBINED:champions,europa,fairscup,serbiancup,superligars
 BEGIN:VEVENT
 UID:fairscup-19621003-vojvodina-leipzig-xi-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | 🏟️ | Leipzig XI
@@ -17,7 +17,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: Gradski Stadion\, Novi Sad
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621003-vojvodina-leipzig-xi@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:Vojvodina 1-0 Leipzig XI
@@ -26,7 +26,7 @@ LOCATION:Gradski Stadion\, Novi Sad
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621017-leipzig-xi-vojvodina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621017
 DTEND;VALUE=DATE:19621018
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | ✈️ | Leipzig XI
@@ -34,7 +34,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621017-leipzig-xi-vojvodina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621017
 DTEND;VALUE=DATE:19621018
 SUMMARY:Leipzig XI 2-0 Vojvodina
@@ -43,7 +43,7 @@ LOCATION:Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641007-lokomotiv-plovdiv-vojvodina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641007
 DTEND;VALUE=DATE:19641008
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | ✈️ | Lokomotiv Plovd
@@ -52,7 +52,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641007-lokomotiv-plovdiv-vojvodina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641007
 DTEND;VALUE=DATE:19641008
 SUMMARY:Lokomotiv Plovdiv 2-0 Vojvodina
@@ -186,7 +186,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-rangers-vojvodina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | ✈️ | Rangers
@@ -194,7 +194,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-rangers-vojvodina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:Rangers 2-0 Vojvodina
@@ -202,7 +202,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-vojvodina-rangers-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | 🏟️ | Rangers
@@ -210,7 +210,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-vojvodina-rangers@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Vojvodina 1-0 Rangers
@@ -218,7 +218,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690904-vojvodina-gwardia-warszawa-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690904
 DTEND;VALUE=DATE:19690905
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | 🏟️ | Gwardia Warsza
@@ -227,7 +227,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690904-vojvodina-gwardia-warszawa@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690904
 DTEND;VALUE=DATE:19690905
 SUMMARY:Vojvodina 1-1 Gwardia Warszawa
@@ -235,7 +235,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-gwardia-warszawa-vojvodina-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:VOJVODINA | Fairs Cup | Pusingan pertama | ✈️ | Gwardia Warszaw
@@ -244,11 +244,83 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-gwardia-warszawa-vojvodina@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:Gwardia Warszawa 1-0 Vojvodina
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-sk-slovan-bratislava-vojvodina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | ✈️ | SK Slovan Bra
+ tislava 🇸🇰
+DESCRIPTION:Liga Europa UEFA\nStadium: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-sk-slovan-bratislava-vojvodina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:SK Slovan Bratislava 6-0 Vojvodina
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-vojvodina-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | 🏟️ | SK Slovan Br
+ atislava 🇸🇰
+DESCRIPTION:Liga Europa UEFA\nStadium: Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-vojvodina-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Vojvodina 1-2 SK Slovan Bratislava
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-vojvodina-aek-athene-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | 🏟️ | AEK Athene 
+ 🇬🇷
+DESCRIPTION:Liga Europa UEFA\nStadium: Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-vojvodina-aek-athene@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:Vojvodina 0-0 AEK Athene
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Karađorđe Stadium\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-aek-athene-vojvodina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | ✈️ | AEK Athene 
+ 🇬🇷
+DESCRIPTION:Liga Europa UEFA\nStadium: AEK Stadium\, Nea Filadelfeia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-aek-athene-vojvodina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:AEK Athene 3-1 Vojvodina
+DESCRIPTION:Liga Europa UEFA
+LOCATION:AEK Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-budapest-honved-vojvodina-dia@sportcal
@@ -286,6 +358,80 @@ DTEND;VALUE=DATE:19890928
 SUMMARY:Vojvodina 2-1 Budapest Honvéd
 DESCRIPTION:Liga Juara-Juara UEFA
 LOCATION:Gradski Stadion\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-portadown-vojvodina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:VOJVODINA | Liga Europa | Pusingan awal | ✈️ | Portadown
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-portadown-vojvodina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T190000Z
+DTEND:19960717T204500Z
+SUMMARY:Portadown 0-1 Vojvodina
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-vojvodina-portadown-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:VOJVODINA | Liga Europa | Pusingan awal | 🏟️ | Portadown
+DESCRIPTION:Sepak mula: 17:30 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Gradski Stadion\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-vojvodina-portadown@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T153000Z
+DTEND:19960724T171500Z
+SUMMARY:Vojvodina 4-1 Portadown
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Gradski Stadion\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-vojvodina-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | 🏟️ | SK Slavia Pr
+ aha 🇨🇿
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Gradski stadion\, Skopje\, Macedonia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-vojvodina-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T143000Z
+DTEND:19990916T161500Z
+SUMMARY:Vojvodina 0-0 SK Slavia Praha
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Gradski stadion\, Skopje\, Macedonia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-sk-slavia-praha-vojvodina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:VOJVODINA | Liga Europa | Pusingan pertama | ✈️ | SK Slavia Pra
+ ha 🇨🇿
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-sk-slavia-praha-vojvodina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T150000Z
+DTEND:19990930T164500Z
+SUMMARY:SK Slavia Praha 3-2 Vojvodina
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Evžena Rošického\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:superligars-20100815-vojvodina-jagodina-dia@sportcal

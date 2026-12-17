@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:St. Patrick's Athletic · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, FAI Cup
- \, Fairs Cup\, LOI Premier\, President's Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,faicup,fairscup,irelandprem,pre
- sidentscup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, FAI Cup\, Fairs Cup\, LOI Premier\, President's Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,faicup,fairscup,irelandp
+ rem,presidentscup
 BEGIN:VEVENT
 UID:cupwinnerscup-19610912-dunfermline-athletic-st-patrick-s-athletic-dia@s
  portcal
@@ -52,7 +52,7 @@ LOCATION:Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670913-st-patrick-s-athletic-bordeaux-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:ST. PATRICK'S ATHLETIC | Fairs Cup | Vòng thứ nhất | 🏟️ |
@@ -62,7 +62,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nSân vận động: Dalymount Park\, Du
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670913-st-patrick-s-athletic-bordeaux@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:St. Patrick's Athletic 1-3 Bordeaux
@@ -71,7 +71,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671011-bordeaux-st-patrick-s-athletic-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:ST. PATRICK'S ATHLETIC | Fairs Cup | Vòng thứ nhất | ✈️ | 
@@ -81,12 +81,49 @@ DESCRIPTION:Inter-Cities Fairs Cup\nSân vận động: Parc Lescure\, Bord
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671011-bordeaux-st-patrick-s-athletic@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:Bordeaux 6-3 St. Patrick's Athletic
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Parc Lescure\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-st-patrick-s-athletic-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ST PAT'S | Europa League | Vòng thứ nhất | 🏟️ | Heart of 
+ Midlothian 🇬🇧
+DESCRIPTION:UEFA Europa League\nSân vận động: Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-st-patrick-s-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:St Patrick's Athletic 0-2 Heart of Midlothian
+DESCRIPTION:UEFA Europa League
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-heart-of-midlothian-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:ST PAT'S | Europa League | Vòng thứ nhất | ✈️ | Heart of M
+ idlothian 🇬🇧
+DESCRIPTION:UEFA Europa League\nSân vận động: Tynecastle Park\, Edinb
+ urgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-heart-of-midlothian-st-patrick-s-athletic@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Heart of Midlothian 2-0 St Patrick's Athletic
+DESCRIPTION:UEFA Europa League
+LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19900919-dinamo-bucuresti-st-patrick-s-athletic-dia@sportcal
@@ -125,6 +162,82 @@ DTEND:19901003T201500Z
 SUMMARY:St Patrick's Athletic 1-1 Dinamo București
 DESCRIPTION:UEFA Champions League
 LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960718-st-patrick-s-athletic-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960718
+DTEND;VALUE=DATE:19960719
+SUMMARY:ST PAT'S | Europa League | Vòng sơ loại | 🏟️ | SK Slovan B
+ ratislava 🇸🇰
+DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960718-st-patrick-s-athletic-sk-slovan-bratislava@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960718T184500Z
+DTEND:19960718T203000Z
+SUMMARY:St Patrick's Athletic 3-4 SK Slovan Bratislava
+DESCRIPTION:UEFA Europa League
+LOCATION:Richmond Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-sk-slovan-bratislava-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:ST PAT'S | Europa League | Vòng sơ loại | ✈️ | SK Slovan Br
+ atislava 🇸🇰
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-sk-slovan-bratislava-st-patrick-s-athletic@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T170000Z
+DTEND:19960724T184500Z
+SUMMARY:SK Slovan Bratislava 1-0 St Patrick's Athletic
+DESCRIPTION:UEFA Europa League
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080916-hertha-berlin-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080916
+DTEND;VALUE=DATE:20080917
+SUMMARY:ST PAT'S | Europa League | Vòng thứ nhất | ✈️ | Hertha Ber
+ lin
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080916-hertha-berlin-st-patrick-s-athletic@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080916T160000Z
+DTEND:20080916T174500Z
+SUMMARY:Hertha Berlin 2-0 St Patrick's Athletic
+DESCRIPTION:UEFA Europa League
+LOCATION:Olympic Stadium\, Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080930-st-patrick-s-athletic-hertha-berlin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080930
+DTEND;VALUE=DATE:20081001
+SUMMARY:ST PAT'S | Europa League | Vòng thứ nhất | 🏟️ | Hertha Be
+ rlin
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: RDS Arena\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080930-st-patrick-s-athletic-hertha-berlin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080930T160000Z
+DTEND:20080930T174500Z
+SUMMARY:St Patrick's Athletic 0-0 Hertha Berlin
+DESCRIPTION:UEFA Europa League
+LOCATION:RDS Arena\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110916-cork-city-st-patrick-s-athletic-dia@sportcal

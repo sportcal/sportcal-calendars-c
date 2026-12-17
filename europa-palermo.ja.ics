@@ -7,8 +7,348 @@ X-WR-CALNAME:Palermo · ヨーロッパリーグ
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:europa-20050915-palermo-anorthosis-famagusta-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | 🏟️ | A
+ northosis Famagusta
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-palermo-anorthosis-famagusta@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T190000Z
+DTEND:20050915T204500Z
+SUMMARY:Palermo 2-1 Anorthosis Famagusta
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-anorthosis-famagusta-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | ✈️ | An
+ orthosis Famagusta
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-anorthosis-famagusta-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T150000Z
+DTEND:20050929T164500Z
+SUMMARY:Anorthosis Famagusta 0-4 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-maccabi-petah-tikva-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:PALERMO | ヨーロッパリーグ | 第2節 | ✈️ | Maccabi Pet
+ ah Tikva
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Ramat Gan Stadium\, Ramat Gan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-maccabi-petah-tikva-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T140000Z
+DTEND:20051020T154500Z
+SUMMARY:Maccabi Petah Tikva 1-2 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Ramat Gan Stadium\, Ramat Gan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-palermo-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:PALERMO | ヨーロッパリーグ | 第3節 | 🏟️ | Lokomotiv 
+ Moscow
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-palermo-lokomotiv-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T200000Z
+DTEND:20051103T214500Z
+SUMMARY:Palermo 0-0 Lokomotiv Moscow
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-espanyol-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:PALERMO | ヨーロッパリーグ | 第5節 | ✈️ | Espanyol
+DESCRIPTION:キックオフ: 21:15 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estadi Olímpic Lluís Companys\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-espanyol-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T201500Z
+DTEND:20051124T220000Z
+SUMMARY:Espanyol 1-1 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estadi Olímpic Lluís Companys\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-palermo-br-ndby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051215
+DTEND;VALUE=DATE:20051216
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1節 | 🏟️ | Brøndby
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-palermo-br-ndby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051215T194500Z
+DTEND:20051215T213000Z
+SUMMARY:Palermo 3-0 Brøndby
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060216-sk-slavia-praha-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060216
+DTEND;VALUE=DATE:20060217
+SUMMARY:PALERMO | ヨーロッパリーグ | ラウンド32 | ✈️ | SK S
+ lavia Praha 🇨🇿
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060216-sk-slavia-praha-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060216T194500Z
+DTEND:20060216T213000Z
+SUMMARY:SK Slavia Praha 2-1 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-palermo-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:PALERMO | ヨーロッパリーグ | ラウンド32 | 🏟️ | SK 
+ Slavia Praha 🇨🇿
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-palermo-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T150000Z
+DTEND:20060223T164500Z
+SUMMARY:Palermo 1-0 SK Slavia Praha
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-palermo-schalke-04-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060309
+DTEND;VALUE=DATE:20060310
+SUMMARY:PALERMO | ヨーロッパリーグ | ラウンド16 | 🏟️ | Sch
+ alke 04
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-palermo-schalke-04@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060309T170000Z
+DTEND:20060309T184500Z
+SUMMARY:Palermo 1-0 Schalke 04
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-schalke-04-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060316
+DTEND;VALUE=DATE:20060317
+SUMMARY:PALERMO | ヨーロッパリーグ | ラウンド16 | ✈️ | Scha
+ lke 04
+DESCRIPTION:キックオフ: 20:30 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Veltins-Arena\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-schalke-04-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060316T193000Z
+DTEND:20060316T211500Z
+SUMMARY:Schalke 04 3-0 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Veltins-Arena\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-west-ham-united-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | ✈️ | We
+ st Ham United
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Boleyn Ground\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-west-ham-united-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T190000Z
+DTEND:20060914T204500Z
+SUMMARY:West Ham United 0-1 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Boleyn Ground\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-palermo-west-ham-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | 🏟️ | W
+ est Ham United
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-palermo-west-ham-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T184500Z
+DTEND:20060928T203000Z
+SUMMARY:Palermo 3-0 West Ham United
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-eintracht-frankfurt-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061019
+DTEND;VALUE=DATE:20061020
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1節 | ✈️ | Eintracht F
+ rankfurt 🇩🇪
+DESCRIPTION:キックオフ: 18:15 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Commerzbank-Arena\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-eintracht-frankfurt-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061019T161500Z
+DTEND:20061019T180000Z
+SUMMARY:Eintracht Frankfurt 1-2 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Commerzbank-Arena\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-palermo-newcastle-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061102
+DTEND;VALUE=DATE:20061103
+SUMMARY:PALERMO | ヨーロッパリーグ | 第2節 | 🏟️ | Newcastle 
+ United
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-palermo-newcastle-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061102T194500Z
+DTEND:20061102T213000Z
+SUMMARY:Palermo 0-1 Newcastle United
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-fenerbahce-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061123
+DTEND;VALUE=DATE:20061124
+SUMMARY:PALERMO | ヨーロッパリーグ | 第3節 | ✈️ | Fenerbahçe
+  🇹🇷
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061123-fenerbahce-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061123T180000Z
+DTEND:20061123T194500Z
+SUMMARY:Fenerbahçe 3-0 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061213-palermo-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061213
+DTEND;VALUE=DATE:20061214
+SUMMARY:PALERMO | ヨーロッパリーグ | 第5節 | 🏟️ | Celta de V
+ igo 🇪🇸
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061213-palermo-celta-de-vigo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061213T194500Z
+DTEND:20061213T213000Z
+SUMMARY:Palermo 1-1 Celta de Vigo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-mlada-boleslav-palermo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | ✈️ | Ml
+ adá Boleslav
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Městský stadio
+ n\, Mladá Boleslav
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-mlada-boleslav-palermo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Mladá Boleslav 0-1 Palermo
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Městský stadion\, Mladá Boleslav
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-palermo-mlada-boleslav-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:PALERMO | ヨーロッパリーグ | 第1ラウンド | 🏟️ | M
+ ladá Boleslav
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Renzo Bar
+ bera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-palermo-mlada-boleslav@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Palermo 0-1 Mladá Boleslav
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-sparta-praag-palermo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:PALERMO | ヨーロッパリーグ | 第1節 | ✈️ | Sparta Praa
@@ -18,7 +358,7 @@ DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-sparta-praag-palermo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Sparta Praag 3-2 Palermo
@@ -27,7 +367,7 @@ LOCATION:Generali Arena\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-palermo-lausanne-sport-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:PALERMO | ヨーロッパリーグ | 第2節 | 🏟️ | Lausanne-S
@@ -37,7 +377,7 @@ DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-palermo-lausanne-sport@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:Palermo 1-0 Lausanne-Sport
@@ -46,7 +386,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-palermo-cska-moscow-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:PALERMO | ヨーロッパリーグ | 第3節 | 🏟️ | CSKA Mosco
@@ -56,7 +396,7 @@ DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-palermo-cska-moscow@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Palermo 0-3 CSKA Moscow
@@ -65,7 +405,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-cska-moscow-palermo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:PALERMO | ヨーロッパリーグ | 第4節 | ✈️ | CSKA Moscow
@@ -74,7 +414,7 @@ DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-cska-moscow-palermo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:CSKA Moscow 3-1 Palermo
@@ -83,7 +423,7 @@ LOCATION:Arena Khimki\, Khimki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-palermo-sparta-praag-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:PALERMO | ヨーロッパリーグ | 第5節 | 🏟️ | Sparta Pra
@@ -93,7 +433,7 @@ DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-palermo-sparta-praag@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101202T200500Z
 DTEND:20101202T215000Z
 SUMMARY:Palermo 2-2 Sparta Praag
@@ -102,7 +442,7 @@ LOCATION:Stadio Renzo Barbera\, Palermo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-lausanne-sport-palermo-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:PALERMO | ヨーロッパリーグ | 第6節 | ✈️ | Lausanne-Sp
@@ -112,7 +452,7 @@ DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-lausanne-sport-palermo@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101215T180000Z
 DTEND:20101215T194500Z
 SUMMARY:Lausanne-Sport 0-1 Palermo

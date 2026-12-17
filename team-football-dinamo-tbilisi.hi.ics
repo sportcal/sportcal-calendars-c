@@ -5,9 +5,351 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:FC Dinamo Tbilisi · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Erovnul
- i Liga\, Georgian Cup\, Georgian Super Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,erovnulilige,georgiancup,georgi
- ansupercup
+ i Liga\, Europa League\, Georgian Cup\, Georgian Super Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,erovnulilige,europa,georgiancup
+ ,georgiansupercup
+BEGIN:VEVENT
+UID:europa-19720913-dinamo-tbilisi-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | FC Twente 🇳🇱
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lokomotivi Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-dinamo-tbilisi-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Dinamo Tbilisi 3-2 FC Twente
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lokomotivi Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-fc-twente-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | FC Twente 🇳🇱
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-fc-twente-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:FC Twente 2-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-dinamo-tbilisi-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-dinamo-tbilisi-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Dinamo Tbilisi 4-1 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-slavia-sofia-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-slavia-sofia-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Slavia Sofia 2-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-dinamo-tbilisi-ofk-beograd-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | OFK Beograd
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-dinamo-tbilisi-ofk-beograd@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:Dinamo Tbilisi 3-0 OFK Beograd
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-ofk-beograd-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | OFK Beograd
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-ofk-beograd-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:OFK Beograd 1-5 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Omladinski Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731128-dinamo-tbilisi-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731128
+DTEND;VALUE=DATE:19731129
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | 🏟️ | Tottenham Hotspur
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731128-dinamo-tbilisi-tottenham-hotspur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731128
+DTEND;VALUE=DATE:19731129
+SUMMARY:Dinamo Tbilisi 1-1 Tottenham Hotspur
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-tottenham-hotspur-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731212
+DTEND;VALUE=DATE:19731213
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | ✈️ | Tottenham Hotspur
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-tottenham-hotspur-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731212
+DTEND;VALUE=DATE:19731213
+SUMMARY:Tottenham Hotspur 5-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-inter-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Inter 🇮🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-inter-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Inter 0-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-dinamo-tbilisi-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Inter 🇮🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-dinamo-tbilisi-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Dinamo Tbilisi 0-0 Inter
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-kb-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | KB
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Frederiksberg Idrætspark\, Frederiksberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-kb-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:KB 1-4 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Frederiksberg Idrætspark\, Frederiksberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-dinamo-tbilisi-kb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | KB
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-dinamo-tbilisi-kb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:Dinamo Tbilisi 2-1 KB
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-dinamo-tbilisi-grasshoppers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | 🏟️ | Grasshoppers
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-dinamo-tbilisi-grasshoppers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:Dinamo Tbilisi 1-0 Grasshoppers
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-grasshoppers-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | ✈️ | Grasshoppers
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-grasshoppers-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:Grasshoppers 4-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-dinamo-tbilisi-napoli-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-dinamo-tbilisi-napoli@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Dinamo Tbilisi 2-0 Napoli
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-napoli-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Napoli 🇮🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-napoli-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Napoli 1-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-hertha-berlin-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | Hertha Berlin
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-hertha-berlin-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Hertha Berlin 2-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-dinamo-tbilisi-hertha-berlin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | Hertha Berlin
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-dinamo-tbilisi-hertha-berlin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Dinamo Tbilisi 1-0 Hertha Berlin
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dinamo Stadium\, Tbilisi
+END:VEVENT
 BEGIN:VEVENT
 UID:champions-19790919-liverpool-dinamo-tbilisi-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -237,6 +579,160 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stade de Sclessin\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19820915-dinamo-tbilisi-napoli-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Lenin Dinamo Stad
+ ium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-dinamo-tbilisi-napoli@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820915T140000Z
+DTEND:19820915T154500Z
+SUMMARY:Dinamo Tbilisi 2-1 Napoli
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-napoli-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Napoli 🇮🇹
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio San Paolo\
+ , Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-napoli-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T183000Z
+DTEND:19820929T201500Z
+SUMMARY:Napoli 1-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870917-lokomotiv-sofia-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870917
+DTEND;VALUE=DATE:19870918
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Lokomotiv Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870917-lokomotiv-sofia-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870917
+DTEND;VALUE=DATE:19870918
+SUMMARY:Lokomotiv Sofia 3-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lokomotiv\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dinamo-tbilisi-lokomotiv-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Lokomotiv Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dinamo-tbilisi-lokomotiv-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Dinamo Tbilisi 3-0 Lokomotiv Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-victoria-bucuresti-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | Victoria București
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-victoria-bucuresti-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:Victoria București 1-2 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-dinamo-tbilisi-victoria-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | Victoria București
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-dinamo-tbilisi-victoria-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:Dinamo Tbilisi 0-0 Victoria București
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-werder-bremen-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | ✈️ | Werder Bremen
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-werder-bremen-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:Werder Bremen 2-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-dinamo-tbilisi-werder-bremen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | तीसरा द
+ ौर | 🏟️ | Werder Bremen
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-dinamo-tbilisi-werder-bremen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:Dinamo Tbilisi 1-1 Werder Bremen
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19930818-dinamo-tbilisi-linfield-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19930818
@@ -275,6 +771,526 @@ DTEND:19930901T204500Z
 SUMMARY:Linfield 1-1 Dinamo Tbilisi
 DESCRIPTION:यूईएफए चैंपियंस लीग
 LOCATION:Windsor Park\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-dinamo-tbilisi-cs-universitatea-craiova-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | 🏟️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-dinamo-tbilisi-cs-universitatea-craiova@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T150000Z
+DTEND:19940809T164500Z
+SUMMARY:Dinamo Tbilisi 2-0 CS Universitatea Craiova
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-cs-universitatea-craiova-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | ✈️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadionul Central
+ \, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-cs-universitatea-craiova-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940823T140000Z
+DTEND:19940823T154500Z
+SUMMARY:CS Universitatea Craiova 1-2 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-dinamo-tbilisi-tirol-innsbruck-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Tirol Innsbruck
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-dinamo-tbilisi-tirol-innsbruck@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940913T140000Z
+DTEND:19940913T154500Z
+SUMMARY:Dinamo Tbilisi 1-0 Tirol Innsbruck
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-tirol-innsbruck-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Tirol Innsbruck
+DESCRIPTION:किकऑफ़: 18:35 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Tivoli-Stadion\, 
+ Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-tirol-innsbruck-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940927T173500Z
+DTEND:19940927T192000Z
+SUMMARY:Tirol Innsbruck 5-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-botev-plovdiv-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | ✈️ | Botev Plovdiv
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadion Hristo Bo
+ tev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-botev-plovdiv-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T160000Z
+DTEND:19950808T174500Z
+SUMMARY:Botev Plovdiv 1-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-dinamo-tbilisi-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | 🏟️ | Botev Plovdiv
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-dinamo-tbilisi-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T150000Z
+DTEND:19950822T164500Z
+SUMMARY:Dinamo Tbilisi 0-1 Botev Plovdiv
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-dinamo-tbilisi-grevenmacher-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | 🏟️ | Grevenmacher
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-dinamo-tbilisi-grevenmacher@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T150000Z
+DTEND:19960717T164500Z
+SUMMARY:Dinamo Tbilisi 4-0 Grevenmacher
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960723-grevenmacher-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960723
+DTEND;VALUE=DATE:19960724
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | प्रारं
+ भिक दौर | ✈️ | Grevenmacher
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Op Flohr Stadion\
+ , Grevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960723-grevenmacher-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960723T173000Z
+DTEND:19960723T191500Z
+SUMMARY:Grevenmacher 2-2 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Op Flohr Stadion\, Grevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-torpedo-moscow-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Torpedo Moscow
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Eduard Streltsov 
+ Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-torpedo-moscow-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960910T143000Z
+DTEND:19960910T161500Z
+SUMMARY:Torpedo Moscow 0-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Eduard Streltsov Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-dinamo-tbilisi-torpedo-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Torpedo Moscow
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-dinamo-tbilisi-torpedo-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960924T140000Z
+DTEND:19960924T154500Z
+SUMMARY:Dinamo Tbilisi 1-1 Torpedo Moscow
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-dinamo-tbilisi-boavista-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961015
+DTEND;VALUE=DATE:19961016
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | Boavista
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-dinamo-tbilisi-boavista@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961015T130000Z
+DTEND:19961015T144500Z
+SUMMARY:Dinamo Tbilisi 1-0 Boavista
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-boavista-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961029
+DTEND;VALUE=DATE:19961030
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | Boavista
+DESCRIPTION:किकऑफ़: 22:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estádio do Bessa
+ \, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-boavista-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961029T213000Z
+DTEND:19961029T231500Z
+SUMMARY:Boavista 5-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-mpkc-mozyr-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | MPKC Mozyr
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Yunost Stadium\, 
+ Mazyr
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-mpkc-mozyr-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T130000Z
+DTEND:19970916T144500Z
+SUMMARY:MPKC Mozyr 1-1 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Yunost Stadium\, Mazyr
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-dinamo-tbilisi-mpkc-mozyr-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | MPKC Mozyr
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-dinamo-tbilisi-mpkc-mozyr@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T140000Z
+DTEND:19970930T154500Z
+SUMMARY:Dinamo Tbilisi 1-0 MPKC Mozyr
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-sporting-braga-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971021
+DTEND;VALUE=DATE:19971022
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | ✈️ | Sporting Braga 🇵🇹
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estádio 1º de M
+ aio\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-sporting-braga-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971021T170000Z
+DTEND:19971021T184500Z
+SUMMARY:Sporting Braga 4-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estádio 1º de Maio\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-dinamo-tbilisi-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971104
+DTEND;VALUE=DATE:19971105
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | दूसरा द
+ ौर | 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-dinamo-tbilisi-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971104T170000Z
+DTEND:19971104T184500Z
+SUMMARY:Dinamo Tbilisi 0-1 Sporting Braga
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-willem-ii-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Willem II
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Koning Willem II 
+ Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-willem-ii-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T173000Z
+DTEND:19980915T191500Z
+SUMMARY:Willem II 3-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Koning Willem II Stadion\, Tilburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-dinamo-tbilisi-willem-ii-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Willem II
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-dinamo-tbilisi-willem-ii@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T153000Z
+DTEND:19980929T171500Z
+SUMMARY:Dinamo Tbilisi 0-3 Willem II
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-slovan-liberec-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Slovan Liberec
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadion u Nisy\, 
+ Liberec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-slovan-liberec-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T180000Z
+DTEND:20020919T194500Z
+SUMMARY:Slovan Liberec 3-2 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion u Nisy\, Liberec
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-dinamo-tbilisi-slovan-liberec-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Slovan Liberec
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze N
+ ational Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-dinamo-tbilisi-slovan-liberec@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T140000Z
+DTEND:20021003T154500Z
+SUMMARY:Dinamo Tbilisi 0-1 Slovan Liberec
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-wis-a-krakow-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | ✈️ | Wisła Kraków
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadion Miejski i
+ n Kraków\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-wis-a-krakow-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T150000Z
+DTEND:20040916T164500Z
+SUMMARY:Wisła Kraków 4-3 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion Miejski in Kraków\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-dinamo-tbilisi-wis-a-krakow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Wisła Kraków
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Boris Paichadze S
+ tadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-dinamo-tbilisi-wis-a-krakow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T140000Z
+DTEND:20040930T154500Z
+SUMMARY:Dinamo Tbilisi 2-1 Wisła Kraków
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Boris Paichadze Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-dinamo-tbilisi-fc-sochaux-montbeliard-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | मै1 | 🏟️ |
+  FC Sochaux-Montbéliard
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Mikheil Meskhi St
+ adium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-dinamo-tbilisi-fc-sochaux-montbeliard@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041021T180000Z
+DTEND:20041021T194500Z
+SUMMARY:Dinamo Tbilisi 0-2 FC Sochaux-Montbéliard
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Mikheil Meskhi Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-newcastle-united-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | मै2 | ✈️ | 
+ Newcastle United
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: St James' Park\, 
+ Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-newcastle-united-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041104T193000Z
+DTEND:20041104T211500Z
+SUMMARY:Newcastle United 2-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-dinamo-tbilisi-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | मै3 | 🏟️ |
+  Sporting Portugal 🇵🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Mikheil Meskhi St
+ adium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-dinamo-tbilisi-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T160000Z
+DTEND:20041125T174500Z
+SUMMARY:Dinamo Tbilisi 0-4 Sporting Portugal
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Mikheil Meskhi Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-panionios-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041201
+DTEND;VALUE=DATE:20041202
+SUMMARY:DINAMO TBILISI | यूरोपा लीग | मै4 | ✈️ | 
+ Panionios
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Nea Smyrni Stadiu
+ m\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-panionios-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041201T194500Z
+DTEND:20041201T213000Z
+SUMMARY:Panionios 5-2 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Nea Smyrni Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20110928-dinamo-tbilisi-dila-gori-dia@sportcal

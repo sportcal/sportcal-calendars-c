@@ -10,7 +10,7 @@ X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup,gree
  kcup,superleaguegr
 BEGIN:VEVENT
 UID:fairscup-19650915-paok-wiener-sport-club-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650915
 DTEND;VALUE=DATE:19650916
 SUMMARY:PAOK | Fairs Cup | Babak pertama | 🏟️ | Wiener Sport-Club
@@ -19,7 +19,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Kaftanzoglio Stadium\, Thessal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650915-paok-wiener-sport-club@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650915
 DTEND;VALUE=DATE:19650916
 SUMMARY:PAOK 2-1 Wiener Sport-Club
@@ -28,7 +28,7 @@ LOCATION:Kaftanzoglio Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650929-wiener-sport-club-paok-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650929
 DTEND;VALUE=DATE:19650930
 SUMMARY:PAOK | Fairs Cup | Babak pertama | ✈️ | Wiener Sport-Club
@@ -36,7 +36,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Praterstadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650929-wiener-sport-club-paok@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650929
 DTEND;VALUE=DATE:19650930
 SUMMARY:Wiener Sport-Club 6-0 PAOK
@@ -45,7 +45,7 @@ LOCATION:Praterstadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670913-paok-rfc-liege-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:PAOK | Fairs Cup | Babak pertama | 🏟️ | RFC Liège
@@ -54,7 +54,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Kaftanzoglio Stadium\, Thessal
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670913-paok-rfc-liege@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670913
 DTEND;VALUE=DATE:19670914
 SUMMARY:PAOK 0-2 RFC Liège
@@ -63,7 +63,7 @@ LOCATION:Kaftanzoglio Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670920-rfc-liege-paok-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:PAOK | Fairs Cup | Babak pertama | ✈️ | RFC Liège
@@ -71,7 +71,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Vélodrome de Rocourt\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670920-rfc-liege-paok@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:RFC Liège 3-2 PAOK
@@ -80,7 +80,7 @@ LOCATION:Vélodrome de Rocourt\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-dinamo-bucuresti-paok-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:PAOK | Fairs Cup | Babak pertama | ✈️ | Dinamo București
@@ -89,7 +89,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Stadionul 23 August\, Buchares
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-dinamo-bucuresti-paok@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Dinamo București 5-0 PAOK
@@ -98,7 +98,7 @@ LOCATION:Stadionul 23 August\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-paok-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:PAOK | Fairs Cup | Babak pertama | 🏟️ | Dinamo București
@@ -106,12 +106,47 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadion: Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-paok-dinamo-bucuresti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:PAOK 1-0 Dinamo București
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-paok-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | FC Barcelona 🇪
+ 🇸
+DESCRIPTION:Liga Europa UEFA\nStadion: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750916-paok-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750916
+DTEND;VALUE=DATE:19750917
+SUMMARY:PAOK 1-0 FC Barcelona
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-fc-barcelona-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:Liga Europa UEFA\nStadion: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-fc-barcelona-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:FC Barcelona 6-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-omonia-nicosia-paok-dia@sportcal
@@ -223,6 +258,154 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19820915-paok-fc-sochaux-montbeliard-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820915
+DTEND;VALUE=DATE:19820916
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | FC Sochaux-Montbéli
+ ard
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820915-paok-fc-sochaux-montbeliard@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820915T180000Z
+DTEND:19820915T194500Z
+SUMMARY:PAOK 1-0 FC Sochaux-Montbéliard
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-fc-sochaux-montbeliard-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | FC Sochaux-Montbélia
+ rd
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stade Auguste Bonal\, Montbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-fc-sochaux-montbeliard-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T180000Z
+DTEND:19820929T194500Z
+SUMMARY:FC Sochaux-Montbéliard 2-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stade Auguste Bonal\, Montbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-paok-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19821020
+DTEND;VALUE=DATE:19821021
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Sevilla FC
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821020-paok-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19821020T150000Z
+DTEND:19821020T164500Z
+SUMMARY:PAOK 2-0 Sevilla FC
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-sevilla-fc-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19821103
+DTEND;VALUE=DATE:19821104
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Sevilla FC
+DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Estadio Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19821103-sevilla-fc-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19821103T200000Z
+DTEND:19821103T214500Z
+SUMMARY:Sevilla FC 4-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estadio Ramón Sánchez Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-lokomotiv-plovdiv-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Lokomotiv Plovdiv
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-lokomotiv-plovdiv-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830914T170000Z
+DTEND:19830914T184500Z
+SUMMARY:Lokomotiv Plovdiv 1-2 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-paok-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Lokomotiv Plovdiv
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-paok-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830928T170000Z
+DTEND:19830928T184500Z
+SUMMARY:PAOK 3-1 Lokomotiv Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-paok-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831019
+DTEND;VALUE=DATE:19831020
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Bayern München 🇩
+ 🇪
+DESCRIPTION:Waktu mulai: 15:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831019-paok-bayern-munchen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831019T140000Z
+DTEND:19831019T154500Z
+SUMMARY:PAOK 0-0 Bayern München
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-bayern-munchen-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19831102
+DTEND;VALUE=DATE:19831103
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Bayern München 🇩
+ 🇪
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19831102-bayern-munchen-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19831102T190000Z
+DTEND:19831102T204500Z
+SUMMARY:Bayern München 0-0 PAOK
+DESCRIPTION:Liga Europa UEFA\nBayern München won 9–8 on penalties.
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19850918-hellas-verona-paok-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19850918
@@ -258,8 +441,876 @@ DESCRIPTION:Liga Champions UEFA
 LOCATION:Stádio Toúmpas\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19880907-napoli-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Napoli 🇮🇹
+DESCRIPTION:Liga Europa UEFA\nStadion: Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-napoli-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Napoli 1-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-paok-napoli-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:Liga Europa UEFA\nStadion: Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-paok-napoli@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:PAOK 1-1 Napoli
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-sevilla-fc-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Sevilla FC
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Estadio Ramón Sánchez-Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-sevilla-fc-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T184500Z
+DTEND:19900919T203000Z
+SUMMARY:Sevilla FC 0-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estadio Ramón Sánchez-Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-paok-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Sevilla FC
+DESCRIPTION:Waktu mulai: 18:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-paok-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T173000Z
+DTEND:19901003T191500Z
+SUMMARY:PAOK 0-0 Sevilla FC
+DESCRIPTION:Liga Europa UEFA\nSevilla FC won 4–3 on penalties.
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-paok-mechelen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Mechelen
+DESCRIPTION:Waktu mulai: 19:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-paok-mechelen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910918T173000Z
+DTEND:19910918T191500Z
+SUMMARY:PAOK 1-1 Mechelen
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-mechelen-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Mechelen
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-mechelen-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911002T180000Z
+DTEND:19911002T194500Z
+SUMMARY:Mechelen 0-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911023-paok-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Wacker Innsbruck
+DESCRIPTION:Waktu mulai: 13:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911023-paok-wacker-innsbruck@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911023T120000Z
+DTEND:19911023T134500Z
+SUMMARY:PAOK 0-2 Wacker Innsbruck
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-wacker-innsbruck-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Wacker Innsbruck
+DESCRIPTION:Waktu mulai: 18:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-wacker-innsbruck-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911106T173000Z
+DTEND:19911106T191500Z
+SUMMARY:Wacker Innsbruck 2-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-paris-saint-germain-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Paris Saint-Germain 
+ 🇫🇷
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-paris-saint-germain-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T183000Z
+DTEND:19920916T201500Z
+SUMMARY:Paris Saint-Germain 2-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921001-paok-paris-saint-germain-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921001
+DTEND;VALUE=DATE:19921002
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Paris Saint-Germain 
+ 🇫🇷
+DESCRIPTION:Waktu mulai: 19:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921001-paok-paris-saint-germain@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921001T183000Z
+DTEND:19921001T201500Z
+SUMMARY:PAOK 0-3 Paris Saint-Germain
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-paok-arsenal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Arsenal 🇬🇧
+DESCRIPTION:Waktu mulai: 19:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-paok-arsenal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T174500Z
+DTEND:19970916T193000Z
+SUMMARY:PAOK 1-0 Arsenal
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-arsenal-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Arsenal 🇬🇧
+DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-arsenal-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T190000Z
+DTEND:19970930T204500Z
+SUMMARY:Arsenal 1-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Highbury\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-atletico-madrid-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971021
+DTEND;VALUE=DATE:19971022
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:Waktu mulai: 21:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Estadio Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-atletico-madrid-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971021T193000Z
+DTEND:19971021T211500Z
+SUMMARY:Atlético de Madrid 5-2 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estadio Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-paok-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971104
+DTEND;VALUE=DATE:19971105
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Atlético de Madrid 
+ 🇪🇸
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-paok-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971104T194500Z
+DTEND:19971104T213000Z
+SUMMARY:PAOK 4-4 Atlético de Madrid
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-locomotive-tbilisi-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Locomotive Tbilisi
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Boris Paichadze Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-locomotive-tbilisi-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T140000Z
+DTEND:19990916T154500Z
+SUMMARY:Locomotive Tbilisi 0-7 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Boris Paichadze Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-paok-locomotive-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Locomotive Tbilisi
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-paok-locomotive-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T180000Z
+DTEND:19990930T194500Z
+SUMMARY:PAOK 2-0 Locomotive Tbilisi
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-paok-benfica-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991021
+DTEND;VALUE=DATE:19991022
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991021-paok-benfica@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991021T180000Z
+DTEND:19991021T194500Z
+SUMMARY:PAOK 1-2 Benfica
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-benfica-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19991104
+DTEND;VALUE=DATE:19991105
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Benfica 🇵🇹
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19991104-benfica-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19991104T193000Z
+DTEND:19991104T211500Z
+SUMMARY:Benfica 1-2 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-paok-beitar-jerusalem-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Beitar Jerusalem
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-paok-beitar-jerusalem@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000914T180000Z
+DTEND:20000914T194500Z
+SUMMARY:PAOK 3-1 Beitar Jerusalem
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-beitar-jerusalem-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Beitar Jerusalem
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Teddy Stadium\, Jerusalem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-beitar-jerusalem-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000928T160000Z
+DTEND:20000928T174500Z
+SUMMARY:Beitar Jerusalem 3-3 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Teddy Stadium\, Jerusalem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001024-udinese-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001024
+DTEND;VALUE=DATE:20001025
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Udinese
+DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001024-udinese-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001024T140000Z
+DTEND:20001024T154500Z
+SUMMARY:Udinese 1-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-paok-udinese-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001109
+DTEND;VALUE=DATE:20001110
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Udinese
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001109-paok-udinese@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001109T170000Z
+DTEND:20001109T184500Z
+SUMMARY:PAOK 3-0 Udinese
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-psv-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001123
+DTEND;VALUE=DATE:20001124
+SUMMARY:PAOK | Liga Europa | Babak ketiga | ✈️ | PSV 🇳🇱
+DESCRIPTION:Waktu mulai: 19:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-psv-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001123T183000Z
+DTEND:20001123T201500Z
+SUMMARY:PSV 3-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-paok-psv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001207
+DTEND;VALUE=DATE:20001208
+SUMMARY:PAOK | Liga Europa | Babak ketiga | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Waktu mulai: 20:15 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-paok-psv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001207T191500Z
+DTEND:20001207T210000Z
+SUMMARY:PAOK 0-1 PSV
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Kärnten
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T183000Z
+DTEND:20010920T201500Z
+SUMMARY:Kärnten 0-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Kärnten
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T180000Z
+DTEND:20010927T194500Z
+SUMMARY:PAOK 4-0 Kärnten
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-paok-marila-pribram-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011018
+DTEND;VALUE=DATE:20011019
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Marila Příbram
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadio Toumba\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-paok-marila-pribram@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011018T180000Z
+DTEND:20011018T194500Z
+SUMMARY:PAOK 6-1 Marila Příbram
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadio Toumba\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-marila-pribram-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011101
+DTEND;VALUE=DATE:20011102
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Marila Příbram
+DESCRIPTION:Waktu mulai: 14:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-marila-pribram-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011101T130000Z
+DTEND:20011101T144500Z
+SUMMARY:Marila Příbram 2-2 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011122-paok-psv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011122
+DTEND;VALUE=DATE:20011123
+SUMMARY:PAOK | Liga Europa | Babak ketiga | 🏟️ | PSV 🇳🇱
+DESCRIPTION:Waktu mulai: 18:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011122-paok-psv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011122T173000Z
+DTEND:20011122T191500Z
+SUMMARY:PAOK 3-2 PSV
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011206-psv-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011206
+DTEND;VALUE=DATE:20011207
+SUMMARY:PAOK | Liga Europa | Babak ketiga | ✈️ | PSV 🇳🇱
+DESCRIPTION:Waktu mulai: 19:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011206-psv-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011206T183000Z
+DTEND:20011206T201500Z
+SUMMARY:PSV 4-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Philips Stadion\, Eindhoven
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020917-leixoes-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020917
+DTEND;VALUE=DATE:20020918
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Leixões
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Estádio do Mar\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020917-leixoes-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020917T160000Z
+DTEND:20020917T174500Z
+SUMMARY:Leixões 2-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estádio do Mar\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-paok-leixoes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Leixões
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-paok-leixoes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T160000Z
+DTEND:20021003T174500Z
+SUMMARY:PAOK 4-1 Leixões
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-paok-grasshoppers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Grasshoppers
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-paok-grasshoppers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021031T190000Z
+DTEND:20021031T204500Z
+SUMMARY:PAOK 2-1 Grasshoppers
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-grasshoppers-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Grasshoppers
+DESCRIPTION:Waktu mulai: 20:15 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-grasshoppers-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021114T191500Z
+DTEND:20021114T210000Z
+SUMMARY:Grasshoppers 1-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-paok-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021128
+DTEND;VALUE=DATE:20021129
+SUMMARY:PAOK | Liga Europa | Babak ketiga | 🏟️ | SK Slavia Praha 🇨
+ 🇿
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-paok-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021128T190000Z
+DTEND:20021128T204500Z
+SUMMARY:PAOK 1-0 SK Slavia Praha
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-sk-slavia-praha-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021212
+DTEND;VALUE=DATE:20021213
+SUMMARY:PAOK | Liga Europa | Babak ketiga | ✈️ | SK Slavia Praha 🇨
+ 🇿
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-sk-slavia-praha-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021212T193000Z
+DTEND:20021212T211500Z
+SUMMARY:SK Slavia Praha 4-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-paok-lyn-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Lyn
+DESCRIPTION:Waktu mulai: 20:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-paok-lyn@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T183000Z
+DTEND:20030924T201500Z
+SUMMARY:PAOK 0-1 Lyn
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-lyn-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Lyn
+DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-lyn-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T170000Z
+DTEND:20031015T184500Z
+SUMMARY:Lyn 0-3 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-paok-debrecen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031106
+DTEND;VALUE=DATE:20031107
+SUMMARY:PAOK | Liga Europa | Babak kedua | 🏟️ | Debrecen
+DESCRIPTION:Waktu mulai: 20:15 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-paok-debrecen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031106T191500Z
+DTEND:20031106T210000Z
+SUMMARY:PAOK 1-1 Debrecen
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-debrecen-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031127
+DTEND;VALUE=DATE:20031128
+SUMMARY:PAOK | Liga Europa | Babak kedua | ✈️ | Debrecen
+DESCRIPTION:Waktu mulai: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadion Oláh Gábor Út\, Debrecen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-debrecen-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031127T160000Z
+DTEND:20031127T174500Z
+SUMMARY:Debrecen 0-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Oláh Gábor Út\, Debrecen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-paok-az-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | AZ 🇳🇱
+DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-paok-az@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T190000Z
+DTEND:20040916T204500Z
+SUMMARY:PAOK 2-3 AZ
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-az-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | AZ 🇳🇱
+DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Alkmaarderhout\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-az-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T180000Z
+DTEND:20040930T194500Z
+SUMMARY:AZ 2-1 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Alkmaarderhout\, Alkmaar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-paok-metalurh-donetsk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:PAOK | Liga Europa | Babak pertama | 🏟️ | Metalurh Donetsk
+DESCRIPTION:Waktu mulai: 19:30 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-paok-metalurh-donetsk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T173000Z
+DTEND:20050915T191500Z
+SUMMARY:PAOK 1-1 Metalurh Donetsk
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-metalurh-donetsk-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:PAOK | Liga Europa | Babak pertama | ✈️ | Metalurh Donetsk
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Shakhtar Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-metalurh-donetsk-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T160000Z
+DTEND:20050929T174500Z
+SUMMARY:Metalurh Donetsk 2-2 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Shakhtar Stadium\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-shakhtar-donetsk-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:PAOK | Liga Europa | P1 | ✈️ | Shakhtar Donetsk 🇺🇦
+DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : RSC Olimpiyskiy\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-shakhtar-donetsk-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T160000Z
+DTEND:20051020T174500Z
+SUMMARY:Shakhtar Donetsk 1-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:RSC Olimpiyskiy\, Donetsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-paok-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | VfB Stuttgart 🇩🇪
+DESCRIPTION:Waktu mulai: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-paok-vfb-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T160000Z
+DTEND:20051124T174500Z
+SUMMARY:PAOK 1-2 VfB Stuttgart
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-rapid-bucuresti-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051201
+DTEND;VALUE=DATE:20051202
+SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Rapid București
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Stadionul Giuleşti-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-rapid-bucuresti-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051201T194500Z
+DTEND:20051201T213000Z
+SUMMARY:Rapid București 1-0 PAOK
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadionul Giuleşti-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-paok-stade-rennais-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:PAOK | Liga Europa | P5 | 🏟️ | Stade Rennais 🇫🇷
+DESCRIPTION:Waktu mulai: 20:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
+ : Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-paok-stade-rennais@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051214T194500Z
+DTEND:20051214T213000Z
+SUMMARY:PAOK 5-1 Stade Rennais
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-club-brugge-kv-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:PAOK | Liga Europa | P1 | ✈️ | Club Brugge KV 🇧🇪
@@ -268,7 +1319,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-club-brugge-kv-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Club Brugge KV 1-1 PAOK
@@ -277,7 +1328,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-paok-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:PAOK | Liga Europa | P2 | 🏟️ | Dinamo Zagreb 🇭🇷
@@ -286,7 +1337,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-paok-dinamo-zagreb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:PAOK 1-0 Dinamo Zagreb
@@ -295,7 +1346,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-villarreal-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:PAOK | Liga Europa | P3 | ✈️ | Villarreal 🇪🇸
@@ -304,7 +1355,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-villarreal-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Villarreal 1-0 PAOK
@@ -332,7 +1383,7 @@ LOCATION:Florina Stadium\, Florina
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-paok-villarreal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:PAOK | Liga Europa | P4 | 🏟️ | Villarreal 🇪🇸
@@ -341,7 +1392,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-paok-villarreal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:PAOK 1-0 Villarreal
@@ -350,7 +1401,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-paok-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:PAOK | Liga Europa | P5 | 🏟️ | Club Brugge KV 🇧🇪
@@ -359,7 +1410,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-paok-club-brugge-kv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101202T200500Z
 DTEND:20101202T215000Z
 SUMMARY:PAOK 1-1 Club Brugge KV
@@ -368,7 +1419,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-dinamo-zagreb-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:PAOK | Liga Europa | P6 | ✈️ | Dinamo Zagreb 🇭🇷
@@ -377,7 +1428,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-dinamo-zagreb-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101215T180000Z
 DTEND:20101215T194500Z
 SUMMARY:Dinamo Zagreb 0-1 PAOK
@@ -442,7 +1493,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-paok-cska-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | 🏟️ | CSKA Moscow
@@ -451,7 +1502,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-paok-cska-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110217T200500Z
 DTEND:20110217T215000Z
 SUMMARY:PAOK 0-1 CSKA Moscow
@@ -460,7 +1511,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110222-cska-moscow-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110222
 DTEND;VALUE=DATE:20110223
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | ✈️ | CSKA Moscow
@@ -469,7 +1520,7 @@ DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110222-cska-moscow-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110222T170000Z
 DTEND:20110222T184500Z
 SUMMARY:CSKA Moscow 1-1 PAOK
@@ -514,7 +1565,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-paok-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Tottenham Hotspur
@@ -523,7 +1574,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-paok-tottenham-hotspur@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:PAOK 0-0 Tottenham Hotspur
@@ -532,7 +1583,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-rubin-kazan-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | Rubin Kazan
@@ -541,7 +1592,7 @@ DESCRIPTION:Waktu mulai: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-rubin-kazan-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110929T150000Z
 DTEND:20110929T164500Z
 SUMMARY:Rubin Kazan 2-2 PAOK
@@ -550,7 +1601,7 @@ LOCATION:Central Stadium\, Kazan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-paok-shamrock-rovers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | Shamrock Rovers
@@ -559,7 +1610,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-paok-shamrock-rovers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:PAOK 2-1 Shamrock Rovers
@@ -568,7 +1619,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-shamrock-rovers-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Shamrock Rovers
@@ -577,7 +1628,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-shamrock-rovers-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Shamrock Rovers 1-3 PAOK
@@ -586,7 +1637,7 @@ LOCATION:Tallaght Stadium\, Tallaght
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-tottenham-hotspur-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | Tottenham Hotspur
@@ -595,7 +1646,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-tottenham-hotspur-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111130T200500Z
 DTEND:20111130T215000Z
 SUMMARY:Tottenham Hotspur 1-2 PAOK
@@ -604,7 +1655,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-paok-rubin-kazan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | Rubin Kazan
@@ -613,7 +1664,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-paok-rubin-kazan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111215T180000Z
 DTEND:20111215T194500Z
 SUMMARY:PAOK 1-1 Rubin Kazan
@@ -678,7 +1729,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-udinese-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120216
 DTEND;VALUE=DATE:20120217
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | ✈️ | Udinese
@@ -687,7 +1738,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-udinese-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120216T200500Z
 DTEND:20120216T215000Z
 SUMMARY:Udinese 0-0 PAOK
@@ -696,7 +1747,7 @@ LOCATION:Stadio Friuli\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-paok-udinese-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | 🏟️ | Udinese
@@ -705,7 +1756,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-paok-udinese@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120223T180000Z
 DTEND:20120223T194500Z
 SUMMARY:PAOK 0-3 Udinese
@@ -862,7 +1913,7 @@ LOCATION:Asteras Tripolis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-paok-shakhter-karagandy-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Shakhter Karagandy
@@ -871,7 +1922,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-paok-shakhter-karagandy@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130919T190500Z
 DTEND:20130919T205000Z
 SUMMARY:PAOK 2-1 Shakhter Karagandy
@@ -899,7 +1950,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-az-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | AZ 🇳🇱
@@ -908,7 +1959,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-az-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131003T170000Z
 DTEND:20131003T184500Z
 SUMMARY:AZ 1-1 PAOK
@@ -917,7 +1968,7 @@ LOCATION:AFAS Stadion\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-paok-maccabi-haifa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | Maccabi Haifa
@@ -926,7 +1977,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-paok-maccabi-haifa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131024T170000Z
 DTEND:20131024T184500Z
 SUMMARY:PAOK 3-2 Maccabi Haifa
@@ -954,7 +2005,7 @@ LOCATION:Karditsa Municipal Stadium\, Karditsa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-maccabi-haifa-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Maccabi Haifa
@@ -963,7 +2014,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-maccabi-haifa-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131107T200500Z
 DTEND:20131107T215000Z
 SUMMARY:Maccabi Haifa 0-0 PAOK
@@ -972,7 +2023,7 @@ LOCATION:Kiryat Eliezer Stadium\, Haifa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-shakhter-karagandy-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | Shakhter Karagandy
@@ -981,7 +2032,7 @@ DESCRIPTION:Waktu mulai: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-shakhter-karagandy-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131128T150000Z
 DTEND:20131128T164500Z
 SUMMARY:Shakhter Karagandy 0-2 PAOK
@@ -990,7 +2041,7 @@ LOCATION:Astana Arena\, Astana
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-paok-az-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | AZ 🇳🇱
@@ -999,7 +2050,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-paok-az@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131212T200500Z
 DTEND:20131212T215000Z
 SUMMARY:PAOK 2-2 AZ
@@ -1082,7 +2133,7 @@ LOCATION:Georgios Kamaras Stadium\, Rizoupoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-paok-benfica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140220
 DTEND;VALUE=DATE:20140221
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | 🏟️ | Benfica 🇵🇹
@@ -1091,7 +2142,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140220-paok-benfica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140220T180000Z
 DTEND:20140220T194500Z
 SUMMARY:PAOK 0-1 Benfica
@@ -1100,7 +2151,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-benfica-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140227
 DTEND;VALUE=DATE:20140228
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | ✈️ | Benfica 🇵🇹
@@ -1109,7 +2160,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140227-benfica-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140227T200500Z
 DTEND:20140227T215000Z
 SUMMARY:Benfica 3-0 PAOK
@@ -1172,7 +2223,7 @@ LOCATION:Athens Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-paok-dinamo-minsk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Dinamo Minsk
@@ -1181,7 +2232,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-paok-dinamo-minsk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:PAOK 6-1 Dinamo Minsk
@@ -1209,7 +2260,7 @@ LOCATION:Kaftanzoglio Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-guingamp-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | Guingamp
@@ -1218,7 +2269,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-guingamp-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Guingamp 2-0 PAOK
@@ -1227,7 +2278,7 @@ LOCATION:Stade du Roudourou\, Guingamp
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-paok-acf-fiorentina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | ACF Fiorentina
@@ -1236,7 +2287,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-paok-acf-fiorentina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:PAOK 0-1 ACF Fiorentina
@@ -1264,7 +2315,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-acf-fiorentina-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | ACF Fiorentina
@@ -1273,7 +2324,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-acf-fiorentina-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:ACF Fiorentina 1-1 PAOK
@@ -1282,7 +2333,7 @@ LOCATION:Stadio Artemio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-dinamo-minsk-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | Dinamo Minsk
@@ -1291,7 +2342,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-dinamo-minsk-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:Dinamo Minsk 0-2 PAOK
@@ -1300,7 +2351,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-paok-guingamp-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | Guingamp
@@ -1309,7 +2360,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-paok-guingamp@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:PAOK 1-2 Guingamp
@@ -1337,7 +2388,7 @@ LOCATION:Kerkyra Stadium\, Corfu
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-gabala-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:PAOK | Liga Europa | P1 | ✈️ | Gabala
@@ -1346,7 +2397,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-gabala-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150917T170000Z
 DTEND:20150917T184500Z
 SUMMARY:Gabala 0-0 PAOK
@@ -1355,7 +2406,7 @@ LOCATION:Bakcell Arena\, Baku
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-paok-borussia-dortmund-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:PAOK | Liga Europa | P2 | 🏟️ | Borussia Dortmund 🇩🇪
@@ -1364,7 +2415,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-paok-borussia-dortmund@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151001T190500Z
 DTEND:20151001T205000Z
 SUMMARY:PAOK 1-1 Borussia Dortmund
@@ -1373,7 +2424,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-paok-krasnodar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | Krasnodar
@@ -1382,7 +2433,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-paok-krasnodar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151022T190500Z
 DTEND:20151022T205000Z
 SUMMARY:PAOK 0-0 Krasnodar
@@ -1410,7 +2461,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-krasnodar-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Krasnodar
@@ -1419,7 +2470,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-krasnodar-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151105T180000Z
 DTEND:20151105T194500Z
 SUMMARY:Krasnodar 2-1 PAOK
@@ -1428,7 +2479,7 @@ LOCATION:Kuban Stadium\, Krasnodar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-paok-gabala-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:PAOK | Liga Europa | P5 | 🏟️ | Gabala
@@ -1437,7 +2488,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-paok-gabala@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151126T200500Z
 DTEND:20151126T215000Z
 SUMMARY:PAOK 0-0 Gabala
@@ -1464,7 +2515,7 @@ LOCATION:Perivolia Municipal Stadium\, Chania
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-borussia-dortmund-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:PAOK | Liga Europa | P6 | ✈️ | Borussia Dortmund 🇩🇪
@@ -1473,7 +2524,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-borussia-dortmund-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151210T180000Z
 DTEND:20151210T194500Z
 SUMMARY:Borussia Dortmund 0-1 PAOK
@@ -1609,7 +2660,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-paok-acf-fiorentina-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | ACF Fiorentina
@@ -1618,7 +2669,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-paok-acf-fiorentina@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:PAOK 0-0 ACF Fiorentina
@@ -1627,7 +2678,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-slovan-liberec-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | Slovan Liberec
@@ -1636,7 +2687,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-slovan-liberec-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:Slovan Liberec 1-2 PAOK
@@ -1645,7 +2696,7 @@ LOCATION:Stadion u Nisy\, Liberec
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-qarabag-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:PAOK | Liga Europa | P3 | ✈️ | Qarabağ
@@ -1654,7 +2705,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-qarabag-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:Qarabağ 2-0 PAOK
@@ -1681,7 +2732,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-paok-qarabag-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:PAOK | Liga Europa | P4 | 🏟️ | Qarabağ
@@ -1690,7 +2741,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-paok-qarabag@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:PAOK 0-1 Qarabağ
@@ -1699,7 +2750,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-acf-fiorentina-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | ACF Fiorentina
@@ -1708,7 +2759,7 @@ DESCRIPTION:Waktu mulai: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-acf-fiorentina-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:ACF Fiorentina 2-3 PAOK
@@ -1736,7 +2787,7 @@ LOCATION:Trikala Municipal Stadium\, Trikala
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-paok-slovan-liberec-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | Slovan Liberec
@@ -1745,7 +2796,7 @@ DESCRIPTION:Waktu mulai: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-paok-slovan-liberec@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T160000Z
 DTEND:20161208T174500Z
 SUMMARY:PAOK 2-0 Slovan Liberec
@@ -1848,7 +2899,7 @@ LOCATION:Xanthi FC Arena\, Xanthi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-paok-schalke-04-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | 🏟️ | Schalke 04
@@ -1857,7 +2908,7 @@ DESCRIPTION:Waktu mulai: 21:05 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-paok-schalke-04@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170216T200500Z
 DTEND:20170216T215000Z
 SUMMARY:PAOK 0-3 Schalke 04
@@ -1866,7 +2917,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170222-schalke-04-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170222
 DTEND;VALUE=DATE:20170223
 SUMMARY:PAOK | Liga Europa | Babak 32 besar | ✈️ | Schalke 04
@@ -1875,7 +2926,7 @@ DESCRIPTION:Waktu mulai: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170222-schalke-04-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170222T170000Z
 DTEND:20170222T184500Z
 SUMMARY:Schalke 04 1-1 PAOK
@@ -2139,7 +3190,7 @@ LOCATION:Olympic Stadium\, Marousi
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-paok-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Chelsea
@@ -2148,7 +3199,7 @@ DESCRIPTION:Waktu mulai: 17:55 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-paok-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T155500Z
 DTEND:20180920T174000Z
 SUMMARY:PAOK 0-1 Chelsea
@@ -2175,7 +3226,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-bate-borisov-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | BATE Borisov
@@ -2184,7 +3235,7 @@ DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-bate-borisov-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T180000Z
 DTEND:20181004T194500Z
 SUMMARY:BATE Borisov 1-4 PAOK
@@ -2193,7 +3244,7 @@ LOCATION:Borisov Arena\, Barysaw
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-paok-fehervar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | Fehérvár
@@ -2202,7 +3253,7 @@ DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-paok-fehervar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T180000Z
 DTEND:20181025T194500Z
 SUMMARY:PAOK 0-2 Fehérvár
@@ -2211,7 +3262,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-fehervar-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Fehérvár
@@ -2220,7 +3271,7 @@ DESCRIPTION:Waktu mulai: 18:55 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-fehervar-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T175500Z
 DTEND:20181108T194000Z
 SUMMARY:Fehérvár 1-0 PAOK
@@ -2248,7 +3299,7 @@ LOCATION:Pankritio\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-chelsea-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | Chelsea
@@ -2257,7 +3308,7 @@ DESCRIPTION:Waktu mulai: 22:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-chelsea-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T210000Z
 DTEND:20181129T224500Z
 SUMMARY:Chelsea 4-0 PAOK
@@ -2266,7 +3317,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-paok-bate-borisov-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | BATE Borisov
@@ -2275,7 +3326,7 @@ DESCRIPTION:Waktu mulai: 17:55 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-paok-bate-borisov@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T165500Z
 DTEND:20181213T184000Z
 SUMMARY:PAOK 1-3 BATE Borisov
@@ -2542,7 +3593,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-paok-omonia-nicosia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Omonia Nicosia 🇨🇾
@@ -2550,7 +3601,7 @@ DESCRIPTION:Waktu mulai: 18:55 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-paok-omonia-nicosia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:PAOK 1-1 Omonia Nicosia
@@ -2558,7 +3609,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-granada-cf-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | Granada CF
@@ -2566,7 +3617,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-granada-cf-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Granada CF 0-0 PAOK
@@ -2574,7 +3625,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-paok-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | PSV 🇳🇱
@@ -2582,7 +3633,7 @@ DESCRIPTION:Waktu mulai: 18:55 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-paok-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:PAOK 4-1 PSV
@@ -2590,7 +3641,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-psv-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | PSV 🇳🇱
@@ -2598,7 +3649,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-psv-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:PSV 3-2 PAOK
@@ -2606,7 +3657,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-omonia-nicosia-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | Omonia Nicosia 🇨🇾
@@ -2615,7 +3666,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-omonia-nicosia-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Omonia Nicosia 2-1 PAOK
@@ -2624,7 +3675,7 @@ LOCATION:GSP Stadium\, Nicosia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-paok-granada-cf-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | Granada CF
@@ -2632,7 +3683,7 @@ DESCRIPTION:Waktu mulai: 18:55 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-paok-granada-cf@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:PAOK 0-0 Granada CF
@@ -3504,7 +4555,7 @@ DESCRIPTION:Liga Konferensi UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-galatasaray-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240925
 DTEND;VALUE=DATE:20240926
 SUMMARY:PAOK | Liga Europa | P1 | ✈️ | Galatasaray 🇹🇷
@@ -3512,7 +4563,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240925-galatasaray-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240925T190000Z
 DTEND:20240925T204500Z
 SUMMARY:Galatasaray 3-1 PAOK
@@ -3520,7 +4571,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-paok-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:PAOK | Liga Europa | P2 | 🏟️ | FCSB
@@ -3528,7 +4579,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-paok-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:PAOK 0-1 FCSB
@@ -3536,7 +4587,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-paok-fc-viktoria-plzen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:PAOK | Liga Europa | P3 | 🏟️ | FC Viktoria Plzen 🇨🇿
@@ -3544,7 +4595,7 @@ DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-paok-fc-viktoria-plzen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241024T164500Z
 DTEND:20241024T183000Z
 SUMMARY:PAOK 2-2 FC Viktoria Plzen
@@ -3570,7 +4621,7 @@ LOCATION:Stavros Mavrothalassitis Stadium\, Aigaleo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-manchester-united-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241107
 DTEND;VALUE=DATE:20241108
 SUMMARY:PAOK | Liga Europa | P4 | ✈️ | Manchester United 🇬🇧
@@ -3578,7 +4629,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241107-manchester-united-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241107T200000Z
 DTEND:20241107T214500Z
 SUMMARY:Manchester United 2-0 PAOK
@@ -3586,7 +4637,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-fk-rfs-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:PAOK | Liga Europa | P5 | ✈️ | FK RFS
@@ -3594,7 +4645,7 @@ DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-fk-rfs-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:FK RFS 0-2 PAOK
@@ -3620,7 +4671,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-paok-ferencvarosi-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:PAOK | Liga Europa | P6 | 🏟️ | Ferencvarosi 🇭🇺
@@ -3628,7 +4679,7 @@ DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-paok-ferencvarosi@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241212T174500Z
 DTEND:20241212T193000Z
 SUMMARY:PAOK 5-0 Ferencvarosi
@@ -3673,7 +4724,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-paok-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250123
 DTEND;VALUE=DATE:20250124
 SUMMARY:PAOK | Liga Europa | P7 | 🏟️ | SK Slavia Praha 🇨🇿
@@ -3681,7 +4732,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250123-paok-sk-slavia-praha@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250123T200000Z
 DTEND:20250123T214500Z
 SUMMARY:PAOK 2-0 SK Slavia Praha
@@ -3689,7 +4740,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-real-sociedad-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:PAOK | Liga Europa | P8 | ✈️ | Real Sociedad 🇪🇸
@@ -3698,7 +4749,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-real-sociedad-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:Real Sociedad 2-0 PAOK
@@ -3707,7 +4758,7 @@ LOCATION:Reale Arena\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-paok-fcsb-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250213
 DTEND;VALUE=DATE:20250214
 SUMMARY:PAOK | Liga Europa | Play-off | 🏟️ | FCSB
@@ -3715,7 +4766,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250213-paok-fcsb@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250213T200000Z
 DTEND:20250213T214500Z
 SUMMARY:PAOK 1-2 FCSB
@@ -3723,7 +4774,7 @@ DESCRIPTION:Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fcsb-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250220
 DTEND;VALUE=DATE:20250221
 SUMMARY:PAOK | Liga Europa | Play-off | ✈️ | FCSB
@@ -3731,7 +4782,7 @@ DESCRIPTION:Waktu mulai: 18:45 (Europe/Madrid) · Liga Europa UEFA
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250220-fcsb-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250220T174500Z
 DTEND:20250220T193000Z
 SUMMARY:FCSB 2-0 PAOK
@@ -3757,7 +4808,7 @@ LOCATION:Levadia Municipal Stadium\, Livadeia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-paok-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:PAOK | Liga Europa | P1 | 🏟️ | Maccabi Tel Aviv 🇮🇱
@@ -3766,7 +4817,7 @@ DESCRIPTION:Waktu mulai: 17:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250924-paok-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250924T154500Z
 DTEND:20250924T173000Z
 SUMMARY:PAOK 0-0 Maccabi Tel Aviv
@@ -3775,7 +4826,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-celta-de-vigo-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:PAOK | Liga Europa | P2 | ✈️ | Celta de Vigo 🇪🇸
@@ -3784,7 +4835,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-celta-de-vigo-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T190000Z
 DTEND:20251002T204500Z
 SUMMARY:Celta de Vigo 3-1 PAOK
@@ -3793,7 +4844,7 @@ LOCATION:Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-lille-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:PAOK | Liga Europa | P3 | ✈️ | Lille 🇫🇷
@@ -3802,7 +4853,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-lille-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T190000Z
 DTEND:20251023T204500Z
 SUMMARY:Lille 3-4 PAOK
@@ -3829,7 +4880,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-paok-young-boys-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:PAOK | Liga Europa | P4 | 🏟️ | Young Boys
@@ -3838,7 +4889,7 @@ DESCRIPTION:Waktu mulai: 20:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-paok-young-boys@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T190000Z
 DTEND:20251106T204500Z
 SUMMARY:PAOK 4-0 Young Boys
@@ -3847,7 +4898,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-paok-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:PAOK | Liga Europa | P5 | 🏟️ | SK Brann 🇳🇴
@@ -3856,7 +4907,7 @@ DESCRIPTION:Waktu mulai: 17:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-paok-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T164500Z
 DTEND:20251127T183000Z
 SUMMARY:PAOK 1-1 SK Brann
@@ -3883,7 +4934,7 @@ LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-ludogorets-razgrad-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:PAOK | Liga Europa | P6 | ✈️ | Ludogorets Razgrad
@@ -3892,7 +4943,7 @@ DESCRIPTION:Waktu mulai: 17:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-ludogorets-razgrad-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T164500Z
 DTEND:20251211T183000Z
 SUMMARY:Ludogorets Razgrad 3-3 PAOK
@@ -3955,7 +5006,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-paok-real-betis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:PAOK | Liga Europa | P7 | 🏟️ | Real Betis 🇪🇸
@@ -3964,7 +5015,7 @@ DESCRIPTION:Waktu mulai: 17:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-paok-real-betis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T164500Z
 DTEND:20260122T183000Z
 SUMMARY:PAOK 2-0 Real Betis
@@ -3973,7 +5024,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-olympique-lyonnais-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:PAOK | Liga Europa | P8 | ✈️ | Olympique Lyonnais 🇫🇷
@@ -3982,7 +5033,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-olympique-lyonnais-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T200000Z
 DTEND:20260129T214500Z
 SUMMARY:Olympique Lyonnais 4-2 PAOK
@@ -4027,7 +5078,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-paok-celta-de-vigo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:PAOK | Liga Europa | Play-off | 🏟️ | Celta de Vigo 🇪🇸
@@ -4036,7 +5087,7 @@ DESCRIPTION:Waktu mulai: 17:45 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-paok-celta-de-vigo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260219T164500Z
 DTEND:20260219T183000Z
 SUMMARY:PAOK 1-2 Celta de Vigo
@@ -4045,7 +5096,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-celta-de-vigo-paok-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:PAOK | Liga Europa | Play-off | ✈️ | Celta de Vigo 🇪🇸
@@ -4054,7 +5105,7 @@ DESCRIPTION:Waktu mulai: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadion
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-celta-de-vigo-paok@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260226T200000Z
 DTEND:20260226T214500Z
 SUMMARY:Celta de Vigo 1-0 PAOK

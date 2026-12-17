@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Dynamo Dresden · Totes les competicions
 X-WR-CALDESC:Totes les competicions: 2. Bundesliga\, 3. Liga\, Champions\, 
- Cup Winners' Cup\, DFB-Pokal\, Fairs Cup.
+ Cup Winners' Cup\, DFB-Pokal\, Europa League\, Fairs Cup.
 X-SPORTCAL-COMBINED:bundesliga2,bundesliga3,champions,cupwinnerscup,dfbpoka
- l,fairscup
+ l,europa,fairscup
 BEGIN:VEVENT
 UID:fairscup-19670920-dynamo-dresden-rangers-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | Matches | 🏟️ | Rangers
@@ -18,7 +18,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670920-dynamo-dresden-rangers@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:Dynamo Dresden 1-1 Rangers
@@ -26,7 +26,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671004-rangers-dynamo-dresden-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | Matches | ✈️ | Rangers
@@ -34,7 +34,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19671004-rangers-dynamo-dresden@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19671004
 DTEND;VALUE=DATE:19671005
 SUMMARY:Rangers 2-1 Dynamo Dresden
@@ -42,7 +42,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-partizan-dynamo-dresden-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | 第1ラウンド | ✈️ | Partizan 
@@ -51,7 +51,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nスタジアム: JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-partizan-dynamo-dresden@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Partizan 0-0 Dynamo Dresden
@@ -60,7 +60,7 @@ LOCATION:JNA\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-dynamo-dresden-partizan-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | 第1ラウンド | 🏟️ | Partizan 
@@ -69,7 +69,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-dynamo-dresden-partizan@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Dynamo Dresden 6-0 Partizan
@@ -77,7 +77,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-leeds-united-dynamo-dresden-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | 第2ラウンド | ✈️ | Leeds Unit
@@ -86,7 +86,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nスタジアム: Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701021-leeds-united-dynamo-dresden@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701021
 DTEND;VALUE=DATE:19701022
 SUMMARY:Leeds United 1-0 Dynamo Dresden
@@ -95,7 +95,7 @@ LOCATION:Elland Road\, Leeds
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-dynamo-dresden-leeds-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:DYNAMO DRESDEN | Fairs Cup | 第2ラウンド | 🏟️ | Leeds Uni
@@ -105,7 +105,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nスタジアム: Rudolf Harbig Stadion\
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-dynamo-dresden-leeds-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Dynamo Dresden 2-1 Leeds United
@@ -148,6 +148,158 @@ DTSTART;VALUE=DATE:19710929
 DTEND;VALUE=DATE:19710930
 SUMMARY:Dynamo Dresden 0-0 Ajax
 DESCRIPTION:UEFAチャンピオンズリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-dynamo-dresden-voest-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | VÖEST
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-dynamo-dresden-voest@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:Dynamo Dresden 2-0 VÖEST
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-voest-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | VÖEST
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Linzer Stadion\,
+  Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-voest-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:VÖEST 2-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-ruch-chorzow-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Ruch Chorzów
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadion Miejski\
+ , Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-ruch-chorzow-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:Ruch Chorzów 0-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadion Miejski\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-dynamo-dresden-ruch-chorzow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Ruch Chorzów
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-dynamo-dresden-ruch-chorzow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:Dynamo Dresden 3-0 Ruch Chorzów
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-fc-porto-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | FC Porto 🇵🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Estádio das Ant
+ as\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721129-fc-porto-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721129
+DTEND;VALUE=DATE:19721130
+SUMMARY:FC Porto 1-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estádio das Antas\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-dynamo-dresden-fc-porto-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | FC Porto 🇵🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721213-dynamo-dresden-fc-porto@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721213
+DTEND;VALUE=DATE:19721214
+SUMMARY:Dynamo Dresden 1-0 FC Porto
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-liverpool-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | ✈️ |
+  Liverpool 🇬🇧
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Anfield\, Liverp
+ ool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730307-liverpool-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730307
+DTEND;VALUE=DATE:19730308
+SUMMARY:Liverpool 2-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-dynamo-dresden-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | 🏟️ 
+ | Liverpool 🇬🇧
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730321-dynamo-dresden-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730321
+DTEND;VALUE=DATE:19730322
+SUMMARY:Dynamo Dresden 0-1 Liverpool
+DESCRIPTION:UEFAヨーロッパリーグ
 LOCATION:Rudolf-Harbig-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
@@ -225,6 +377,272 @@ DTEND;VALUE=DATE:19731108
 SUMMARY:Dynamo Dresden 3-3 Bayern München
 DESCRIPTION:UEFAチャンピオンズリーグ
 LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-randers-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Randers
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Randers Stadium\
+ , Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-randers-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Randers 1-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Randers Stadium\, Randers
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-dynamo-dresden-randers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Randers
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-dynamo-dresden-randers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Dynamo Dresden 0-0 Randers
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-dynamo-dresden-dynamo-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Dynamo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741023-dynamo-dresden-dynamo-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741023
+DTEND;VALUE=DATE:19741024
+SUMMARY:Dynamo Dresden 1-0 Dynamo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-dynamo-moscow-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Dynamo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Central Dynamo S
+ tadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741106-dynamo-moscow-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741106
+DTEND;VALUE=DATE:19741107
+SUMMARY:Dynamo Moscow 1-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-hamburger-sv-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | Hamburger SV
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Volksparkstadion
+ \, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741127-hamburger-sv-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741127
+DTEND;VALUE=DATE:19741128
+SUMMARY:Hamburger SV 4-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-dynamo-dresden-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | Hamburger SV
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741211-dynamo-dresden-hamburger-sv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741211
+DTEND;VALUE=DATE:19741212
+SUMMARY:Dynamo Dresden 2-2 Hamburger SV
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-asa-targu-mures-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | ASA Târgu Mureș
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadionul 23 Aug
+ ust\, Târgu Mureș
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-asa-targu-mures-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:ASA Târgu Mureș 2-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadionul 23 August\, Târgu Mureș
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-dynamo-dresden-asa-targu-mures-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | ASA Târgu Mureș
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-dynamo-dresden-asa-targu-mures@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Dynamo Dresden 4-1 ASA Târgu Mureș
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-budapest-honved-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Budapest Honvéd
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Népstadion\, Bu
+ dapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-budapest-honved-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Budapest Honvéd 2-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-dynamo-dresden-budapest-honved-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Budapest Honvéd
+DESCRIPTION:キックオフ: 17:30 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-dynamo-dresden-budapest-honved@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19751105T163000Z
+DTEND:19751105T181500Z
+SUMMARY:Dynamo Dresden 1-0 Budapest Honvéd
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-dynamo-dresden-torpedo-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | Torpedo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-dynamo-dresden-torpedo-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:Dynamo Dresden 3-0 Torpedo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-torpedo-moscow-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | Torpedo Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Lokomotiv Republ
+ ican Sports Complex\, Simferopol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-torpedo-moscow-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:Torpedo Moscow 3-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Lokomotiv Republican Sports Complex\, Simferopol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760303-dynamo-dresden-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760303
+DTEND;VALUE=DATE:19760304
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | 🏟️ 
+ | Liverpool 🇬🇧
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760303-dynamo-dresden-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760303
+DTEND;VALUE=DATE:19760304
+SUMMARY:Dynamo Dresden 0-0 Liverpool
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760317-liverpool-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760317
+DTEND;VALUE=DATE:19760318
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | ✈️ |
+  Liverpool 🇬🇧
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Anfield\, Liverp
+ ool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760317-liverpool-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760317
+DTEND;VALUE=DATE:19760318
+SUMMARY:Liverpool 2-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19760915-dynamo-dresden-benfica-dia@sportcal
@@ -531,6 +949,272 @@ DESCRIPTION:UEFAチャンピオンズリーグ
 LOCATION:Dynamo-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19790919-atletico-madrid-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Vicente Calderó
+ n Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-atletico-madrid-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Atlético de Madrid 1-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Vicente Calderón Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-dynamo-dresden-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Atlético de Madrid 🇪🇸
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-dynamo-dresden-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Dynamo Dresden 3-0 Atlético de Madrid
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-dynamo-dresden-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Stuttgart
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-dynamo-dresden-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Dynamo Dresden 1-1 Stuttgart
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-stuttgart-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Stuttgart
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Neckarstadion\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-stuttgart-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Stuttgart 0-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-dynamo-dresden-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Napredak Kruševac
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig-St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-dynamo-dresden-napredak-krusevac@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Dynamo Dresden 1-0 Napredak Kruševac
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-napredak-krusevac-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Napredak Kruševac
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Mladost Stadium\
+ , Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-napredak-krusevac-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Napredak Kruševac 0-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Mladost Stadium\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-fc-twente-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | FC Twente 🇳🇱
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Diekman Stadion\
+ , Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-fc-twente-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:FC Twente 1-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-dynamo-dresden-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | FC Twente 🇳🇱
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig St
+ adion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-dynamo-dresden-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Dynamo Dresden 0-0 FC Twente
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-standard-liege-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stade Maurice Du
+ frasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-standard-liege-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:Standard Liège 1-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-dynamo-dresden-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Rudolf-Harbig St
+ adium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-dynamo-dresden-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:Dynamo Dresden 1-4 Standard Liège
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-zenit-saint-petersburg-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Zenit Saint Petersburg
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-zenit-saint-petersburg-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810916T150000Z
+DTEND:19810916T164500Z
+SUMMARY:Zenit Saint Petersburg 1-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Leningrad
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-dynamo-dresden-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Zenit Saint Petersburg
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-dynamo-dresden-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810930T180000Z
+DTEND:19810930T194500Z
+SUMMARY:Dynamo Dresden 4-1 Zenit Saint Petersburg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-feyenoord-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19811021
+DTEND;VALUE=DATE:19811022
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Feyenoord 🇳🇱
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811021-feyenoord-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19811021T180000Z
+DTEND:19811021T194500Z
+SUMMARY:Feyenoord 2-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-dynamo-dresden-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19811104
+DTEND;VALUE=DATE:19811105
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Feyenoord 🇳🇱
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19811104-dynamo-dresden-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19811104T160000Z
+DTEND:19811104T174500Z
+SUMMARY:Dynamo Dresden 1-1 Feyenoord
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Rudolf-Harbig-Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19820915-dynamo-dresden-b-93-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19820915
@@ -567,6 +1251,234 @@ DTEND;VALUE=DATE:19820930
 SUMMARY:B.93 2-1 Dynamo Dresden
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Københavns Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-spartak-moscow-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Spartak Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Central Dynamo S
+ tadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-spartak-moscow-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Spartak Moscow 3-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dynamo-dresden-spartak-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Spartak Moscow
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dynamo-dresden-spartak-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Dynamo Dresden 1-0 Spartak Moscow
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-aberdeen-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Aberdeen
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Pittodrie Stadiu
+ m\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-aberdeen-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Aberdeen 0-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Pittodrie Stadium\, Aberdeen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dynamo-dresden-aberdeen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Aberdeen
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dynamo-dresden-aberdeen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Dynamo Dresden 2-0 Aberdeen
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-dynamo-dresden-waregem-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | Waregem
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-dynamo-dresden-waregem@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:Dynamo Dresden 4-1 Waregem
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-waregem-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | Waregem
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Regenboogstadion
+ \, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-waregem-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:Waregem 2-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Regenboogstadion\, Waregem
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-dynamo-dresden-as-roma-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | AS Roma 🇮🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-dynamo-dresden-as-roma@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:Dynamo Dresden 2-0 AS Roma
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-as-roma-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | AS Roma 🇮🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Olimpico\
+ , Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-as-roma-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:AS Roma 0-2 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-victoria-bucuresti-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | ✈️ |
+  Victoria București
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadionul Victor
+ ia\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-victoria-bucuresti-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:Victoria București 1-1 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadionul Victoria\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-dynamo-dresden-victoria-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準々決勝 | 🏟️ 
+ | Victoria București
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-dynamo-dresden-victoria-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:Dynamo Dresden 4-0 Victoria București
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890405-stuttgart-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890405
+DTEND;VALUE=DATE:19890406
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準決勝 | ✈️ | St
+ uttgart
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Neckarstadion\, 
+ Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890405-stuttgart-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890405
+DTEND;VALUE=DATE:19890406
+SUMMARY:Stuttgart 1-0 Dynamo Dresden
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Neckarstadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890419-dynamo-dresden-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890419
+DTEND;VALUE=DATE:19890420
+SUMMARY:DYNAMO DRESDEN | ヨーロッパリーグ | 準決勝 | 🏟️ | S
+ tuttgart
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Dynamo-Stadion\,
+  Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890419-dynamo-dresden-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890419
+DTEND;VALUE=DATE:19890420
+SUMMARY:Dynamo Dresden 1-1 Stuttgart
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Dynamo-Stadion\, Dresden
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-dynamo-dresden-aek-athene-dia@sportcal

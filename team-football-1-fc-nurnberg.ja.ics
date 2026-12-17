@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:1. FC Nürnberg · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bundesliga\, Champions\, Cup Winners' 
- Cup\, DFB-Pokal\, Fairs Cup.
-X-SPORTCAL-COMBINED:bundesliga,champions,cupwinnerscup,dfbpokal,fairscup
+ Cup\, DFB-Pokal\, Europa League\, Fairs Cup.
+X-SPORTCAL-COMBINED:bundesliga,champions,cupwinnerscup,dfbpokal,europa,fair
+ scup
 BEGIN:VEVENT
 UID:champions-19610823-1-fc-nurnberg-drumcondra-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -237,7 +238,7 @@ LOCATION:Santiago Bernabéu\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650928-1-fc-nurnberg-everton-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650928
 DTEND;VALUE=DATE:19650929
 SUMMARY:NÜRNBERG | Fairs Cup | 第1ラウンド | 🏟️ | Everton
@@ -245,7 +246,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650928-1-fc-nurnberg-everton@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650928
 DTEND;VALUE=DATE:19650929
 SUMMARY:1. FC Nürnberg 1-1 Everton
@@ -253,7 +254,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651012-everton-1-fc-nurnberg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651012
 DTEND;VALUE=DATE:19651013
 SUMMARY:NÜRNBERG | Fairs Cup | 第1ラウンド | ✈️ | Everton
@@ -261,7 +262,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651012-everton-1-fc-nurnberg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651012
 DTEND;VALUE=DATE:19651013
 SUMMARY:Everton 1-0 1. FC Nürnberg
@@ -269,7 +270,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660921-1-fc-nurnberg-valencia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660921
 DTEND;VALUE=DATE:19660922
 SUMMARY:NÜRNBERG | Fairs Cup | 第1ラウンド | 🏟️ | Valencia
@@ -278,7 +279,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nスタジアム: Städtisches Stadion\,
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660921-1-fc-nurnberg-valencia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660921
 DTEND;VALUE=DATE:19660922
 SUMMARY:1. FC Nürnberg 1-2 Valencia
@@ -287,7 +288,7 @@ LOCATION:Städtisches Stadion\, Nürnberg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661005-valencia-1-fc-nurnberg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661005
 DTEND;VALUE=DATE:19661006
 SUMMARY:NÜRNBERG | Fairs Cup | 第1ラウンド | ✈️ | Valencia
@@ -296,7 +297,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nスタジアム: Mestalla Stadium\, Val
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19661005-valencia-1-fc-nurnberg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19661005
 DTEND;VALUE=DATE:19661006
 SUMMARY:Valencia 2-0 1. FC Nürnberg
@@ -340,6 +341,194 @@ DTEND;VALUE=DATE:19681003
 SUMMARY:Ajax 4-0 1. FC Nürnberg
 DESCRIPTION:UEFAチャンピオンズリーグ
 LOCATION:Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-as-roma-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第1ラウンド | ✈️ | 
+ AS Roma 🇮🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Flaminio\
+ , Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-as-roma-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:AS Roma 1-2 1. FC Nürnberg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Flaminio\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881012-1-fc-nurnberg-as-roma-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881012
+DTEND;VALUE=DATE:19881013
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第1ラウンド | 🏟️ |
+  AS Roma 🇮🇹
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Städtisches Sta
+ dion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881012-1-fc-nurnberg-as-roma@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881012
+DTEND;VALUE=DATE:19881013
+SUMMARY:1. FC Nürnberg 1-3 AS Roma
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Städtisches Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-1-fc-nurnberg-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第1ラウンド | 🏟️ |
+  Rapid București
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Frankenstadion\,
+  Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-1-fc-nurnberg-rapid-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:1. FC Nürnberg 0-0 Rapid București
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-rapid-bucuresti-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第1ラウンド | ✈️ | 
+ Rapid București
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadionul Giule
+ ști-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-rapid-bucuresti-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Rapid București 2-2 1. FC Nürnberg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadionul Giulești-Valentin Stănescu\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-1-fc-nurnberg-everton-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071108
+DTEND;VALUE=DATE:20071109
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第2節 | 🏟️ | Everton
+DESCRIPTION:キックオフ: 21:05 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-1-fc-nurnberg-everton@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071108T200500Z
+DTEND:20071108T215000Z
+SUMMARY:1. FC Nürnberg 0-2 Everton
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-zenit-saint-petersburg-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071129
+DTEND;VALUE=DATE:20071130
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第3節 | ✈️ | Zenit Sai
+ nt Petersburg
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-zenit-saint-petersburg-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071129T160000Z
+DTEND:20071129T174500Z
+SUMMARY:Zenit Saint Petersburg 2-2 1. FC Nürnberg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Petrovsky Stadium\, St. Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-1-fc-nurnberg-az-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071205
+DTEND;VALUE=DATE:20071206
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第4節 | 🏟️ | AZ 🇳
+ 🇱
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-1-fc-nurnberg-az@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071205T194500Z
+DTEND:20071205T213000Z
+SUMMARY:1. FC Nürnberg 2-1 AZ
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Frankenstadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071220-ael-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071220
+DTEND;VALUE=DATE:20071221
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | 第5節 | ✈️ | AEL
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071220-ael-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071220T194500Z
+DTEND:20071220T213000Z
+SUMMARY:AEL 1-3 1. FC Nürnberg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Panthessaliko Stadium\, Volos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080214-benfica-1-fc-nurnberg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080214
+DTEND;VALUE=DATE:20080215
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | ラウンド32 | ✈️ | Be
+ nfica 🇵🇹
+DESCRIPTION:キックオフ: 21:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080214-benfica-1-fc-nurnberg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080214T204500Z
+DTEND:20080214T223000Z
+SUMMARY:Benfica 1-0 1. FC Nürnberg
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-1-fc-nurnberg-benfica-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080221
+DTEND;VALUE=DATE:20080222
+SUMMARY:NÜRNBERG | ヨーロッパリーグ | ラウンド32 | 🏟️ | B
+ enfica 🇵🇹
+DESCRIPTION:キックオフ: 21:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: easyCredit-Stadion\, Nuremberg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-1-fc-nurnberg-benfica@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080221T200000Z
+DTEND:20080221T214500Z
+SUMMARY:1. FC Nürnberg 2-2 Benfica
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:easyCredit-Stadion\, Nuremberg
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbpokal-20100815-eintracht-trier-1-fc-nurnberg-dia@sportcal

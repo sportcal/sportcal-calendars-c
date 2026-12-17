@@ -7,8 +7,365 @@ X-WR-CALNAME:Sampdoria · यूरोपा लीग
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:europa-19970916-sampdoria-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-sampdoria-athletic-bilbao@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T183000Z
+DTEND:19970916T201500Z
+SUMMARY:Sampdoria 1-2 Athletic Club
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-athletic-bilbao-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  ✈️ | Athletic Club 🇪🇸
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estadio San Mamé
+ s\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-athletic-bilbao-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T183000Z
+DTEND:19970930T201500Z
+SUMMARY:Athletic Club 2-0 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estadio San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vitoria-de-setubal-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  ✈️ | Vitória de Setúbal
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estádio do Bonfi
+ m\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-vitoria-de-setubal-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T160000Z
+DTEND:20050915T174500Z
+SUMMARY:Vitória de Setúbal 1-1 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sampdoria-vitoria-de-setubal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  🏟️ | Vitória de Setúbal
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-sampdoria-vitoria-de-setubal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T184500Z
+DTEND:20050929T203000Z
+SUMMARY:Sampdoria 1-0 Vitória de Setúbal
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sampdoria-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै2 | 🏟️ | FCSB
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sampdoria-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T194500Z
+DTEND:20051103T213000Z
+SUMMARY:Sampdoria 0-0 FCSB
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-halmstads-bk-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै3 | ✈️ | Halms
+ tads BK
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Ullevi\, Gothenbu
+ rg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-halmstads-bk-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T180000Z
+DTEND:20051124T194500Z
+SUMMARY:Halmstads BK 1-3 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Ullevi\, Gothenburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-sampdoria-hertha-berlin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051130
+DTEND;VALUE=DATE:20051201
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै4 | 🏟️ | Hert
+ ha Berlin
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051130-sampdoria-hertha-berlin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051130T194500Z
+DTEND:20051130T213000Z
+SUMMARY:Sampdoria 0-0 Hertha Berlin
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-lens-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051215
+DTEND;VALUE=DATE:20051216
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै5 | ✈️ | Lens 
+ 🇫🇷
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade Félix-Boll
+ aert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051215-lens-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051215T194500Z
+DTEND:20051215T213000Z
+SUMMARY:Lens 2-1 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade Félix-Bollaert\, Lens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sampdoria-aab-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  🏟️ | AaB
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sampdoria-aab@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Sampdoria 2-2 AaB
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-aab-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  ✈️ | AaB
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Aalborg Stadion\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-aab-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:AaB 0-0 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Aalborg Stadion\, Aalborg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-sampdoria-kaunas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  🏟️ | Kaunas
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-sampdoria-kaunas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T184500Z
+DTEND:20080918T203000Z
+SUMMARY:Sampdoria 5-0 Kaunas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-kaunas-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:SAMPDORIA | यूरोपा लीग | पहला दौर |
+  ✈️ | Kaunas
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: S. Darius and S. 
+ Girėnas Stadium\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-kaunas-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T160000Z
+DTEND:20081002T174500Z
+SUMMARY:Kaunas 1-2 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:S. Darius and S. Girėnas Stadium\, Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-partizan-belgrade-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081023
+DTEND;VALUE=DATE:20081024
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै1 | ✈️ | Parti
+ zan Belgrade
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Partizan Stadium\
+ , Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-partizan-belgrade-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081023T190000Z
+DTEND:20081023T204500Z
+SUMMARY:Partizan Belgrade 1-2 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-sampdoria-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081127
+DTEND;VALUE=DATE:20081128
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै3 | 🏟️ | VfB 
+ Stuttgart 🇩🇪
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-sampdoria-vfb-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081127T194500Z
+DTEND:20081127T213000Z
+SUMMARY:Sampdoria 1-1 VfB Stuttgart
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081203-standard-liege-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081203
+DTEND;VALUE=DATE:20081204
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै4 | ✈️ | Stand
+ ard Liège
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade Maurice Duf
+ rasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081203-standard-liege-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081203T194500Z
+DTEND:20081203T213000Z
+SUMMARY:Standard Liège 3-0 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-sampdoria-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081218
+DTEND;VALUE=DATE:20081219
+SUMMARY:SAMPDORIA | यूरोपा लीग | मै5 | 🏟️ | Sevi
+ lla FC
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-sampdoria-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081218T194500Z
+DTEND:20081218T213000Z
+SUMMARY:Sampdoria 1-0 Sevilla FC
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-sampdoria-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090218
+DTEND;VALUE=DATE:20090219
+SUMMARY:SAMPDORIA | यूरोपा लीग | राउंड ऑफ
+ ़ 32 | 🏟️ | Metalist Kharkiv
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Luigi Ferr
+ aris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-sampdoria-metalist-kharkiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090218T194500Z
+DTEND:20090218T213000Z
+SUMMARY:Sampdoria 0-1 Metalist Kharkiv
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-metalist-kharkiv-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090226
+DTEND;VALUE=DATE:20090227
+SUMMARY:SAMPDORIA | यूरोपा लीग | राउंड ऑफ
+ ़ 32 | ✈️ | Metalist Kharkiv
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Metalist Stadium\
+ , Kharkiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-metalist-kharkiv-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090226T170000Z
+DTEND:20090226T184500Z
+SUMMARY:Metalist Kharkiv 2-0 Sampdoria
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Metalist Stadium\, Kharkiv
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-psv-sampdoria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै1 | ✈️ | PSV 
@@ -19,7 +376,7 @@ DESCRIPTION:किकऑफ़: 21:05 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-psv-sampdoria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:PSV 1-1 Sampdoria
@@ -28,7 +385,7 @@ LOCATION:Philips Stadion\, Eindhoven
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sampdoria-debrecen-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै2 | 🏟️ | Debr
@@ -39,7 +396,7 @@ DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sampdoria-debrecen@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:Sampdoria 1-0 Debrecen
@@ -48,7 +405,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-metalist-kharkiv-sampdoria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै3 | ✈️ | Metal
@@ -59,7 +416,7 @@ DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-metalist-kharkiv-sampdoria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:Metalist Kharkiv 2-1 Sampdoria
@@ -68,7 +425,7 @@ LOCATION:Metalist Stadium\, Kharkiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-sampdoria-metalist-kharkiv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै4 | 🏟️ | Meta
@@ -79,7 +436,7 @@ DESCRIPTION:किकऑफ़: 21:05 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-sampdoria-metalist-kharkiv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:Sampdoria 0-0 Metalist Kharkiv
@@ -88,7 +445,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-sampdoria-psv-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै5 | 🏟️ | PSV 
@@ -99,7 +456,7 @@ DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-sampdoria-psv@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101201T180000Z
 DTEND:20101201T194500Z
 SUMMARY:Sampdoria 1-2 PSV
@@ -108,7 +465,7 @@ LOCATION:Stadio Luigi Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-debrecen-sampdoria-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:SAMPDORIA | यूरोपा लीग | मै6 | ✈️ | Debre
@@ -119,7 +476,7 @@ DESCRIPTION:किकऑफ़: 21:05 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-debrecen-sampdoria@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101216T200500Z
 DTEND:20101216T215000Z
 SUMMARY:Debrecen 2-0 Sampdoria

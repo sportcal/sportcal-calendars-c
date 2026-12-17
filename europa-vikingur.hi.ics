@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Víkingur · यूरोपा लीग
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19810917-vikingur-bordeaux-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810917
+DTEND;VALUE=DATE:19810918
+SUMMARY:VÍKINGUR | यूरोपा लीग | पहला दौर |
+  🏟️ | Bordeaux
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810917-vikingur-bordeaux@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810917
+DTEND;VALUE=DATE:19810918
+SUMMARY:Víkingur 0-4 Bordeaux
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Víkingsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-bordeaux-vikingur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:VÍKINGUR | यूरोपा लीग | पहला दौर |
+  ✈️ | Bordeaux
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-bordeaux-vikingur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:Bordeaux 4-0 Víkingur
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+END:VCALENDAR

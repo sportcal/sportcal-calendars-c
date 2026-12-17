@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Diósgyőri VTK · यूरोपा लीग
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19790919-rapid-wien-diosgyori-vtk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:DVTK | यूरोपा लीग | पहला दौर | ✈
+ ️ | Rapid Wien
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790919-rapid-wien-diosgyori-vtk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Rapid Wien 0-1 Diósgyőri VTK
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Gerhard Hanappi Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-diosgyori-vtk-rapid-wien-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:DVTK | यूरोपा लीग | पहला दौर | 🏟
+ ️ | Rapid Wien
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-diosgyori-vtk-rapid-wien@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Diósgyőri VTK 3-2 Rapid Wien
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-dundee-united-diosgyori-vtk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:DVTK | यूरोपा लीग | दूसरा दौर | 
+ ✈️ | Dundee United
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-dundee-united-diosgyori-vtk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Dundee United 0-1 Diósgyőri VTK
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-diosgyori-vtk-dundee-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:DVTK | यूरोपा लीग | दूसरा दौर | 
+ 🏟️ | Dundee United
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-diosgyori-vtk-dundee-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Diósgyőri VTK 3-1 Dundee United
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-diosgyori-vtk-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:DVTK | यूरोपा लीग | तीसरा दौर | 
+ 🏟️ | Kaiserslautern
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-diosgyori-vtk-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:Diósgyőri VTK 0-2 Kaiserslautern
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Diósgyőri Stadion\, Miskolc
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-kaiserslautern-diosgyori-vtk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:DVTK | यूरोपा लीग | तीसरा दौर | 
+ ✈️ | Kaiserslautern
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-kaiserslautern-diosgyori-vtk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:Kaiserslautern 6-1 Diósgyőri VTK
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+END:VCALENDAR

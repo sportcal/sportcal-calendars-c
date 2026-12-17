@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Strømsgodset · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, 1. divi
- sjon\, Norwegian Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,norwegiancup
+ sjon\, Europa League\, Norwegian Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,divisjon1no,europa,norwegiancup
 BEGIN:VEVENT
 UID:cupwinnerscup-19700916-str-msgodset-nantes-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -86,6 +86,44 @@ DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
 LOCATION:Highbury\, London
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19730919-str-msgodset-leeds-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | 🏟️ | Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-str-msgodset-leeds-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Strømsgodset 1-1 Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-leeds-united-str-msgodset-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | ✈️ | Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-leeds-united-str-msgodset@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Leeds United 6-1 Strømsgodset
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19920819-str-msgodset-hapoel-petah-tikva-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19920819
@@ -122,6 +160,46 @@ DTEND:19920902T164500Z
 SUMMARY:Hapoel Petah Tikva 2-0 Strømsgodset
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:HaUrva Stadium\, Petah Tikva
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-aston-villa-str-msgodset-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 21:45 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Villa Park\,
+  Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-aston-villa-str-msgodset@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T194500Z
+DTEND:19980915T213000Z
+SUMMARY:Aston Villa 3-2 Strømsgodset
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-str-msgodset-aston-villa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Marienlyst S
+ tadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-str-msgodset-aston-villa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T170000Z
+DTEND:19980929T184500Z
+SUMMARY:Strømsgodset 0-3 Aston Villa
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Marienlyst Stadion\, Drammen
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120501-solberg-str-msgodset-dia@sportcal

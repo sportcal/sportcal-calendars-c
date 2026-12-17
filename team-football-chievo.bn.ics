@@ -1,0 +1,569 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chievo · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coppa Italia\, Europa League.
+X-SPORTCAL-COMBINED:coppa,europa
+BEGIN:VEVENT
+UID:europa-20020919-red-star-belgrade-chievo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:CHIEVO | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | ✈️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Red Star Sta
+ dium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-red-star-belgrade-chievo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T180000Z
+DTEND:20020919T194500Z
+SUMMARY:Red Star Belgrade 0-0 Chievo
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-chievo-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:CHIEVO | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | 🏟️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadio Marc'
+ Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-chievo-red-star-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T183000Z
+DTEND:20021003T201500Z
+SUMMARY:Chievo 0-2 Red Star Belgrade
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-sporting-braga-chievo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:CHIEVO | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | ✈️ | Sporting Braga 🇵🇹
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Estádio Mun
+ icipal\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-sporting-braga-chievo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T180000Z
+DTEND:20060914T194500Z
+SUMMARY:Sporting Braga 2-0 Chievo
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Estádio Municipal\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-chievo-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:CHIEVO | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadio Marc'
+ Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-chievo-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T184500Z
+DTEND:20060928T203000Z
+SUMMARY:Chievo 2-1 Sporting Braga
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101028-chievo-sassuolo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20101028
+DTEND;VALUE=DATE:20101029
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | US Sassuolo 🇮🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101028-chievo-sassuolo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20101028T130000Z
+DTEND:20101028T144500Z
+SUMMARY:Chievo 2-0 US Sassuolo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101130-chievo-novara-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20101130
+DTEND;VALUE=DATE:20101201
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Novara 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20101130-chievo-novara@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20101130T194500Z
+DTEND:20101130T213000Z
+SUMMARY:Chievo 3-0 Novara
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110112-palermo-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110112
+DTEND;VALUE=DATE:20110113
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | রাউন
+ ্ড অব 16 | ✈️ | Palermo 🇮🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Renzo Bar
+ bera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110112-palermo-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20110112T163000Z
+DTEND:20110112T181500Z
+SUMMARY:Palermo 1-0 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Renzo Barbera\, Palermo
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-chievo-livorno-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110821
+DTEND;VALUE=DATE:20110822
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Livorno 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20110821-chievo-livorno@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20110821T184500Z
+DTEND:20110821T203000Z
+SUMMARY:Chievo 1-0 Livorno
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20111123-chievo-modena-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20111123
+DTEND;VALUE=DATE:20111124
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Modena 🇮🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20111123-chievo-modena@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20111123T140000Z
+DTEND:20111123T154500Z
+SUMMARY:Chievo 3-0 Modena
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120111-udinese-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20120111
+DTEND;VALUE=DATE:20120112
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | রাউন
+ ্ড অব 16 | ✈️ | Udinese 🇮🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Friuli\, 
+ Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120111-udinese-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20120111T163000Z
+DTEND:20120111T181500Z
+SUMMARY:Udinese 1-2 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Friuli\, Udine
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120125-chievo-siena-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20120125
+DTEND;VALUE=DATE:20120126
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | কোয়
+ ার্টার-ফাইনাল | 🏟️ | Siena 🇮🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120125-chievo-siena@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20120125T163000Z
+DTEND:20120125T181500Z
+SUMMARY:Chievo 0-1 Siena
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-chievo-ascoli-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20120818
+DTEND;VALUE=DATE:20120819
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Euganeo\,
+  Padua
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20120818-chievo-ascoli@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20120818T170000Z
+DTEND:20120818T184500Z
+SUMMARY:Chievo 4-0 Ascoli
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Euganeo\, Padua
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20121128-chievo-reggina-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20121128
+DTEND;VALUE=DATE:20121129
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Reggina 🇮🇹
+DESCRIPTION:কিকঅফ: 15:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20121128-chievo-reggina@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20121128T140000Z
+DTEND:20121128T154500Z
+SUMMARY:Chievo 0-1 Reggina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-chievo-empoli-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20130817
+DTEND;VALUE=DATE:20130818
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Empoli 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Romeo Men
+ ti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20130817-chievo-empoli@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20130817T184500Z
+DTEND:20130817T203000Z
+SUMMARY:Chievo 2-0 Empoli
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Romeo Menti\, Vicenza
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20131204-chievo-reggina-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Reggina 🇮🇹
+DESCRIPTION:কিকঅফ: 17:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20131204-chievo-reggina@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131204T160000Z
+DTEND:20131204T174500Z
+SUMMARY:Chievo 4-1 Reggina
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140108-fiorentina-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20140108
+DTEND;VALUE=DATE:20140109
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | রাউন
+ ্ড অব 16 | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Artemio F
+ ranchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140108-fiorentina-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20140108T200000Z
+DTEND:20140108T214500Z
+SUMMARY:Fiorentina 2-0 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140822-pescara-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | ✈️ | Pescara 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20140822-pescara-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20140822
+DTEND;VALUE=DATE:20140823
+SUMMARY:Pescara 1-0 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Adriatico - Giovanni Cornacchia\, Pescara
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150817-chievo-salernitana-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20150817
+DTEND;VALUE=DATE:20150818
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Salernitana 🇮🇹
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20150817-chievo-salernitana@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20150817T170000Z
+DTEND:20150817T184500Z
+SUMMARY:Chievo 0-1 Salernitana
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-chievo-virtus-entella-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160813
+DTEND;VALUE=DATE:20160814
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Virtus Entella 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20160813-chievo-virtus-entella@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160813T184500Z
+DTEND:20160813T203000Z
+SUMMARY:Chievo 3-0 Virtus Entella
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20161129-chievo-novara-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161129
+DTEND;VALUE=DATE:20161130
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Novara 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20161129-chievo-novara@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161129T170000Z
+DTEND:20161129T184500Z
+SUMMARY:Chievo 3-0 Novara
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170111-fiorentina-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170111
+DTEND;VALUE=DATE:20170112
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | রাউন
+ ্ড অব 16 | ✈️ | Fiorentina 🇮🇹
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Artemio F
+ ranchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170111-fiorentina-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170111T163000Z
+DTEND:20170111T181500Z
+SUMMARY:Fiorentina 1-0 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-chievo-ascoli-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Ascoli 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20170812-chievo-ascoli@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170812
+DTEND;VALUE=DATE:20170813
+SUMMARY:Chievo 2-1 Ascoli
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20171129-chievo-hellas-verona-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171129
+DTEND;VALUE=DATE:20171130
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Hellas Verona 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20171129-chievo-hellas-verona@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171129T170000Z
+DTEND:20171129T184500Z
+SUMMARY:Chievo 1-1 Hellas Verona
+DESCRIPTION:কোপ্পা ইতালিয়া\nHellas Verona won 
+ 5–4 on penalties.
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-chievo-pescara-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180812
+DTEND;VALUE=DATE:20180813
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | 🏟️ | Pescara 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marc'Anto
+ nio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20180812-chievo-pescara@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180812T183000Z
+DTEND:20180812T201500Z
+SUMMARY:Chievo 1-0 Pescara
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20181205-chievo-cagliari-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | চতুর
+ ্থ রাউন্ড | 🏟️ | Cagliari 🇮🇹
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20181205-chievo-cagliari@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181205T194500Z
+DTEND:20181205T213000Z
+SUMMARY:Chievo 1-2 Cagliari
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-chievo-ravenna-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | দ্বি
+ তীয় রাউন্ড | 🏟️ | Ravenna 🇮🇹
+DESCRIPTION:কোপ্পা ইতালিয়া\nস্টেডি
+ য়াম: Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190811-chievo-ravenna@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190811
+DTEND;VALUE=DATE:20190812
+SUMMARY:Chievo 1-1 Ravenna
+DESCRIPTION:কোপ্পা ইতালিয়া\nChievo won 3–1 o
+ n penalties.
+LOCATION:Stadio Marc'Antonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-cagliari-chievo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190818
+DTEND;VALUE=DATE:20190819
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | তৃতী
+ য় রাউন্ড | ✈️ | Cagliari 🇮🇹
+DESCRIPTION:কিকঅফ: 20:30 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Sardegna Arena\,
+  Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20190818-cagliari-chievo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190818T183000Z
+DTEND:20190818T201500Z
+SUMMARY:Cagliari 2-1 Chievo
+DESCRIPTION:কোপ্পা ইতালিয়া
+LOCATION:Sardegna Arena\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-chievo-catanzaro-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20200930
+DTEND;VALUE=DATE:20201001
+SUMMARY:CHIEVO | কোপ্পা ইতালিয়া | দ্বি
+ তীয় রাউন্ড | 🏟️ | Catanzaro 🇮🇹
+DESCRIPTION:কিকঅফ: 18:00 (Europe/Madrid) · কোপ্পা 
+ ইতালিয়া\nস্টেডিয়াম: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:coppa-20200930-chievo-catanzaro@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20200930T160000Z
+DTEND:20200930T174500Z
+SUMMARY:Chievo 1-1 Catanzaro
+DESCRIPTION:কোপ্পা ইতালিয়া\nCatanzaro won 7–
+ 6 on penalties.
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+END:VCALENDAR

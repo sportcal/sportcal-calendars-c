@@ -1,0 +1,299 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Genoa · Europa League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19910919-real-oviedo-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910919
+DTEND;VALUE=DATE:19910920
+SUMMARY:GENOA | Europa League | Vòng thứ nhất | ✈️ | Real Oviedo
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Estadio Carlos Tartiere\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910919-real-oviedo-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910919T183000Z
+DTEND:19910919T201500Z
+SUMMARY:Real Oviedo 1-0 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Estadio Carlos Tartiere\, Oviedo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911003-fc-genoa-real-oviedo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911003
+DTEND;VALUE=DATE:19911004
+SUMMARY:GENOA | Europa League | Vòng thứ nhất | 🏟️ | Real Oviedo
+DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911003-fc-genoa-real-oviedo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911003T183000Z
+DTEND:19911003T201500Z
+SUMMARY:FC Genoa 3-1 Real Oviedo
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911023-fc-genoa-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:GENOA | Europa League | Vòng thứ hai | 🏟️ | Dinamo Bucureș
+ ti
+DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911023-fc-genoa-dinamo-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911023T183000Z
+DTEND:19911023T201500Z
+SUMMARY:FC Genoa 3-1 Dinamo București
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-dinamo-bucuresti-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:GENOA | Europa League | Vòng thứ hai | ✈️ | Dinamo Bucureșt
+ i
+DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911106-dinamo-bucuresti-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911106T113000Z
+DTEND:19911106T131500Z
+SUMMARY:Dinamo București 2-2 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-fcsb-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911127
+DTEND;VALUE=DATE:19911128
+SUMMARY:GENOA | Europa League | Vòng thứ ba | ✈️ | FCSB
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911127-fcsb-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911127T170000Z
+DTEND:19911127T184500Z
+SUMMARY:FCSB 0-1 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911211-fc-genoa-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911211
+DTEND;VALUE=DATE:19911212
+SUMMARY:GENOA | Europa League | Vòng thứ ba | 🏟️ | FCSB
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911211-fc-genoa-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911211T170000Z
+DTEND:19911211T184500Z
+SUMMARY:FC Genoa 1-0 FCSB
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920304-fc-genoa-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920304
+DTEND;VALUE=DATE:19920305
+SUMMARY:GENOA | Europa League | Tứ kết | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920304-fc-genoa-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920304T193000Z
+DTEND:19920304T211500Z
+SUMMARY:FC Genoa 2-0 Liverpool
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920318-liverpool-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920318
+DTEND;VALUE=DATE:19920319
+SUMMARY:GENOA | Europa League | Tứ kết | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:10 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920318-liverpool-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920318T191000Z
+DTEND:19920318T205500Z
+SUMMARY:Liverpool 1-2 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920401-fc-genoa-ajax-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920401
+DTEND;VALUE=DATE:19920402
+SUMMARY:GENOA | Europa League | Bán kết | 🏟️ | Ajax 🇳🇱
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920401-fc-genoa-ajax@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920401T160000Z
+DTEND:19920401T174500Z
+SUMMARY:FC Genoa 2-3 Ajax
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920415-ajax-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920415
+DTEND;VALUE=DATE:19920416
+SUMMARY:GENOA | Europa League | Bán kết | ✈️ | Ajax 🇳🇱
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920415-ajax-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920415T170000Z
+DTEND:19920415T184500Z
+SUMMARY:Ajax 1-1 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-fc-genoa-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090917
+DTEND;VALUE=DATE:20090918
+SUMMARY:GENOA | Europa League | V1 | 🏟️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090917-fc-genoa-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090917T170000Z
+DTEND:20090917T184500Z
+SUMMARY:FC Genoa 2-0 SK Slavia Praha
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-valencia-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091001
+DTEND;VALUE=DATE:20091002
+SUMMARY:GENOA | Europa League | V2 | ✈️ | Valencia
+DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091001-valencia-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091001T190500Z
+DTEND:20091001T205000Z
+SUMMARY:Valencia 3-2 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-lille-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091022
+DTEND;VALUE=DATE:20091023
+SUMMARY:GENOA | Europa League | V3 | ✈️ | Lille 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadium Lille-Metropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091022-lille-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091022T190500Z
+DTEND:20091022T205000Z
+SUMMARY:Lille 3-0 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadium Lille-Metropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fc-genoa-lille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091105
+DTEND;VALUE=DATE:20091106
+SUMMARY:GENOA | Europa League | V4 | 🏟️ | Lille 🇫🇷
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091105-fc-genoa-lille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091105T180000Z
+DTEND:20091105T194500Z
+SUMMARY:FC Genoa 3-2 Lille
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-sk-slavia-praha-fc-genoa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091202
+DTEND;VALUE=DATE:20091203
+SUMMARY:GENOA | Europa League | V5 | ✈️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Synot Tip Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091202-sk-slavia-praha-fc-genoa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091202T200500Z
+DTEND:20091202T215000Z
+SUMMARY:SK Slavia Praha 0-0 FC Genoa
+DESCRIPTION:UEFA Europa League
+LOCATION:Synot Tip Arena\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fc-genoa-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20091217
+DTEND;VALUE=DATE:20091218
+SUMMARY:GENOA | Europa League | V6 | 🏟️ | Valencia
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20091217-fc-genoa-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20091217T180000Z
+DTEND:20091217T194500Z
+SUMMARY:FC Genoa 1-2 Valencia
+DESCRIPTION:UEFA Europa League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+END:VCALENDAR

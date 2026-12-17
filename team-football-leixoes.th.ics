@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Leixões · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Fairs Cup\, Liga Po
- rtugal 2\, Taça da Liga\, Taça de Portugal.
-X-SPORTCAL-COMBINED:cupwinnerscup,fairscup,ligaportugal2,tacadaliga,tacadep
- ortugal
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Europa League\, Fai
+ rs Cup\, Liga Portugal 2\, Taça da Liga\, Taça de Portugal.
+X-SPORTCAL-COMBINED:cupwinnerscup,europa,fairscup,ligaportugal2,tacadaliga,
+ tacadeportugal
 BEGIN:VEVENT
 UID:cupwinnerscup-19610907-la-chaux-de-fonds-leixoes-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -124,7 +124,7 @@ LOCATION:Stadion der Freundschaft\, Gera
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-leixoes-celtic-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:LEIXÕES | Fairs Cup | รอบแรก | 🏟️ | Celtic 🇬
@@ -134,7 +134,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Estádio do Mar\, Matosin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-leixoes-celtic@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:Leixões 1-1 Celtic
@@ -143,7 +143,7 @@ LOCATION:Estádio do Mar\, Matosinhos
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641007-celtic-leixoes-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641007
 DTEND;VALUE=DATE:19641008
 SUMMARY:LEIXÕES | Fairs Cup | รอบแรก | ✈️ | Celtic 🇬
@@ -152,7 +152,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641007-celtic-leixoes@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641007
 DTEND;VALUE=DATE:19641008
 SUMMARY:Celtic 3-0 Leixões
@@ -161,7 +161,7 @@ LOCATION:Celtic Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680919-leixoes-arges-pitesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680919
 DTEND;VALUE=DATE:19680920
 SUMMARY:LEIXÕES | Fairs Cup | รอบแรก | 🏟️ | Argeș Piteș
@@ -171,7 +171,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Estádio das Antas\, Port
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680919-leixoes-arges-pitesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680919
 DTEND;VALUE=DATE:19680920
 SUMMARY:Leixões 1-1 Argeș Pitești
@@ -180,7 +180,7 @@ LOCATION:Estádio das Antas\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-arges-pitesti-leixoes-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:LEIXÕES | Fairs Cup | รอบแรก | ✈️ | Argeș Piteșt
@@ -190,12 +190,52 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Stadionul 1 Mai\, Piteșt
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-arges-pitesti-leixoes@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Argeș Pitești 0-0 Leixões
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Stadionul 1 Mai\, Pitești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020917-leixoes-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020917
+DTEND;VALUE=DATE:20020918
+SUMMARY:LEIXÕES | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | PAOK 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio do Mar\, Matosi
+ nhos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020917-leixoes-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020917T160000Z
+DTEND:20020917T174500Z
+SUMMARY:Leixões 2-1 PAOK
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio do Mar\, Matosinhos
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-paok-leixoes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:LEIXÕES | ยูโรปาลีก | รอบแรก | ✈
+ ️ | PAOK 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Toumba Stadium\, Thessal
+ oniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-paok-leixoes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T160000Z
+DTEND:20021003T174500Z
+SUMMARY:PAOK 4-1 Leixões
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadaliga-20140108-gil-vicente-leixoes-dia@sportcal

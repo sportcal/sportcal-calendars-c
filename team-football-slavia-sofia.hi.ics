@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Slavia Sofia · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
- Cup Winners' Cup\, Fairs Cup\, First League.
-X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,cupwinnerscup,fairscup,f
- irstleaguebg
+ Cup Winners' Cup\, Europa League\, Fairs Cup\, First League.
+X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,cupwinnerscup,europa,fai
+ rscup,firstleaguebg
 BEGIN:VEVENT
 UID:cupwinnerscup-19631002-mtk-budapest-slavia-sofia-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -295,7 +295,7 @@ LOCATION:Ibrox Stadium\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680917-slavia-sofia-aberdeen-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680917
 DTEND;VALUE=DATE:19680918
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | 🏟️ | Aberd
@@ -304,7 +304,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680917-slavia-sofia-aberdeen@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680917
 DTEND;VALUE=DATE:19680918
 SUMMARY:Slavia Sofia 0-0 Aberdeen
@@ -312,7 +312,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-aberdeen-slavia-sofia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | ✈️ | Aberde
@@ -321,7 +321,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-aberdeen-slavia-sofia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Aberdeen 2-0 Slavia Sofia
@@ -329,7 +329,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-slavia-sofia-valencia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | 🏟️ | Valen
@@ -339,7 +339,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Stadion Slavi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-slavia-sofia-valencia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:Slavia Sofia 2-0 Valencia
@@ -348,7 +348,7 @@ LOCATION:Stadion Slavia\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-valencia-slavia-sofia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | ✈️ | Valenc
@@ -358,7 +358,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Estadio Luis
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-valencia-slavia-sofia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Valencia 1-1 Slavia Sofia
@@ -367,7 +367,7 @@ LOCATION:Estadio Luis Casanova\, Valencia
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691119-kilmarnock-slavia-sofia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691119
 DTEND;VALUE=DATE:19691120
 SUMMARY:SLAVIA SOFIA | Fairs Cup | दूसरा दौर | ✈️ | Kil
@@ -376,7 +376,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691119-kilmarnock-slavia-sofia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691119
 DTEND;VALUE=DATE:19691120
 SUMMARY:Kilmarnock 4-1 Slavia Sofia
@@ -384,7 +384,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-slavia-sofia-kilmarnock-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:SLAVIA SOFIA | Fairs Cup | दूसरा दौर | 🏟️ | Ki
@@ -393,7 +393,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-slavia-sofia-kilmarnock@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:Slavia Sofia 2-0 Kilmarnock
@@ -401,7 +401,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-hajduk-split-slavia-sofia-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | ✈️ | Hajduk
@@ -411,7 +411,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Plinara Stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-hajduk-split-slavia-sofia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Hajduk Split 3-0 Slavia Sofia
@@ -420,7 +420,7 @@ LOCATION:Plinara Stadion\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-slavia-sofia-hajduk-split-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:SLAVIA SOFIA | Fairs Cup | पहला दौर | 🏟️ | Hajdu
@@ -429,11 +429,286 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-slavia-sofia-hajduk-split@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Slavia Sofia 1-0 Hajduk Split
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-dinamo-tbilisi-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | ✈️ | Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-dinamo-tbilisi-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Dinamo Tbilisi 4-1 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lenin Dinamo Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-slavia-sofia-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-slavia-sofia-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Slavia Sofia 2-0 Dinamo Tbilisi
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820914-slavia-sofia-sarajevo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820914
+DTEND;VALUE=DATE:19820915
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Sarajevo
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Ovcha Kupel Stadi
+ um\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820914-slavia-sofia-sarajevo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820914T153000Z
+DTEND:19820914T171500Z
+SUMMARY:Slavia Sofia 2-2 Sarajevo
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Ovcha Kupel Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-sarajevo-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | ✈️ | Sarajevo
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadion Koševo\,
+  Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-sarajevo-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T133000Z
+DTEND:19820929T151500Z
+SUMMARY:Sarajevo 4-2 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion Koševo\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-partizan-belgrade-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | ✈️ | Partizan Belgrade
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-partizan-belgrade-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Partizan Belgrade 5-0 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion JNA\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-slavia-sofia-partizan-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Partizan Belgrade
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadion Slavia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-slavia-sofia-partizan-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Slavia Sofia 0-5 Partizan Belgrade
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion Slavia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-slavia-sofia-omonia-nicosia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | 🏟️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadion Slavia\, 
+ Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-slavia-sofia-omonia-nicosia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T170000Z
+DTEND:19900919T184500Z
+SUMMARY:Slavia Sofia 2-1 Omonia Nicosia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadion Slavia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-omonia-nicosia-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Makario Stadium\,
+  Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-omonia-nicosia-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Omonia Nicosia 4-2 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-slavia-sofia-ca-osasuna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910917
+DTEND;VALUE=DATE:19910918
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | 🏟️ | CA Osasuna
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Vasil Levski Nati
+ onal Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910917-slavia-sofia-ca-osasuna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910917T190000Z
+DTEND:19910917T204500Z
+SUMMARY:Slavia Sofia 1-0 CA Osasuna
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-ca-osasuna-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | पहला दौ
+ र | ✈️ | CA Osasuna
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estadio El Sadar\
+ , Pamplona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911002-ca-osasuna-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911002T170000Z
+DTEND:19911002T184500Z
+SUMMARY:CA Osasuna 4-0 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estadio El Sadar\, Pamplona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-slavia-sofia-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | प्रारंभ
+ िक दौर | 🏟️ | Olympiakos Piraeus 🇬🇷
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Vasil Levski Nati
+ onal Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-slavia-sofia-olympiakos-piraeus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T163000Z
+DTEND:19950808T181500Z
+SUMMARY:Slavia Sofia 0-2 Olympiakos Piraeus
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-olympiakos-piraeus-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | प्रारंभ
+ िक दौर | ✈️ | Olympiakos Piraeus 🇬🇷
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: O.A.K.A.\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-olympiakos-piraeus-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T180000Z
+DTEND:19950822T194500Z
+SUMMARY:Olympiakos Piraeus 1-0 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:O.A.K.A.\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-slavia-sofia-inkaras-kaunas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | प्रारंभ
+ िक दौर | 🏟️ | Inkaras Kaunas
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Slavia Stadion\, 
+ Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-slavia-sofia-inkaras-kaunas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T153000Z
+DTEND:19960717T171500Z
+SUMMARY:Slavia Sofia 4-3 Inkaras Kaunas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Slavia Stadion\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-inkaras-kaunas-slavia-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:SLAVIA SOFIA | यूरोपा लीग | प्रारंभ
+ िक दौर | ✈️ | Inkaras Kaunas
+DESCRIPTION:किकऑफ़: 17:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Inkaras Stadium\,
+  Kaunas
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-inkaras-kaunas-slavia-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T153000Z
+DTEND:19960724T171500Z
+SUMMARY:Inkaras Kaunas 1-1 Slavia Sofia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Inkaras Stadium\, Kaunas
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101120-ludogorets-razgrad-slavia-sofia-dia@sportcal

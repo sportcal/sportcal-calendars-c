@@ -165,6 +165,44 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Praterstadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19740918-besiktas-steagul-rosu-brasov-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Steagul Roșu Brașov
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: İn
+ önü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-besiktas-steagul-rosu-brasov@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Beşiktaş 2-0 Steagul Roșu Brașov
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-steagul-rosu-brasov-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Steagul Roșu Brașov
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ionul Tineretului\, Brașov
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-steagul-rosu-brasov-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Steagul Roșu Brașov 3-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Tineretului\, Brașov
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19820915-aston-villa-besiktas-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19820915
@@ -201,6 +239,44 @@ DTEND;VALUE=DATE:19820930
 SUMMARY:Beşiktaş 0-0 Aston Villa
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:İnönü Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-athletic-bilbao-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Athletic Club 🇪🇸
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Esta
+ dio de San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-athletic-bilbao-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Athletic Club 4-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estadio de San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851003-besiktas-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851003
+DTEND;VALUE=DATE:19851004
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Athletic Club 🇪🇸
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: BJK 
+ İnönü Stadyumu\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851003-besiktas-athletic-bilbao@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851003
+DTEND;VALUE=DATE:19851004
+SUMMARY:Beşiktaş 0-1 Athletic Club
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadyumu\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19860917-besiktas-dinamo-tirana-dia@sportcal
@@ -281,6 +357,82 @@ DTEND:19870318T194500Z
 SUMMARY:Dynamo Kyiv 2-0 Beşiktaş
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Republican Stadium\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-besiktas-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Inter 🇮🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: İn
+ önü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-besiktas-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Beşiktaş 0-0 Inter
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-inter-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Inter 🇮🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: San 
+ Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-inter-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Inter 3-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-besiktas-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: İn
+ önü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-besiktas-dinamo-zagreb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Beşiktaş 1-0 Dinamo Zagreb
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dinamo-zagreb-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ion Maksimir\, Zagreb
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dinamo-zagreb-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Dinamo Zagreb 2-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19890913-besiktas-borussia-dortmund-dia@sportcal
@@ -591,6 +743,126 @@ DTEND:19941103T211500Z
 SUMMARY:Auxerre 2-0 Beşiktaş
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-molenbeek-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Molenbeek
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Edmond Machtens\, 
+ Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-molenbeek-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960910T184500Z
+DTEND:19960910T203000Z
+SUMMARY:Molenbeek 0-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Edmond Machtens\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-besiktas-molenbeek-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Molenbeek
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-besiktas-molenbeek@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960924T173000Z
+DTEND:19960924T191500Z
+SUMMARY:Beşiktaş 3-0 Molenbeek
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-legia-warszawa-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961015
+DTEND;VALUE=DATE:19961016
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Legia Warszawa
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Polish Army Stadium\, Wa
+ rsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961015-legia-warszawa-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961015T170000Z
+DTEND:19961015T184500Z
+SUMMARY:Legia Warszawa 1-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Polish Army Stadium\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-besiktas-legia-warszawa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961029
+DTEND;VALUE=DATE:19961030
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Legia Warszawa
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961029-besiktas-legia-warszawa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961029T190000Z
+DTEND:19961029T204500Z
+SUMMARY:Beşiktaş 2-1 Legia Warszawa
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961119-valencia-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961119
+DTEND;VALUE=DATE:19961120
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Valencia
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estadio de Mestalla\, Va
+ lencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961119-valencia-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961119T203000Z
+DTEND:19961119T221500Z
+SUMMARY:Valencia 3-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estadio de Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961203-besiktas-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19961203
+DTEND;VALUE=DATE:19961204
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Valencia
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19961203-besiktas-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19961203T180000Z
+DTEND:19961203T194500Z
+SUMMARY:Beşiktaş 2-2 Valencia
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19970917-bayern-munchen-besiktas-dia@sportcal
@@ -909,6 +1181,204 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Estadi del FC Barcelona\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20020919-besiktas-sarajevo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Sarajevo
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-besiktas-sarajevo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T164500Z
+DTEND:20020919T183000Z
+SUMMARY:Beşiktaş 2-2 Sarajevo
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-sarajevo-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Sarajevo
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Koševo Stadium\, Saraje
+ vo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-sarajevo-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T170000Z
+DTEND:20021003T184500Z
+SUMMARY:Sarajevo 0-5 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Koševo Stadium\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-deportivo-alaves-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021031
+DTEND;VALUE=DATE:20021101
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Deportivo Alavés
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Mendizorrotza Stadium\, 
+ Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021031-deportivo-alaves-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021031T194500Z
+DTEND:20021031T213000Z
+SUMMARY:Deportivo Alavés 1-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mendizorrotza Stadium\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-besiktas-deportivo-alaves-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021114
+DTEND;VALUE=DATE:20021115
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Deportivo Alavés
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021114-besiktas-deportivo-alaves@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021114T173000Z
+DTEND:20021114T191500Z
+SUMMARY:Beşiktaş 1-0 Deportivo Alavés
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-besiktas-dynamo-kyiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021128
+DTEND;VALUE=DATE:20021129
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Dynamo Kyiv
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021128-besiktas-dynamo-kyiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021128T190000Z
+DTEND:20021128T204500Z
+SUMMARY:Beşiktaş 3-1 Dynamo Kyiv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-dynamo-kyiv-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021212
+DTEND;VALUE=DATE:20021213
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Dynamo Kyiv
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Olimpiyskiy NSC\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021212-dynamo-kyiv-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021212T180000Z
+DTEND:20021212T194500Z
+SUMMARY:Dynamo Kyiv 0-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Olimpiyskiy NSC\, Kyiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030220-sk-slavia-praha-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030220
+DTEND;VALUE=DATE:20030221
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สี
+ ่ | ✈️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadion Evžena Rošick
+ ého\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030220-sk-slavia-praha-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030220T190000Z
+DTEND:20030220T204500Z
+SUMMARY:SK Slavia Praha 1-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Evžena Rošického\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030227-besiktas-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030227
+DTEND;VALUE=DATE:20030228
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สี
+ ่ | 🏟️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030227-besiktas-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030227T173000Z
+DTEND:20030227T191500Z
+SUMMARY:Beşiktaş 4-2 SK Slavia Praha
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030313-s-s-lazio-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030313
+DTEND;VALUE=DATE:20030314
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | ✈️ | S.S. Lazio
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030313-s-s-lazio-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030313T200000Z
+DTEND:20030313T214500Z
+SUMMARY:S.S. Lazio 1-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030320-besiktas-s-s-lazio-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030320
+DTEND;VALUE=DATE:20030321
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | 🏟️ | S.S. Lazio
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: İnönü Stadium\, Istan
+ bul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030320-besiktas-s-s-lazio@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030320T190000Z
+DTEND:20030320T204500Z
+SUMMARY:Beşiktaş 1-2 S.S. Lazio
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20030916-besiktas-s-s-lazio-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20030916
@@ -1029,6 +1499,403 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Arena AufSchalke\, Gelsenkirchen\, Germany
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20040226-valencia-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040226
+DTEND;VALUE=DATE:20040227
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Valencia
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Mestalla Stadium\, Valen
+ cia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040226-valencia-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040226T203000Z
+DTEND:20040226T221500Z
+SUMMARY:Valencia 3-2 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mestalla Stadium\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-besiktas-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040303
+DTEND;VALUE=DATE:20040304
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Valencia
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-besiktas-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040303T183000Z
+DTEND:20040303T201500Z
+SUMMARY:Beşiktaş 0-2 Valencia
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-bod-glimt-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-bod-glimt-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T190000Z
+DTEND:20040916T204500Z
+SUMMARY:Bodø/Glimt 1-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Aspmyra Stadion\, Bodø
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-besiktas-bod-glimt-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Bodø/Glimt 🇳🇴
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-besiktas-bod-glimt@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T173000Z
+DTEND:20040930T191500Z
+SUMMARY:Beşiktaş 1-0 Bodø/Glimt
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-besiktas-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | 🏟️ | A
+ thletic Club 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-besiktas-athletic-bilbao@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041104T183000Z
+DTEND:20041104T201500Z
+SUMMARY:Beşiktaş 3-1 Athletic Club
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fcsb-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | ✈️ | FC
+ SB
+DESCRIPTION:เริ่มแข่ง: 19:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadionul Steaua\, Bucha
+ rest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fcsb-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T181500Z
+DTEND:20041125T200000Z
+SUMMARY:FCSB 2-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-besiktas-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041201
+DTEND;VALUE=DATE:20041202
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | S
+ tandard Liège
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-besiktas-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041201T194500Z
+DTEND:20041201T213000Z
+SUMMARY:Beşiktaş 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-parma-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041216
+DTEND;VALUE=DATE:20041217
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | Pa
+ rma
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadio Ennio Tardini\, P
+ arma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-parma-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041216T194500Z
+DTEND:20041216T213000Z
+SUMMARY:Parma 3-2 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadio Ennio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-besiktas-malmo-ff-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Malmö FF 🇸🇪
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-besiktas-malmo-ff@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T170000Z
+DTEND:20050915T184500Z
+SUMMARY:Beşiktaş 0-1 Malmö FF
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-malmo-ff-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Malmö FF 🇸🇪
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-malmo-ff-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T183000Z
+DTEND:20050929T201500Z
+SUMMARY:Malmö FF 1-4 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Malmö Stadion\, Malmö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-besiktas-bolton-wanderers-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | B
+ olton Wanderers FC
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-besiktas-bolton-wanderers-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T184500Z
+DTEND:20051020T203000Z
+SUMMARY:Beşiktaş 1-1 Bolton Wanderers FC
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sevilla-fc-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | Se
+ villa FC
+DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estadio Ramón Sánchez 
+ Pizjuán\, Sevilla
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-sevilla-fc-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T203000Z
+DTEND:20051103T221500Z
+SUMMARY:Sevilla FC 3-0 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estadio Ramón Sánchez Pizjuán\, Sevilla
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-besiktas-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051201
+DTEND;VALUE=DATE:20051202
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | Z
+ enit Saint Petersburg
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051201-besiktas-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051201T194500Z
+DTEND:20051201T213000Z
+SUMMARY:Beşiktaş 1-1 Zenit Saint Petersburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-vitoria-guimaraes-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | Vi
+ tória Guimarães
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio D. Afonso Henri
+ ques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-vitoria-guimaraes-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051214T194500Z
+DTEND:20051214T213000Z
+SUMMARY:Vitória Guimarães 1-3 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-besiktas-cska-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | CSKA Sofia 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-besiktas-cska-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T164500Z
+DTEND:20060914T183000Z
+SUMMARY:Beşiktaş 2-0 CSKA Sofia
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-cska-sofia-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | CSKA Sofia 🇧🇬
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Balgarska Armia Stadium\
+ , Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-cska-sofia-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T163000Z
+DTEND:20060928T181500Z
+SUMMARY:CSKA Sofia 2-2 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Balgarska Armia Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-besiktas-tottenham-hotspur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061019
+DTEND;VALUE=DATE:20061020
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | T
+ ottenham Hotspur
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061019-besiktas-tottenham-hotspur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061019T170000Z
+DTEND:20061019T184500Z
+SUMMARY:Beşiktaş 0-2 Tottenham Hotspur
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-dinamo-bucuresti-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061102
+DTEND;VALUE=DATE:20061103
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | Di
+ namo București
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadionul Dinamo\, Bucha
+ rest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061102-dinamo-bucuresti-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061102T183000Z
+DTEND:20061102T201500Z
+SUMMARY:Dinamo București 2-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Dinamo\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061129-besiktas-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061129
+DTEND;VALUE=DATE:20061130
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | C
+ lub Brugge KV 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061129-besiktas-club-brugge-kv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061129T194500Z
+DTEND:20061129T213000Z
+SUMMARY:Beşiktaş 2-1 Club Brugge KV
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061214-bayer-leverkusen-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20061214
+DTEND;VALUE=DATE:20061215
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | Ba
+ yer Leverkusen 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20061214-bayer-leverkusen-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20061214T194500Z
+DTEND:20061214T213000Z
+SUMMARY:Bayer Leverkusen 2-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20070918-olympique-marseille-besiktas-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20070918
@@ -1147,6 +2014,46 @@ DTEND:20071211T223000Z
 SUMMARY:FC Porto 2-0 Beşiktaş
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Estádio do Dragão\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-besiktas-metalist-kharkiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | 
+ 🏟️ | Metalist Kharkiv
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-besiktas-metalist-kharkiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T173000Z
+DTEND:20080918T191500Z
+SUMMARY:Beşiktaş 1-0 Metalist Kharkiv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-metalist-kharkiv-besiktas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Metalist Kharkiv
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Metalist Stadium\, Khark
+ iv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-metalist-kharkiv-besiktas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T170000Z
+DTEND:20081002T184500Z
+SUMMARY:Metalist Kharkiv 4-1 Beşiktaş
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Metalist Stadium\, Kharkiv
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20090915-besiktas-manchester-united-dia@sportcal
@@ -1270,7 +2177,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-besiktas-cska-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | C
@@ -1281,7 +2188,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-besiktas-cska-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T190500Z
 DTEND:20100916T205000Z
 SUMMARY:Beşiktaş 1-0 CSKA Sofia
@@ -1290,7 +2197,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-rapid-wien-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | Ra
@@ -1301,7 +2208,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-rapid-wien-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T170000Z
 DTEND:20100930T184500Z
 SUMMARY:Rapid Wien 1-2 Beşiktaş
@@ -1310,7 +2217,7 @@ LOCATION:Ernst-Happel-Stadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-besiktas-fc-porto-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | 🏟️ | F
@@ -1321,7 +2228,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-besiktas-fc-porto@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T170000Z
 DTEND:20101021T184500Z
 SUMMARY:Beşiktaş 1-3 FC Porto
@@ -1330,7 +2237,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-fc-porto-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | ✈️ | FC
@@ -1341,7 +2248,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-fc-porto-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T200500Z
 DTEND:20101104T215000Z
 SUMMARY:FC Porto 1-1 Beşiktaş
@@ -1350,7 +2257,7 @@ LOCATION:Estádio do Dragão\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-cska-sofia-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101202
 DTEND;VALUE=DATE:20101203
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | CS
@@ -1361,7 +2268,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101202-cska-sofia-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101202T180000Z
 DTEND:20101202T194500Z
 SUMMARY:CSKA Sofia 1-2 Beşiktaş
@@ -1370,7 +2277,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-besiktas-rapid-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101215
 DTEND;VALUE=DATE:20101216
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | 🏟️ | R
@@ -1381,7 +2288,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101215-besiktas-rapid-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101215T200500Z
 DTEND:20101215T215000Z
 SUMMARY:Beşiktaş 2-0 Rapid Wien
@@ -1390,7 +2297,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-besiktas-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110217
 DTEND;VALUE=DATE:20110218
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1401,7 +2308,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110217-besiktas-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110217T180000Z
 DTEND:20110217T194500Z
 SUMMARY:Beşiktaş 1-4 Dynamo Kyiv
@@ -1410,7 +2317,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-dynamo-kyiv-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110224
 DTEND;VALUE=DATE:20110225
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1421,7 +2328,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110224-dynamo-kyiv-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110224T200500Z
 DTEND:20110224T215000Z
 SUMMARY:Dynamo Kyiv 4-0 Beşiktaş
@@ -1430,7 +2337,7 @@ LOCATION:Lobanovsky Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-besiktas-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | M
@@ -1441,7 +2348,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-besiktas-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:Beşiktaş 5-1 Maccabi Tel Aviv
@@ -1450,7 +2357,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-stoke-city-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | St
@@ -1461,7 +2368,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-stoke-city-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:Stoke City 2-1 Beşiktaş
@@ -1470,7 +2377,7 @@ LOCATION:Britannia Stadium\, Stoke-on-Trent
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-dynamo-kyiv-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | ✈️ | Dy
@@ -1481,7 +2388,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-dynamo-kyiv-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:Dynamo Kyiv 1-0 Beşiktaş
@@ -1490,7 +2397,7 @@ LOCATION:Valeriy Lobanovskyi Dynamo Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-besiktas-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | D
@@ -1501,7 +2408,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-besiktas-dynamo-kyiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Beşiktaş 1-0 Dynamo Kyiv
@@ -1510,7 +2417,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-maccabi-tel-aviv-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111201
 DTEND;VALUE=DATE:20111202
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | Ma
@@ -1521,7 +2428,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111201-maccabi-tel-aviv-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111201T200500Z
 DTEND:20111201T215000Z
 SUMMARY:Maccabi Tel Aviv 2-3 Beşiktaş
@@ -1530,7 +2437,7 @@ LOCATION:Bloomfield Stadium\, Tel Aviv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-besiktas-stoke-city-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111214
 DTEND;VALUE=DATE:20111215
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | 🏟️ | S
@@ -1541,7 +2448,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111214-besiktas-stoke-city@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111214T180000Z
 DTEND:20111214T194500Z
 SUMMARY:Beşiktaş 3-1 Stoke City
@@ -1550,7 +2457,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120214-sporting-braga-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120214
 DTEND;VALUE=DATE:20120215
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1561,7 +2468,7 @@ DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120214-sporting-braga-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120214T173000Z
 DTEND:20120214T191500Z
 SUMMARY:Sporting Braga 0-2 Beşiktaş
@@ -1570,7 +2477,7 @@ LOCATION:Estádio Municipal de Braga\, Braga
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-besiktas-sporting-braga-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1581,7 +2488,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-besiktas-sporting-braga@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120223T200500Z
 DTEND:20120223T215000Z
 SUMMARY:Beşiktaş 0-1 Sporting Braga
@@ -1590,7 +2497,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-atletico-madrid-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120308
 DTEND;VALUE=DATE:20120309
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -1601,7 +2508,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-atletico-madrid-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120308T180000Z
 DTEND:20120308T194500Z
 SUMMARY:Atlético de Madrid 3-1 Beşiktaş
@@ -1610,7 +2517,7 @@ LOCATION:Vicente Calderón Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-besiktas-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120315
 DTEND;VALUE=DATE:20120316
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -1621,7 +2528,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-besiktas-atletico-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120315T200500Z
 DTEND:20120315T215000Z
 SUMMARY:Beşiktaş 0-3 Atlético de Madrid
@@ -1630,7 +2537,7 @@ LOCATION:BJK İnönü Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-besiktas-asteras-tripolis-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | A
@@ -1641,7 +2548,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-besiktas-asteras-tripolis@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140918T170000Z
 DTEND:20140918T184500Z
 SUMMARY:Beşiktaş 1-1 Asteras Tripolis
@@ -1650,7 +2557,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-tottenham-hotspur-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | To
@@ -1660,7 +2567,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-tottenham-hotspur-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141002T190500Z
 DTEND:20141002T205000Z
 SUMMARY:Tottenham Hotspur 1-1 Beşiktaş
@@ -1669,7 +2576,7 @@ LOCATION:White Hart Lane\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-partizan-belgrade-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | ✈️ | Pa
@@ -1680,7 +2587,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-partizan-belgrade-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141023T190500Z
 DTEND:20141023T205000Z
 SUMMARY:Partizan Belgrade 0-4 Beşiktaş
@@ -1689,7 +2596,7 @@ LOCATION:Partizan Stadium\, Belgrade
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-besiktas-partizan-belgrade-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | P
@@ -1700,7 +2607,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-besiktas-partizan-belgrade@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141106T180000Z
 DTEND:20141106T194500Z
 SUMMARY:Beşiktaş 2-1 Partizan Belgrade
@@ -1709,7 +2616,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-asteras-tripolis-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | As
@@ -1720,7 +2627,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-asteras-tripolis-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141127T200500Z
 DTEND:20141127T215000Z
 SUMMARY:Asteras Tripolis 2-2 Beşiktaş
@@ -1729,7 +2636,7 @@ LOCATION:Theodoros Kolokotronis Stadium\, Tripoli
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-besiktas-tottenham-hotspur-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | 🏟️ | T
@@ -1740,7 +2647,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-besiktas-tottenham-hotspur@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141211T180000Z
 DTEND:20141211T194500Z
 SUMMARY:Beşiktaş 1-0 Tottenham Hotspur
@@ -1749,7 +2656,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-liverpool-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150219
 DTEND;VALUE=DATE:20150220
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1759,7 +2666,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150219-liverpool-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150219T200500Z
 DTEND:20150219T215000Z
 SUMMARY:Liverpool 1-0 Beşiktaş
@@ -1768,7 +2675,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-besiktas-liverpool-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150226
 DTEND;VALUE=DATE:20150227
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -1779,7 +2686,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150226-besiktas-liverpool@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150226T180000Z
 DTEND:20150226T194500Z
 SUMMARY:Beşiktaş 1-0 Liverpool
@@ -1788,7 +2695,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150312-club-brugge-kv-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150312
 DTEND;VALUE=DATE:20150313
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -1799,7 +2706,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150312-club-brugge-kv-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150312T180000Z
 DTEND:20150312T194500Z
 SUMMARY:Club Brugge KV 2-1 Beşiktaş
@@ -1808,7 +2715,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150319-besiktas-club-brugge-kv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150319
 DTEND;VALUE=DATE:20150320
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -1819,7 +2726,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150319-besiktas-club-brugge-kv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150319T200500Z
 DTEND:20150319T215000Z
 SUMMARY:Beşiktaş 1-3 Club Brugge KV
@@ -1828,7 +2735,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-skenderbeu-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | ✈️ | Sk
@@ -1838,7 +2745,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-skenderbeu-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Skënderbeu 0-1 Beşiktaş
@@ -1847,7 +2754,7 @@ LOCATION:Elbasan Arena\, Elbasan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-besiktas-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | 🏟️ | S
@@ -1858,7 +2765,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-besiktas-sporting-portugal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:Beşiktaş 1-1 Sporting Portugal
@@ -1867,7 +2774,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-lokomotiv-moscow-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | ✈️ | Lo
@@ -1878,7 +2785,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-lokomotiv-moscow-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:Lokomotiv Moscow 1-1 Beşiktaş
@@ -1887,7 +2794,7 @@ LOCATION:Lokomotiv Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-besiktas-lokomotiv-moscow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | L
@@ -1898,7 +2805,7 @@ DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-besiktas-lokomotiv-moscow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151105T160000Z
 DTEND:20151105T174500Z
 SUMMARY:Beşiktaş 1-1 Lokomotiv Moscow
@@ -1907,7 +2814,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-besiktas-skenderbeu-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | 🏟️ | S
@@ -1918,7 +2825,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-besiktas-skenderbeu@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:Beşiktaş 2-0 Skënderbeu
@@ -1927,7 +2834,7 @@ LOCATION:Atatürk Olympic Stadium\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-sporting-portugal-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | ✈️ | Sp
@@ -1938,7 +2845,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-sporting-portugal-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:Sporting Portugal 3-1 Beşiktaş
@@ -2079,7 +2986,7 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-hapoel-be-er-sheva-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170216
 DTEND;VALUE=DATE:20170217
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -2090,7 +2997,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170216-hapoel-be-er-sheva-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170216T200500Z
 DTEND:20170216T215000Z
 SUMMARY:Hapoel Be'er Sheva 1-3 Beşiktaş
@@ -2099,7 +3006,7 @@ LOCATION:Turner Stadium\, Be'er Sheva
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-besiktas-hapoel-be-er-sheva-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170223
 DTEND;VALUE=DATE:20170224
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 32 ทีม |
@@ -2110,7 +3017,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170223-besiktas-hapoel-be-er-sheva@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170223T180000Z
 DTEND:20170223T194500Z
 SUMMARY:Beşiktaş 2-1 Hapoel Be'er Sheva
@@ -2119,7 +3026,7 @@ LOCATION:Vodafone Arena\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170309-olympiakos-piraeus-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170309
 DTEND;VALUE=DATE:20170310
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -2130,7 +3037,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170309-olympiakos-piraeus-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170309T200500Z
 DTEND:20170309T215000Z
 SUMMARY:Olympiakos Piraeus 1-1 Beşiktaş
@@ -2139,7 +3046,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170316-besiktas-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170316
 DTEND;VALUE=DATE:20170317
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบ 16 ทีม |
@@ -2149,7 +3056,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170316-besiktas-olympiakos-piraeus@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170316T180000Z
 DTEND:20170316T194500Z
 SUMMARY:Beşiktaş 4-1 Olympiakos Piraeus
@@ -2158,7 +3065,7 @@ LOCATION:Vodafone Park\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170413-olympique-lyonnais-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170413
 DTEND;VALUE=DATE:20170414
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบก่อนร
@@ -2169,7 +3076,7 @@ DESCRIPTION:เริ่มแข่ง: 21:50 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170413-olympique-lyonnais-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170413T195000Z
 DTEND:20170413T213500Z
 SUMMARY:Olympique Lyonnais 2-1 Beşiktaş
@@ -2178,7 +3085,7 @@ LOCATION:Parc Olympique Lyonnais\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170420-besiktas-olympique-lyonnais-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170420
 DTEND;VALUE=DATE:20170421
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | รอบก่อนร
@@ -2189,7 +3096,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170420-besiktas-olympique-lyonnais@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170420T190500Z
 DTEND:20170420T205000Z
 SUMMARY:Beşiktaş 2-1 Olympique Lyonnais
@@ -2601,7 +3508,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-besiktas-sarpsborg-08-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | S
@@ -2611,7 +3518,7 @@ DESCRIPTION:เริ่มแข่ง: 17:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-besiktas-sarpsborg-08@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T155500Z
 DTEND:20180920T174000Z
 SUMMARY:Beşiktaş 3-1 Sarpsborg 08
@@ -2660,7 +3567,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-malmo-ff-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | Ma
@@ -2670,7 +3577,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-malmo-ff-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T190000Z
 DTEND:20181004T204500Z
 SUMMARY:Malmö FF 2-0 Beşiktaş
@@ -2717,7 +3624,7 @@ LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-besiktas-genk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | 🏟️ | G
@@ -2727,7 +3634,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-besiktas-genk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T180000Z
 DTEND:20181025T194500Z
 SUMMARY:Beşiktaş 2-4 Genk
@@ -2774,7 +3681,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-genk-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | ✈️ | Ge
@@ -2784,7 +3691,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-genk-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T175500Z
 DTEND:20181108T194000Z
 SUMMARY:Genk 1-1 Beşiktaş
@@ -2831,7 +3738,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-sarpsborg-08-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | ✈️ | Sa
@@ -2842,7 +3749,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-sarpsborg-08-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T200000Z
 DTEND:20181129T214500Z
 SUMMARY:Sarpsborg 08 2-3 Beşiktaş
@@ -2890,7 +3797,7 @@ LOCATION:Alanya Oba\, Antalya
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-besiktas-malmo-ff-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | 🏟️ | M
@@ -2900,7 +3807,7 @@ DESCRIPTION:เริ่มแข่ง: 16:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-besiktas-malmo-ff@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T155500Z
 DTEND:20181213T174000Z
 SUMMARY:Beşiktaş 0-1 Malmö FF
@@ -3444,7 +4351,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-sk-slovan-bratislava-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | ✈️ | SK
@@ -3455,7 +4362,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-sk-slovan-bratislava-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190919T190000Z
 DTEND:20190919T204500Z
 SUMMARY:SK Slovan Bratislava 4-2 Beşiktaş
@@ -3503,7 +4410,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-besiktas-wolverhampton-wanderers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | 🏟️ | W
@@ -3513,7 +4420,7 @@ DESCRIPTION:เริ่มแข่ง: 17:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-besiktas-wolverhampton-wanderers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191003T155500Z
 DTEND:20191003T174000Z
 SUMMARY:Beşiktaş 0-1 Wolverhampton Wanderers
@@ -3560,7 +4467,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-besiktas-sporting-braga-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | 🏟️ | S
@@ -3570,7 +4477,7 @@ DESCRIPTION:เริ่มแข่ง: 17:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-besiktas-sporting-braga@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191024T155500Z
 DTEND:20191024T174000Z
 SUMMARY:Beşiktaş 1-2 Sporting Braga
@@ -3617,7 +4524,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-sporting-braga-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | ✈️ | Sp
@@ -3628,7 +4535,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-sporting-braga-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191107T210000Z
 DTEND:20191107T224500Z
 SUMMARY:Sporting Braga 3-1 Beşiktaş
@@ -3677,7 +4584,7 @@ LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-besiktas-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | 🏟️ | S
@@ -3687,7 +4594,7 @@ DESCRIPTION:เริ่มแข่ง: 16:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-besiktas-sk-slovan-bratislava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191128T155500Z
 DTEND:20191128T174000Z
 SUMMARY:Beşiktaş 2-1 SK Slovan Bratislava
@@ -3734,7 +4641,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-wolverhampton-wanderers-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | ✈️ | Wo
@@ -3745,7 +4652,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-wolverhampton-wanderers-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191212T210000Z
 DTEND:20191212T224500Z
 SUMMARY:Wolverhampton Wanderers 4-0 Beşiktaş
@@ -6245,7 +7152,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-ajax-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20240926
 DTEND;VALUE=DATE:20240927
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | ✈️ | Aj
@@ -6255,7 +7162,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20240926-ajax-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20240926T190000Z
 DTEND:20240926T204500Z
 SUMMARY:Ajax 4-0 Beşiktaş
@@ -6281,7 +7188,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-besiktas-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241003
 DTEND;VALUE=DATE:20241004
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | 🏟️ | E
@@ -6292,7 +7199,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241003-besiktas-eintracht-frankfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241003T190000Z
 DTEND:20241003T204500Z
 SUMMARY:Beşiktaş 1-3 Eintracht Frankfurt
@@ -6341,7 +7248,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-olympique-lyonnais-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241024
 DTEND;VALUE=DATE:20241025
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | ✈️ | Ol
@@ -6351,7 +7258,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241024-olympique-lyonnais-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241024T190000Z
 DTEND:20241024T204500Z
 SUMMARY:Olympique Lyonnais 0-1 Beşiktaş
@@ -6399,7 +7306,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241106-besiktas-malmo-ff-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241106
 DTEND;VALUE=DATE:20241107
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | 🏟️ | M
@@ -6410,7 +7317,7 @@ DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241106-besiktas-malmo-ff@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241106T153000Z
 DTEND:20241106T171500Z
 SUMMARY:Beşiktaş 2-1 Malmö FF
@@ -6457,7 +7364,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-besiktas-maccabi-tel-aviv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241128
 DTEND;VALUE=DATE:20241129
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | 🏟️ | M
@@ -6468,7 +7375,7 @@ DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241128-besiktas-maccabi-tel-aviv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241128T174500Z
 DTEND:20241128T193000Z
 SUMMARY:Beşiktaş 1-3 Maccabi Tel Aviv
@@ -6515,7 +7422,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-bod-glimt-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20241212
 DTEND;VALUE=DATE:20241213
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | ✈️ | Bo
@@ -6525,7 +7432,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20241212-bod-glimt-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20241212T200000Z
 DTEND:20241212T214500Z
 SUMMARY:Bodø/Glimt 2-1 Beşiktaş
@@ -6648,7 +7555,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250122-besiktas-athletic-bilbao-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250122
 DTEND;VALUE=DATE:20250123
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด7 | 🏟️ | A
@@ -6659,7 +7566,7 @@ DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250122-besiktas-athletic-bilbao@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250122T153000Z
 DTEND:20250122T171500Z
 SUMMARY:Beşiktaş 4-1 Athletic Club
@@ -6686,7 +7593,7 @@ DESCRIPTION:ซูเปอร์ลีกตุรกี
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fc-twente-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250130
 DTEND;VALUE=DATE:20250131
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด8 | ✈️ | FC
@@ -6696,7 +7603,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250130-fc-twente-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250130T200000Z
 DTEND:20250130T214500Z
 SUMMARY:FC Twente 1-0 Beşiktaş
@@ -7290,7 +8197,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-besiktas-olympique-marseille-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด1 | 🏟️ | O
@@ -7301,7 +8208,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-besiktas-olympique-marseille@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260917T190000Z
 DTEND:20260917T204500Z
 SUMMARY:Beşiktaş 4-1 Olympique Marseille
@@ -7349,7 +8256,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-1899-hoffenheim-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด2 | ✈️ | 18
@@ -7359,7 +8266,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-1899-hoffenheim-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:1899 Hoffenheim 2-3 Beşiktaş
@@ -7387,7 +8294,7 @@ LOCATION:Papara Park\, Trabzon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-besiktas-crystal-palace-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด3 | 🏟️ | C
@@ -7398,7 +8305,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-besiktas-crystal-palace@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:Beşiktaş 2-2 Crystal Palace
@@ -7445,7 +8352,7 @@ LOCATION:Recep Tayyip Erdoğan\, Istanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-celtic-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด4 | ✈️ | Ce
@@ -7455,7 +8362,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-celtic-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Celtic 3-2 Beşiktaş
@@ -7502,7 +8409,7 @@ LOCATION:Medaş Konya Büyükşehir\, Konya
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-besiktas-beer-sheva-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด5 | 🏟️ | B
@@ -7513,7 +8420,7 @@ DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-besiktas-beer-sheva@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Beşiktaş 2-1 Beer Sheva
@@ -7560,7 +8467,7 @@ LOCATION:Beşiktaş Park\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-bayer-leverkusen-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด6 | ✈️ | Ba
@@ -7570,7 +8477,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-bayer-leverkusen-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:Bayer Leverkusen 4-0 Beşiktaş
@@ -7659,7 +8566,7 @@ LOCATION:Isonem Park Gürsel Aksel\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-besiktas-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด7 | 🏟️ | U
@@ -7670,7 +8577,7 @@ DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-besiktas-union-saint-gilloise@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:Beşiktaş - Union Saint-Gilloise
@@ -7700,7 +8607,7 @@ LOCATION:Esenyurt Necmi Kadıoğlu\, İstanbul
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:BEŞIKTAŞ | ยูโรปาลีก | นัด8 | ✈️ | Om
@@ -7710,7 +8617,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-omonia-nicosia-besiktas@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Omonia Nicosia - Beşiktaş

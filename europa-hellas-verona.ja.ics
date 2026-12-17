@@ -1,0 +1,161 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hellas Verona · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19870916-pogon-szczecin-hellas-verona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Pogoń Szczecin
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadion Florian 
+ Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-pogon-szczecin-hellas-verona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Pogoń Szczecin 1-1 Hellas Verona
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadion Florian Krygier\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-hellas-verona-pogon-szczecin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Pogoń Szczecin
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-hellas-verona-pogon-szczecin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Hellas Verona 3-1 Pogoń Szczecin
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-fc-utrecht-hellas-verona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第2ラウンド | ✈
+ ️ | FC Utrecht
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadion Galgenwa
+ ard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871021-fc-utrecht-hellas-verona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871021
+DTEND;VALUE=DATE:19871022
+SUMMARY:FC Utrecht 1-1 Hellas Verona
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadion Galgenwaard\, Utrecht
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-hellas-verona-fc-utrecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第2ラウンド | 🏟
+ ️ | FC Utrecht
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871104-hellas-verona-fc-utrecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871104
+DTEND;VALUE=DATE:19871105
+SUMMARY:Hellas Verona 2-1 FC Utrecht
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-hellas-verona-sportul-studentesc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第3ラウンド | 🏟
+ ️ | Sportul Studențesc
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadio Marcanton
+ io Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871125-hellas-verona-sportul-studentesc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871125
+DTEND;VALUE=DATE:19871126
+SUMMARY:Hellas Verona 3-1 Sportul Studențesc
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-sportul-studentesc-hellas-verona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 第3ラウンド | ✈
+ ️ | Sportul Studențesc
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadionul Regie\
+ , Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19871209-sportul-studentesc-hellas-verona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19871209
+DTEND;VALUE=DATE:19871210
+SUMMARY:Sportul Studențesc 0-1 Hellas Verona
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadionul Regie\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880302-hellas-verona-werder-bremen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880302
+DTEND;VALUE=DATE:19880303
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 準々決勝 | 🏟️ |
+  Werder Bremen
+DESCRIPTION:キックオフ: 20:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880302-hellas-verona-werder-bremen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19880302T194500Z
+DTEND:19880302T213000Z
+SUMMARY:Hellas Verona 0-1 Werder Bremen
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadio Marcantonio Bentegodi\, Verona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880316-werder-bremen-hellas-verona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880316
+DTEND;VALUE=DATE:19880317
+SUMMARY:HELLAS VERONA | ヨーロッパリーグ | 準々決勝 | ✈️ | 
+ Werder Bremen
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Weserstadion\, B
+ remen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880316-werder-bremen-hellas-verona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880316
+DTEND;VALUE=DATE:19880317
+SUMMARY:Werder Bremen 1-1 Hellas Verona
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Weserstadion\, Bremen
+END:VEVENT
+END:VCALENDAR

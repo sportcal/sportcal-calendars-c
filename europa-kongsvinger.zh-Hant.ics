@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kongsvinger · 歐霸盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19930915-osters-if-kongsvinger-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:KONGSVINGER | 歐霸盃 | 第一輪 | ✈️ | Östers IF
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Värendsval
+ len\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-osters-if-kongsvinger@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930915T170000Z
+DTEND:19930915T184500Z
+SUMMARY:Östers IF 1-3 Kongsvinger
+DESCRIPTION:歐霸盃
+LOCATION:Värendsvallen\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-kongsvinger-osters-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:KONGSVINGER | 歐霸盃 | 第一輪 | 🏟️ | Östers IF
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 歐霸盃\n球場: Gjemselund 
+ Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-kongsvinger-osters-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930929T123000Z
+DTEND:19930929T141500Z
+SUMMARY:Kongsvinger 4-1 Östers IF
+DESCRIPTION:歐霸盃
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-kongsvinger-juventus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931020
+DTEND;VALUE=DATE:19931021
+SUMMARY:KONGSVINGER | 歐霸盃 | 第二輪 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 歐霸盃\n球場: Ullevaal St
+ adion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-kongsvinger-juventus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931020T170000Z
+DTEND:19931020T184500Z
+SUMMARY:Kongsvinger 1-1 Juventus
+DESCRIPTION:歐霸盃
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-juventus-kongsvinger-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931102
+DTEND;VALUE=DATE:19931103
+SUMMARY:KONGSVINGER | 歐霸盃 | 第二輪 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · 歐霸盃\n球場: Stadio Dell
+ e Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931102-juventus-kongsvinger@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931102T193000Z
+DTEND:19931102T211500Z
+SUMMARY:Juventus 2-0 Kongsvinger
+DESCRIPTION:歐霸盃
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+END:VCALENDAR

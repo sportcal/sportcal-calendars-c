@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Östers IF · 歐霸盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19880907-osters-if-dunajska-streda-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | 🏟️ | Dunajská Streda
+DESCRIPTION:歐霸盃\n球場: Värendsvallen\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-osters-if-dunajska-streda@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Östers IF 2-0 Dunajská Streda
+DESCRIPTION:歐霸盃
+LOCATION:Värendsvallen\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dunajska-streda-osters-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | ✈️ | Dunajská Streda
+DESCRIPTION:歐霸盃\n球場: Mestský štadión\, Dunajská Streda
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-dunajska-streda-osters-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Dunajská Streda 6-0 Östers IF
+DESCRIPTION:歐霸盃
+LOCATION:Mestský štadión\, Dunajská Streda
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-olympique-lyonnais-osters-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | ✈️ | Olympique Lyonnais 🇫
+ 🇷
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 歐霸盃\n球場: Stade de Ge
+ rland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19910918-olympique-lyonnais-osters-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19910918T180000Z
+DTEND:19910918T194500Z
+SUMMARY:Olympique Lyonnais 1-0 Östers IF
+DESCRIPTION:歐霸盃
+LOCATION:Stade de Gerland\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911003-osters-if-olympique-lyonnais-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19911003
+DTEND;VALUE=DATE:19911004
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | 🏟️ | Olympique Lyonnais 🇫
+ 🇷
+DESCRIPTION:開賽: 16:30 (Europe/Madrid) · 歐霸盃\n球場: Värendsval
+ len\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19911003-osters-if-olympique-lyonnais@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19911003T153000Z
+DTEND:19911003T171500Z
+SUMMARY:Östers IF 1-1 Olympique Lyonnais
+DESCRIPTION:歐霸盃
+LOCATION:Värendsvallen\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-osters-if-kongsvinger-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | 🏟️ | Kongsvinger
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · 歐霸盃\n球場: Värendsval
+ len\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-osters-if-kongsvinger@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930915T170000Z
+DTEND:19930915T184500Z
+SUMMARY:Östers IF 1-3 Kongsvinger
+DESCRIPTION:歐霸盃
+LOCATION:Värendsvallen\, Växjö
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-kongsvinger-osters-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:ÖSTER | 歐霸盃 | 第一輪 | ✈️ | Kongsvinger
+DESCRIPTION:開賽: 13:30 (Europe/Madrid) · 歐霸盃\n球場: Gjemselund 
+ Stadion\, Kongsvinger
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-kongsvinger-osters-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930929T123000Z
+DTEND:19930929T141500Z
+SUMMARY:Kongsvinger 4-1 Östers IF
+DESCRIPTION:歐霸盃
+LOCATION:Gjemselund Stadion\, Kongsvinger
+END:VEVENT
+END:VCALENDAR

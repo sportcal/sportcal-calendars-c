@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hapoel Ramat Gan · ইউরোপা লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:RAMAT GAN | ইউরোপা লিগ | প্রথম রা
+ উন্ড | 🏟️ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:কিকঅফ: 15:30 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Mestský Sta
+ dion\, Dunajská Streda\, Slovakia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T133000Z
+DTEND:20030924T151500Z
+SUMMARY:Hapoel Ramat Gan 0-1 PFC Levski Sofia
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Mestský Stadion\, Dunajská Streda\, Slovakia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:RAMAT GAN | ইউরোপা লিগ | প্রথম রা
+ উন্ড | ✈️ | PFC Levski Sofia 🇧🇬
+DESCRIPTION:কিকঅফ: 17:30 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Georgi Aspar
+ uhov Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T153000Z
+DTEND:20031015T171500Z
+SUMMARY:PFC Levski Sofia 4-0 Hapoel Ramat Gan
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Georgi Asparuhov Stadium\, Sofia
+END:VEVENT
+END:VCALENDAR

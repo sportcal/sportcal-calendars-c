@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Metalurh Zaporizhzhia · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Europa League\, Ukrainian Cup.
+X-SPORTCAL-COMBINED:europa,ukrainiancup
+BEGIN:VEVENT
+UID:europa-20020919-leeds-united-metalurh-zaporizhzhia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:METALURH ZAPORIZHZHIA | यूरोपा लीग | पहला
+  दौर | ✈️ | Leeds United
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Elland Road\, Lee
+ ds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-leeds-united-metalurh-zaporizhzhia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T184500Z
+DTEND:20020919T203000Z
+SUMMARY:Leeds United 1-0 Metalurh Zaporizhzhia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-metalurh-zaporizhzhia-leeds-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:METALURH ZAPORIZHZHIA | यूरोपा लीग | पहला
+  दौर | 🏟️ | Leeds United
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Meteor Stadium\, 
+ Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-metalurh-zaporizhzhia-leeds-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T160000Z
+DTEND:20021003T174500Z
+SUMMARY:Metalurh Zaporizhzhia 1-1 Leeds United
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Meteor Stadium\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-panathinaikos-metalurh-zaporizhzhia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:METALURH ZAPORIZHZHIA | यूरोपा लीग | पहला
+  दौर | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Pampeloponnisiako
+  Stadium\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-panathinaikos-metalurh-zaporizhzhia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T184500Z
+DTEND:20060914T203000Z
+SUMMARY:Panathinaikos 1-1 Metalurh Zaporizhzhia
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Pampeloponnisiako Stadium\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-metalurh-zaporizhzhia-panathinaikos-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:METALURH ZAPORIZHZHIA | यूरोपा लीग | पहला
+  दौर | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:किकऑफ़: 20:15 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Slavutych-Arena\,
+  Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-metalurh-zaporizhzhia-panathinaikos@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T181500Z
+DTEND:20060928T200000Z
+SUMMARY:Metalurh Zaporizhzhia 0-1 Panathinaikos
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Slavutych-Arena\, Zaporizhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-fazenda-chernivtsi-metalurh-zaporizhzhia-dia@spor
+ tcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:METALURH ZAPORIZHZHIA | यूक्रेनी कप | राउ
+ ंड ऑफ़ 64 | ✈️ | Fazenda Chernivtsi 🇺🇦
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250823-fazenda-chernivtsi-metalurh-zaporizhzhia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250823T100000Z
+DTEND:20250823T114500Z
+SUMMARY:Fazenda Chernivtsi 0-1 Metalurh Zaporizhzhia
+DESCRIPTION:यूक्रेनी कप
+LOCATION:Bukovyna\, Chernivtsi
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-metalurh-zaporizhzhia-feniks-mariupol-dia@sportca
+ l
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250918
+DTEND;VALUE=DATE:20250919
+SUMMARY:METALURH ZAPORIZHZHIA | यूक्रेनी कप | राउ
+ ंड ऑफ़ 32 | 🏟️ | Feniks-Mariupol 🇺🇦
+DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · यूक्रे
+ नी कप\nस्टेडियम: Slavutych-Arena\, Zaporizhzhia
+END:VEVENT
+BEGIN:VEVENT
+UID:ukrainiancup-20250918-metalurh-zaporizhzhia-feniks-mariupol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250918T100000Z
+DTEND:20250918T114500Z
+SUMMARY:Metalurh Zaporizhzhia 1-1 Feniks-Mariupol
+DESCRIPTION:यूक्रेनी कप\nFeniks-Mariupol won 4–2 on p
+ enalties.
+LOCATION:Slavutych-Arena\, Zaporizhzhia
+END:VEVENT
+END:VCALENDAR

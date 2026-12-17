@@ -1,0 +1,128 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kärnten · ยูโรปาลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | PAOK 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Arnold Schwarzenegger St
+ adium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-karnten-paok@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T183000Z
+DTEND:20010920T201500Z
+SUMMARY:Kärnten 0-0 PAOK
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | ✈
+ ️ | PAOK 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Toumba Stadium\, Thessal
+ oniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-paok-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T180000Z
+DTEND:20010927T194500Z
+SUMMARY:PAOK 4-0 Kärnten
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Toumba Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-karnten-hapoel-tel-aviv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Hapoel Tel Aviv 🇮🇱
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Wörthersee Stadion\, Kl
+ agenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-karnten-hapoel-tel-aviv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T160000Z
+DTEND:20020919T174500Z
+SUMMARY:Kärnten 0-4 Hapoel Tel Aviv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Wörthersee Stadion\, Klagenfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-hapoel-tel-aviv-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Hapoel Tel Aviv 🇮🇱
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Georgi Asparuhov Stadium
+ \, Sofia\, Bulgaria
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-hapoel-tel-aviv-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T170000Z
+DTEND:20021003T184500Z
+SUMMARY:Hapoel Tel Aviv 0-1 Kärnten
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Georgi Asparuhov Stadium\, Sofia\, Bulgaria
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030925-feyenoord-karnten-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030925
+DTEND;VALUE=DATE:20030926
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Feyenoord 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030925-feyenoord-karnten@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030925T183000Z
+DTEND:20030925T201500Z
+SUMMARY:Feyenoord 2-1 Kärnten
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-karnten-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031016
+DTEND;VALUE=DATE:20031017
+SUMMARY:KÄRNTEN | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Feyenoord 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Wortherseestadion\, Klag
+ enfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031016-karnten-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031016T183000Z
+DTEND:20031016T201500Z
+SUMMARY:Kärnten 0-1 Feyenoord
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Wortherseestadion\, Klagenfurt
+END:VEVENT
+END:VCALENDAR

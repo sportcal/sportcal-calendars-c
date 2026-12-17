@@ -4,10 +4,10 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Sliema Wanderers · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
- up\, FA Trophy\, Malta Premier.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,maltesecup,malteseprem
- ier
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup\, FA Trophy\, Malta Premier.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,maltesecup,malt
+ esepremier
 BEGIN:VEVENT
 UID:cupwinnerscup-19630915-sliema-wanderers-borough-united-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -238,7 +238,7 @@ LOCATION:Empire Stadium\, Gżira
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-ab-sliema-wanderers-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:SLIEMA | Fairs Cup | รอบแรก | ✈️ | AB
@@ -247,7 +247,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Københavns Idrætspark\,
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-ab-sliema-wanderers@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:AB 7-0 Sliema Wanderers
@@ -256,7 +256,7 @@ LOCATION:Københavns Idrætspark\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-sliema-wanderers-ab-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:SLIEMA | Fairs Cup | รอบแรก | 🏟️ | AB
@@ -264,7 +264,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700929-sliema-wanderers-ab@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700929
 DTEND;VALUE=DATE:19700930
 SUMMARY:Sliema Wanderers 2-3 AB
@@ -385,6 +385,82 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Stadion Ernesta Pohla\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19730922-sliema-wanderers-lokomotiv-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730922
+DTEND;VALUE=DATE:19730923
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | Lokomotiv Plovdiv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Empi
+ re Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730922-sliema-wanderers-lokomotiv-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730922
+DTEND;VALUE=DATE:19730923
+SUMMARY:Sliema Wanderers 0-2 Lokomotiv Plovdiv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731002-lokomotiv-plovdiv-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731002
+DTEND;VALUE=DATE:19731003
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Lokomotiv Plovdiv
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731002-lokomotiv-plovdiv-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731002
+DTEND;VALUE=DATE:19731003
+SUMMARY:Lokomotiv Plovdiv 1-0 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Lokomotiv\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750924-sliema-wanderers-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750924
+DTEND;VALUE=DATE:19750925
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | Sporting Portugal 🇵🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Empi
+ re Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750924-sliema-wanderers-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750924
+DTEND;VALUE=DATE:19750925
+SUMMARY:Sliema Wanderers 1-2 Sporting Portugal
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-sporting-portugal-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Sporting Portugal 🇵🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Est
+ ádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-sporting-portugal-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Sporting Portugal 3-1 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19760914-sliema-wanderers-tps-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19760914
@@ -421,6 +497,122 @@ DTEND;VALUE=DATE:19760929
 SUMMARY:TPS 1-0 Sliema Wanderers
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Kupittaa\, Turku
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770913-eintracht-frankfurt-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770913
+DTEND;VALUE=DATE:19770914
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Wald
+ stadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770913-eintracht-frankfurt-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770913
+DTEND;VALUE=DATE:19770914
+SUMMARY:Eintracht Frankfurt 5-0 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Waldstadion\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sliema-wanderers-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | Eintracht Frankfurt 🇩🇪
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Empi
+ re Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sliema-wanderers-eintracht-frankfurt@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Sliema Wanderers 0-0 Eintracht Frankfurt
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-sliema-wanderers-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | FC Barcelona 🇪🇸
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Ta' 
+ Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800916-sliema-wanderers-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800916
+DTEND;VALUE=DATE:19800917
+SUMMARY:Sliema Wanderers 0-2 FC Barcelona
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ta' Qali National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-barcelona-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | FC Barcelona 🇪🇸
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Camp
+  Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fc-barcelona-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FC Barcelona 1-0 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-aris-thessaloniki-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810916
+DTEND;VALUE=DATE:19810917
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Aris Thessaloniki
+DESCRIPTION:เริ่มแข่ง: 15:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Kleanthis Vikelidis Stad
+ ium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810916-aris-thessaloniki-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810916T134500Z
+DTEND:19810916T153000Z
+SUMMARY:Aris Thessaloniki 4-0 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Kleanthis Vikelidis Stadium\, Thessaloniki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-sliema-wanderers-aris-thessaloniki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810930
+DTEND;VALUE=DATE:19811001
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | Aris Thessaloniki
+DESCRIPTION:เริ่มแข่ง: 14:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Ta' Qali National Stadiu
+ m\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810930-sliema-wanderers-aris-thessaloniki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19810930T134500Z
+DTEND:19810930T153000Z
+SUMMARY:Sliema Wanderers 2-4 Aris Thessaloniki
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ta' Qali National Stadium\, Attard
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19820915-swansea-city-sliema-wanderers-dia@sportcal
@@ -493,6 +685,44 @@ DTEND;VALUE=DATE:19870930
 SUMMARY:Sliema Wanderers 0-4 Vllaznia
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-sliema-wanderers-victoria-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | 🏟️
+  | Victoria București
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Nati
+ onal Stadium\, Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-sliema-wanderers-victoria-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:Sliema Wanderers 0-2 Victoria București
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:National Stadium\, Ta' Qali\, Attard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-victoria-bucuresti-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Victoria București
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ionul Victoria\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-victoria-bucuresti-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Victoria București 6-1 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Victoria\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19890913-sliema-wanderers-kf-tirana-dia@sportcal
@@ -607,6 +837,86 @@ DTEND:19930902T184500Z
 SUMMARY:Degerfors 3-0 Sliema Wanderers
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stora Valla\, Degerfors
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-omonia-nicosia-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบเบื้อง
+ ต้น | ✈️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Makario Stadium\, Nicosi
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-omonia-nicosia-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T170000Z
+DTEND:19950808T184500Z
+SUMMARY:Omonia Nicosia 3-0 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-sliema-wanderers-omonia-nicosia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบเบื้อง
+ ต้น | 🏟️ | Omonia Nicosia 🇨🇾
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: National Stadium\, Ta' Q
+ ali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-sliema-wanderers-omonia-nicosia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T180000Z
+DTEND:19950822T194500Z
+SUMMARY:Sliema Wanderers 1-2 Omonia Nicosia
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-sliema-wanderers-margveti-zestaponi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบเบื้อง
+ ต้น | 🏟️ | Margveti Zestaponi
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: National Stadium\, Ta' Q
+ ali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-sliema-wanderers-margveti-zestaponi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T180000Z
+DTEND:19960717T194500Z
+SUMMARY:Sliema Wanderers 1-3 Margveti Zestaponi
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:National Stadium\, Ta' Qali
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-margveti-zestaponi-sliema-wanderers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:SLIEMA | ยูโรปาลีก | รอบเบื้อง
+ ต้น | ✈️ | Margveti Zestaponi
+DESCRIPTION:เริ่มแข่ง: 15:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Central Stadium\, Zestap
+ oni
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-margveti-zestaponi-sliema-wanderers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T134500Z
+DTEND:19960724T153000Z
+SUMMARY:Margveti Zestaponi 0-3 Sliema Wanderers
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Central Stadium\, Zestaponi
 END:VEVENT
 BEGIN:VEVENT
 UID:maltesecup-20110319-sliema-wanderers-birkirkara-dia@sportcal

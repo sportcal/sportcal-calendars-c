@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:RC Strasbourg · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Coupe 
- de France\, Cup Winners' Cup\, Fairs Cup\, Ligue 1\, Ligue 2\, VisitMalta 
- Weekender.
-X-SPORTCAL-COMBINED:champions,conference,coupedefrance,cupwinnerscup,fairsc
- up,ligue1,ligue2fr,visitmaltaweekender
+ de France\, Cup Winners' Cup\, Europa League\, Fairs Cup\, Ligue 1\, Ligue
+  2\, VisitMalta Weekender.
+X-SPORTCAL-COMBINED:champions,conference,coupedefrance,cupwinnerscup,europa
+ ,fairscup,ligue1,ligue2fr,visitmaltaweekender
 BEGIN:VEVENT
 UID:fairscup-19610913-strasbourg-mtk-budapest-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | 🏟️ | MTK Bud
@@ -21,7 +21,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: La Meinau\, S
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19610913-strasbourg-mtk-budapest@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19610913
 DTEND;VALUE=DATE:19610914
 SUMMARY:Strasbourg 1-3 MTK Budapest
@@ -30,7 +30,7 @@ LOCATION:La Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611004-mtk-budapest-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611004
 DTEND;VALUE=DATE:19611005
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | ✈️ | MTK Buda
@@ -40,7 +40,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Hidegkuti Ná
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611004-mtk-budapest-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611004
 DTEND;VALUE=DATE:19611005
 SUMMARY:MTK Budapest 10-2 Strasbourg
@@ -49,7 +49,7 @@ LOCATION:Hidegkuti Nándor Stadium\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-strasbourg-milan-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | 🏟️ | Milan
@@ -58,7 +58,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Stade de la M
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-strasbourg-milan@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:Strasbourg 2-0 Milan
@@ -67,7 +67,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-milan-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | ✈️ | Milan
@@ -76,7 +76,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: San Siro\, Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640930-milan-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640930
 DTEND;VALUE=DATE:19641001
 SUMMARY:Milan 1-0 Strasbourg
@@ -85,7 +85,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641103-fc-basel-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641103
 DTEND;VALUE=DATE:19641104
 SUMMARY:STRASBOURG | Fairs Cup | दूसरा दौर | ✈️ | FC Ba
@@ -94,7 +94,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641103-fc-basel-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641103
 DTEND;VALUE=DATE:19641104
 SUMMARY:FC Basel 0-1 Strasbourg
@@ -102,7 +102,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641111-strasbourg-fc-basel-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641111
 DTEND;VALUE=DATE:19641112
 SUMMARY:STRASBOURG | Fairs Cup | दूसरा दौर | 🏟️ | FC B
@@ -111,7 +111,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641111-strasbourg-fc-basel@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641111
 DTEND;VALUE=DATE:19641112
 SUMMARY:Strasbourg 5-2 FC Basel
@@ -119,7 +119,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650120-strasbourg-fc-barcelona-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650120
 DTEND;VALUE=DATE:19650121
 SUMMARY:STRASBOURG | Fairs Cup | तीसरा दौर | 🏟️ | FC B
@@ -129,7 +129,7 @@ DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · Inter-Cities Fairs
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650120-strasbourg-fc-barcelona@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART:19650120T183000Z
 DTEND:19650120T201500Z
 SUMMARY:Strasbourg 0-0 FC Barcelona
@@ -138,7 +138,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650210-fc-barcelona-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650210
 DTEND;VALUE=DATE:19650211
 SUMMARY:STRASBOURG | Fairs Cup | तीसरा दौर | ✈️ | FC Ba
@@ -148,7 +148,7 @@ DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · Inter-Cities Fairs
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650210-fc-barcelona-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART:19650210T194500Z
 DTEND:19650210T213000Z
 SUMMARY:FC Barcelona 2-2 Strasbourg
@@ -157,7 +157,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650318-fc-barcelona-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650318
 DTEND;VALUE=DATE:19650319
 SUMMARY:STRASBOURG | Fairs Cup | तीसरा दौर | ✈️ | FC Ba
@@ -167,7 +167,7 @@ DESCRIPTION:किकऑफ़: 22:30 (Europe/Madrid) · Inter-Cities Fairs
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650318-fc-barcelona-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART:19650318T213000Z
 DTEND:19650318T231500Z
 SUMMARY:FC Barcelona 0-0 Strasbourg
@@ -176,7 +176,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650512-strasbourg-manchester-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650512
 DTEND;VALUE=DATE:19650513
 SUMMARY:STRASBOURG | Fairs Cup | क्वार्टर फाइनल |
@@ -185,7 +185,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650512-strasbourg-manchester-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650512
 DTEND;VALUE=DATE:19650513
 SUMMARY:Strasbourg 0-5 Manchester United
@@ -194,7 +194,7 @@ LOCATION:Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650519-manchester-united-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650519
 DTEND;VALUE=DATE:19650520
 SUMMARY:STRASBOURG | Fairs Cup | क्वार्टर फाइनल |
@@ -204,7 +204,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Old Trafford\
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650519-manchester-united-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650519
 DTEND;VALUE=DATE:19650520
 SUMMARY:Manchester United 0-0 Strasbourg
@@ -213,7 +213,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650922-milan-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | ✈️ | Milan
@@ -222,7 +222,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: San Siro\, Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19650922-milan-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19650922
 DTEND;VALUE=DATE:19650923
 SUMMARY:Milan 1-0 Strasbourg
@@ -231,7 +231,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651027-strasbourg-milan-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651027
 DTEND;VALUE=DATE:19651028
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | 🏟️ | Milan
@@ -240,7 +240,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: Stade de la M
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651027-strasbourg-milan@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651027
 DTEND;VALUE=DATE:19651028
 SUMMARY:Strasbourg 2-1 Milan
@@ -249,7 +249,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651107-milan-strasbourg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651107
 DTEND;VALUE=DATE:19651108
 SUMMARY:STRASBOURG | Fairs Cup | पहला दौर | ✈️ | Milan
@@ -258,7 +258,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nस्टेडियम: San Siro\, Mi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651107-milan-strasbourg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651107
 DTEND;VALUE=DATE:19651108
 SUMMARY:Milan 1-1 Strasbourg
@@ -340,6 +340,120 @@ DTEND;VALUE=DATE:19661201
 SUMMARY:Slavia Sofia 2-0 Strasbourg
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-elfsborg-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | ✈️ | Elfsborg
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Ryavallen\, Borås
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-elfsborg-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Elfsborg 2-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Ryavallen\, Borås
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-strasbourg-elfsborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | 🏟️ | Elfsborg
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-strasbourg-elfsborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Strasbourg 4-1 Elfsborg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-strasbourg-hibernian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | 🏟️ | Hibernian
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-strasbourg-hibernian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Strasbourg 2-0 Hibernian
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-hibernian-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | ✈️ | Hibernian
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-hibernian-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Hibernian 1-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Easter Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781122-strasbourg-msv-duisburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781122
+DTEND;VALUE=DATE:19781123
+SUMMARY:STRASBOURG | यूरोपा लीग | तीसरा दौ
+ र | 🏟️ | MSV Duisburg
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781122-strasbourg-msv-duisburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781122
+DTEND;VALUE=DATE:19781123
+SUMMARY:Strasbourg 0-0 MSV Duisburg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781206-msv-duisburg-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781206
+DTEND;VALUE=DATE:19781207
+SUMMARY:STRASBOURG | यूरोपा लीग | तीसरा दौ
+ र | ✈️ | MSV Duisburg
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Wedaustadion\, Duisburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781206-msv-duisburg-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781206
+DTEND;VALUE=DATE:19781207
+SUMMARY:MSV Duisburg 4-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Wedaustadion\, Duisburg
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19790919-start-strasbourg-dia@sportcal
@@ -454,6 +568,485 @@ DTEND;VALUE=DATE:19800320
 SUMMARY:Ajax 4-0 Strasbourg
 DESCRIPTION:यूईएफए चैंपियंस लीग
 LOCATION:Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-tirol-innsbruck-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:STRASBOURG | यूरोपा लीग | प्रारंभ
+ िक दौर | ✈️ | Tirol Innsbruck
+DESCRIPTION:किकऑफ़: 20:20 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Tivoli\, Innsbruc
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-tirol-innsbruck-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T182000Z
+DTEND:19950808T200500Z
+SUMMARY:Tirol Innsbruck 1-1 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Tivoli\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-strasbourg-tirol-innsbruck-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:STRASBOURG | यूरोपा लीग | प्रारंभ
+ िक दौर | 🏟️ | Tirol Innsbruck
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-strasbourg-tirol-innsbruck@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T160000Z
+DTEND:19950822T174500Z
+SUMMARY:Strasbourg 6-1 Tirol Innsbruck
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-strasbourg-ujpest-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | 🏟️ | Újpest
+DESCRIPTION:किकऑफ़: 20:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-strasbourg-ujpest@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T183000Z
+DTEND:19950912T201500Z
+SUMMARY:Strasbourg 3-0 Újpest
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950928-ujpest-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950928
+DTEND;VALUE=DATE:19950929
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | ✈️ | Újpest
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Megyeri úti Stad
+ ion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950928-ujpest-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950928T160000Z
+DTEND:19950928T174500Z
+SUMMARY:Újpest 0-2 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Megyeri úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-strasbourg-ac-milan-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951017
+DTEND;VALUE=DATE:19951018
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951017-strasbourg-ac-milan@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951017T190000Z
+DTEND:19951017T204500Z
+SUMMARY:Strasbourg 0-1 AC Milan
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951102-ac-milan-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19951102
+DTEND;VALUE=DATE:19951103
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19951102-ac-milan-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19951102T194500Z
+DTEND:19951102T213000Z
+SUMMARY:AC Milan 2-1 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-strasbourg-rangers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970916
+DTEND;VALUE=DATE:19970917
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | 🏟️ | Rangers
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970916-strasbourg-rangers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970916T190000Z
+DTEND:19970916T204500Z
+SUMMARY:Strasbourg 2-1 Rangers
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-rangers-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19970930
+DTEND;VALUE=DATE:19971001
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | ✈️ | Rangers
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Ibrox Stadium\, G
+ lasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19970930-rangers-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19970930T184500Z
+DTEND:19970930T203000Z
+SUMMARY:Rangers 1-2 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Ibrox Stadium\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-strasbourg-liverpool-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971021
+DTEND;VALUE=DATE:19971022
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | 🏟️ | Liverpool 🇬🇧
+DESCRIPTION:किकऑफ़: 21:05 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971021-strasbourg-liverpool@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971021T190500Z
+DTEND:19971021T205000Z
+SUMMARY:Strasbourg 3-0 Liverpool
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-liverpool-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971104
+DTEND;VALUE=DATE:19971105
+SUMMARY:STRASBOURG | यूरोपा लीग | दूसरा दौ
+ र | ✈️ | Liverpool 🇬🇧
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Anfield\, Liverpo
+ ol
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971104-liverpool-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971104T200000Z
+DTEND:19971104T214500Z
+SUMMARY:Liverpool 2-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971125-strasbourg-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971125
+DTEND;VALUE=DATE:19971126
+SUMMARY:STRASBOURG | यूरोपा लीग | तीसरा दौ
+ र | 🏟️ | Inter 🇮🇹
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971125-strasbourg-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971125T194500Z
+DTEND:19971125T213000Z
+SUMMARY:Strasbourg 2-0 Inter
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971209-inter-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19971209
+DTEND;VALUE=DATE:19971210
+SUMMARY:STRASBOURG | यूरोपा लीग | तीसरा दौ
+ र | ✈️ | Inter 🇮🇹
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Giuseppe M
+ eazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19971209-inter-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19971209T194500Z
+DTEND:19971209T213000Z
+SUMMARY:Inter 3-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Giuseppe Meazza\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-standard-liege-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | ✈️ | Standard Liège
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade Maurice Duf
+ rasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-standard-liege-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T180000Z
+DTEND:20010920T194500Z
+SUMMARY:Standard Liège 2-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-strasbourg-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | 🏟️ | Standard Liège
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-strasbourg-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T190000Z
+DTEND:20010927T204500Z
+SUMMARY:Strasbourg 2-2 Standard Liège
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-gak-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | ✈️ | GAK
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Arnold Schwarzene
+ gger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-gak-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T184500Z
+DTEND:20050915T203000Z
+SUMMARY:GAK 0-2 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Arnold Schwarzenegger Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-strasbourg-gak-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:STRASBOURG | यूरोपा लीग | पहला दौर 
+ | 🏟️ | GAK
+DESCRIPTION:किकऑफ़: 18:15 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-strasbourg-gak@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T161500Z
+DTEND:20050929T180000Z
+SUMMARY:Strasbourg 5-0 GAK
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-fc-basel-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051020
+DTEND;VALUE=DATE:20051021
+SUMMARY:STRASBOURG | यूरोपा लीग | मै1 | ✈️ | FC B
+ asel
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: St. Jakob-Park\, 
+ Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051020-fc-basel-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051020T173000Z
+DTEND:20051020T191500Z
+SUMMARY:FC Basel 0-2 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-strasbourg-troms-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051103
+DTEND;VALUE=DATE:20051104
+SUMMARY:STRASBOURG | यूरोपा लीग | मै2 | 🏟️ | Tro
+ msø
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051103-strasbourg-troms@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051103T194500Z
+DTEND:20051103T213000Z
+SUMMARY:Strasbourg 2-0 Tromsø
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-as-roma-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051124
+DTEND;VALUE=DATE:20051125
+SUMMARY:STRASBOURG | यूरोपा लीग | मै3 | ✈️ | AS R
+ oma 🇮🇹
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stadio Olimpico\,
+  Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051124-as-roma-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051124T200000Z
+DTEND:20051124T214500Z
+SUMMARY:AS Roma 1-1 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadio Olimpico\, Rome
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-strasbourg-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20051214
+DTEND;VALUE=DATE:20051215
+SUMMARY:STRASBOURG | यूरोपा लीग | मै5 | 🏟️ | Red
+  Star Belgrade 🇷🇸
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20051214-strasbourg-red-star-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20051214T194500Z
+DTEND:20051214T213000Z
+SUMMARY:Strasbourg 2-2 Red Star Belgrade
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-litex-lovech-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:STRASBOURG | यूरोपा लीग | राउंड ऑफ
+ ़ 32 | ✈️ | Litex Lovech
+DESCRIPTION:किकऑफ़: 15:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Lovech Stadium\, 
+ Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-litex-lovech-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T143000Z
+DTEND:20060215T161500Z
+SUMMARY:Litex Lovech 0-2 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lovech Stadium\, Lovech
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-strasbourg-litex-lovech-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:STRASBOURG | यूरोपा लीग | राउंड ऑफ
+ ़ 32 | 🏟️ | Litex Lovech
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-strasbourg-litex-lovech@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T180000Z
+DTEND:20060223T194500Z
+SUMMARY:Strasbourg 0-0 Litex Lovech
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fc-basel-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060309
+DTEND;VALUE=DATE:20060310
+SUMMARY:STRASBOURG | यूरोपा लीग | राउंड ऑफ
+ ़ 16 | ✈️ | FC Basel
+DESCRIPTION:किकऑफ़: 20:15 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: St. Jakob-Park\, 
+ Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060309-fc-basel-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060309T191500Z
+DTEND:20060309T210000Z
+SUMMARY:FC Basel 2-0 Strasbourg
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-strasbourg-fc-basel-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060316
+DTEND;VALUE=DATE:20060317
+SUMMARY:STRASBOURG | यूरोपा लीग | राउंड ऑफ
+ ़ 16 | 🏟️ | FC Basel
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Meina
+ u\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060316-strasbourg-fc-basel@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060316T170000Z
+DTEND:20060316T184500Z
+SUMMARY:Strasbourg 2-2 FC Basel
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-20151120-fc-sochaux-montbeliard-rc-strasbourg-dia@sportca

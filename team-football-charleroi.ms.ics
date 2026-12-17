@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Charleroi · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Belgian Cup\, Fairs Cup\, Belgian Pro 
- League.
-X-SPORTCAL-COMBINED:bekervanbelgie,fairscup,proleaguebe
+X-WR-CALDESC:Totes les competicions: Belgian Cup\, Europa League\, Fairs Cu
+ p\, Belgian Pro League.
+X-SPORTCAL-COMBINED:bekervanbelgie,europa,fairscup,proleaguebe
 BEGIN:VEVENT
 UID:fairscup-19690903-charleroi-zagreb-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690903
 DTEND;VALUE=DATE:19690904
 SUMMARY:CHARLEROI | Fairs Cup | Pusingan pertama | 🏟️ | Zagreb
@@ -17,7 +17,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690903-charleroi-zagreb@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690903
 DTEND;VALUE=DATE:19690904
 SUMMARY:Charleroi 2-1 Zagreb
@@ -25,7 +25,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690924-zagreb-charleroi-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690924
 DTEND;VALUE=DATE:19690925
 SUMMARY:CHARLEROI | Fairs Cup | Pusingan pertama | ✈️ | Zagreb
@@ -33,7 +33,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690924-zagreb-charleroi@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690924
 DTEND;VALUE=DATE:19690925
 SUMMARY:Zagreb 1-3 Charleroi
@@ -41,7 +41,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691029-charleroi-rouen-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691029
 DTEND;VALUE=DATE:19691030
 SUMMARY:CHARLEROI | Fairs Cup | Pusingan kedua | 🏟️ | Rouen
@@ -49,7 +49,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691029-charleroi-rouen@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691029
 DTEND;VALUE=DATE:19691030
 SUMMARY:Charleroi 3-1 Rouen
@@ -57,7 +57,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691119-rouen-charleroi-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691119
 DTEND;VALUE=DATE:19691120
 SUMMARY:CHARLEROI | Fairs Cup | Pusingan kedua | ✈️ | Rouen
@@ -65,11 +65,49 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691119-rouen-charleroi@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691119
 DTEND;VALUE=DATE:19691120
 SUMMARY:Rouen 2-0 Charleroi
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-rapid-bucuresti-charleroi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:CHARLEROI | Liga Europa | Pusingan pertama | ✈️ | Rapid Bucure
+ ști
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadionul Giulești\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-rapid-bucuresti-charleroi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940913T140000Z
+DTEND:19940913T154500Z
+SUMMARY:Rapid București 2-0 Charleroi
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadionul Giulești\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-charleroi-rapid-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:CHARLEROI | Liga Europa | Pusingan pertama | 🏟️ | Rapid Bucure
+ ști
+DESCRIPTION:Sepak mula: 19:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stade du Mambourg\, Charleroi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-charleroi-rapid-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940927T180000Z
+DTEND:19940927T194500Z
+SUMMARY:Charleroi 2-1 Rapid București
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stade du Mambourg\, Charleroi
 END:VEVENT
 BEGIN:VEVENT
 UID:bekervanbelgie-20101026-charleroi-waasland-beveren-dia@sportcal

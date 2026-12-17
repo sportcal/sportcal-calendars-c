@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Petrolul Ploiești · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Cupa României\, Cup Winne
- rs' Cup\, Fairs Cup\, Liga I\, Supercupa României.
-X-SPORTCAL-COMBINED:champions,cuparomaniei,cupwinnerscup,fairscup,liga1ro,s
- upercuparomaniei
+ rs' Cup\, Europa League\, Fairs Cup\, Liga I\, Supercupa României.
+X-SPORTCAL-COMBINED:champions,cuparomaniei,cupwinnerscup,europa,fairscup,li
+ ga1ro,supercuparomaniei
 BEGIN:VEVENT
 UID:champions-19580917-wismut-karl-marx-stadt-petrolul-ploiesti-dia@sportca
  l
@@ -118,7 +118,7 @@ LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621003-petrolul-ploiesti-spartak-zjs-brno-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | 🏟️
@@ -128,7 +128,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621003-petrolul-ploiesti-spartak-zjs-brno@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621003
 DTEND;VALUE=DATE:19621004
 SUMMARY:Petrolul Ploiești 4-0 Spartak ZJŠ Brno
@@ -137,7 +137,7 @@ LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621010-spartak-zjs-brno-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621010
 DTEND;VALUE=DATE:19621011
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | ✈️ 
@@ -147,7 +147,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621010-spartak-zjs-brno-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621010
 DTEND;VALUE=DATE:19621011
 SUMMARY:Spartak ZJŠ Brno 0-1 Petrolul Ploiești
@@ -156,7 +156,7 @@ LOCATION:Stadion Za Lužánkami\, Brno
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621107-petrolul-ploiesti-leipzig-xi-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621107
 DTEND;VALUE=DATE:19621108
 SUMMARY:PETROLUL | Fairs Cup | দ্বিতীয় রাউন্ড 
@@ -166,7 +166,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621107-petrolul-ploiesti-leipzig-xi@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621107
 DTEND;VALUE=DATE:19621108
 SUMMARY:Petrolul Ploiești 1-0 Leipzig XI
@@ -175,7 +175,7 @@ LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621128-leipzig-xi-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621128
 DTEND;VALUE=DATE:19621129
 SUMMARY:PETROLUL | Fairs Cup | দ্বিতীয় রাউন্ড 
@@ -185,7 +185,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Zentral
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621128-leipzig-xi-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621128
 DTEND;VALUE=DATE:19621129
 SUMMARY:Leipzig XI 1-0 Petrolul Ploiești
@@ -194,7 +194,7 @@ LOCATION:Zentralstadion\, Leipzig
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621209-petrolul-ploiesti-leipzig-xi-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621209
 DTEND;VALUE=DATE:19621210
 SUMMARY:PETROLUL | Fairs Cup | দ্বিতীয় রাউন্ড 
@@ -204,7 +204,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Szent I
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19621209-petrolul-ploiesti-leipzig-xi@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19621209
 DTEND;VALUE=DATE:19621210
 SUMMARY:Petrolul Ploiești 1-0 Leipzig XI
@@ -213,7 +213,7 @@ LOCATION:Szent Imre herceg útjai\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630327-ferencvaros-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630327
 DTEND;VALUE=DATE:19630328
 SUMMARY:PETROLUL | Fairs Cup | কোয়ার্টার-ফাইন
@@ -223,7 +223,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Üllői
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630327-ferencvaros-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630327
 DTEND;VALUE=DATE:19630328
 SUMMARY:Ferencváros 2-0 Petrolul Ploiești
@@ -232,7 +232,7 @@ LOCATION:Üllői úti\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630403-petrolul-ploiesti-ferencvaros-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630403
 DTEND;VALUE=DATE:19630404
 SUMMARY:PETROLUL | Fairs Cup | কোয়ার্টার-ফাইন
@@ -242,7 +242,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630403-petrolul-ploiesti-ferencvaros@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630403
 DTEND;VALUE=DATE:19630404
 SUMMARY:Petrolul Ploiești 1-0 Ferencváros
@@ -289,7 +289,7 @@ LOCATION:Stadionul Petrolul\, Ploieşti
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-goztepe-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | ✈️ 
@@ -299,7 +299,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640909-goztepe-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640909
 DTEND;VALUE=DATE:19640910
 SUMMARY:Göztepe 0-1 Petrolul Ploiești
@@ -308,7 +308,7 @@ LOCATION:İzmir Alsancak\, İzmir
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-petrolul-ploiesti-goztepe-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | 🏟️
@@ -318,7 +318,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640923-petrolul-ploiesti-goztepe@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640923
 DTEND;VALUE=DATE:19640924
 SUMMARY:Petrolul Ploiești 2-1 Göztepe
@@ -327,7 +327,7 @@ LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641111-petrolul-ploiesti-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641111
 DTEND;VALUE=DATE:19641112
 SUMMARY:PETROLUL | Fairs Cup | দ্বিতীয় রাউন্ড 
@@ -337,7 +337,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641111-petrolul-ploiesti-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641111
 DTEND;VALUE=DATE:19641112
 SUMMARY:Petrolul Ploiești 1-0 Lokomotiv Plovdiv
@@ -346,7 +346,7 @@ LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641202-lokomotiv-plovdiv-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641202
 DTEND;VALUE=DATE:19641203
 SUMMARY:PETROLUL | Fairs Cup | দ্বিতীয় রাউন্ড 
@@ -356,7 +356,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641202-lokomotiv-plovdiv-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641202
 DTEND;VALUE=DATE:19641203
 SUMMARY:Lokomotiv Plovdiv 2-0 Petrolul Ploiești
@@ -425,7 +425,7 @@ LOCATION:Heysel Stadium\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | ✈️ 
@@ -435,7 +435,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670920-dinamo-zagreb-petrolul-ploiesti@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:Dinamo Zagreb 5-0 Petrolul Ploiești
@@ -444,7 +444,7 @@ LOCATION:Stadion Maksimir\, Zagreb
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670927
 DTEND;VALUE=DATE:19670928
 SUMMARY:PETROLUL | Fairs Cup | প্রথম রাউন্ড | 🏟️
@@ -454,11 +454,51 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19670927-petrolul-ploiesti-dinamo-zagreb@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19670927
 DTEND;VALUE=DATE:19670928
 SUMMARY:Petrolul Ploiești 2-0 Dinamo Zagreb
 DESCRIPTION:Inter-Cities Fairs Cup
+LOCATION:Stadionul Petrolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-rsc-anderlecht-petrolul-ploiesti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:PETROLUL | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | ✈️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Constant Van
+ den Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-rsc-anderlecht-petrolul-ploiesti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T180000Z
+DTEND:19900919T194500Z
+SUMMARY:RSC Anderlecht 2-0 Petrolul Ploiești
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Constant Vanden Stock Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-petrolul-ploiesti-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:PETROLUL | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | 🏟️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadionul Pe
+ trolul\, Ploiești
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-petrolul-ploiesti-rsc-anderlecht@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T120000Z
+DTEND:19901003T134500Z
+SUMMARY:Petrolul Ploiești 0-2 RSC Anderlecht
+DESCRIPTION:উয়েফা ইউরোপা লিগ
 LOCATION:Stadionul Petrolul\, Ploiești
 END:VEVENT
 BEGIN:VEVENT

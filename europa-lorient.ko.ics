@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lorient · 유로파리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20020919-denizlispor-lorient-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20020919
+DTEND;VALUE=DATE:20020920
+SUMMARY:LORIENT | 유로파리그 | 첫 번째 라운드 | ✈️ | Denizli
+ spor
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20020919-denizlispor-lorient@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20020919T150000Z
+DTEND:20020919T164500Z
+SUMMARY:Denizlispor 2-0 Lorient
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Atatürk Stadium\, Denizli
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-lorient-denizlispor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20021003
+DTEND;VALUE=DATE:20021004
+SUMMARY:LORIENT | 유로파리그 | 첫 번째 라운드 | 🏟️ | Denizl
+ ispor
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20021003-lorient-denizlispor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20021003T160000Z
+DTEND:20021003T174500Z
+SUMMARY:Lorient 3-1 Denizlispor
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+END:VCALENDAR

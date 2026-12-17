@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Kayseri Erciyesspor · 欧联
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20070920-atletico-madrid-kayseri-erciyesspor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:KAYSERI ERCIYESSPOR | 欧联 | 第一轮 | ✈️ | Atlético de Ma
+ drid 🇪🇸
+DESCRIPTION:欧洲联赛\n球场: Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-atletico-madrid-kayseri-erciyesspor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Atlético de Madrid 4-0 Kayseri Erciyesspor
+DESCRIPTION:欧洲联赛
+LOCATION:Vicente Calderón\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-kayseri-erciyesspor-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:KAYSERI ERCIYESSPOR | 欧联 | 第一轮 | 🏟️ | Atlético de M
+ adrid 🇪🇸
+DESCRIPTION:欧洲联赛\n球场: Kayseri Atatürk Stadium\, Kayseri
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-kayseri-erciyesspor-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Kayseri Erciyesspor 0-5 Atlético de Madrid
+DESCRIPTION:欧洲联赛
+LOCATION:Kayseri Atatürk Stadium\, Kayseri
+END:VEVENT
+END:VCALENDAR

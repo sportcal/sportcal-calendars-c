@@ -124,7 +124,7 @@ LOCATION:Praterstadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-rosenborg-southampton-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:ROSENBORG | Fairs Cup | รอบแรก | 🏟️ | Southampton
@@ -132,7 +132,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-rosenborg-southampton@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:Rosenborg 1-0 Southampton
@@ -140,7 +140,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-southampton-rosenborg-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:ROSENBORG | Fairs Cup | รอบแรก | ✈️ | Southampton
@@ -148,7 +148,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-southampton-rosenborg@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Southampton 2-0 Rosenborg
@@ -193,6 +193,82 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Sclessin\, Liège
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710915-rosenborg-hifk-helsinki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | HIFK Helsinki
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Lerk
+ endal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-rosenborg-hifk-helsinki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Rosenborg 3-0 HIFK Helsinki
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-hifk-helsinki-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | HIFK Helsinki
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Hels
+ inki Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-hifk-helsinki-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:HIFK Helsinki 0-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Helsinki Olympic Stadium\, Helsinki
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-rosenborg-lierse-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Lierse
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Ulle
+ vaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-rosenborg-lierse@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:Rosenborg 4-1 Lierse
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-lierse-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Lierse
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Herm
+ an Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711103-lierse-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711103
+DTEND;VALUE=DATE:19711104
+SUMMARY:Lierse 3-0 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Herman Vanderpoortenstadion\, Lier
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19720913-celtic-rosenborg-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19720913
@@ -229,6 +305,44 @@ DTEND;VALUE=DATE:19720928
 SUMMARY:Rosenborg 1-3 Celtic
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Lerkendal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-rosenborg-hibernian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Hibernian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Lerk
+ endal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740918-rosenborg-hibernian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:Rosenborg 2-3 Hibernian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-hibernian-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Hibernian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: East
+ er Road\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741002-hibernian-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:Hibernian 9-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Easter Road\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19860917-rosenborg-linfield-dia@sportcal
@@ -349,6 +463,46 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Achter de Kazerne\, Mechelen
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19900919-chornomorets-odesa-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Chornomorets Odesa
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Central Stadium Chornomo
+ rets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-chornomorets-odesa-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T160000Z
+DTEND:19900919T174500Z
+SUMMARY:Chornomorets Odesa 3-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Central Stadium Chornomorets\, Odesa
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rosenborg-chornomorets-odesa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Chornomorets Odesa
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-rosenborg-chornomorets-odesa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T170000Z
+DTEND:19901003T184500Z
+SUMMARY:Rosenborg 2-1 Chornomorets Odesa
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19910918-sampdoria-rosenborg-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19910918
@@ -386,6 +540,46 @@ DTSTART:19911002T170000Z
 DTEND:19911002T184500Z
 SUMMARY:Rosenborg 1-2 Sampdoria
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-dynamo-moscow-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Dynamo Moscow
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Central Dynamo Stadium\,
+  Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-dynamo-moscow-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T150000Z
+DTEND:19920916T164500Z
+SUMMARY:Dynamo Moscow 5-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Central Dynamo Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-rosenborg-dynamo-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Dynamo Moscow
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-rosenborg-dynamo-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920930T170000Z
+DTEND:19920930T184500Z
+SUMMARY:Rosenborg 2-0 Dynamo Moscow
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
 LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
@@ -467,6 +661,86 @@ DTEND:19930929T192000Z
 SUMMARY:Austria Wien 4-1 Rosenborg
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Franz-Horr-Stadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-grevenmacher-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบเบื้อ
+ งต้น | ✈️ | Grevenmacher
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Op Flohr\, Grevenm
+ acher
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-grevenmacher-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T170000Z
+DTEND:19940809T184500Z
+SUMMARY:Grevenmacher 1-2 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Op Flohr\, Grevenmacher
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-rosenborg-grevenmacher-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบเบื้อ
+ งต้น | 🏟️ | Grevenmacher
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-rosenborg-grevenmacher@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940823T170000Z
+DTEND:19940823T184500Z
+SUMMARY:Rosenborg 6-0 Grevenmacher
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-rosenborg-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940913
+DTEND;VALUE=DATE:19940914
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Deportivo La Coruña
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940913-rosenborg-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940913T170000Z
+DTEND:19940913T184500Z
+SUMMARY:Rosenborg 1-0 Deportivo La Coruña
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-deportivo-la-coruna-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940927
+DTEND;VALUE=DATE:19940928
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Deportivo La Coruña
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estadio Riazor\, A Coru
+ ña
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940927-deportivo-la-coruna-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940927T180000Z
+DTEND:19940927T194500Z
+SUMMARY:Deportivo La Coruña 4-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19950913-legia-warszawa-rosenborg-dia@sportcal
@@ -1349,6 +1623,46 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20001123-deportivo-alaves-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001123
+DTEND;VALUE=DATE:20001124
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Deportivo Alavés
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Mendizorrotza Stadium\, 
+ Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001123-deportivo-alaves-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001123T193000Z
+DTEND:20001123T211500Z
+SUMMARY:Deportivo Alavés 1-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mendizorrotza Stadium\, Vitoria-Gasteiz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-rosenborg-deportivo-alaves-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20001207
+DTEND;VALUE=DATE:20001208
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Deportivo Alavés
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20001207-rosenborg-deportivo-alaves@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20001207T180000Z
+DTEND:20001207T194500Z
+SUMMARY:Rosenborg 1-3 Deportivo Alavés
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20010918-rosenborg-fc-porto-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20010918
@@ -1587,6 +1901,125 @@ DTEND:20021112T213000Z
 SUMMARY:Rosenborg 1-1 Olympique Lyonnais
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-ventspils-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Ventspils
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Daugava Stadium\, Liepā
+ ja
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-ventspils-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T170000Z
+DTEND:20030924T184500Z
+SUMMARY:Ventspils 1-4 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Daugava Stadium\, Liepāja
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-rosenborg-ventspils-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Ventspils
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-rosenborg-ventspils@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T163000Z
+DTEND:20031015T181500Z
+SUMMARY:Rosenborg 6-0 Ventspils
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031029-rosenborg-red-star-belgrade-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031029
+DTEND;VALUE=DATE:20031030
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadium\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031029-rosenborg-red-star-belgrade@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031029T190000Z
+DTEND:20031029T204500Z
+SUMMARY:Rosenborg 0-0 Red Star Belgrade
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadium\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-red-star-belgrade-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031127
+DTEND;VALUE=DATE:20031128
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Red Star Belgrade 🇷🇸
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Red Star Stadium\, Belgr
+ ade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-red-star-belgrade-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031127T180000Z
+DTEND:20031127T194500Z
+SUMMARY:Red Star Belgrade 0-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Red Star Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040226-benfica-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040226
+DTEND;VALUE=DATE:20040227
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Benfica 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 22:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040226-benfica-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040226T211500Z
+DTEND:20040226T230000Z
+SUMMARY:Benfica 1-0 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio da Luz\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-rosenborg-benfica-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040303
+DTEND;VALUE=DATE:20040304
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Benfica 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadium\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040303-rosenborg-benfica@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040303T194500Z
+DTEND:20040303T213000Z
+SUMMARY:Rosenborg 2-1 Benfica
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadium\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20040914-panathinaikos-rosenborg-dia@sportcal
@@ -1829,6 +2262,46 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Stade de Gerland\, Lyon
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20060215-rosenborg-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060215
+DTEND;VALUE=DATE:20060216
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบ 32 ทีม | 
+ 🏟️ | Zenit Saint Petersburg
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060215-rosenborg-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060215T183000Z
+DTEND:20060215T201500Z
+SUMMARY:Rosenborg 0-2 Zenit Saint Petersburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-zenit-saint-petersburg-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060223
+DTEND;VALUE=DATE:20060224
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบ 32 ทีม | 
+ ✈️ | Zenit Saint Petersburg
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Petrovsky Stadium\, Sain
+ t Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060223-zenit-saint-petersburg-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060223T170000Z
+DTEND:20060223T184500Z
+SUMMARY:Zenit Saint Petersburg 2-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20070918-chelsea-rosenborg-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20070918
@@ -1949,8 +2422,168 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Arena AufSchalke\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-20080214-rosenborg-acf-fiorentina-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080214
+DTEND;VALUE=DATE:20080215
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบ 32 ทีม | 
+ 🏟️ | ACF Fiorentina
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080214-rosenborg-acf-fiorentina@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080214T194500Z
+DTEND:20080214T213000Z
+SUMMARY:Rosenborg 0-1 ACF Fiorentina
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-acf-fiorentina-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080221
+DTEND;VALUE=DATE:20080222
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบ 32 ทีม | 
+ ✈️ | ACF Fiorentina
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadio Artemio Franchi\,
+  Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-acf-fiorentina-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080221T194500Z
+DTEND:20080221T213000Z
+SUMMARY:ACF Fiorentina 2-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadio Artemio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-br-ndby-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Brøndby
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Brøndby Stadium\, Brøn
+ dbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-br-ndby-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T184500Z
+DTEND:20080918T203000Z
+SUMMARY:Brøndby 1-2 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Brøndby Stadium\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-rosenborg-br-ndby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:ROSENBORG | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Brøndby
+DESCRIPTION:เริ่มแข่ง: 18:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal Stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-rosenborg-br-ndby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T164500Z
+DTEND:20081002T183000Z
+SUMMARY:Rosenborg 3-2 Brøndby
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal Stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-rosenborg-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081023
+DTEND;VALUE=DATE:20081024
+SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | 🏟️ | Cl
+ ub Brugge KV 🇧🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081023-rosenborg-club-brugge-kv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081023T184500Z
+DTEND:20081023T203000Z
+SUMMARY:Rosenborg 0-0 Club Brugge KV
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-saint-etienne-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081106
+DTEND;VALUE=DATE:20081107
+SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | ✈️ | Sai
+ nt-Étienne
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Geoffroy-Guichard\
+ , Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-saint-etienne-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081106T194500Z
+DTEND:20081106T213000Z
+SUMMARY:Saint-Étienne 3-0 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Geoffroy-Guichard\, Saint-Étienne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-rosenborg-valencia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081127
+DTEND;VALUE=DATE:20081128
+SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | 🏟️ | Va
+ lencia
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Lerkendal stadion\, Tron
+ dheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-rosenborg-valencia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081127T194500Z
+DTEND:20081127T213000Z
+SUMMARY:Rosenborg 0-4 Valencia
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Lerkendal stadion\, Trondheim
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081204-fc-kopenhagen-rosenborg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081204
+DTEND;VALUE=DATE:20081205
+SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | ✈️ | FC 
+ Kopenhagen 🇩🇰
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Parken Stadium\, Copenha
+ gen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081204-fc-kopenhagen-rosenborg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081204T194500Z
+DTEND:20081204T213000Z
+SUMMARY:FC Kopenhagen 1-1 Rosenborg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Parken Stadium\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-20100916-bayer-leverkusen-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | Bay
@@ -1960,7 +2593,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-bayer-leverkusen-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:Bayer Leverkusen 4-0 Rosenborg
@@ -1969,7 +2602,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-rosenborg-aris-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | Ar
@@ -1980,7 +2613,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-rosenborg-aris@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:Rosenborg 2-1 Aris
@@ -1989,7 +2622,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-atletico-madrid-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | ✈️ | Atl
@@ -2000,7 +2633,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-atletico-madrid-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Atlético de Madrid 3-0 Rosenborg
@@ -2009,7 +2642,7 @@ LOCATION:Vicente Calderón\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-rosenborg-atletico-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | 🏟️ | At
@@ -2020,7 +2653,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-rosenborg-atletico-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:Rosenborg 1-2 Atlético de Madrid
@@ -2029,7 +2662,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-rosenborg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | Ba
@@ -2040,7 +2673,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-rosenborg-bayer-leverkusen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101201T200500Z
 DTEND:20101201T215000Z
 SUMMARY:Rosenborg 0-1 Bayer Leverkusen
@@ -2049,7 +2682,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-aris-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | Ari
@@ -2060,7 +2693,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-aris-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20101216T180000Z
 DTEND:20101216T194500Z
 SUMMARY:Aris 2-0 Rosenborg
@@ -2145,7 +2778,7 @@ LOCATION:Aker Stadion\, Molde
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-rapid-wien-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120920
 DTEND;VALUE=DATE:20120921
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | Rap
@@ -2156,7 +2789,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120920-rapid-wien-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120920T190500Z
 DTEND:20120920T205000Z
 SUMMARY:Rapid Wien 1-2 Rosenborg
@@ -2165,7 +2798,7 @@ LOCATION:Ernst-Happel-Stadion\, Vienna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-rosenborg-bayer-leverkusen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121004
 DTEND;VALUE=DATE:20121005
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | Ba
@@ -2176,7 +2809,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121004-rosenborg-bayer-leverkusen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121004T170000Z
 DTEND:20121004T184500Z
 SUMMARY:Rosenborg 0-1 Bayer Leverkusen
@@ -2185,7 +2818,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-rosenborg-metalist-kharkiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121025
 DTEND;VALUE=DATE:20121026
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | 🏟️ | Me
@@ -2196,7 +2829,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121025-rosenborg-metalist-kharkiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121025T170000Z
 DTEND:20121025T184500Z
 SUMMARY:Rosenborg 1-2 Metalist Kharkiv
@@ -2205,7 +2838,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-metalist-kharkiv-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121108
 DTEND;VALUE=DATE:20121109
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | ✈️ | Met
@@ -2216,7 +2849,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121108-metalist-kharkiv-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121108T200500Z
 DTEND:20121108T215000Z
 SUMMARY:Metalist Kharkiv 3-1 Rosenborg
@@ -2225,7 +2858,7 @@ LOCATION:Metalist Stadium\, Kharkiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-rosenborg-rapid-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121122
 DTEND;VALUE=DATE:20121123
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | Ra
@@ -2236,7 +2869,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121122-rosenborg-rapid-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121122T180000Z
 DTEND:20121122T194500Z
 SUMMARY:Rosenborg 3-2 Rapid Wien
@@ -2245,7 +2878,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-bayer-leverkusen-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20121206
 DTEND;VALUE=DATE:20121207
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | Bay
@@ -2255,7 +2888,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20121206-bayer-leverkusen-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20121206T200500Z
 DTEND:20121206T215000Z
 SUMMARY:Bayer Leverkusen 1-0 Rosenborg
@@ -2549,7 +3182,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-saint-etienne-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20150917
 DTEND;VALUE=DATE:20150918
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | Sai
@@ -2560,7 +3193,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20150917-saint-etienne-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20150917T190500Z
 DTEND:20150917T205000Z
 SUMMARY:Saint-Étienne 2-2 Rosenborg
@@ -2588,7 +3221,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-rosenborg-dnipro-dnipropetrovsk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151001
 DTEND;VALUE=DATE:20151002
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | Dn
@@ -2599,7 +3232,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151001-rosenborg-dnipro-dnipropetrovsk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151001T170000Z
 DTEND:20151001T184500Z
 SUMMARY:Rosenborg 0-1 Dnipro Dnipropetrovsk
@@ -2608,7 +3241,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-s-s-lazio-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151022
 DTEND;VALUE=DATE:20151023
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | ✈️ | S.S
@@ -2618,7 +3251,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151022-s-s-lazio-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151022T170000Z
 DTEND:20151022T184500Z
 SUMMARY:S.S. Lazio 3-1 Rosenborg
@@ -2627,7 +3260,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-rosenborg-s-s-lazio-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151105
 DTEND;VALUE=DATE:20151106
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | 🏟️ | S.
@@ -2638,7 +3271,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151105-rosenborg-s-s-lazio@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151105T200500Z
 DTEND:20151105T215000Z
 SUMMARY:Rosenborg 0-2 S.S. Lazio
@@ -2666,7 +3299,7 @@ LOCATION:Ullevaal Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-rosenborg-saint-etienne-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151126
 DTEND;VALUE=DATE:20151127
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | Sa
@@ -2677,7 +3310,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151126-rosenborg-saint-etienne@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151126T180000Z
 DTEND:20151126T194500Z
 SUMMARY:Rosenborg 1-1 Saint-Étienne
@@ -2686,7 +3319,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-dnipro-dnipropetrovsk-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20151210
 DTEND;VALUE=DATE:20151211
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | Dni
@@ -2697,7 +3330,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20151210-dnipro-dnipropetrovsk-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20151210T200500Z
 DTEND:20151210T215000Z
 SUMMARY:Dnipro Dnipropetrovsk 3-0 Rosenborg
@@ -2935,7 +3568,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-real-sociedad-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170914
 DTEND;VALUE=DATE:20170915
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | Rea
@@ -2945,7 +3578,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170914-real-sociedad-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170914T190500Z
 DTEND:20170914T205000Z
 SUMMARY:Real Sociedad 4-0 Rosenborg
@@ -2954,7 +3587,7 @@ LOCATION:Anoeta\, San Sebastián
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-rosenborg-vardar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20170928
 DTEND;VALUE=DATE:20170929
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | Va
@@ -2965,7 +3598,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20170928-rosenborg-vardar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20170928T170000Z
 DTEND:20170928T184500Z
 SUMMARY:Rosenborg 3-1 Vardar
@@ -2974,7 +3607,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zenit-saint-petersburg-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171019
 DTEND;VALUE=DATE:20171020
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | ✈️ | Zen
@@ -2985,7 +3618,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171019-zenit-saint-petersburg-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171019T170000Z
 DTEND:20171019T184500Z
 SUMMARY:Zenit Saint Petersburg 3-1 Rosenborg
@@ -2994,7 +3627,7 @@ LOCATION:Krestovsky Stadium\, Saint Petersburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-rosenborg-zenit-saint-petersburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171102
 DTEND;VALUE=DATE:20171103
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | 🏟️ | Ze
@@ -3005,7 +3638,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171102-rosenborg-zenit-saint-petersburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171102T200500Z
 DTEND:20171102T215000Z
 SUMMARY:Rosenborg 1-1 Zenit Saint Petersburg
@@ -3014,7 +3647,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-rosenborg-real-sociedad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171123
 DTEND;VALUE=DATE:20171124
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | Re
@@ -3025,7 +3658,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171123-rosenborg-real-sociedad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171123T180000Z
 DTEND:20171123T194500Z
 SUMMARY:Rosenborg 0-1 Real Sociedad
@@ -3034,7 +3667,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-vardar-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20171207
 DTEND;VALUE=DATE:20171208
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | Var
@@ -3044,7 +3677,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20171207-vardar-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20171207T200500Z
 DTEND:20171207T215000Z
 SUMMARY:Vardar 1-1 Rosenborg
@@ -3130,7 +3763,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-celtic-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | Cel
@@ -3140,7 +3773,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-celtic-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T200000Z
 DTEND:20180920T214500Z
 SUMMARY:Celtic 1-0 Rosenborg
@@ -3168,7 +3801,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-rosenborg-rb-leipzig-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | RB
@@ -3179,7 +3812,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-rosenborg-rb-leipzig@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T165500Z
 DTEND:20181004T184000Z
 SUMMARY:Rosenborg 1-3 RB Leipzig
@@ -3188,7 +3821,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-rb-salzburg-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | ✈️ | RB 
@@ -3199,7 +3832,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-rb-salzburg-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T165500Z
 DTEND:20181025T184000Z
 SUMMARY:RB Salzburg 3-0 Rosenborg
@@ -3227,7 +3860,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-rosenborg-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | 🏟️ | RB
@@ -3238,7 +3871,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-rosenborg-rb-salzburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T200000Z
 DTEND:20181108T214500Z
 SUMMARY:Rosenborg 2-5 RB Salzburg
@@ -3247,7 +3880,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-rosenborg-celtic-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | Ce
@@ -3258,7 +3891,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-rosenborg-celtic@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T175500Z
 DTEND:20181129T194000Z
 SUMMARY:Rosenborg 0-1 Celtic
@@ -3286,7 +3919,7 @@ LOCATION:Ullevaal Stadion\, Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-rb-leipzig-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | RB 
@@ -3296,7 +3929,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-rb-leipzig-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T200000Z
 DTEND:20181213T214500Z
 SUMMARY:RB Leipzig 1-1 Rosenborg
@@ -3382,7 +4015,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-lask-linz-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด1 | ✈️ | LAS
@@ -3392,7 +4025,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-lask-linz-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190919T165500Z
 DTEND:20190919T184000Z
 SUMMARY:LASK Linz 1-0 Rosenborg
@@ -3401,7 +4034,7 @@ LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-rosenborg-psv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด2 | 🏟️ | PS
@@ -3412,7 +4045,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-rosenborg-psv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191003T190000Z
 DTEND:20191003T204500Z
 SUMMARY:Rosenborg 1-4 PSV
@@ -3421,7 +4054,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-sporting-portugal-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด3 | ✈️ | Spo
@@ -3432,7 +4065,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-sporting-portugal-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191024T200000Z
 DTEND:20191024T214500Z
 SUMMARY:Sporting Portugal 1-0 Rosenborg
@@ -3441,7 +4074,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-rosenborg-sporting-portugal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด4 | 🏟️ | Sp
@@ -3452,7 +4085,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-rosenborg-sporting-portugal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191107T175500Z
 DTEND:20191107T194000Z
 SUMMARY:Rosenborg 0-2 Sporting Portugal
@@ -3461,7 +4094,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-rosenborg-lask-linz-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด5 | 🏟️ | LA
@@ -3472,7 +4105,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-rosenborg-lask-linz@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191128T200000Z
 DTEND:20191128T214500Z
 SUMMARY:Rosenborg 1-2 LASK Linz
@@ -3481,7 +4114,7 @@ LOCATION:Lerkendal Stadion\, Trondheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-psv-rosenborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:ROSENBORG | ยูโรปาลีก | นัด6 | ✈️ | PSV
@@ -3492,7 +4125,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-psv-rosenborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191212T175500Z
 DTEND:20191212T194000Z
 SUMMARY:PSV 1-1 Rosenborg

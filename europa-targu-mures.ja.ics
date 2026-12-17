@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Târgu Mureș · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19760915-targu-mures-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:TÂRGU MUREȘ | ヨーロッパリーグ | 第1ラウンド | 🏟
+ ️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Stadionul Muncit
+ oresc\, Târgu Mureș
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-targu-mures-dinamo-zagreb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Târgu Mureș 0-1 Dinamo Zagreb
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Stadionul Muncitoresc\, Târgu Mureș
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-dinamo-zagreb-targu-mures-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:TÂRGU MUREȘ | ヨーロッパリーグ | 第1ラウンド | ✈
+ ️ | Dinamo Zagreb 🇭🇷
+DESCRIPTION:UEFAヨーロッパリーグ\nスタジアム: Maksimir\, Zagre
+ b
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-dinamo-zagreb-targu-mures@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:Dinamo Zagreb 3-0 Târgu Mureș
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Maksimir\, Zagreb
+END:VEVENT
+END:VCALENDAR

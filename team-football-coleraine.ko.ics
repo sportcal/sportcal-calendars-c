@@ -4,10 +4,11 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Coleraine · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Fairs C
- up\, Irish Cup\, Charity Shield\, NIFL Premiership\, NI League Cup.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,fairscup,irishcup,nicharityshie
- ld,niflprem,nileaguecup
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, Fairs Cup\, Irish Cup\, Charity Shield\, NIFL Premiership\, NI Le
+ ague Cup.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,fairscup,irishcup,nichar
+ ityshield,niflprem,nileaguecup
 BEGIN:VEVENT
 UID:cupwinnerscup-19650902-coleraine-dynamo-kyiv-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -48,7 +49,7 @@ LOCATION:Central Stadium\, Kiev
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690918-jeunesse-esch-coleraine-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690918
 DTEND;VALUE=DATE:19690919
 SUMMARY:COLERAINE | Fairs Cup | 첫 번째 라운드 | ✈️ | Jeunesse Es
@@ -58,7 +59,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Stade de la Frontière\, Esc
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690918-jeunesse-esch-coleraine@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690918
 DTEND;VALUE=DATE:19690919
 SUMMARY:Jeunesse Esch 3-2 Coleraine
@@ -67,7 +68,7 @@ LOCATION:Stade de la Frontière\, Esch-sur-Alzette
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-coleraine-jeunesse-esch-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:COLERAINE | Fairs Cup | 첫 번째 라운드 | 🏟️ | Jeunesse E
@@ -77,7 +78,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Coleraine Showgrounds\, Cole
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-coleraine-jeunesse-esch@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Coleraine 4-0 Jeunesse Esch
@@ -86,7 +87,7 @@ LOCATION:Coleraine Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691111-rsc-anderlecht-coleraine-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691111
 DTEND;VALUE=DATE:19691112
 SUMMARY:COLERAINE | Fairs Cup | 두 번째 라운드 | ✈️ | RSC Anderle
@@ -95,7 +96,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691111-rsc-anderlecht-coleraine@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691111
 DTEND;VALUE=DATE:19691112
 SUMMARY:RSC Anderlecht 6-1 Coleraine
@@ -103,7 +104,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691120-coleraine-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691120
 DTEND;VALUE=DATE:19691121
 SUMMARY:COLERAINE | Fairs Cup | 두 번째 라운드 | 🏟️ | RSC Anderl
@@ -112,7 +113,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691120-coleraine-rsc-anderlecht@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691120
 DTEND;VALUE=DATE:19691121
 SUMMARY:Coleraine 3-7 RSC Anderlecht
@@ -120,7 +121,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700915-coleraine-kilmarnock-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700915
 DTEND;VALUE=DATE:19700916
 SUMMARY:COLERAINE | Fairs Cup | 첫 번째 라운드 | 🏟️ | Kilmarnock
@@ -128,7 +129,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: The Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700915-coleraine-kilmarnock@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700915
 DTEND;VALUE=DATE:19700916
 SUMMARY:Coleraine 1-1 Kilmarnock
@@ -137,7 +138,7 @@ LOCATION:The Showgrounds\, Coleraine
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-kilmarnock-coleraine-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:COLERAINE | Fairs Cup | 첫 번째 라운드 | ✈️ | Kilmarnock
@@ -145,7 +146,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-kilmarnock-coleraine@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Kilmarnock 2-3 Coleraine
@@ -154,7 +155,7 @@ LOCATION:Rugby Park\, Kilmarnock
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701020-sparta-rotterdam-coleraine-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701020
 DTEND;VALUE=DATE:19701021
 SUMMARY:COLERAINE | Fairs Cup | 두 번째 라운드 | ✈️ | Sparta Rott
@@ -163,7 +164,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701020-sparta-rotterdam-coleraine@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701020
 DTEND;VALUE=DATE:19701021
 SUMMARY:Sparta Rotterdam 2-0 Coleraine
@@ -172,7 +173,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-coleraine-sparta-rotterdam-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:COLERAINE | Fairs Cup | 두 번째 라운드 | 🏟️ | Sparta Rot
@@ -182,7 +183,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Coleraine Showgrounds\, Cole
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19701104-coleraine-sparta-rotterdam@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19701104
 DTEND;VALUE=DATE:19701105
 SUMMARY:Coleraine 1-2 Sparta Rotterdam
@@ -261,6 +262,154 @@ DTEND;VALUE=DATE:19820929
 SUMMARY:Tottenham Hotspur 4-0 Coleraine
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:White Hart Lane\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-rotterdam-coleraine-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830914
+DTEND;VALUE=DATE:19830915
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | ✈️ | Spart
+ a Rotterdam
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830914-sparta-rotterdam-coleraine@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830914T180000Z
+DTEND:19830914T194500Z
+SUMMARY:Sparta Rotterdam 4-0 Coleraine
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Sparta Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-coleraine-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19830928
+DTEND;VALUE=DATE:19830929
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | 🏟️ | Spar
+ ta Rotterdam
+DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19830928-coleraine-sparta-rotterdam@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19830928T143000Z
+DTEND:19830928T161500Z
+SUMMARY:Coleraine 1-1 Sparta Rotterdam
+DESCRIPTION:UEFA 유로파리그
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-coleraine-lokomotive-leipzig-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | 🏟️ | Loko
+ motive Leipzig
+DESCRIPTION:UEFA 유로파리그\n경기장: The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850918-coleraine-lokomotive-leipzig@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Coleraine 1-1 Lokomotive Leipzig
+DESCRIPTION:UEFA 유로파리그
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-lokomotive-leipzig-coleraine-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | ✈️ | Lokom
+ otive Leipzig
+DESCRIPTION:UEFA 유로파리그\n경기장: Bruno-Plache-Stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-lokomotive-leipzig-coleraine@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Lokomotive Leipzig 5-0 Coleraine
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Bruno-Plache-Stadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-coleraine-stahl-brandenburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | 🏟️ | Stah
+ l Brandenburg
+DESCRIPTION:킥오프: 17:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-coleraine-stahl-brandenburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T150000Z
+DTEND:19860917T164500Z
+SUMMARY:Coleraine 1-1 Stahl Brandenburg
+DESCRIPTION:UEFA 유로파리그
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-stahl-brandenburg-coleraine-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | ✈️ | Stahl
+  Brandenburg
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadion der Stahlwerker\, Brandenburg an der Havel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-stahl-brandenburg-coleraine@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T123000Z
+DTEND:19861001T141500Z
+SUMMARY:Stahl Brandenburg 1-0 Coleraine
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadion der Stahlwerker\, Brandenburg an der Havel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-coleraine-dundee-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | 🏟️ | Dund
+ ee United
+DESCRIPTION:UEFA 유로파리그\n경기장: The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-coleraine-dundee-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Coleraine 0-1 Dundee United
+DESCRIPTION:UEFA 유로파리그
+LOCATION:The Showgrounds\, Coleraine
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dundee-united-coleraine-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:COLERAINE | 유로파리그 | 첫 번째 라운드 | ✈️ | Dunde
+ e United
+DESCRIPTION:UEFA 유로파리그\n경기장: Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-dundee-united-coleraine@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Dundee United 3-1 Coleraine
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20130112-coleraine-ballynahinch-united-dia@sportcal

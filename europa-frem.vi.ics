@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Frem · Europa League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19720913-fc-sochaux-montbeliard-frem-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:FREM | Europa League | Vòng thứ nhất | ✈️ | FC Sochaux-Mon
+ tbéliard
+DESCRIPTION:UEFA Europa League\nSân vận động: Stade Auguste Bonal\, M
+ ontbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720913-fc-sochaux-montbeliard-frem@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720913
+DTEND;VALUE=DATE:19720914
+SUMMARY:FC Sochaux-Montbéliard 1-3 Frem
+DESCRIPTION:UEFA Europa League
+LOCATION:Stade Auguste Bonal\, Montbéliard
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-frem-fc-sochaux-montbeliard-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:FREM | Europa League | Vòng thứ nhất | 🏟️ | FC Sochaux-Mo
+ ntbéliard
+DESCRIPTION:UEFA Europa League\nSân vận động: Valby Idrætspark\, Cop
+ enhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-frem-fc-sochaux-montbeliard@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Frem 2-1 FC Sochaux-Montbéliard
+DESCRIPTION:UEFA Europa League
+LOCATION:Valby Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-frem-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:FREM | Europa League | Vòng thứ hai | 🏟️ | FC Twente 🇳
+ 🇱
+DESCRIPTION:UEFA Europa League\nSân vận động: Valby Idrætspark\, Cop
+ enhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721025-frem-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721025
+DTEND;VALUE=DATE:19721026
+SUMMARY:Frem 0-5 FC Twente
+DESCRIPTION:UEFA Europa League
+LOCATION:Valby Idrætspark\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-fc-twente-frem-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:FREM | Europa League | Vòng thứ hai | ✈️ | FC Twente 🇳
+ 🇱
+DESCRIPTION:UEFA Europa League\nSân vận động: Diekman Stadion\, Ensch
+ ede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19721108-fc-twente-frem@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19721108
+DTEND;VALUE=DATE:19721109
+SUMMARY:FC Twente 4-0 Frem
+DESCRIPTION:UEFA Europa League
+LOCATION:Diekman Stadion\, Enschede
+END:VEVENT
+END:VCALENDAR

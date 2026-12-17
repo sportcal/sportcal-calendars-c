@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Panachaiki · यूरोपा लीग
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19730920-panachaiki-gak-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730920
+DTEND;VALUE=DATE:19730921
+SUMMARY:PANACHAIKI | यूरोपा लीग | पहला दौर 
+ | 🏟️ | GAK
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730920-panachaiki-gak@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730920
+DTEND;VALUE=DATE:19730921
+SUMMARY:Panachaiki 2-1 GAK
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-gak-panachaiki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:PANACHAIKI | यूरोपा लीग | पहला दौर 
+ | ✈️ | GAK
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-gak-panachaiki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:GAK 0-1 Panachaiki
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Liebenauer Stadium\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-panachaiki-fc-twente-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:PANACHAIKI | यूरोपा लीग | दूसरा दौ
+ र | 🏟️ | FC Twente 🇳🇱
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Stadium of Panachaiki\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-panachaiki-fc-twente@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:Panachaiki 1-1 FC Twente
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stadium of Panachaiki\, Patras
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-fc-twente-panachaiki-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:PANACHAIKI | यूरोपा लीग | दूसरा दौ
+ र | ✈️ | FC Twente 🇳🇱
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Diekman Stadion\, Enschede
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-fc-twente-panachaiki@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:FC Twente 7-0 Panachaiki
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Diekman Stadion\, Enschede
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Napredak Kruševac · ইউরোপা লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19800917-dynamo-dresden-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:NAPREDAK | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | ✈️ | Dynamo Dresden
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-dynamo-dresden-napredak-krusevac@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Dynamo Dresden 1-0 Napredak Kruševac
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Rudolf-Harbig-Stadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-napredak-krusevac-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:NAPREDAK | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | 🏟️ | Dynamo Dresden
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Mladost Stadium\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-napredak-krusevac-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Napredak Kruševac 0-1 Dynamo Dresden
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Mladost Stadium\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-napredak-krusevac-ofi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:NAPREDAK | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | 🏟️ | OFI 🇬🇷
+DESCRIPTION:কিকঅফ: 16:30 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadion Mlad
+ ost\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-napredak-krusevac-ofi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000914T143000Z
+DTEND:20000914T161500Z
+SUMMARY:Napredak Kruševac 0-0 OFI
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadion Mladost\, Kruševac
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-ofi-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:NAPREDAK | ইউরোপা লিগ | প্রথম রাউ
+ ন্ড | ✈️ | OFI 🇬🇷
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Theodoros Va
+ rdinogiannis Stadium\, Heraklion
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-ofi-napredak-krusevac@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000928T180000Z
+DTEND:20000928T194500Z
+SUMMARY:OFI 6-0 Napredak Kruševac
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Theodoros Vardinogiannis Stadium\, Heraklion
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lyngby · 歐霸盃
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19820916-lyngby-brage-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820916
+DTEND;VALUE=DATE:19820917
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | 🏟️ | Brage
+DESCRIPTION:開賽: 19:30 (Europe/Madrid) · 歐霸盃\n球場: Lyngby Stad
+ ion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820916-lyngby-brage@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820916T173000Z
+DTEND:19820916T191500Z
+SUMMARY:Lyngby 1-2 Brage
+DESCRIPTION:歐霸盃
+LOCATION:Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-brage-lyngby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19820929
+DTEND;VALUE=DATE:19820930
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | ✈️ | Brage
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 歐霸盃\n球場: Domnarvsval
+ len\, Borlänge
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19820929-brage-lyngby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19820929T170000Z
+DTEND:19820929T184500Z
+SUMMARY:Brage 2-2 Lyngby
+DESCRIPTION:歐霸盃
+LOCATION:Domnarvsvallen\, Borlänge
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | ✈️ | Neuchâtel Xamax
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 歐霸盃\n球場: Stade de la
+  Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860916-neuchatel-xamax-lyngby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860916T180000Z
+DTEND:19860916T194500Z
+SUMMARY:Neuchâtel Xamax 2-0 Lyngby
+DESCRIPTION:歐霸盃
+LOCATION:Stade de la Maladière\, Neuchâtel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | 🏟️ | Neuchâtel Xamax
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 歐霸盃\n球場: Lyngby Stad
+ ium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-lyngby-neuchatel-xamax@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T170000Z
+DTEND:19861001T184500Z
+SUMMARY:Lyngby 1-3 Neuchâtel Xamax
+DESCRIPTION:歐霸盃
+LOCATION:Lyngby Stadium\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-club-brugge-kv-lyngby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960910
+DTEND;VALUE=DATE:19960911
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | ✈️ | Club Brugge KV 🇧🇪
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 歐霸盃\n球場: Olympiastad
+ ion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960910-club-brugge-kv-lyngby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960910T180000Z
+DTEND:19960910T194500Z
+SUMMARY:Club Brugge KV 1-1 Lyngby
+DESCRIPTION:歐霸盃
+LOCATION:Olympiastadion\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-lyngby-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960924
+DTEND;VALUE=DATE:19960925
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | 🏟️ | Club Brugge KV 🇧🇪
+DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 歐霸盃\n球場: Lyngby Stad
+ ion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960924-lyngby-club-brugge-kv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960924T180000Z
+DTEND:19960924T194500Z
+SUMMARY:Lyngby 0-2 Club Brugge KV
+DESCRIPTION:歐霸盃
+LOCATION:Lyngby Stadion\, Kongens Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lyngby-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990916
+DTEND;VALUE=DATE:19990917
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | 🏟️ | Lokomotiv Moscow
+DESCRIPTION:開賽: 18:30 (Europe/Madrid) · 歐霸盃\n球場: Lyngby Stad
+ ium\, Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990916-lyngby-lokomotiv-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990916T163000Z
+DTEND:19990916T181500Z
+SUMMARY:Lyngby 1-2 Lokomotiv Moscow
+DESCRIPTION:歐霸盃
+LOCATION:Lyngby Stadium\, Lyngby
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-lokomotiv-moscow-lyngby-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19990930
+DTEND;VALUE=DATE:19991001
+SUMMARY:LYNGBY | 歐霸盃 | 第一輪 | ✈️ | Lokomotiv Moscow
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · 歐霸盃\n球場: Lokomotiv S
+ tadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19990930-lokomotiv-moscow-lyngby@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19990930T160000Z
+DTEND:19990930T174500Z
+SUMMARY:Lokomotiv Moscow 3-0 Lyngby
+DESCRIPTION:歐霸盃
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+END:VCALENDAR

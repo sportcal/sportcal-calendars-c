@@ -4,8 +4,9 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Vasas · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, NB I.
-X-SPORTCAL-COMBINED:champions,cupwinnerscup,nbihu
+X-WR-CALDESC:Totes les competicions: Champions\, Cup Winners' Cup\, Europa 
+ League\, NB I.
+X-SPORTCAL-COMBINED:champions,cupwinnerscup,europa,nbihu
 BEGIN:VEVENT
 UID:champions-19570904-cska-sofia-vasas-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -494,6 +495,196 @@ DESCRIPTION:यूईएफए चैंपियंस लीग
 LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19710915-vasas-shelbourne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Shelbourne
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-vasas-shelbourne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Vasas 1-0 Shelbourne
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-shelbourne-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | ✈
+ ️ | Shelbourne
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-shelbourne-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Shelbourne 1-1 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-st-johnstone-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:VASAS | यूरोपा लीग | दूसरा दौर | 
+ ✈️ | St Johnstone
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Muirton Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711020-st-johnstone-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711020
+DTEND;VALUE=DATE:19711021
+SUMMARY:St Johnstone 2-0 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Muirton Park\, Perth
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711102-vasas-st-johnstone-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711102
+DTEND;VALUE=DATE:19711103
+SUMMARY:VASAS | यूरोपा लीग | दूसरा दौर | 
+ 🏟️ | St Johnstone
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19711102-vasas-st-johnstone@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19711102
+DTEND;VALUE=DATE:19711103
+SUMMARY:Vasas 1-0 St Johnstone
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-voest-linz-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | ✈
+ ️ | VÖEST Linz
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19750917-voest-linz-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:VÖEST Linz 2-0 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Linzer Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-vasas-voest-linz-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | 
+ 🏟️ | VÖEST Linz
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751001-vasas-voest-linz@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Vasas 4-0 VÖEST Linz
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-vasas-sporting-portugal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:VASAS | यूरोपा लीग | दूसरा दौर | 
+ 🏟️ | Sporting Portugal 🇵🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751022-vasas-sporting-portugal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751022
+DTEND;VALUE=DATE:19751023
+SUMMARY:Vasas 3-1 Sporting Portugal
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-sporting-portugal-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:VASAS | यूरोपा लीग | दूसरा दौर | 
+ ✈️ | Sporting Portugal 🇵🇹
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751105-sporting-portugal-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751105
+DTEND;VALUE=DATE:19751106
+SUMMARY:Sporting Portugal 2-1 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estádio José Alvalade\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-fc-barcelona-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:VASAS | यूरोपा लीग | तीसरा दौर | 
+ ✈️ | FC Barcelona 🇪🇸
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751126-fc-barcelona-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751126
+DTEND;VALUE=DATE:19751127
+SUMMARY:FC Barcelona 3-1 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Camp Nou\, Barcelona
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-vasas-fc-barcelona-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:VASAS | यूरोपा लीग | तीसरा दौर | 
+ 🏟️ | FC Barcelona 🇪🇸
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19751210-vasas-fc-barcelona@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19751210
+DTEND;VALUE=DATE:19751211
+SUMMARY:Vasas 0-1 FC Barcelona
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19770914-vasas-borussia-monchengladbach-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19770914
@@ -530,6 +721,44 @@ DTEND;VALUE=DATE:19770929
 SUMMARY:Borussia Mönchengladbach 1-1 Vasas
 DESCRIPTION:यूईएफए चैंपियंस लीग
 LOCATION:Bökelbergstadion\, Mönchengladbach
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-vasas-boavista-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Boavista
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-vasas-boavista@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Vasas 0-2 Boavista
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-boavista-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | ✈
+ ️ | Boavista
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Estádio do Bessa\, Porto
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-boavista-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Boavista 0-1 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estádio do Bessa\, Porto
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-enosis-neon-paralimni-vasas-dia@sportcal
@@ -606,6 +835,46 @@ DTEND;VALUE=DATE:19811105
 SUMMARY:Standard Liège 2-1 Vasas
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Stade de Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000912-vasas-aek-athene-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000912
+DTEND;VALUE=DATE:20000913
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | 
+ 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Ferenc Puskás St
+ adium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000912-vasas-aek-athene@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000912T160000Z
+DTEND:20000912T174500Z
+SUMMARY:Vasas 2-2 AEK Athene
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Ferenc Puskás Stadium\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-aek-athene-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:VASAS | यूरोपा लीग | पहला दौर | ✈
+ ️ | AEK Athene 🇬🇷
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Nikos Goumas Stad
+ ium\, Nea Filadelfeia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-aek-athene-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000928T180000Z
+DTEND:20000928T194500Z
+SUMMARY:AEK Athene 2-0 Vasas
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Nikos Goumas Stadium\, Nea Filadelfeia
 END:VEVENT
 BEGIN:VEVENT
 UID:nbihu-20260726-vasas-eto-gyor-dia@sportcal

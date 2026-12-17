@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Valur · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Besta deild\, Champions\, Cup Winners'
-  Cup\, Fairs Cup\, Icelandic Cup\, Icelandic Super Cup.
-X-SPORTCAL-COMBINED:bestadeild,champions,cupwinnerscup,fairscup,icelandiccu
- p,icelandicsupercup
+  Cup\, Europa League\, Fairs Cup\, Icelandic Cup\, Icelandic Super Cup.
+X-SPORTCAL-COMBINED:bestadeild,champions,cupwinnerscup,europa,fairscup,icel
+ andiccup,icelandicsupercup
 BEGIN:VEVENT
 UID:cupwinnerscup-19660822-valur-standard-liege-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -151,7 +151,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690910-rsc-anderlecht-valur-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:VALUR | Fairs Cup | Babak pertama | ✈️ | RSC Anderlecht 🇧
@@ -160,7 +160,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690910-rsc-anderlecht-valur@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690910
 DTEND;VALUE=DATE:19690911
 SUMMARY:RSC Anderlecht 6-0 Valur
@@ -168,7 +168,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690919-valur-rsc-anderlecht-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690919
 DTEND;VALUE=DATE:19690920
 SUMMARY:VALUR | Fairs Cup | Babak pertama | 🏟️ | RSC Anderlecht 🇧
@@ -177,11 +177,45 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690919-valur-rsc-anderlecht@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690919
 DTEND;VALUE=DATE:19690920
 SUMMARY:Valur 0-2 RSC Anderlecht
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740917-valur-portadown-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740917
+DTEND;VALUE=DATE:19740918
+SUMMARY:VALUR | Liga Europa | Babak pertama | 🏟️ | Portadown
+DESCRIPTION:Liga Europa UEFA\nStadion: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19740917-valur-portadown@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19740917
+DTEND;VALUE=DATE:19740918
+SUMMARY:Valur 0-0 Portadown
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741001-portadown-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741001
+DTEND;VALUE=DATE:19741002
+SUMMARY:VALUR | Liga Europa | Babak pertama | ✈️ | Portadown
+DESCRIPTION:Liga Europa UEFA\nStadion: Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19741001-portadown-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19741001
+DTEND;VALUE=DATE:19741002
+SUMMARY:Portadown 2-1 Valur
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Shamrock Park\, Portadown
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770915-valur-glentoran-dia@sportcal
@@ -288,6 +322,40 @@ DESCRIPTION:Liga Champions UEFA
 LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19850917-valur-nantes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850917
+DTEND;VALUE=DATE:19850918
+SUMMARY:VALUR | Liga Europa | Babak pertama | 🏟️ | Nantes
+DESCRIPTION:Liga Europa UEFA\nStadion: Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19850917-valur-nantes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19850917
+DTEND;VALUE=DATE:19850918
+SUMMARY:Valur 2-1 Nantes
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-nantes-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:VALUR | Liga Europa | Babak pertama | ✈️ | Nantes
+DESCRIPTION:Liga Europa UEFA\nStadion: La Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19851002-nantes-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Nantes 3-0 Valur
+DESCRIPTION:Liga Europa UEFA
+LOCATION:La Beaujoire\, Nantes
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19860917-juventus-valur-dia@sportcal
 DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:19860917
@@ -321,6 +389,40 @@ DTSTART:19861001T140500Z
 DTEND:19861001T155000Z
 SUMMARY:Valur 0-4 Juventus
 DESCRIPTION:Liga Champions UEFA
+LOCATION:Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-wismut-aue-valur-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:VALUR | Liga Europa | Babak pertama | ✈️ | Wismut Aue
+DESCRIPTION:Liga Europa UEFA\nStadion: Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870916-wismut-aue-valur@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870916
+DTEND;VALUE=DATE:19870917
+SUMMARY:Wismut Aue 0-0 Valur
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Otto-Grotewohl-Stadion\, Aue
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-valur-wismut-aue-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:VALUR | Liga Europa | Babak pertama | 🏟️ | Wismut Aue
+DESCRIPTION:Liga Europa UEFA\nStadion: Laugardalsvöllur\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19870930-valur-wismut-aue@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19870930
+DTEND;VALUE=DATE:19871001
+SUMMARY:Valur 1-1 Wismut Aue
+DESCRIPTION:Liga Europa UEFA
 LOCATION:Laugardalsvöllur\, Reykjavík
 END:VEVENT
 BEGIN:VEVENT

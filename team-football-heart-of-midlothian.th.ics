@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Heart of Midlothian · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
- nners' Cup\, Fairs Cup\, Championship\, League Cup\, Premiership\, Scottis
- h Cup.
-X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,fairscup,scotchamp,s
- cotleaguecup,scotprem,scottishcup
+ nners' Cup\, Europa League\, Fairs Cup\, Championship\, League Cup\, Premi
+ ership\, Scottish Cup.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,fairscup,scot
+ champ,scotleaguecup,scotprem,scottishcup
 BEGIN:VEVENT
 UID:champions-19580903-standard-liege-heart-of-midlothian-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -90,7 +90,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19610927-union-saint-gilloise-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19610927
 DTEND;VALUE=DATE:19610928
 SUMMARY:HEARTS | Fairs Cup | รอบแรก | ✈️ | Union Saint-Gill
@@ -100,7 +100,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Stade Joseph Marien\, Bru
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19610927-union-saint-gilloise-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19610927
 DTEND;VALUE=DATE:19610928
 SUMMARY:Union Saint-Gilloise 1-3 Heart of Midlothian
@@ -109,7 +109,7 @@ LOCATION:Stade Joseph Marien\, Brussels
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611004-heart-of-midlothian-union-saint-gilloise-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611004
 DTEND;VALUE=DATE:19611005
 SUMMARY:HEARTS | Fairs Cup | รอบแรก | 🏟️ | Union Saint-Gil
@@ -119,7 +119,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Tynecastle Park\, Edinbur
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611004-heart-of-midlothian-union-saint-gilloise@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611004
 DTEND;VALUE=DATE:19611005
 SUMMARY:Heart of Midlothian 2-0 Union Saint-Gilloise
@@ -128,7 +128,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611106-heart-of-midlothian-inter-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611106
 DTEND;VALUE=DATE:19611107
 SUMMARY:HEARTS | Fairs Cup | รอบที่สอง | 🏟️ | Inter 
@@ -138,7 +138,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: Tynecastle Park\, Edinbur
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611106-heart-of-midlothian-inter@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611106
 DTEND;VALUE=DATE:19611107
 SUMMARY:Heart of Midlothian 0-1 Inter
@@ -147,7 +147,7 @@ LOCATION:Tynecastle Park\, Edinburgh
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611122-inter-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611122
 DTEND;VALUE=DATE:19611123
 SUMMARY:HEARTS | Fairs Cup | รอบที่สอง | ✈️ | Inter 
@@ -156,7 +156,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nสนาม: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19611122-inter-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19611122
 DTEND;VALUE=DATE:19611123
 SUMMARY:Inter 4-0 Heart of Midlothian
@@ -165,7 +165,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630925-lausanne-sport-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630925
 DTEND;VALUE=DATE:19630926
 SUMMARY:HEARTS | Fairs Cup | รอบแรก | ✈️ | Lausanne-Sport
@@ -173,7 +173,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19630925-lausanne-sport-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19630925
 DTEND;VALUE=DATE:19630926
 SUMMARY:Lausanne-Sport 2-2 Heart of Midlothian
@@ -181,7 +181,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631009-heart-of-midlothian-lausanne-sport-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631009
 DTEND;VALUE=DATE:19631010
 SUMMARY:HEARTS | Fairs Cup | รอบแรก | 🏟️ | Lausanne-Sport
@@ -189,7 +189,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631009-heart-of-midlothian-lausanne-sport@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631009
 DTEND;VALUE=DATE:19631010
 SUMMARY:Heart of Midlothian 2-2 Lausanne-Sport
@@ -197,7 +197,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631015-lausanne-sport-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631015
 DTEND;VALUE=DATE:19631016
 SUMMARY:HEARTS | Fairs Cup | รอบแรก | ✈️ | Lausanne-Sport
@@ -205,7 +205,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19631015-lausanne-sport-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19631015
 DTEND;VALUE=DATE:19631016
 SUMMARY:Lausanne-Sport 3-2 Heart of Midlothian
@@ -213,7 +213,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651018-heart-of-midlothian-valerenga-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651018
 DTEND;VALUE=DATE:19651019
 SUMMARY:HEARTS | Fairs Cup | รอบที่สอง | 🏟️ | Våler
@@ -222,7 +222,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651018-heart-of-midlothian-valerenga@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651018
 DTEND;VALUE=DATE:19651019
 SUMMARY:Heart of Midlothian 1-0 Vålerenga
@@ -230,7 +230,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651027-valerenga-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651027
 DTEND;VALUE=DATE:19651028
 SUMMARY:HEARTS | Fairs Cup | รอบที่สอง | ✈️ | Vålere
@@ -239,7 +239,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19651027-valerenga-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19651027
 DTEND;VALUE=DATE:19651028
 SUMMARY:Vålerenga 1-3 Heart of Midlothian
@@ -247,7 +247,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660112-heart-of-midlothian-real-zaragoza-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660112
 DTEND;VALUE=DATE:19660113
 SUMMARY:HEARTS | Fairs Cup | รอบที่สาม | 🏟️ | Real Z
@@ -256,7 +256,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660112-heart-of-midlothian-real-zaragoza@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660112
 DTEND;VALUE=DATE:19660113
 SUMMARY:Heart of Midlothian 3-3 Real Zaragoza
@@ -264,7 +264,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660126-real-zaragoza-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660126
 DTEND;VALUE=DATE:19660127
 SUMMARY:HEARTS | Fairs Cup | รอบที่สาม | ✈️ | Real Za
@@ -273,7 +273,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660126-real-zaragoza-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660126
 DTEND;VALUE=DATE:19660127
 SUMMARY:Real Zaragoza 2-2 Heart of Midlothian
@@ -281,7 +281,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660302-real-zaragoza-heart-of-midlothian-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:HEARTS | Fairs Cup | รอบที่สาม | ✈️ | Real Za
@@ -290,11 +290,440 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19660302-real-zaragoza-heart-of-midlothian@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19660302
 DTEND;VALUE=DATE:19660303
 SUMMARY:Real Zaragoza 1-0 Heart of Midlothian
 DESCRIPTION:Inter-Cities Fairs Cup
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-paris-saint-germain-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Paris Saint-Germain 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840919-paris-saint-germain-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840919T183000Z
+DTEND:19840919T201500Z
+SUMMARY:Paris Saint-Germain 4-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Parc des Princes\, Paris
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-heart-of-midlothian-paris-saint-germain-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Paris Saint-Germain 🇫🇷
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Stadium\, Edi
+ nburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-heart-of-midlothian-paris-saint-germain@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841003T183000Z
+DTEND:19841003T201500Z
+SUMMARY:Heart of Midlothian 2-2 Paris Saint-Germain
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-heart-of-midlothian-dukla-prague-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Dukla Prague
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-heart-of-midlothian-dukla-prague@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T183000Z
+DTEND:19860917T201500Z
+SUMMARY:Heart of Midlothian 3-2 Dukla Prague
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-dukla-prague-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Dukla Prague
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-dukla-prague-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T143000Z
+DTEND:19861001T161500Z
+SUMMARY:Dukla Prague 1-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Juliska\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-st-patrick-s-athletic-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | St Patrick's Athletic
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tolk
+ a Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19880907-st-patrick-s-athletic-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:St Patrick's Athletic 0-2 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-heart-of-midlothian-st-patrick-s-athletic-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | St Patrick's Athletic
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tyne
+ castle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881005-heart-of-midlothian-st-patrick-s-athletic@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Heart of Midlothian 2-0 St Patrick's Athletic
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-heart-of-midlothian-austria-wien-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | 🏟️ | Austria Wien
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tyne
+ castle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881026-heart-of-midlothian-austria-wien@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881026
+DTEND;VALUE=DATE:19881027
+SUMMARY:Heart of Midlothian 0-0 Austria Wien
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-austria-wien-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | ✈️ | Austria Wien
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Prat
+ erstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881109-austria-wien-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881109
+DTEND;VALUE=DATE:19881110
+SUMMARY:Austria Wien 0-1 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Praterstadion\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-heart-of-midlothian-rsd-velez-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สาม 
+ | 🏟️ | RŠD Velež
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tyne
+ castle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881123-heart-of-midlothian-rsd-velez@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881123
+DTEND;VALUE=DATE:19881124
+SUMMARY:Heart of Midlothian 3-0 RŠD Velež
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-rsd-velez-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สาม 
+ | ✈️ | RŠD Velež
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19881207-rsd-velez-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19881207
+DTEND;VALUE=DATE:19881208
+SUMMARY:RŠD Velež 2-1 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion pod Bijelim Brijegom\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-heart-of-midlothian-bayern-munchen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:HEARTS | ยูโรปาลีก | รอบก่อนรอ
+ งชนะเลิศ | 🏟️ | Bayern München 🇩🇪
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tyne
+ castle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890228-heart-of-midlothian-bayern-munchen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890228
+DTEND;VALUE=DATE:19890301
+SUMMARY:Heart of Midlothian 1-0 Bayern München
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-bayern-munchen-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:HEARTS | ยูโรปาลีก | รอบก่อนรอ
+ งชนะเลิศ | ✈️ | Bayern München 🇩🇪
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Olym
+ piastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19890315-bayern-munchen-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19890315
+DTEND;VALUE=DATE:19890316
+SUMMARY:Bayern München 2-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Olympiastadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-dnipro-dnipropetrovsk-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Dnipro Dnipropetrovsk
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Meteor Stadium\, Dniprop
+ etrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19900919-dnipro-dnipropetrovsk-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19900919T160000Z
+DTEND:19900919T174500Z
+SUMMARY:Dnipro Dnipropetrovsk 1-1 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Meteor Stadium\, Dnipropetrovsk
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-heart-of-midlothian-dnipro-dnipropetrovsk-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Dnipro Dnipropetrovsk
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901003-heart-of-midlothian-dnipro-dnipropetrovsk@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901003T183000Z
+DTEND:19901003T201500Z
+SUMMARY:Heart of Midlothian 3-1 Dnipro Dnipropetrovsk
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-heart-of-midlothian-bologna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901024
+DTEND;VALUE=DATE:19901025
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | 🏟️ | Bologna
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Stadium\, Edi
+ nburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901024-heart-of-midlothian-bologna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901024T183000Z
+DTEND:19901024T201500Z
+SUMMARY:Heart of Midlothian 3-1 Bologna
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bologna-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19901107
+DTEND;VALUE=DATE:19901108
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | ✈️ | Bologna
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadio Renato Dall'Ara\,
+  Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19901107-bologna-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19901107T193000Z
+DTEND:19901107T211500Z
+SUMMARY:Bologna 3-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadio Renato Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-sk-slavia-praha-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | SK Slavia Praha 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-sk-slavia-praha-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T160000Z
+DTEND:19920916T174500Z
+SUMMARY:SK Slavia Praha 1-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-heart-of-midlothian-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | SK Slavia Praha 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-heart-of-midlothian-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920930T183000Z
+DTEND:19920930T201500Z
+SUMMARY:Heart of Midlothian 4-2 SK Slavia Praha
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-heart-of-midlothian-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921021
+DTEND;VALUE=DATE:19921022
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | 🏟️ | Standard Liège
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-heart-of-midlothian-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921021T183000Z
+DTEND:19921021T201500Z
+SUMMARY:Heart of Midlothian 0-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-standard-liege-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921104
+DTEND;VALUE=DATE:19921105
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | ✈️ | Standard Liège
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-standard-liege-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921104T190000Z
+DTEND:19921104T204500Z
+SUMMARY:Standard Liège 1-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-heart-of-midlothian-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930914
+DTEND;VALUE=DATE:19930915
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Atlético de Madrid 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930914-heart-of-midlothian-atletico-madrid@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930914T190000Z
+DTEND:19930914T204500Z
+SUMMARY:Heart of Midlothian 2-1 Atlético de Madrid
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-atletico-madrid-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930928
+DTEND;VALUE=DATE:19930929
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Atlético de Madrid 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 19:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estadio Vicente Calderó
+ n\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930928-atletico-madrid-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930928T181500Z
+DTEND:19930928T200000Z
+SUMMARY:Atlético de Madrid 3-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estadio Vicente Calderón\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960808-red-star-belgrade-heart-of-midlothian-dia@sportc
@@ -411,6 +840,282 @@ DTEND:19981001T203000Z
 SUMMARY:RCD Mallorca 1-1 Heart of Midlothian
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Estadio Lluís Sitjar\, Palma de Mallorca
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-vfb-stuttgart-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000914
+DTEND;VALUE=DATE:20000915
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | VfB Stuttgart 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Gottlieb-Daimler-Stadion
+ \, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000914-vfb-stuttgart-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000914T183000Z
+DTEND:20000914T201500Z
+SUMMARY:VfB Stuttgart 1-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Gottlieb-Daimler-Stadion\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-heart-of-midlothian-vfb-stuttgart-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | VfB Stuttgart 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Stadium\, Edi
+ nburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-heart-of-midlothian-vfb-stuttgart@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000928T200000Z
+DTEND:20000928T214500Z
+SUMMARY:Heart of Midlothian 3-2 VfB Stuttgart
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-heart-of-midlothian-zeljeznicar-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20030924
+DTEND;VALUE=DATE:20030925
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Željezničar
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Stadium\, Edi
+ nburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20030924-heart-of-midlothian-zeljeznicar@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20030924T184500Z
+DTEND:20030924T203000Z
+SUMMARY:Heart of Midlothian 2-0 Željezničar
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-zeljeznicar-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031015
+DTEND;VALUE=DATE:20031016
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Željezničar
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Koševo Stadium\, Saraje
+ vo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031015-zeljeznicar-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031015T181500Z
+DTEND:20031015T200000Z
+SUMMARY:Željezničar 0-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Koševo Stadium\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-bordeaux-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031106
+DTEND;VALUE=DATE:20031107
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | ✈️ | Bordeaux
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Chaban-Delmas\, Bo
+ rdeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031106-bordeaux-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031106T173000Z
+DTEND:20031106T191500Z
+SUMMARY:Bordeaux 0-1 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-heart-of-midlothian-bordeaux-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20031127
+DTEND;VALUE=DATE:20031128
+SUMMARY:HEARTS | ยูโรปาลีก | รอบที่สอง 
+ | 🏟️ | Bordeaux
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Stadium\, Edi
+ nburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20031127-heart-of-midlothian-bordeaux@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20031127T194500Z
+DTEND:20031127T213000Z
+SUMMARY:Heart of Midlothian 0-2 Bordeaux
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-heart-of-midlothian-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Sporting Braga 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Murrayfield Stadium\, Ed
+ inburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-heart-of-midlothian-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T184500Z
+DTEND:20040916T203000Z
+SUMMARY:Heart of Midlothian 3-1 Sporting Braga
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-sporting-braga-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Sporting Braga 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio Municipal de Br
+ aga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-sporting-braga-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T173000Z
+DTEND:20040930T191500Z
+SUMMARY:Sporting Braga 2-2 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-feyenoord-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:HEARTS | ยูโรปาลีก | นัด1 | ✈️ | Feyeno
+ ord 🇳🇱
+DESCRIPTION:เริ่มแข่ง: 20:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Feijenoord Stadion\, Rot
+ terdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-feyenoord-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041021T180500Z
+DTEND:20041021T195000Z
+SUMMARY:Feyenoord 3-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Feijenoord Stadion\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-heart-of-midlothian-schalke-04-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041104
+DTEND;VALUE=DATE:20041105
+SUMMARY:HEARTS | ยูโรปาลีก | นัด2 | 🏟️ | Schal
+ ke 04
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Murrayfield\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041104-heart-of-midlothian-schalke-04@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041104T193000Z
+DTEND:20041104T211500Z
+SUMMARY:Heart of Midlothian 0-1 Schalke 04
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Murrayfield\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fc-basel-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:HEARTS | ยูโรปาลีก | นัด3 | ✈️ | FC Bas
+ el
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-fc-basel-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T191500Z
+DTEND:20041125T210000Z
+SUMMARY:FC Basel 1-2 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-heart-of-midlothian-ferencvarosi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041216
+DTEND;VALUE=DATE:20041217
+SUMMARY:HEARTS | ยูโรปาลีก | นัด5 | 🏟️ | Feren
+ cvarosi 🇭🇺
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Murrayfield\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-heart-of-midlothian-ferencvarosi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041216T194500Z
+DTEND:20041216T213000Z
+SUMMARY:Heart of Midlothian 0-1 Ferencvarosi
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Murrayfield\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-heart-of-midlothian-sparta-praag-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | 🏟️
+  | Sparta Praag 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Murrayfield Stadium\, Ed
+ inburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-heart-of-midlothian-sparta-praag@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T184500Z
+DTEND:20060914T203000Z
+SUMMARY:Heart of Midlothian 0-2 Sparta Praag
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Murrayfield Stadium\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sparta-praag-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:HEARTS | ยูโรปาลีก | รอบแรก | ✈️ 
+ | Sparta Praag 🇨🇿
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadion Letná\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-sparta-praag-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T190000Z
+DTEND:20060928T204500Z
+SUMMARY:Sparta Praag 0-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Letná\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:scotleaguecup-20110921-ayr-united-heart-of-midlothian-dia@sportcal

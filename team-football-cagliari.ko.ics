@@ -4,12 +4,12 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Cagliari · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Fairs Cup\,
-  Serie A\, Trofeo de Vallecas.
-X-SPORTCAL-COMBINED:champions,coppa,fairscup,seriea,trofeodevallecas
+X-WR-CALDESC:Totes les competicions: Champions\, Coppa Italia\, Europa Leag
+ ue\, Fairs Cup\, Serie A\, Trofeo de Vallecas.
+X-SPORTCAL-COMBINED:champions,coppa,europa,fairscup,seriea,trofeodevallecas
 BEGIN:VEVENT
 UID:fairscup-19690917-aris-thessaloniki-cagliari-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:CAGLIARI | Fairs Cup | 첫 번째 라운드 | ✈️ | Aris Thessal
@@ -18,7 +18,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19690917-aris-thessaloniki-cagliari@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19690917
 DTEND;VALUE=DATE:19690918
 SUMMARY:Aris Thessaloniki 1-1 Cagliari
@@ -27,7 +27,7 @@ LOCATION:Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-cagliari-aris-thessaloniki-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:CAGLIARI | Fairs Cup | 첫 번째 라운드 | 🏟️ | Aris Thessa
@@ -36,7 +36,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691001-cagliari-aris-thessaloniki@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691001
 DTEND;VALUE=DATE:19691002
 SUMMARY:Cagliari 3-0 Aris Thessaloniki
@@ -45,7 +45,7 @@ LOCATION:Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-carl-zeiss-jena-cagliari-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:CAGLIARI | Fairs Cup | 두 번째 라운드 | ✈️ | Carl Zeiss J
@@ -54,7 +54,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691112-carl-zeiss-jena-cagliari@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691112
 DTEND;VALUE=DATE:19691113
 SUMMARY:Carl Zeiss Jena 2-0 Cagliari
@@ -63,7 +63,7 @@ LOCATION:Jena
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-cagliari-carl-zeiss-jena-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:CAGLIARI | Fairs Cup | 두 번째 라운드 | 🏟️ | Carl Zeiss 
@@ -72,7 +72,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\n경기장: Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19691126-cagliari-carl-zeiss-jena@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19691126
 DTEND;VALUE=DATE:19691127
 SUMMARY:Cagliari 0-1 Carl Zeiss Jena
@@ -151,6 +151,228 @@ DTEND;VALUE=DATE:19701106
 SUMMARY:Atlético de Madrid 3-0 Cagliari
 DESCRIPTION:UEFA 챔피언스리그
 LOCATION:Estadio Manzanares\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720914-olympiakos-piraeus-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720914
+DTEND;VALUE=DATE:19720915
+SUMMARY:CAGLIARI | 유로파리그 | 첫 번째 라운드 | ✈️ | Olympi
+ akos Piraeus 🇬🇷
+DESCRIPTION:UEFA 유로파리그\n경기장: Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720914-olympiakos-piraeus-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720914
+DTEND;VALUE=DATE:19720915
+SUMMARY:Olympiakos Piraeus 2-1 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-cagliari-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:CAGLIARI | 유로파리그 | 첫 번째 라운드 | 🏟️ | Olymp
+ iakos Piraeus 🇬🇷
+DESCRIPTION:UEFA 유로파리그\n경기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19720927-cagliari-olympiakos-piraeus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19720927
+DTEND;VALUE=DATE:19720928
+SUMMARY:Cagliari 0-1 Olympiakos Piraeus
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930916-dinamo-bucuresti-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930916
+DTEND;VALUE=DATE:19930917
+SUMMARY:CAGLIARI | 유로파리그 | 첫 번째 라운드 | ✈️ | Dinamo
+  București
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930916-dinamo-bucuresti-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930916T173000Z
+DTEND:19930916T191500Z
+SUMMARY:Dinamo București 3-2 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadionul Național\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-cagliari-dinamo-bucuresti-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:CAGLIARI | 유로파리그 | 첫 번째 라운드 | 🏟️ | Dinam
+ o București
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-cagliari-dinamo-bucuresti@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930929T183000Z
+DTEND:19930929T201500Z
+SUMMARY:Cagliari 2-0 Dinamo București
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-trabzonspor-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931020
+DTEND;VALUE=DATE:19931021
+SUMMARY:CAGLIARI | 유로파리그 | 두 번째 라운드 | ✈️ | Trabzo
+ nspor 🇹🇷
+DESCRIPTION:킥오프: 11:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931020-trabzonspor-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931020T103000Z
+DTEND:19931020T121500Z
+SUMMARY:Trabzonspor 1-1 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Hüseyin Avni Aker Stadium\, Trabzon
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931103-cagliari-trabzonspor-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931103
+DTEND;VALUE=DATE:19931104
+SUMMARY:CAGLIARI | 유로파리그 | 두 번째 라운드 | 🏟️ | Trabz
+ onspor 🇹🇷
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931103-cagliari-trabzonspor@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931103T193000Z
+DTEND:19931103T211500Z
+SUMMARY:Cagliari 0-0 Trabzonspor
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931125-mechelen-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931125
+DTEND;VALUE=DATE:19931126
+SUMMARY:CAGLIARI | 유로파리그 | 세 번째 라운드 | ✈️ | Mechel
+ en
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931125-mechelen-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931125T190000Z
+DTEND:19931125T204500Z
+SUMMARY:Mechelen 1-3 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Achter de Kazerne\, Mechelen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-cagliari-mechelen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19931208
+DTEND;VALUE=DATE:19931209
+SUMMARY:CAGLIARI | 유로파리그 | 세 번째 라운드 | 🏟️ | Meche
+ len
+DESCRIPTION:킥오프: 17:45 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19931208-cagliari-mechelen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19931208T164500Z
+DTEND:19931208T183000Z
+SUMMARY:Cagliari 2-0 Mechelen
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940301-cagliari-juventus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940301
+DTEND;VALUE=DATE:19940302
+SUMMARY:CAGLIARI | 유로파리그 | 8강전 | 🏟️ | Juventus 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940301-cagliari-juventus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940301T193000Z
+DTEND:19940301T211500Z
+SUMMARY:Cagliari 1-0 Juventus
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940315-juventus-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940315
+DTEND;VALUE=DATE:19940316
+SUMMARY:CAGLIARI | 유로파리그 | 8강전 | ✈️ | Juventus 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940315-juventus-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940315T193000Z
+DTEND:19940315T211500Z
+SUMMARY:Juventus 1-2 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Delle Alpi\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940330-cagliari-inter-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940330
+DTEND;VALUE=DATE:19940331
+SUMMARY:CAGLIARI | 유로파리그 | 준결승 | 🏟️ | Inter 🇮🇹
+DESCRIPTION:킥오프: 18:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940330-cagliari-inter@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940330T163000Z
+DTEND:19940330T181500Z
+SUMMARY:Cagliari 3-2 Inter
+DESCRIPTION:UEFA 유로파리그
+LOCATION:Stadio Sant'Elia\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940412-inter-cagliari-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940412
+DTEND;VALUE=DATE:19940413
+SUMMARY:CAGLIARI | 유로파리그 | 준결승 | ✈️ | Inter 🇮🇹
+DESCRIPTION:킥오프: 20:30 (Europe/Madrid) · UEFA 유로파리그\n경
+ 기장: San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940412-inter-cagliari@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940412T183000Z
+DTEND:19940412T201500Z
+SUMMARY:Inter 3-0 Cagliari
+DESCRIPTION:UEFA 유로파리그
+LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:coppa-20101027-cagliari-piacenza-dia@sportcal

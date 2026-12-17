@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Flora · ヨーロッパリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19940809-odense-flora-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940809
+DTEND;VALUE=DATE:19940810
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | ✈️ | Od
+ ense
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Odense Stadion\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940809-odense-flora@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940809T170000Z
+DTEND:19940809T184500Z
+SUMMARY:Odense 3-0 Flora
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Odense Stadion\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-flora-odense-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19940823
+DTEND;VALUE=DATE:19940824
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | 🏟️ | O
+ dense
+DESCRIPTION:キックオフ: 16:45 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Kadrioru staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19940823-flora-odense@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19940823T144500Z
+DTEND:19940823T163000Z
+SUMMARY:Flora 0-3 Odense
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Kadrioru staadion\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-lillestr-m-flora-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | ✈️ | Li
+ llestrøm
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Åråsen stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-lillestr-m-flora@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T170000Z
+DTEND:19950808T184500Z
+SUMMARY:Lillestrøm 4-0 Flora
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Åråsen stadion\, Lillestrøm
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-flora-lillestr-m-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | 🏟️ | L
+ illestrøm
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Kadriorg Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-flora-lillestr-m@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T150000Z
+DTEND:19950822T164500Z
+SUMMARY:Flora 1-0 Lillestrøm
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Kadriorg Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-haka-flora-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960717
+DTEND;VALUE=DATE:19960718
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | ✈️ | Ha
+ ka
+DESCRIPTION:キックオフ: 17:30 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960717-haka-flora@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960717T153000Z
+DTEND:19960717T171500Z
+SUMMARY:Haka 2-2 Flora
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Tehtaan kenttä\, Valkeakoski
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-flora-haka-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19960724
+DTEND;VALUE=DATE:19960725
+SUMMARY:FLORA | ヨーロッパリーグ | 予備ラウンド | 🏟️ | H
+ aka
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · UEFAヨーロッパ
+ リーグ\nスタジアム: Kadriorg Stadium\, Tallinn
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19960724-flora-haka@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19960724T150000Z
+DTEND:19960724T164500Z
+SUMMARY:Flora 0-1 Haka
+DESCRIPTION:UEFAヨーロッパリーグ
+LOCATION:Kadriorg Stadium\, Tallinn
+END:VEVENT
+END:VCALENDAR

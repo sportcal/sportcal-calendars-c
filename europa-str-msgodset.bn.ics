@@ -1,0 +1,87 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strømsgodset · ইউরোপা লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-19730919-str-msgodset-leeds-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | 🏟️ | Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-str-msgodset-leeds-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Strømsgodset 1-1 Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Ullevaal Stadion\, Oslo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-leeds-united-str-msgodset-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | ✈️ | Leeds United
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731003-leeds-united-str-msgodset@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731003
+DTEND;VALUE=DATE:19731004
+SUMMARY:Leeds United 6-1 Strømsgodset
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Elland Road\, Leeds
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-aston-villa-str-msgodset-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | ✈️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 21:45 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Villa Park\,
+  Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-aston-villa-str-msgodset@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T194500Z
+DTEND:19980915T213000Z
+SUMMARY:Aston Villa 3-2 Strømsgodset
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Villa Park\, Birmingham
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-str-msgodset-aston-villa-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:STRØMSGODSET | ইউরোপা লিগ | প্রথম র
+ াউন্ড | 🏟️ | Aston Villa 🇬🇧
+DESCRIPTION:কিকঅফ: 19:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Marienlyst S
+ tadion\, Drammen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-str-msgodset-aston-villa@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T170000Z
+DTEND:19980929T184500Z
+SUMMARY:Strømsgodset 0-3 Aston Villa
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Marienlyst Stadion\, Drammen
+END:VEVENT
+END:VCALENDAR

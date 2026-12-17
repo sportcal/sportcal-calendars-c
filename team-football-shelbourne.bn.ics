@@ -5,9 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Shelbourne · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Champions\, Conference League\, Cup Wi
- nners' Cup\, FAI Cup\, Fairs Cup\, LOI Premier\, President's Cup.
-X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,faicup,fairscup,irel
- andprem,presidentscup
+ nners' Cup\, Europa League\, FAI Cup\, Fairs Cup\, LOI Premier\, President
+ 's Cup.
+X-SPORTCAL-COMBINED:champions,conference,cupwinnerscup,europa,faicup,fairsc
+ up,irelandprem,presidentscup
 BEGIN:VEVENT
 UID:champions-19620919-shelbourne-sporting-portugal-dia@sportcal
 DTSTAMP:20261216T160113Z
@@ -90,7 +91,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640916-belenenses-shelbourne-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640916
 DTEND;VALUE=DATE:19640917
 SUMMARY:SHELBOURNE | Fairs Cup | প্রথম রাউন্ড | ✈
@@ -100,7 +101,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Estádi
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19640916-belenenses-shelbourne@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19640916
 DTEND;VALUE=DATE:19640917
 SUMMARY:Belenenses 1-1 Shelbourne
@@ -109,7 +110,7 @@ LOCATION:Estádio do Restelo\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641014-shelbourne-belenenses-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641014
 DTEND;VALUE=DATE:19641015
 SUMMARY:SHELBOURNE | Fairs Cup | প্রথম রাউন্ড | 🏟
@@ -119,7 +120,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Dalymou
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641014-shelbourne-belenenses@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641014
 DTEND;VALUE=DATE:19641015
 SUMMARY:Shelbourne 0-0 Belenenses
@@ -128,7 +129,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641028-shelbourne-belenenses-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641028
 DTEND;VALUE=DATE:19641029
 SUMMARY:SHELBOURNE | Fairs Cup | প্রথম রাউন্ড | 🏟
@@ -138,7 +139,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Dalymou
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641028-shelbourne-belenenses@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641028
 DTEND;VALUE=DATE:19641029
 SUMMARY:Shelbourne 2-1 Belenenses
@@ -147,7 +148,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641125-shelbourne-atletico-madrid-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641125
 DTEND;VALUE=DATE:19641126
 SUMMARY:SHELBOURNE | Fairs Cup | দ্বিতীয় রাউন্
@@ -157,7 +158,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Dalymou
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641125-shelbourne-atletico-madrid@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641125
 DTEND;VALUE=DATE:19641126
 SUMMARY:Shelbourne 0-1 Atlético de Madrid
@@ -166,7 +167,7 @@ LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641202-atletico-madrid-shelbourne-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641202
 DTEND;VALUE=DATE:19641203
 SUMMARY:SHELBOURNE | Fairs Cup | দ্বিতীয় রাউন্
@@ -176,12 +177,50 @@ DESCRIPTION:Inter-Cities Fairs Cup\nস্টেডিয়াম: Estadio
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19641202-atletico-madrid-shelbourne@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19641202
 DTEND;VALUE=DATE:19641203
 SUMMARY:Atlético de Madrid 1-0 Shelbourne
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Estadio Metropolitano de Madrid\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-vasas-shelbourne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রথম রা
+ উন্ড | ✈️ | Vasas
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710915-vasas-shelbourne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710915
+DTEND;VALUE=DATE:19710916
+SUMMARY:Vasas 1-0 Shelbourne
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Fáy utcai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-shelbourne-vasas-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রথম রা
+ উন্ড | 🏟️ | Vasas
+DESCRIPTION:উয়েফা ইউরোপা লিগ\nস্টে
+ ডিয়াম: Dalymount Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19710929-shelbourne-vasas@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Shelbourne 1-1 Vasas
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Dalymount Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19920819-shelbourne-tavriya-simferopol-dia@sportcal
@@ -302,6 +341,46 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Tolka Park\, Dublin
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19950808-shelbourne-ia-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রাথমি
+ ক পর্ব | 🏟️ | ÍA
+DESCRIPTION:কিকঅফ: 20:45 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Tolka Park\,
+  Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-shelbourne-ia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T184500Z
+DTEND:19950808T203000Z
+SUMMARY:Shelbourne 0-3 ÍA
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-ia-shelbourne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950823
+DTEND;VALUE=DATE:19950824
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রাথমি
+ ক পর্ব | ✈️ | ÍA
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Akranesvöll
+ ur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950823-ia-shelbourne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950823T180000Z
+DTEND:19950823T194500Z
+SUMMARY:ÍA 3-0 Shelbourne
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Akranesvöllur\, Akranes
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19960808-shelbourne-sk-brann-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19960808
@@ -376,6 +455,46 @@ DTEND:19970828T193000Z
 SUMMARY:Shelbourne 1-1 Kilmarnock
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Tolka Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-shelbourne-lille-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রথম রা
+ উন্ড | 🏟️ | Lille 🇫🇷
+DESCRIPTION:কিকঅফ: 20:00 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Lansdowne Ro
+ ad\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-shelbourne-lille@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T180000Z
+DTEND:20040916T194500Z
+SUMMARY:Shelbourne 2-2 Lille
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Lansdowne Road\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-lille-shelbourne-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:SHELBOURNE | ইউরোপা লিগ | প্রথম রা
+ উন্ড | ✈️ | Lille 🇫🇷
+DESCRIPTION:কিকঅফ: 19:30 (Europe/Madrid) · উয়েফা 
+ ইউরোপা লিগ\nস্টেডিয়াম: Stadium Lill
+ e Métropole\, Villeneuve-d'Ascq
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-lille-shelbourne@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T173000Z
+DTEND:20040930T191500Z
+SUMMARY:Lille 2-0 Shelbourne
+DESCRIPTION:উয়েফা ইউরোপা লিগ
+LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
 END:VEVENT
 BEGIN:VEVENT
 UID:faicup-20110605-greystones-shelbourne-dia@sportcal

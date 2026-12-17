@@ -721,7 +721,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-standard-liege-leeds-united-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:STANDARD LIEGE | Fairs Cup | รอบแรก | 🏟️ | Leeds U
@@ -730,7 +730,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-standard-liege-leeds-united@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:Standard Liege 0-0 Leeds United
@@ -738,7 +738,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681023-leeds-united-standard-liege-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681023
 DTEND;VALUE=DATE:19681024
 SUMMARY:STANDARD LIEGE | Fairs Cup | รอบแรก | ✈️ | Leeds Un
@@ -747,7 +747,7 @@ DESCRIPTION:Inter-Cities Fairs Cup
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681023-leeds-united-standard-liege@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681023
 DTEND;VALUE=DATE:19681024
 SUMMARY:Leeds United 3-2 Standard Liege
@@ -1056,6 +1056,578 @@ DTEND;VALUE=DATE:19720323
 SUMMARY:Standard Liège 2-1 Inter
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Sclessin\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730912-ards-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730912
+DTEND;VALUE=DATE:19730913
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Ards
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Cast
+ lereagh Park\, Newtownards
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730912-ards-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730912
+DTEND;VALUE=DATE:19730913
+SUMMARY:Ards 3-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Castlereagh Park\, Newtownards
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-standard-liege-ards-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Ards
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19730919-standard-liege-ards@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19730919
+DTEND;VALUE=DATE:19730920
+SUMMARY:Standard Liège 6-1 Ards
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-standard-liege-cs-universitatea-craiova-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731024-standard-liege-cs-universitatea-craiova@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731024
+DTEND;VALUE=DATE:19731025
+SUMMARY:Standard Liège 2-0 CS Universitatea Craiova
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-cs-universitatea-craiova-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | CS Universitatea Craiova 🇷🇴
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731107-cs-universitatea-craiova-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731107
+DTEND;VALUE=DATE:19731108
+SUMMARY:CS Universitatea Craiova 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-standard-liege-feyenoord-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731212
+DTEND;VALUE=DATE:19731213
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Feyenoord 🇳🇱
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731212-standard-liege-feyenoord@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731212
+DTEND;VALUE=DATE:19731213
+SUMMARY:Standard Liège 3-1 Feyenoord
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731219-feyenoord-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731219
+DTEND;VALUE=DATE:19731220
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Feyenoord 🇳🇱
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: De K
+ uip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19731219-feyenoord-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19731219
+DTEND;VALUE=DATE:19731220
+SUMMARY:Feyenoord 2-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-standard-liege-sk-slavia-praha-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770914-standard-liege-sk-slavia-praha@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Standard Liège 1-0 SK Slavia Praha
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sk-slavia-praha-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | SK Slavia Praha 🇨🇿
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19770928-sk-slavia-praha-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:SK Slavia Praha 3-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Eden\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-aek-athene-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771019
+DTEND;VALUE=DATE:19771020
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | AEK Athene 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: AEK Stadium\, Nea Filade
+ lfeia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771019-aek-athene-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19771019T163000Z
+DTEND:19771019T181500Z
+SUMMARY:AEK Athene 2-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:AEK Stadium\, Nea Filadelfeia
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-standard-liege-aek-athene-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771102
+DTEND;VALUE=DATE:19771103
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | AEK Athene 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771102-standard-liege-aek-athene@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19771102T190000Z
+DTEND:19771102T204500Z
+SUMMARY:Standard Liège 4-1 AEK Athene
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-carl-zeiss-jena-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Carl Zeiss Jena
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Erns
+ t-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771123-carl-zeiss-jena-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771123
+DTEND;VALUE=DATE:19771124
+SUMMARY:Carl Zeiss Jena 2-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ernst-Abbe-Sportfeld\, Jena
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-standard-liege-carl-zeiss-jena-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Carl Zeiss Jena
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19771207-standard-liege-carl-zeiss-jena@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19771207
+DTEND;VALUE=DATE:19771208
+SUMMARY:Standard Liège 1-2 Carl Zeiss Jena
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780912-standard-liege-dundee-united-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780912
+DTEND;VALUE=DATE:19780913
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Dundee United
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Jule
+ s Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780912-standard-liege-dundee-united@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780912
+DTEND;VALUE=DATE:19780913
+SUMMARY:Standard Liège 1-0 Dundee United
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Jules Ottenstadion\, Ghent
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-dundee-united-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Dundee United
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Tann
+ adice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-dundee-united-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Dundee United 0-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tannadice Park\, Dundee
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-manchester-city-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Manchester City 🇬🇧
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Main
+ e Road\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781018-manchester-city-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781018
+DTEND;VALUE=DATE:19781019
+SUMMARY:Manchester City 4-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Maine Road\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-standard-liege-manchester-city-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Manchester City 🇬🇧
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19781101-standard-liege-manchester-city@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19781101
+DTEND;VALUE=DATE:19781102
+SUMMARY:Standard Liège 2-0 Manchester City
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790918-glenavon-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790918
+DTEND;VALUE=DATE:19790919
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Glenavon
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Mour
+ neview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19790918-glenavon-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19790918
+DTEND;VALUE=DATE:19790919
+SUMMARY:Glenavon 0-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mourneview Park\, Lurgan
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-standard-liege-glenavon-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Glenavon
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791003-standard-liege-glenavon@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Standard Liège 1-0 Glenavon
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-standard-liege-napoli-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Napoli 🇮🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791024-standard-liege-napoli@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Standard Liège 2-1 Napoli
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-napoli-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Napoli 🇮🇹
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ io San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791107-napoli-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Napoli 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadio San Paolo\, Naples
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Zbrojovka Brno
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791128-standard-liege-zbrojovka-brno@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791128
+DTEND;VALUE=DATE:19791129
+SUMMARY:Standard Liège 1-2 Zbrojovka Brno
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Zbrojovka Brno
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Měs
+ tský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19791212-zbrojovka-brno-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19791212
+DTEND;VALUE=DATE:19791213
+SUMMARY:Zbrojovka Brno 3-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Městský fotbalový stadion Srbská\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-standard-liege-fcsb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | FCSB
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19800917-standard-liege-fcsb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Standard Liège 1-1 FCSB
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fcsb-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | FCSB
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ ionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801001-fcsb-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:FCSB 1-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-kaiserslautern-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Kaiserslautern
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Frit
+ z-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801022-kaiserslautern-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Kaiserslautern 1-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Fritz-Walter-Stadion\, Kaiserslautern
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-standard-liege-kaiserslautern-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Kaiserslautern
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801105-standard-liege-kaiserslautern@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801105
+DTEND;VALUE=DATE:19801106
+SUMMARY:Standard Liège 2-1 Kaiserslautern
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-standard-liege-dynamo-dresden-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Dynamo Dresden
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801126-standard-liege-dynamo-dresden@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801126
+DTEND;VALUE=DATE:19801127
+SUMMARY:Standard Liège 1-1 Dynamo Dresden
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-dynamo-dresden-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Dynamo Dresden
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Rudo
+ lf-Harbig Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19801210-dynamo-dresden-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19801210
+DTEND;VALUE=DATE:19801211
+SUMMARY:Dynamo Dresden 1-4 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Rudolf-Harbig Stadium\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810304-standard-liege-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810304
+DTEND;VALUE=DATE:19810305
+SUMMARY:STANDARD | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | 🏟️ | 1. FC Köln
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810304-standard-liege-1-fc-koln@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810304
+DTEND;VALUE=DATE:19810305
+SUMMARY:Standard Liège 0-0 1. FC Köln
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810318-1-fc-koln-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810318
+DTEND;VALUE=DATE:19810319
+SUMMARY:STANDARD | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | ✈️ | 1. FC Köln
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Mün
+ gersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19810318-1-fc-koln-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19810318
+DTEND;VALUE=DATE:19810319
+SUMMARY:1. FC Köln 3-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Müngersdorfer Stadion\, Cologne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810923-floriana-standard-liege-dia@sportcal
@@ -1380,6 +1952,285 @@ DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
 LOCATION:Tannadice Park\, Dundee
 END:VEVENT
 BEGIN:VEVENT
+UID:europa-19840918-glentoran-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19840918
+DTEND;VALUE=DATE:19840919
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Glentoran
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19840918-glentoran-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19840918T183000Z
+DTEND:19840918T201500Z
+SUMMARY:Glentoran 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:The Oval\, Belfast
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-standard-liege-glentoran-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Glentoran
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice-Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841003-standard-liege-glentoran@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841003T180000Z
+DTEND:19841003T194500Z
+SUMMARY:Standard Liège 2-0 Glentoran
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice-Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841024-standard-liege-1-fc-koln-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841024
+DTEND;VALUE=DATE:19841025
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | 1. FC Köln
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice-Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841024-standard-liege-1-fc-koln@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841024T180000Z
+DTEND:19841024T194500Z
+SUMMARY:Standard Liège 0-2 1. FC Köln
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice-Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841107-1-fc-koln-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19841107
+DTEND;VALUE=DATE:19841108
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | 1. FC Köln
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Müngersdorfer Stadion\,
+  Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19841107-1-fc-koln-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19841107T190000Z
+DTEND:19841107T204500Z
+SUMMARY:1. FC Köln 2-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Müngersdorfer Stadion\, Cologne
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-rijeka-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Rijeka
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadion Kantrida\, Rijek
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19860917-rijeka-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19860917T180000Z
+DTEND:19860917T194500Z
+SUMMARY:Rijeka 0-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadion Kantrida\, Rijeka
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-standard-liege-rijeka-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Rijeka
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice-Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861001-standard-liege-rijeka@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861001T180000Z
+DTEND:19861001T194500Z
+SUMMARY:Standard Liège 1-1 Rijeka
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice-Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-wacker-innsbruck-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Wacker Innsbruck
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tivoli-Stadion\, Innsbru
+ ck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861022-wacker-innsbruck-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861022T173000Z
+DTEND:19861022T191500Z
+SUMMARY:Wacker Innsbruck 2-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tivoli-Stadion\, Innsbruck
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-standard-liege-wacker-innsbruck-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Wacker Innsbruck
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice-Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19861105-standard-liege-wacker-innsbruck@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19861105T190000Z
+DTEND:19861105T204500Z
+SUMMARY:Standard Liège 3-2 Wacker Innsbruck
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice-Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-standard-liege-portadown-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Portadown
+DESCRIPTION:เริ่มแข่ง: 20:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-standard-liege-portadown@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T181500Z
+DTEND:19920916T200000Z
+SUMMARY:Standard Liège 5-0 Portadown
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-portadown-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920929
+DTEND;VALUE=DATE:19920930
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Portadown
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Shamrock Park\, Portadow
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920929-portadown-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920929T190000Z
+DTEND:19920929T204500Z
+SUMMARY:Portadown 0-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Shamrock Park\, Portadown
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-heart-of-midlothian-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921021
+DTEND;VALUE=DATE:19921022
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Tynecastle Park\, Edinbu
+ rgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921021-heart-of-midlothian-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921021T183000Z
+DTEND:19921021T201500Z
+SUMMARY:Heart of Midlothian 0-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Tynecastle Park\, Edinburgh
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-standard-liege-heart-of-midlothian-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921104
+DTEND;VALUE=DATE:19921105
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Heart of Midlothian 🇬🇧
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921104-standard-liege-heart-of-midlothian@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921104T190000Z
+DTEND:19921104T204500Z
+SUMMARY:Standard Liège 1-0 Heart of Midlothian
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921124-standard-liege-auxerre-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921124
+DTEND;VALUE=DATE:19921125
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | 🏟️ | Auxerre
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921124-standard-liege-auxerre@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921124T180000Z
+DTEND:19921124T194500Z
+SUMMARY:Standard Liège 2-2 Auxerre
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921208-auxerre-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19921208
+DTEND;VALUE=DATE:19921209
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สา
+ ม | ✈️ | Auxerre
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade de l'Abbé-Descham
+ ps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19921208-auxerre-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19921208T194500Z
+DTEND:19921208T213000Z
+SUMMARY:Auxerre 2-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19930915-standard-liege-cardiff-city-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19930915
@@ -1453,6 +2304,481 @@ DTSTART:19931103T191500Z
 DTEND:19931103T210000Z
 SUMMARY:Standard Liège 0-7 Arsenal
 DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-vitoria-guimaraes-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Vitória Guimarães
+DESCRIPTION:เริ่มแข่ง: 21:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio D. Afonso Henri
+ ques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-vitoria-guimaraes-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T194500Z
+DTEND:19950912T213000Z
+SUMMARY:Vitória Guimarães 3-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio D. Afonso Henriques\, Guimarães
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-standard-liege-vitoria-guimaraes-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Vitória Guimarães
+DESCRIPTION:เริ่มแข่ง: 18:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-standard-liege-vitoria-guimaraes@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T171500Z
+DTEND:19950926T190000Z
+SUMMARY:Standard Liège 0-0 Vitória Guimarães
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-standard-liege-strasbourg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Strasbourg
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010920-standard-liege-strasbourg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010920T180000Z
+DTEND:20010920T194500Z
+SUMMARY:Standard Liège 2-0 Strasbourg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-strasbourg-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20010927
+DTEND;VALUE=DATE:20010928
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Strasbourg
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade de la Meinau\, Str
+ asbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20010927-strasbourg-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20010927T190000Z
+DTEND:20010927T204500Z
+SUMMARY:Strasbourg 2-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-bordeaux-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011018
+DTEND;VALUE=DATE:20011019
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | ✈️ | Bordeaux
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Chaban-Delmas\, Bo
+ rdeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011018-bordeaux-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011018T170000Z
+DTEND:20011018T184500Z
+SUMMARY:Bordeaux 2-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Chaban-Delmas\, Bordeaux
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-standard-liege-bordeaux-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20011101
+DTEND;VALUE=DATE:20011102
+SUMMARY:STANDARD | ยูโรปาลีก | รอบที่สอ
+ ง | 🏟️ | Bordeaux
+DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20011101-standard-liege-bordeaux@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20011101T190000Z
+DTEND:20011101T204500Z
+SUMMARY:Standard Liège 0-2 Bordeaux
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-standard-liege-vfl-bochum-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | VfL Bochum
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-standard-liege-vfl-bochum@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T183000Z
+DTEND:20040916T201500Z
+SUMMARY:Standard Liège 0-0 VfL Bochum
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-vfl-bochum-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | VfL Bochum
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-vfl-bochum-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T183000Z
+DTEND:20040930T201500Z
+SUMMARY:VfL Bochum 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Ruhrstadion\, Bochum
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-fcsb-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041021
+DTEND;VALUE=DATE:20041022
+SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | ✈️ | FCSB
+DESCRIPTION:เริ่มแข่ง: 19:15 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stadionul Steaua\, Bucha
+ rest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041021-fcsb-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041021T171500Z
+DTEND:20041021T190000Z
+SUMMARY:FCSB 2-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-standard-liege-parma-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041125
+DTEND;VALUE=DATE:20041126
+SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | 🏟️ | Par
+ ma
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041125-standard-liege-parma@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041125T183000Z
+DTEND:20041125T201500Z
+SUMMARY:Standard Liège 2-1 Parma
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-besiktas-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041201
+DTEND;VALUE=DATE:20041202
+SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | ✈️ | Beş
+ iktaş 🇹🇷
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: BJK İnönü Stadium\, I
+ stanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041201-besiktas-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041201T194500Z
+DTEND:20041201T213000Z
+SUMMARY:Beşiktaş 1-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:BJK İnönü Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-standard-liege-athletic-bilbao-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20041216
+DTEND;VALUE=DATE:20041217
+SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | 🏟️ | Ath
+ letic Club 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20041216-standard-liege-athletic-bilbao@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20041216T194500Z
+DTEND:20041216T213000Z
+SUMMARY:Standard Liège 1-7 Athletic Club
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-standard-liege-celta-de-vigo-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060914
+DTEND;VALUE=DATE:20060915
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Celta de Vigo 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 20:30 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060914-standard-liege-celta-de-vigo@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060914T183000Z
+DTEND:20060914T201500Z
+SUMMARY:Standard Liège 0-1 Celta de Vigo
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-celta-de-vigo-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20060928
+DTEND;VALUE=DATE:20060929
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Celta de Vigo 🇪🇸
+DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20060928-celta-de-vigo-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20060928T190000Z
+DTEND:20060928T204500Z
+SUMMARY:Celta de Vigo 3-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Balaídos\, Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-zenit-saint-petersburg-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Zenit Saint Petersburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Petr
+ ovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-zenit-saint-petersburg-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Zenit Saint Petersburg 3-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Petrovsky Stadium\, Saint Petersburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-standard-liege-zenit-saint-petersburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Zenit Saint Petersburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก\nสนาม: Stad
+ e Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-standard-liege-zenit-saint-petersburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Standard Liège 1-1 Zenit Saint Petersburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-everton-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | ✈
+ ️ | Everton
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Goodison Park\, Liverpoo
+ l
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-everton-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T190500Z
+DTEND:20080918T205000Z
+SUMMARY:Everton 2-2 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-standard-liege-everton-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:STANDARD | ยูโรปาลีก | รอบแรก | 🏟
+ ️ | Everton
+DESCRIPTION:เริ่มแข่ง: 19:40 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liege
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-standard-liege-everton@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T174000Z
+DTEND:20081002T192500Z
+SUMMARY:Standard Liège 2-1 Everton
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liege
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-standard-liege-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081106
+DTEND;VALUE=DATE:20081107
+SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | 🏟️ | Sev
+ illa FC
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081106-standard-liege-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081106T194500Z
+DTEND:20081106T213000Z
+SUMMARY:Standard Liège 1-0 Sevilla FC
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-partizan-belgrade-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081127
+DTEND;VALUE=DATE:20081128
+SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | ✈️ | Part
+ izan Belgrade
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Partizan Stadium\, Belgr
+ ade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081127-partizan-belgrade-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081127T194500Z
+DTEND:20081127T213000Z
+SUMMARY:Partizan Belgrade 0-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Partizan Stadium\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081203-standard-liege-sampdoria-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081203
+DTEND;VALUE=DATE:20081204
+SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | 🏟️ | Sam
+ pdoria
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081203-standard-liege-sampdoria@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081203T194500Z
+DTEND:20081203T213000Z
+SUMMARY:Standard Liège 3-0 Sampdoria
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-vfb-stuttgart-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081218
+DTEND;VALUE=DATE:20081219
+SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | VfB 
+ Stuttgart 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Mercedes-Benz Arena\, St
+ uttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081218-vfb-stuttgart-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081218T194500Z
+DTEND:20081218T213000Z
+SUMMARY:VfB Stuttgart 3-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Mercedes-Benz Arena\, Stuttgart
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-sporting-braga-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090218
+DTEND;VALUE=DATE:20090219
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
+ ✈️ | Sporting Braga 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 21:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Estádio Municipal de Br
+ aga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090218-sporting-braga-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090218T204500Z
+DTEND:20090218T223000Z
+SUMMARY:Sporting Braga 3-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Estádio Municipal de Braga\, Braga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-standard-liege-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20090226
+DTEND;VALUE=DATE:20090227
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
+ 🏟️ | Sporting Braga 🇵🇹
+DESCRIPTION:เริ่มแข่ง: 20:45 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20090226-standard-liege-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20090226T194500Z
+DTEND:20090226T213000Z
+SUMMARY:Standard Liège 1-1 Sporting Braga
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
@@ -1573,6 +2899,125 @@ DTSTART:20091209T194500Z
 DTEND:20091209T213000Z
 SUMMARY:Standard Liège 1-1 AZ
 DESCRIPTION:ยูฟ่า แชมเปียนส์ลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100218-standard-liege-rb-salzburg-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100218
+DTEND;VALUE=DATE:20100219
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
+ 🏟️ | RB Salzburg 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100218-standard-liege-rb-salzburg@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100218T180000Z
+DTEND:20100218T194500Z
+SUMMARY:Standard Liège 3-2 RB Salzburg
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-rb-salzburg-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100225
+DTEND;VALUE=DATE:20100226
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
+ ✈️ | RB Salzburg 🇦🇹
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Red Bull Arena\, Salzbur
+ g
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100225-rb-salzburg-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100225T200500Z
+DTEND:20100225T215000Z
+SUMMARY:RB Salzburg 0-0 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Red Bull Arena\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100311-panathinaikos-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100311
+DTEND;VALUE=DATE:20100312
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 16 ทีม | 
+ ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100311-panathinaikos-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100311T200500Z
+DTEND:20100311T215000Z
+SUMMARY:Panathinaikos 1-3 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Olympic Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100318-standard-liege-panathinaikos-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100318
+DTEND;VALUE=DATE:20100319
+SUMMARY:STANDARD | ยูโรปาลีก | รอบ 16 ทีม | 
+ 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100318-standard-liege-panathinaikos@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100318T180000Z
+DTEND:20100318T194500Z
+SUMMARY:Standard Liège 1-0 Panathinaikos
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Stade Maurice Dufrasne\, Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100401-hamburger-sv-standard-liege-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100401
+DTEND;VALUE=DATE:20100402
+SUMMARY:STANDARD | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | ✈️ | Hamburger SV
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Volksparkstadion\, Hambu
+ rg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100401-hamburger-sv-standard-liege@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100401T190500Z
+DTEND:20100401T205000Z
+SUMMARY:Hamburger SV 2-1 Standard Liège
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
+LOCATION:Volksparkstadion\, Hamburg
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100408-standard-liege-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20100408
+DTEND;VALUE=DATE:20100409
+SUMMARY:STANDARD | ยูโรปาลีก | รอบก่อนร
+ องชนะเลิศ | 🏟️ | Hamburger SV
+DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
+ ่า ยูโรปาลีก\nสนาม: Stade Maurice Dufrasne\,
+  Liège
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20100408-standard-liege-hamburger-sv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20100408T190500Z
+DTEND:20100408T205000Z
+SUMMARY:Standard Liège 1-3 Hamburger SV
+DESCRIPTION:ยูฟ่า ยูโรปาลีก
 LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
@@ -1731,7 +3176,7 @@ LOCATION:Cristal Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-hannover-96-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110915
 DTEND;VALUE=DATE:20110916
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | ✈️ | Hann
@@ -1741,7 +3186,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110915-hannover-96-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110915T170000Z
 DTEND:20110915T184500Z
 SUMMARY:Hannover 96 0-0 Standard Liège
@@ -1769,7 +3214,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège 1
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-standard-liege-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20110929
 DTEND;VALUE=DATE:20110930
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | 🏟️ | FC 
@@ -1780,7 +3225,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20110929-standard-liege-fc-kopenhagen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20110929T190500Z
 DTEND:20110929T205000Z
 SUMMARY:Standard Liège 3-0 FC Kopenhagen
@@ -1789,7 +3234,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-standard-liege-vorskla-poltava-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111020
 DTEND;VALUE=DATE:20111021
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | 🏟️ | Vor
@@ -1800,7 +3245,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111020-standard-liege-vorskla-poltava@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111020T190500Z
 DTEND:20111020T205000Z
 SUMMARY:Standard Liège 0-0 Vorskla Poltava
@@ -1828,7 +3273,7 @@ LOCATION:Regenboogstadion\, Waregem
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-vorskla-poltava-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111103
 DTEND;VALUE=DATE:20111104
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | ✈️ | Vors
@@ -1839,7 +3284,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111103-vorskla-poltava-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111103T180000Z
 DTEND:20111103T194500Z
 SUMMARY:Vorskla Poltava 1-3 Standard Liège
@@ -1848,7 +3293,7 @@ LOCATION:Butovsky Vorskla Stadium\, Poltava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-standard-liege-hannover-96-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | 🏟️ | Han
@@ -1859,7 +3304,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111130-standard-liege-hannover-96@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111130T200500Z
 DTEND:20111130T215000Z
 SUMMARY:Standard Liège 2-0 Hannover 96
@@ -1868,7 +3313,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-fc-kopenhagen-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20111215
 DTEND;VALUE=DATE:20111216
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | ✈️ | FC K
@@ -1879,7 +3324,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20111215-fc-kopenhagen-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20111215T180000Z
 DTEND:20111215T194500Z
 SUMMARY:FC Kopenhagen 0-1 Standard Liège
@@ -1926,7 +3371,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-wis-a-krakow-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120216
 DTEND;VALUE=DATE:20120217
 SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
@@ -1937,7 +3382,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120216-wis-a-krakow-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120216T200500Z
 DTEND:20120216T215000Z
 SUMMARY:Wisła Kraków 1-1 Standard Liège
@@ -1946,7 +3391,7 @@ LOCATION:Stadion Miejski im. Henryka Reymana\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-standard-liege-wis-a-krakow-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:STANDARD | ยูโรปาลีก | รอบ 32 ทีม | 
@@ -1957,7 +3402,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120223-standard-liege-wis-a-krakow@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120223T180000Z
 DTEND:20120223T194500Z
 SUMMARY:Standard Liège 0-0 Wisła Kraków
@@ -1966,7 +3411,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-standard-liege-hannover-96-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120308
 DTEND;VALUE=DATE:20120309
 SUMMARY:STANDARD | ยูโรปาลีก | รอบ 16 ทีม | 
@@ -1977,7 +3422,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120308-standard-liege-hannover-96@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120308T200500Z
 DTEND:20120308T215000Z
 SUMMARY:Standard Liège 2-2 Hannover 96
@@ -1986,7 +3431,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-hannover-96-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20120315
 DTEND;VALUE=DATE:20120316
 SUMMARY:STANDARD | ยูโรปาลีก | รอบ 16 ทีม | 
@@ -1997,7 +3442,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20120315-hannover-96-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20120315T180000Z
 DTEND:20120315T194500Z
 SUMMARY:Hannover 96 4-0 Standard Liège
@@ -2044,7 +3489,7 @@ LOCATION:Cristal Arena\, Genk
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-standard-liege-esbjerg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | 🏟️ | Esb
@@ -2055,7 +3500,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20130919-standard-liege-esbjerg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20130919T170000Z
 DTEND:20130919T184500Z
 SUMMARY:Standard Liège 1-2 Esbjerg
@@ -2084,7 +3529,7 @@ LOCATION:Stade Fallon\, Woluwe-Saint-Lambert
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-elfsborg-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | ✈️ | Elfs
@@ -2094,7 +3539,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131003-elfsborg-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131003T190500Z
 DTEND:20131003T205000Z
 SUMMARY:Elfsborg 1-1 Standard Liège
@@ -2103,7 +3548,7 @@ LOCATION:Borås Arena\, Borås
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-rb-salzburg-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131024
 DTEND;VALUE=DATE:20131025
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | ✈️ | RB S
@@ -2114,7 +3559,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131024-rb-salzburg-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131024T190500Z
 DTEND:20131024T205000Z
 SUMMARY:RB Salzburg 2-1 Standard Liège
@@ -2123,7 +3568,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-standard-liege-rb-salzburg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | 🏟️ | RB 
@@ -2134,7 +3579,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131107-standard-liege-rb-salzburg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131107T180000Z
 DTEND:20131107T194500Z
 SUMMARY:Standard Liège 1-3 RB Salzburg
@@ -2143,7 +3588,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-esbjerg-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131128
 DTEND;VALUE=DATE:20131129
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | Esbj
@@ -2154,7 +3599,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131128-esbjerg-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131128T200500Z
 DTEND:20131128T215000Z
 SUMMARY:Esbjerg 2-1 Standard Liège
@@ -2182,7 +3627,7 @@ LOCATION:Jan Breydel Stadium\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-standard-liege-elfsborg-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20131212
 DTEND;VALUE=DATE:20131213
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | 🏟️ | Elf
@@ -2193,7 +3638,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20131212-standard-liege-elfsborg@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20131212T180000Z
 DTEND:20131212T194500Z
 SUMMARY:Standard Liège 1-3 Elfsborg
@@ -2202,7 +3647,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-standard-liege-rijeka-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20140918
 DTEND;VALUE=DATE:20140919
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | 🏟️ | Rij
@@ -2213,7 +3658,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20140918-standard-liege-rijeka@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20140918T190500Z
 DTEND:20140918T205000Z
 SUMMARY:Standard Liège 2-0 Rijeka
@@ -2222,7 +3667,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-feyenoord-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141002
 DTEND;VALUE=DATE:20141003
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | ✈️ | Feye
@@ -2232,7 +3677,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141002-feyenoord-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141002T170000Z
 DTEND:20141002T184500Z
 SUMMARY:Feyenoord 2-1 Standard Liège
@@ -2241,7 +3686,7 @@ LOCATION:De Kuip\, Rotterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-standard-liege-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141023
 DTEND;VALUE=DATE:20141024
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | 🏟️ | Sev
@@ -2252,7 +3697,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141023-standard-liege-sevilla-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141023T170000Z
 DTEND:20141023T184500Z
 SUMMARY:Standard Liège 0-0 Sevilla FC
@@ -2261,7 +3706,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sevilla-fc-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141106
 DTEND;VALUE=DATE:20141107
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | ✈️ | Sevi
@@ -2272,7 +3717,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141106-sevilla-fc-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141106T200500Z
 DTEND:20141106T215000Z
 SUMMARY:Sevilla FC 3-1 Standard Liège
@@ -2281,7 +3726,7 @@ LOCATION:Ramón Sánchez-Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-rijeka-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141127
 DTEND;VALUE=DATE:20141128
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | Rije
@@ -2292,7 +3737,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141127-rijeka-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141127T180000Z
 DTEND:20141127T194500Z
 SUMMARY:Rijeka 2-0 Standard Liège
@@ -2320,7 +3765,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-standard-liege-feyenoord-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20141211
 DTEND;VALUE=DATE:20141212
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | 🏟️ | Fey
@@ -2331,7 +3776,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20141211-standard-liege-feyenoord@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20141211T200500Z
 DTEND:20141211T215000Z
 SUMMARY:Standard Liège 0-3 Feyenoord
@@ -2474,7 +3919,7 @@ LOCATION:Jan Breydelstadion\, Bruges
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-standard-liege-celta-de-vigo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160915
 DTEND;VALUE=DATE:20160916
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | 🏟️ | Cel
@@ -2485,7 +3930,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160915-standard-liege-celta-de-vigo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160915T190500Z
 DTEND:20160915T205000Z
 SUMMARY:Standard Liège 1-1 Celta de Vigo
@@ -2513,7 +3958,7 @@ LOCATION:De Leunen\, Geel
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-ajax-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20160929
 DTEND;VALUE=DATE:20160930
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | ✈️ | Ajax
@@ -2524,7 +3969,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20160929-ajax-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20160929T170000Z
 DTEND:20160929T184500Z
 SUMMARY:Ajax 1-0 Standard Liège
@@ -2533,7 +3978,7 @@ LOCATION:Amsterdam Arena\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-standard-liege-panathinaikos-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161020
 DTEND;VALUE=DATE:20161021
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | 🏟️ | Pan
@@ -2544,7 +3989,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161020-standard-liege-panathinaikos@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161020T170000Z
 DTEND:20161020T184500Z
 SUMMARY:Standard Liège 2-2 Panathinaikos
@@ -2553,7 +3998,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-panathinaikos-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161103
 DTEND;VALUE=DATE:20161104
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | ✈️ | Pana
@@ -2564,7 +4009,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161103-panathinaikos-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161103T200500Z
 DTEND:20161103T215000Z
 SUMMARY:Panathinaikos 0-3 Standard Liège
@@ -2573,7 +4018,7 @@ LOCATION:Leoforos Alexandras Stadium\, Athens
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-celta-de-vigo-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161124
 DTEND;VALUE=DATE:20161125
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | Celt
@@ -2583,7 +4028,7 @@ DESCRIPTION:เริ่มแข่ง: 19:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161124-celta-de-vigo-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161124T180000Z
 DTEND:20161124T194500Z
 SUMMARY:Celta de Vigo 1-1 Standard Liège
@@ -2592,7 +4037,7 @@ LOCATION:Balaídos\, Vigo
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-standard-liege-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20161208
 DTEND;VALUE=DATE:20161209
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | 🏟️ | Aja
@@ -2603,7 +4048,7 @@ DESCRIPTION:เริ่มแข่ง: 21:05 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20161208-standard-liege-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20161208T200500Z
 DTEND:20161208T215000Z
 SUMMARY:Standard Liège 1-1 Ajax
@@ -2881,7 +4326,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-sevilla-fc-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20180920
 DTEND;VALUE=DATE:20180921
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | ✈️ | Sevi
@@ -2892,7 +4337,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20180920-sevilla-fc-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20180920T165500Z
 DTEND:20180920T184000Z
 SUMMARY:Sevilla FC 5-1 Standard Liège
@@ -2938,7 +4383,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-standard-liege-akhisarspor-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181004
 DTEND;VALUE=DATE:20181005
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | 🏟️ | Akh
@@ -2949,7 +4394,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181004-standard-liege-akhisarspor@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181004T190000Z
 DTEND:20181004T204500Z
 SUMMARY:Standard Liège 2-1 Akhisarspor
@@ -2996,7 +4441,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-standard-liege-krasnodar-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181025
 DTEND;VALUE=DATE:20181026
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | 🏟️ | Kra
@@ -3007,7 +4452,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181025-standard-liege-krasnodar@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181025T190000Z
 DTEND:20181025T204500Z
 SUMMARY:Standard Liège 2-1 Krasnodar
@@ -3075,7 +4520,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-krasnodar-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181108
 DTEND;VALUE=DATE:20181109
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | ✈️ | Kras
@@ -3086,7 +4531,7 @@ DESCRIPTION:เริ่มแข่ง: 16:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181108-krasnodar-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181108T155500Z
 DTEND:20181108T174000Z
 SUMMARY:Krasnodar 2-1 Standard Liège
@@ -3135,7 +4580,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-standard-liege-sevilla-fc-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181129
 DTEND;VALUE=DATE:20181130
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | 🏟️ | Sev
@@ -3146,7 +4591,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181129-standard-liege-sevilla-fc@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181129T200000Z
 DTEND:20181129T214500Z
 SUMMARY:Standard Liège 1-0 Sevilla FC
@@ -3193,7 +4638,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-akhisarspor-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20181213
 DTEND;VALUE=DATE:20181214
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | ✈️ | Akhi
@@ -3204,7 +4649,7 @@ DESCRIPTION:เริ่มแข่ง: 16:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20181213-akhisarspor-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20181213T155500Z
 DTEND:20181213T174000Z
 SUMMARY:Akhisarspor 0-0 Standard Liège
@@ -3775,7 +5220,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-standard-liege-vitoria-guimaraes-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20190919
 DTEND;VALUE=DATE:20190920
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | 🏟️ | Vit
@@ -3786,7 +5231,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20190919-standard-liege-vitoria-guimaraes@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20190919T165500Z
 DTEND:20190919T184000Z
 SUMMARY:Standard Liège 2-0 Vitória Guimarães
@@ -3854,7 +5299,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-arsenal-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191003
 DTEND;VALUE=DATE:20191004
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | ✈️ | Arse
@@ -3865,7 +5310,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191003-arsenal-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191003T200000Z
 DTEND:20191003T214500Z
 SUMMARY:Arsenal 4-0 Standard Liège
@@ -3912,7 +5357,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-eintracht-frankfurt-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191024
 DTEND;VALUE=DATE:20191025
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | ✈️ | Eint
@@ -3922,7 +5367,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191024-eintracht-frankfurt-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191024T190000Z
 DTEND:20191024T204500Z
 SUMMARY:Eintracht Frankfurt 2-1 Standard Liège
@@ -3989,7 +5434,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-standard-liege-eintracht-frankfurt-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191107
 DTEND;VALUE=DATE:20191108
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | 🏟️ | Ein
@@ -4000,7 +5445,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191107-standard-liege-eintracht-frankfurt@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191107T175500Z
 DTEND:20191107T194000Z
 SUMMARY:Standard Liège 2-1 Eintracht Frankfurt
@@ -4047,7 +5492,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-vitoria-guimaraes-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191128
 DTEND;VALUE=DATE:20191129
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | Vit
@@ -4058,7 +5503,7 @@ DESCRIPTION:เริ่มแข่ง: 22:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191128-vitoria-guimaraes-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191128T210000Z
 DTEND:20191128T224500Z
 SUMMARY:Vitória Guimarães 1-1 Standard Liège
@@ -4124,7 +5569,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-standard-liege-arsenal-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20191212
 DTEND;VALUE=DATE:20191213
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | 🏟️ | Ars
@@ -4135,7 +5580,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20191212-standard-liege-arsenal@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20191212T175500Z
 DTEND:20191212T194000Z
 SUMMARY:Standard Liège 2-2 Arsenal
@@ -4550,7 +5995,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-standard-liege-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201022
 DTEND;VALUE=DATE:20201023
 SUMMARY:STANDARD | ยูโรปาลีก | นัด1 | 🏟️ | Ran
@@ -4560,7 +6005,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201022-standard-liege-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201022T165500Z
 DTEND:20201022T184000Z
 SUMMARY:Standard Liège 0-2 Rangers
@@ -4586,7 +6031,7 @@ DESCRIPTION:เบลเยียม โปรลีก
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-benfica-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:STANDARD | ยูโรปาลีก | นัด2 | ✈️ | Benf
@@ -4596,7 +6041,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201029-benfica-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201029T200000Z
 DTEND:20201029T214500Z
 SUMMARY:Benfica 3-0 Standard Liège
@@ -4625,7 +6070,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:STANDARD | ยูโรปาลีก | นัด3 | ✈️ | Lech
@@ -4635,7 +6080,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201105-lech-poznan-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201105T175500Z
 DTEND:20201105T194000Z
 SUMMARY:Lech Poznań 3-1 Standard Liège
@@ -4682,7 +6127,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201126
 DTEND;VALUE=DATE:20201127
 SUMMARY:STANDARD | ยูโรปาลีก | นัด4 | 🏟️ | Lec
@@ -4692,7 +6137,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201126-standard-liege-lech-poznan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201126T200000Z
 DTEND:20201126T214500Z
 SUMMARY:Standard Liège 2-1 Lech Poznań
@@ -4719,7 +6164,7 @@ LOCATION:Lotto Park\, Anderlecht
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-rangers-standard-liege-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201203
 DTEND;VALUE=DATE:20201204
 SUMMARY:STANDARD | ยูโรปาลีก | นัด5 | ✈️ | Rang
@@ -4729,7 +6174,7 @@ DESCRIPTION:เริ่มแข่ง: 21:00 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201203-rangers-standard-liege@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201203T200000Z
 DTEND:20201203T214500Z
 SUMMARY:Rangers 3-2 Standard Liège
@@ -4757,7 +6202,7 @@ LOCATION:Stade Maurice Dufrasne\, Liège
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-standard-liege-benfica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20201210
 DTEND;VALUE=DATE:20201211
 SUMMARY:STANDARD | ยูโรปาลีก | นัด6 | 🏟️ | Ben
@@ -4767,7 +6212,7 @@ DESCRIPTION:เริ่มแข่ง: 18:55 (Europe/Madrid) · ยูฟ
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20201210-standard-liege-benfica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20201210T175500Z
 DTEND:20201210T194000Z
 SUMMARY:Standard Liège 2-2 Benfica

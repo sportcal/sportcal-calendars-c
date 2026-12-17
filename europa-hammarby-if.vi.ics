@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hammarby IF · Europa League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:europa-20040916-hammarby-if-villarreal-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040916
+DTEND;VALUE=DATE:20040917
+SUMMARY:HAMMARBY | Europa League | Vòng thứ nhất | 🏟️ | Villarrea
+ l 🇪🇸
+DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040916-hammarby-if-villarreal@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040916T181500Z
+DTEND:20040916T200000Z
+SUMMARY:Hammarby IF 1-2 Villarreal
+DESCRIPTION:UEFA Europa League
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-villarreal-hammarby-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20040930
+DTEND;VALUE=DATE:20041001
+SUMMARY:HAMMARBY | Europa League | Vòng thứ nhất | ✈️ | Villarreal
+  🇪🇸
+DESCRIPTION:Giờ bắt đầu: 22:00 (Europe/Madrid) · UEFA Europa League
+ \nSân vận động: Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20040930-villarreal-hammarby-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20040930T200000Z
+DTEND:20040930T214500Z
+SUMMARY:Villarreal 3-0 Hammarby IF
+DESCRIPTION:UEFA Europa League
+LOCATION:Estadio El Madrigal\, Villarreal
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-hammarby-if-sporting-braga-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:HAMMARBY | Europa League | Vòng thứ nhất | 🏟️ | Sporting 
+ Braga 🇵🇹
+DESCRIPTION:UEFA Europa League\nSân vận động: Råsunda Stadium\, Soln
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-hammarby-if-sporting-braga@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:Hammarby IF 2-1 Sporting Braga
+DESCRIPTION:UEFA Europa League
+LOCATION:Råsunda Stadium\, Solna
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-sporting-braga-hammarby-if-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:HAMMARBY | Europa League | Vòng thứ nhất | ✈️ | Sporting B
+ raga 🇵🇹
+DESCRIPTION:UEFA Europa League\nSân vận động: Estádio Municipal\, Br
+ aga
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-sporting-braga-hammarby-if@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Sporting Braga 4-0 Hammarby IF
+DESCRIPTION:UEFA Europa League
+LOCATION:Estádio Municipal\, Braga
+END:VEVENT
+END:VCALENDAR

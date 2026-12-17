@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Botev Plovdiv · Totes les competicions
 X-WR-CALDESC:Totes les competicions: Bulgarian Cup\, Bulgarian Super Cup\, 
- Champions\, Cup Winners' Cup\, Fairs Cup\, First League.
+ Champions\, Cup Winners' Cup\, Europa League\, Fairs Cup\, First League.
 X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,champions,cupwinnerscup,
- fairscup,firstleaguebg
+ europa,fairscup,firstleaguebg
 BEGIN:VEVENT
 UID:cupwinnerscup-19620913-fcsb-botev-plovdiv-dia@sportcal
 DTSTAMP:20261217T013910Z
@@ -157,7 +157,7 @@ LOCATION:Stadionul 23 August\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-botev-plovdiv-real-zaragoza-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:BOTEV PLOVDIV | Fairs Cup | Pusingan pertama | 🏟️ | Real Zarag
@@ -166,7 +166,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19680918-botev-plovdiv-real-zaragoza@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19680918
 DTEND;VALUE=DATE:19680919
 SUMMARY:Botev Plovdiv 3-1 Real Zaragoza
@@ -175,7 +175,7 @@ LOCATION:Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-real-zaragoza-botev-plovdiv-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:BOTEV PLOVDIV | Fairs Cup | Pusingan pertama | ✈️ | Real Zarago
@@ -184,7 +184,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: Zaragoza
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19681002-real-zaragoza-botev-plovdiv@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19681002
 DTEND;VALUE=DATE:19681003
 SUMMARY:Real Zaragoza 2-0 Botev Plovdiv
@@ -193,7 +193,7 @@ LOCATION:Zaragoza
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-botev-plovdiv-coventry-city-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:BOTEV PLOVDIV | Fairs Cup | Pusingan pertama | 🏟️ | Coventry C
@@ -202,7 +202,7 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: 9 September\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700916-botev-plovdiv-coventry-city@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700916
 DTEND;VALUE=DATE:19700917
 SUMMARY:Botev Plovdiv 1-4 Coventry City
@@ -211,7 +211,7 @@ LOCATION:9 September\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-coventry-city-botev-plovdiv-dia@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:BOTEV PLOVDIV | Fairs Cup | Pusingan pertama | ✈️ | Coventry Ci
@@ -220,12 +220,48 @@ DESCRIPTION:Inter-Cities Fairs Cup\nStadium: Coventry
 END:VEVENT
 BEGIN:VEVENT
 UID:fairscup-19700930-coventry-city-botev-plovdiv@sportcal
-DTSTAMP:20261217T033159Z
+DTSTAMP:20261217T060843Z
 DTSTART;VALUE=DATE:19700930
 DTEND;VALUE=DATE:19701001
 SUMMARY:Coventry City 2-0 Botev Plovdiv
 DESCRIPTION:Inter-Cities Fairs Cup
 LOCATION:Coventry
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-hertha-berlin-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | ✈️ | Hertha Be
+ rlin
+DESCRIPTION:Liga Europa UEFA\nStadium: Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780913-hertha-berlin-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780913
+DTEND;VALUE=DATE:19780914
+SUMMARY:Hertha Berlin 0-0 Botev Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Olympiastadion\, West Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-botev-plovdiv-hertha-berlin-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | 🏟️ | Hertha B
+ erlin
+DESCRIPTION:Liga Europa UEFA\nStadium: Hristo Botev Stadium\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19780927-botev-plovdiv-hertha-berlin@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19780927
+DTEND;VALUE=DATE:19780928
+SUMMARY:Botev Plovdiv 1-2 Hertha Berlin
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Hristo Botev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19810916-fc-barcelona-botev-plovdiv-dia@sportcal
@@ -299,6 +335,158 @@ DTEND;VALUE=DATE:19851003
 SUMMARY:Botev Plovdiv 1-2 IFK Göteborg
 DESCRIPTION:Liga Juara-Juara UEFA
 LOCATION:Kolezha\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-fenerbahce-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | ✈️ | Fenerbah
+ çe 🇹🇷
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920916-fenerbahce-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920916T130000Z
+DTEND:19920916T144500Z
+SUMMARY:Fenerbahçe 3-1 Botev Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-botev-plovdiv-fenerbahce-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | 🏟️ | Fenerbah
+ çe 🇹🇷
+DESCRIPTION:Sepak mula: 12:30 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19920930-botev-plovdiv-fenerbahce@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19920930T113000Z
+DTEND:19920930T131500Z
+SUMMARY:Botev Plovdiv 2-2 Fenerbahçe
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-botev-plovdiv-olympiakos-piraeus-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | 🏟️ | Olympiak
+ os Piraeus 🇬🇷
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930915-botev-plovdiv-olympiakos-piraeus@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930915T140000Z
+DTEND:19930915T154500Z
+SUMMARY:Botev Plovdiv 2-3 Olympiakos Piraeus
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-olympiakos-piraeus-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | ✈️ | Olympiako
+ s Piraeus 🇬🇷
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19930929-olympiakos-piraeus-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19930929T153000Z
+DTEND:19930929T171500Z
+SUMMARY:Olympiakos Piraeus 5-1 Botev Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Karaiskakis Stadium\, Piraeus
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-botev-plovdiv-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950808
+DTEND;VALUE=DATE:19950809
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan awal | 🏟️ | Dinamo Tbil
+ isi
+DESCRIPTION:Sepak mula: 18:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950808-botev-plovdiv-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950808T160000Z
+DTEND:19950808T174500Z
+SUMMARY:Botev Plovdiv 1-0 Dinamo Tbilisi
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-dinamo-tbilisi-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950822
+DTEND;VALUE=DATE:19950823
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan awal | ✈️ | Dinamo Tbili
+ si
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950822-dinamo-tbilisi-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950822T150000Z
+DTEND:19950822T164500Z
+SUMMARY:Dinamo Tbilisi 0-1 Botev Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Boris Paichadze National Stadium\, Tbilisi
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-sevilla-fc-botev-plovdiv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950912
+DTEND;VALUE=DATE:19950913
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | ✈️ | Sevilla F
+ C
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Estadio Ramón Sánchez-Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950912-sevilla-fc-botev-plovdiv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950912T190000Z
+DTEND:19950912T204500Z
+SUMMARY:Sevilla FC 2-0 Botev Plovdiv
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Estadio Ramón Sánchez-Pizjuán\, Seville
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-botev-plovdiv-sevilla-fc-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19950926
+DTEND;VALUE=DATE:19950927
+SUMMARY:BOTEV PLOVDIV | Liga Europa | Pusingan pertama | 🏟️ | Sevilla 
+ FC
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
+  Stadion Hristo Botev\, Plovdiv
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19950926-botev-plovdiv-sevilla-fc@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19950926T160000Z
+DTEND:19950926T174500Z
+SUMMARY:Botev Plovdiv 1-1 Sevilla FC
+DESCRIPTION:Liga Europa UEFA
+LOCATION:Stadion Hristo Botev\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111020-botev-plovdiv-malesh-mikrevo-dia@sportcal

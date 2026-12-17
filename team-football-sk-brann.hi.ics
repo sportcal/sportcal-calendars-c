@@ -9,6 +9,44 @@ X-WR-CALDESC:Totes les competicions: Conference League\, Cup Winners' Cup\,
 X-SPORTCAL-COMBINED:conference,cupwinnerscup,eliteserienno,europa,norwegian
  cup
 BEGIN:VEVENT
+UID:europa-19760915-queens-park-rangers-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | Queens Park Rangers
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Loftus Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760915-queens-park-rangers-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760915
+DTEND;VALUE=DATE:19760916
+SUMMARY:Queens Park Rangers 4-0 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Loftus Road\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-sk-brann-queens-park-rangers-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Queens Park Rangers
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19760929-sk-brann-queens-park-rangers@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19760929
+DTEND;VALUE=DATE:19760930
+SUMMARY:SK Brann 0-7 Queens Park Rangers
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19890913-sk-brann-sampdoria-dia@sportcal
 DTSTAMP:20261217T013910Z
 DTSTART;VALUE=DATE:19890913
@@ -197,6 +235,323 @@ DTEND:19970320T203000Z
 SUMMARY:Liverpool 3-0 SK Brann
 DESCRIPTION:European Cup Winners' Cup
 LOCATION:Anfield\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sk-brann-werder-bremen-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980915
+DTEND;VALUE=DATE:19980916
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Werder Bremen
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980915-sk-brann-werder-bremen@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980915T160000Z
+DTEND:19980915T174500Z
+SUMMARY:SK Brann 2-0 Werder Bremen
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-werder-bremen-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:19980929
+DTEND;VALUE=DATE:19980930
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | Werder Bremen
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Weser-Stadion\, B
+ remen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-19980929-werder-bremen-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:19980929T173000Z
+DTEND:19980929T191500Z
+SUMMARY:Werder Bremen 4-0 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Weser-Stadion\, Bremen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000912-fc-basel-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000912
+DTEND;VALUE=DATE:20000913
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | FC Basel
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Hardturm\, Züric
+ h
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000912-fc-basel-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000912T160000Z
+DTEND:20000912T174500Z
+SUMMARY:FC Basel 3-2 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-sk-brann-fc-basel-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20000928
+DTEND;VALUE=DATE:20000929
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | FC Basel
+DESCRIPTION:किकऑफ़: 19:30 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20000928-sk-brann-fc-basel@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20000928T173000Z
+DTEND:20000928T191500Z
+SUMMARY:SK Brann 4-4 FC Basel
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-sk-brann-lokomotiv-moscow-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Lokomotiv Moscow
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050915-sk-brann-lokomotiv-moscow@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050915T170000Z
+DTEND:20050915T184500Z
+SUMMARY:SK Brann 1-2 Lokomotiv Moscow
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-lokomotiv-moscow-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20050929
+DTEND;VALUE=DATE:20050930
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | Lokomotiv Moscow
+DESCRIPTION:किकऑफ़: 18:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Lokomotiv Stadium
+ \, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20050929-lokomotiv-moscow-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20050929T160000Z
+DTEND:20050929T174500Z
+SUMMARY:Lokomotiv Moscow 3-2 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Lokomotiv Stadium\, Moscow
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sk-brann-club-brugge-kv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Club Brugge KV 🇧🇪
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20070920-sk-brann-club-brugge-kv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20070920
+DTEND;VALUE=DATE:20070921
+SUMMARY:SK Brann 0-1 Club Brugge KV
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-club-brugge-kv-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | Club Brugge KV 🇧🇪
+DESCRIPTION:यूईएफए यूरोपा लीग\nस्टे
+ डियम: Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071004-club-brugge-kv-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071004
+DTEND;VALUE=DATE:20071005
+SUMMARY:Club Brugge KV 1-2 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Jan Breydel Stadium\, Bruges
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-sk-brann-hamburger-sv-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071025
+DTEND;VALUE=DATE:20071026
+SUMMARY:BRANN | यूरोपा लीग | मै1 | 🏟️ | Hamburge
+ r SV
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071025-sk-brann-hamburger-sv@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071025T170000Z
+DTEND:20071025T184500Z
+SUMMARY:SK Brann 0-1 Hamburger SV
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-stade-rennais-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071108
+DTEND;VALUE=DATE:20071109
+SUMMARY:BRANN | यूरोपा लीग | मै2 | ✈️ | Stade Ren
+ nais 🇫🇷
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Stade de la Route
+  de Lorient\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071108-stade-rennais-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071108T180000Z
+DTEND:20071108T194500Z
+SUMMARY:Stade Rennais 1-1 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Stade de la Route de Lorient\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-sk-brann-dinamo-zagreb-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071129
+DTEND;VALUE=DATE:20071130
+SUMMARY:BRANN | यूरोपा लीग | मै3 | 🏟️ | Dinamo Z
+ agreb 🇭🇷
+DESCRIPTION:किकऑफ़: 20:15 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071129-sk-brann-dinamo-zagreb@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071129T191500Z
+DTEND:20071129T210000Z
+SUMMARY:SK Brann 2-1 Dinamo Zagreb
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-fc-basel-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20071205
+DTEND;VALUE=DATE:20071206
+SUMMARY:BRANN | यूरोपा लीग | मै4 | ✈️ | FC Basel
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: St. Jakob-Park\, 
+ Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20071205-fc-basel-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20071205T194500Z
+DTEND:20071205T213000Z
+SUMMARY:FC Basel 1-0 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:St. Jakob-Park\, Basel
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080213-sk-brann-everton-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080213
+DTEND;VALUE=DATE:20080214
+SUMMARY:BRANN | यूरोपा लीग | राउंड ऑफ़ 32
+  | 🏟️ | Everton
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080213-sk-brann-everton@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080213T190000Z
+DTEND:20080213T204500Z
+SUMMARY:SK Brann 0-2 Everton
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-everton-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080221
+DTEND;VALUE=DATE:20080222
+SUMMARY:BRANN | यूरोपा लीग | राउंड ऑफ़ 32
+  | ✈️ | Everton
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Goodison Park\, L
+ iverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080221-everton-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080221T200000Z
+DTEND:20080221T214500Z
+SUMMARY:Everton 6-1 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Goodison Park\, Liverpool
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-sk-brann-deportivo-la-coruna-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20080918
+DTEND;VALUE=DATE:20080919
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | 
+ 🏟️ | Deportivo La Coruña
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Brann Stadion\, B
+ ergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20080918-sk-brann-deportivo-la-coruna@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20080918T170000Z
+DTEND:20080918T184500Z
+SUMMARY:SK Brann 2-0 Deportivo La Coruña
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Brann Stadion\, Bergen
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-deportivo-la-coruna-sk-brann-dia@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART;VALUE=DATE:20081002
+DTEND;VALUE=DATE:20081003
+SUMMARY:BRANN | यूरोपा लीग | पहला दौर | ✈
+ ️ | Deportivo La Coruña
+DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
+  यूरोपा लीग\nस्टेडियम: Estadio Riazor\, 
+ A Coruña
+END:VEVENT
+BEGIN:VEVENT
+UID:europa-20081002-deportivo-la-coruna-sk-brann@sportcal
+DTSTAMP:20261217T074327Z
+DTSTART:20081002T190000Z
+DTEND:20081002T204500Z
+SUMMARY:Deportivo La Coruña 2-0 SK Brann
+DESCRIPTION:यूईएफए यूरोपा लीग
+LOCATION:Estadio Riazor\, A Coruña
 END:VEVENT
 BEGIN:VEVENT
 UID:norwegiancup-20120501-bjarg-sk-brann-dia@sportcal
@@ -1229,7 +1584,7 @@ LOCATION:Bryne Stadion\, Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-lille-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20250925
 DTEND;VALUE=DATE:20250926
 SUMMARY:BRANN | यूरोपा लीग | मै1 | ✈️ | Lille 
@@ -1240,7 +1595,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20250925-lille-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20250925T164500Z
 DTEND:20250925T183000Z
 SUMMARY:Lille 2-1 SK Brann
@@ -1249,7 +1604,7 @@ LOCATION:Stade Pierre-Mauroy\, Villeneuve-d'Ascq
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-sk-brann-fc-utrecht-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251002
 DTEND;VALUE=DATE:20251003
 SUMMARY:BRANN | यूरोपा लीग | मै2 | 🏟️ | FC Utrec
@@ -1260,7 +1615,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251002-sk-brann-fc-utrecht@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251002T164500Z
 DTEND:20251002T183000Z
 SUMMARY:SK Brann 1-0 FC Utrecht
@@ -1269,7 +1624,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-sk-brann-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251023
 DTEND;VALUE=DATE:20251024
 SUMMARY:BRANN | यूरोपा लीग | मै3 | 🏟️ | Rangers
@@ -1279,7 +1634,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251023-sk-brann-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251023T164500Z
 DTEND:20251023T183000Z
 SUMMARY:SK Brann 3-0 Rangers
@@ -1288,7 +1643,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-bologna-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251106
 DTEND;VALUE=DATE:20251107
 SUMMARY:BRANN | यूरोपा लीग | मै4 | ✈️ | Bologna
@@ -1298,7 +1653,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251106-bologna-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251106T200000Z
 DTEND:20251106T214500Z
 SUMMARY:Bologna 0-0 SK Brann
@@ -1307,7 +1662,7 @@ LOCATION:Stadio Renato Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-paok-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251127
 DTEND;VALUE=DATE:20251128
 SUMMARY:BRANN | यूरोपा लीग | मै5 | ✈️ | PAOK 🇬
@@ -1318,7 +1673,7 @@ DESCRIPTION:किकऑफ़: 17:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251127-paok-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251127T164500Z
 DTEND:20251127T183000Z
 SUMMARY:PAOK 1-1 SK Brann
@@ -1327,7 +1682,7 @@ LOCATION:Toumba Stadium\, Thessaloniki
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-sk-brann-fenerbahce-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:BRANN | यूरोपा लीग | मै6 | 🏟️ | Fenerbah
@@ -1338,7 +1693,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20251211-sk-brann-fenerbahce@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20251211T200000Z
 DTEND:20251211T214500Z
 SUMMARY:SK Brann 0-4 Fenerbahçe
@@ -1347,7 +1702,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-sk-brann-fc-midtjylland-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260122
 DTEND;VALUE=DATE:20260123
 SUMMARY:BRANN | यूरोपा लीग | मै7 | 🏟️ | FC Midtj
@@ -1358,7 +1713,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260122-sk-brann-fc-midtjylland@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260122T174500Z
 DTEND:20260122T193000Z
 SUMMARY:SK Brann 3-3 FC Midtjylland
@@ -1367,7 +1722,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-sk-sturm-graz-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260129
 DTEND;VALUE=DATE:20260130
 SUMMARY:BRANN | यूरोपा लीग | मै8 | ✈️ | SK Sturm 
@@ -1378,7 +1733,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260129-sk-sturm-graz-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260129T200000Z
 DTEND:20260129T214500Z
 SUMMARY:SK Sturm Graz 1-0 SK Brann
@@ -1387,7 +1742,7 @@ LOCATION:Liebenauer Stadium\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-sk-brann-bologna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:BRANN | यूरोपा लीग | प्ले-ऑफ़ | 
@@ -1398,7 +1753,7 @@ DESCRIPTION:किकऑफ़: 18:45 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260219-sk-brann-bologna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260219T174500Z
 DTEND:20260219T193000Z
 SUMMARY:SK Brann 0-1 Bologna
@@ -1407,7 +1762,7 @@ LOCATION:Brann Stadion\, Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-bologna-sk-brann-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART;VALUE=DATE:20260226
 DTEND;VALUE=DATE:20260227
 SUMMARY:BRANN | यूरोपा लीग | प्ले-ऑफ़ | ✈
@@ -1418,7 +1773,7 @@ DESCRIPTION:किकऑफ़: 21:00 (Europe/Madrid) · यूईएफए
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260226-bologna-sk-brann@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T074327Z
 DTSTART:20260226T200000Z
 DTEND:20260226T214500Z
 SUMMARY:Bologna 1-0 SK Brann
