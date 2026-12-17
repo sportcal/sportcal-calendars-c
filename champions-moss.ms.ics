@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moss · Liga Juara-Juara
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19880907-real-madrid-moss-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:MOSS | Liga Juara-Juara | Pusingan pertama | ✈️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Juara-Juara UEFA\nSta
+ dium: Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-real-madrid-moss@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19880907T190000Z
+DTEND:19880907T204500Z
+SUMMARY:Real Madrid 3-0 Moss
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:Santiago Bernabéu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-moss-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:MOSS | Liga Juara-Juara | Pusingan pertama | 🏟️ | Real Madrid 
+ 🇪🇸
+DESCRIPTION:Liga Juara-Juara UEFA\nStadium: Melløs Stadion\, Moss
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-moss-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Moss 0-1 Real Madrid
+DESCRIPTION:Liga Juara-Juara UEFA
+LOCATION:Melløs Stadion\, Moss
+END:VEVENT
+END:VCALENDAR

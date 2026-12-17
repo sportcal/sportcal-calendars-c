@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20230729-connah-s-quay-town-mynydd-isa-spartans-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230729
 DTEND;VALUE=DATE:20230730
 SUMMARY:CONNAH'S QUAY TOWN | Wales कप | North East | 🏟️ | Mynydd I
@@ -17,7 +17,7 @@ DESCRIPTION:Wales कप
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230729-connah-s-quay-town-mynydd-isa-spartans@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230729
 DTEND;VALUE=DATE:20230730
 SUMMARY:Connah's Quay Town 1-2 Mynydd Isa Spartans
@@ -25,36 +25,40 @@ DESCRIPTION:Wales कप
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llanrhaeadr-connah-s-quay-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:CONNAH'S QUAY TOWN | Wales कप | पहला क्वालि
  फ़ाइंग दौर | ✈️ | Llanrhaeadr 🇬🇧
-DESCRIPTION:Wales कप
+DESCRIPTION:Wales कप\nस्टेडियम: Tanllan Recreation Fiel
+ d\, Llanrhaeadr-ym-Mochnant
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-llanrhaeadr-connah-s-quay-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Llanrhaeadr 1-1 Connah's Quay Town
 DESCRIPTION:Wales कप\nConnah's Quay Town won 3–2 on penalties.
+LOCATION:Tanllan Recreation Field\, Llanrhaeadr-ym-Mochnant
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-trearddur-bay-connah-s-quay-town-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:CONNAH'S QUAY TOWN | Wales कप | दूसरा क्वाल
  िफ़ाइंग दौर | ✈️ | Trearddur Bay 🇬🇧
-DESCRIPTION:Wales कप
+DESCRIPTION:Wales कप\nस्टेडियम: Lon Isallt\, Trearddur 
+ Bay
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-trearddur-bay-connah-s-quay-town@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Trearddur Bay 8-1 Connah's Quay Town
 DESCRIPTION:Wales कप
+LOCATION:Lon Isallt\, Trearddur Bay
 END:VEVENT
 END:VCALENDAR

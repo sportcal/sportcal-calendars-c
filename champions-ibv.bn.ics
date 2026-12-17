@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ÍBV · চ্যাম্পিয়ন্স লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19800917-ibv-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:ÍBV | চ্যাম্পিয়ন্স লিগ | প্
+ রথম রাউন্ড | 🏟️ | Baník Ostrava
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Kópavogsvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-ibv-banik-ostrava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:ÍBV 1-1 Baník Ostrava
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Kópavogsvöllur\, Kópavogur
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-banik-ostrava-ibv-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:ÍBV | চ্যাম্পিয়ন্স লিগ | প্
+ রথম রাউন্ড | ✈️ | Baník Ostrava
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-banik-ostrava-ibv@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Baník Ostrava 1-0 ÍBV
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+END:VCALENDAR

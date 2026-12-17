@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20260725-y-glannau-henllan-dia@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:HENLLAN | Wales कप | पहला क्वालिफ़ा
  इंग दौर | ✈️ | Y Glannau 🇬🇧
-DESCRIPTION:Wales कप
+DESCRIPTION:Wales कप\nस्टेडियम: Ysgol Glan Clwyd\, St A
+ saph
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-y-glannau-henllan@sportcal
-DTSTAMP:20261212T025340Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Y Glannau 5-1 Henllan
 DESCRIPTION:Wales कप
+LOCATION:Ysgol Glan Clwyd\, St Asaph
 END:VEVENT
 END:VCALENDAR

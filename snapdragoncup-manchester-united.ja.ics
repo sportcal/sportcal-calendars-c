@@ -7,8 +7,48 @@ X-WR-CALNAME:Manchester United · スナップドラゴンカップ
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:snapdragoncup-20230726-manchester-united-wrexham-afc-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:UNITED | スナップドラゴンカップ | 決勝 | 🏟️ | Wre
+ xham AFC 🇬🇧
+DESCRIPTION:キックオフ: 04:30 (Europe/Madrid) · スナップドラゴ
+ ンカップ\nスタジアム: Snapdragon Stadium\, San Diego\, United Sta
+ tes
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20230726-manchester-united-wrexham-afc@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20230726T023000Z
+DTEND:20230726T041500Z
+SUMMARY:Manchester United 1-3 Wrexham AFC
+DESCRIPTION:スナップドラゴンカップ
+LOCATION:Snapdragon Stadium\, San Diego\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20240801-manchester-united-real-betis-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+SUMMARY:UNITED | スナップドラゴンカップ | 決勝 | 🏟️ | Rea
+ l Betis 🇪🇸
+DESCRIPTION:キックオフ: 04:00 (Europe/Madrid) · スナップドラゴ
+ ンカップ\nスタジアム: Snapdragon Stadium\, San Diego\, United Sta
+ tes
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20240801-manchester-united-real-betis@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240801T020000Z
+DTEND:20240801T034500Z
+SUMMARY:Manchester United 3-2 Real Betis
+DESCRIPTION:スナップドラゴンカップ
+LOCATION:Snapdragon Stadium\, San Diego\, United States
+END:VEVENT
+BEGIN:VEVENT
 UID:snapdragoncup-20260801-manchester-united-atletico-madrid-dia@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:UNITED | スナップドラゴンカップ | 決勝 | 🏟️ | Atl
@@ -18,7 +58,7 @@ DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スナップドラゴ
 END:VEVENT
 BEGIN:VEVENT
 UID:snapdragoncup-20260801-manchester-united-atletico-madrid@sportcal
-DTSTAMP:20261212T074903Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260801T140000Z
 DTEND:20260801T154500Z
 SUMMARY:Manchester United 2-1 Atlético de Madrid

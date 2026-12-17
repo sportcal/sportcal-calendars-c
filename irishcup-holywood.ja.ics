@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20120915-holywood-ballynure-old-boys-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120915
 DTEND;VALUE=DATE:20120916
 SUMMARY:HOLYWOOD | Northern Irelandカップ | 第1ラウンド | 🏟️ |
   Ballynure Old Boys 🇬🇧
-DESCRIPTION:Northern Irelandカップ
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Spafield Park\, Hol
+ ywood
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20120915-holywood-ballynure-old-boys@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20120915
 DTEND;VALUE=DATE:20120916
 SUMMARY:Holywood 0-2 Ballynure Old Boys
 DESCRIPTION:Northern Irelandカップ
+LOCATION:Spafield Park\, Holywood
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-portaferry-rovers-holywood-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:HOLYWOOD | Northern Irelandカップ | 第1ラウンド | ✈️ | 
@@ -35,7 +37,7 @@ DESCRIPTION:Northern Irelandカップ\nスタジアム: Cloughy Road\, Port
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-portaferry-rovers-holywood@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Portaferry Rovers 0-2 Holywood
@@ -44,36 +46,40 @@ LOCATION:Cloughy Road\, Portaferry
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-holywood-chimney-corner-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:HOLYWOOD | Northern Irelandカップ | 第2ラウンド | 🏟️ |
   Chimney Corner 🇬🇧
-DESCRIPTION:Northern Irelandカップ
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Spafield Park\, Hol
+ ywood
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-holywood-chimney-corner@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Holywood 3-1 Chimney Corner
 DESCRIPTION:Northern Irelandカップ
+LOCATION:Spafield Park\, Holywood
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-desertmartin-holywood-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:HOLYWOOD | Northern Irelandカップ | 第3ラウンド | ✈️ | 
  Desertmartin 🇬🇧
-DESCRIPTION:Northern Irelandカップ
+DESCRIPTION:Northern Irelandカップ\nスタジアム: Dromore Park\, Dese
+ rtmartin
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-desertmartin-holywood@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Desertmartin 4-1 Holywood
 DESCRIPTION:Northern Irelandカップ
+LOCATION:Dromore Park\, Desertmartin
 END:VEVENT
 END:VCALENDAR

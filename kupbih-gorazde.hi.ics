@@ -1,0 +1,120 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goražde · बोस्निया और हर्ज़े
+ गोविना कप
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:GORAŽDE | बोस्निया और हर्ज़ेगो
+ विना कप | राउंड ऑफ़ 32 | 🏟️ | Sloboda Tuz
+ la 🇧🇦
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20150923T140000Z
+DTEND:20150923T154500Z
+SUMMARY:Goražde 0-2 Sloboda Tuzla
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप
+LOCATION:Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:GORAŽDE | बोस्निया और हर्ज़ेगो
+ विना कप | राउंड ऑफ़ 32 | 🏟️ | Zvijezda Gr
+ adačac 🇧🇦
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Goražde 1-1 Zvijezda Gradačac
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप\nGoražde won 5–3 on penalties.
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:GORAŽDE | बोस्निया और हर्ज़ेगो
+ विना कप | राउंड ऑफ़ 16 - पहला ले
+ ग | ✈️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161019T170000Z
+DTEND:20161019T184500Z
+SUMMARY:Željezničar Sarajevo 5-1 Goražde
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप
+LOCATION:Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:GORAŽDE | बोस्निया और हर्ज़ेगो
+ विना कप | राउंड ऑफ़ 16 - दूसरा ल
+ ेग | 🏟️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Goražde 0-3 Željezničar Sarajevo
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:GORAŽDE | बोस्निया और हर्ज़ेगो
+ विना कप | राउंड ऑफ़ 32 | ✈️ | TOŠK Tešan
+ j 🇧🇦
+DESCRIPTION:किकऑफ़: 16:30 (Europe/Madrid) · बोस्नि
+ या और हर्ज़ेगोविना कप\nस्टेड
+ ियम: Gradski stadion\, Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:TOŠK Tešanj 3-0 Goražde
+DESCRIPTION:बोस्निया और हर्ज़ेगोवि
+ ना कप
+LOCATION:Gradski stadion\, Tešanj
+END:VEVENT
+END:VCALENDAR

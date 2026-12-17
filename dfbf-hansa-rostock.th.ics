@@ -9,7 +9,7 @@ X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
 UID:dfbf-20240818-hansa-rostock-vfl-bochum-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART;VALUE=DATE:20240818
 DTEND;VALUE=DATE:20240819
 SUMMARY:ROSTOCK | เดเอฟเบโพคาลหญิง | รอ
@@ -20,11 +20,47 @@ DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เดเ
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbf-20240818-hansa-rostock-vfl-bochum@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183654Z
 DTSTART:20240818T090000Z
 DTEND:20240818T104500Z
 SUMMARY:Hansa Rostock 0-10 VfL Bochum
 DESCRIPTION:เดเอฟเบโพคาลหญิง
 LOCATION:Volksstadion\, Rostock
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-hansa-rostock-vfl-bochum-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ROSTOCK | เดเอฟเบโพคาลหญิง | รอ
+ บเพลย์ออฟ | 🏟️ | VfL Bochum 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-hansa-rostock-vfl-bochum@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20260815T090000Z
+DTEND:20260815T104500Z
+SUMMARY:Hansa Rostock 0-6 VfL Bochum
+DESCRIPTION:เดเอฟเบโพคาลหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-hansa-rostock-vfl-bochum-dia@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+SUMMARY:ROSTOCK | เดเอฟเบโพคาลหญิง | รอ
+ บเพลย์ออฟ | 🏟️ | VfL Bochum 🇩🇪
+DESCRIPTION:เริ่มแข่ง: 11:00 (Europe/Madrid) · เดเ
+ อฟเบโพคาลหญิง
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbf-20260815-hansa-rostock-vfl-bochum@sportcal
+DTSTAMP:20261216T183654Z
+DTSTART:20260815T090000Z
+DTEND:20260815T104500Z
+SUMMARY:Hansa Rostock 0-6 VfL Bochum
+DESCRIPTION:เดเอฟเบโพคาลหญิง
 END:VEVENT
 END:VCALENDAR

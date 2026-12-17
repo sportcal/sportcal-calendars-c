@@ -8,7 +8,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:estoniancup-20240613-tulevik-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240613
 DTEND;VALUE=DATE:20240614
 SUMMARY:TALLINNA ZEALOT SPORTING | 愛沙尼亞盃 | 第一輪 | ✈️ | T
@@ -17,7 +17,7 @@ DESCRIPTION:愛沙尼亞盃
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20240613-tulevik-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240613
 DTEND;VALUE=DATE:20240614
 SUMMARY:Tulevik 2-1 Tallinna Zealot Sporting
@@ -25,24 +25,26 @@ DESCRIPTION:愛沙尼亞盃\n加時賽後。
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20250729-tallinn-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250729
 DTEND;VALUE=DATE:20250730
 SUMMARY:TALLINNA ZEALOT SPORTING | 愛沙尼亞盃 | 64強賽 | ✈️ | Ta
  llinn 🇪🇪
-DESCRIPTION:愛沙尼亞盃
+DESCRIPTION:愛沙尼亞盃\n球場: Lasnamäe Spordikompleksi kunstmurusta
+ adion\, Tallinn
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20250729-tallinn-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250729
 DTEND;VALUE=DATE:20250730
 SUMMARY:Tallinn 7-1 Tallinna Zealot Sporting
 DESCRIPTION:愛沙尼亞盃
+LOCATION:Lasnamäe Spordikompleksi kunstmurustaadion\, Tallinn
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260724-tammeka-tallinna-zealot-sporting-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:TALLINNA ZEALOT SPORTING | 愛沙尼亞盃 | 64強賽 | ✈️ | Ta
@@ -51,7 +53,7 @@ DESCRIPTION:愛沙尼亞盃\n球場: Tartu Coop staadioni kunstmuruväljak
 END:VEVENT
 BEGIN:VEVENT
 UID:estoniancup-20260724-tammeka-tallinna-zealot-sporting@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260724
 DTEND;VALUE=DATE:20260725
 SUMMARY:Tammeka 19-0 Tallinna Zealot Sporting

@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KA · 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19900919-ka-cska-sofia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19900919
+DTEND;VALUE=DATE:19900920
+SUMMARY:KA | 챔피언스리그 | 첫 번째 라운드 | 🏟️ | CSKA Sof
+ ia 🇧🇬
+DESCRIPTION:킥오프: 19:30 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Akureyrarvöllur\, Akureyri
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19900919-ka-cska-sofia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19900919T173000Z
+DTEND:19900919T191500Z
+SUMMARY:KA 1-0 CSKA Sofia
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Akureyrarvöllur\, Akureyri
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19901003-cska-sofia-ka-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19901003
+DTEND;VALUE=DATE:19901004
+SUMMARY:KA | 챔피언스리그 | 첫 번째 라운드 | ✈️ | CSKA Sofi
+ a 🇧🇬
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · UEFA 챔피언스리그\n
+ 경기장: Stadion Balgarska Armia\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19901003-cska-sofia-ka@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19901003T150000Z
+DTEND:19901003T164500Z
+SUMMARY:CSKA Sofia 3-0 KA
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Stadion Balgarska Armia\, Sofia
+END:VEVENT
+END:VCALENDAR

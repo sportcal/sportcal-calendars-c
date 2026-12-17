@@ -8,17 +8,17 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:coupedefrancefem-20260110-as-saint-etienne-ol-lyonnes-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
-SUMMARY:OL LYONNES | 프랑스 여자컵 | 32강전 | ✈️ | AS Saint-Ét
- ienne 🇫🇷
+SUMMARY:LYONNES | 프랑스 여자컵 | 32강전 | ✈️ | AS Saint-Étien
+ ne 🇫🇷
 DESCRIPTION:킥오프: 14:30 (Europe/Madrid) · 프랑스 여자컵\n경기
  장: Complexe sportif des Ollières 1\, L'Étrat
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260110-as-saint-etienne-ol-lyonnes@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260110T133000Z
 DTEND:20260110T151500Z
 SUMMARY:AS Saint-Étienne 0-6 OL Lyonnes
@@ -28,74 +28,94 @@ END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260124-olympique-de-marseille-ol-lyonnes-dia@sportca
  l
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260124
 DTEND;VALUE=DATE:20260125
-SUMMARY:OL LYONNES | 프랑스 여자컵 | 16강전 | ✈️ | Olympique de
-  Marseille 🇫🇷
+SUMMARY:LYONNES | 프랑스 여자컵 | 16강전 | ✈️ | Olympique Marse
+ ille 🇫🇷
 DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프랑스 여자컵\n경기
  장: Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260124-olympique-de-marseille-ol-lyonnes@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260124T150000Z
 DTEND:20260124T164500Z
-SUMMARY:Olympique de Marseille 1-5 OL Lyonnes
+SUMMARY:Olympique Marseille 1-5 OL Lyonnes
 DESCRIPTION:프랑스 여자컵
 LOCATION:Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260318-ol-lyonnes-havre-ac-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260318-ol-lyonnes-le-havre-ac-dia@sportcal
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260318
 DTEND;VALUE=DATE:20260319
-SUMMARY:OL LYONNES | 프랑스 여자컵 | 8강전 | 🏟️ | Havre AC 
- 🇫🇷
+SUMMARY:LYONNES | 프랑스 여자컵 | 8강전 | 🏟️ | Le Havre 🇫
+ 🇷
 DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 프랑스 여자컵\n경기
  장: Stade Gérard Houllier\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260318-ol-lyonnes-havre-ac@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260318-ol-lyonnes-le-havre-ac@sportcal
+DTSTAMP:20261216T215439Z
 DTSTART:20260318T140000Z
 DTEND:20260318T154500Z
-SUMMARY:OL Lyonnes 7-0 Havre AC
+SUMMARY:OL Lyonnes 7-0 Le Havre
+DESCRIPTION:프랑스 여자컵
+LOCATION:Stade Gérard Houllier\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20260318-ol-lyonnes-le-havre-ac-dia@sportcal
+DTSTAMP:20261216T215439Z
+DTSTART;VALUE=DATE:20260318
+DTEND;VALUE=DATE:20260319
+SUMMARY:LYONNES | 프랑스 여자컵 | 8강전 | 🏟️ | Le Havre 🇫
+ 🇷
+DESCRIPTION:킥오프: 15:00 (Europe/Madrid) · 프랑스 여자컵\n경기
+ 장: Stade Gérard Houllier\, Décines-Charpieu
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrancefem-20260318-ol-lyonnes-le-havre-ac@sportcal
+DTSTAMP:20261216T215439Z
+DTSTART:20260318T140000Z
+DTEND:20260318T154500Z
+SUMMARY:OL Lyonnes 7-0 Le Havre
 DESCRIPTION:프랑스 여자컵
 LOCATION:Stade Gérard Houllier\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260405-rc-strasbourg-alsace-ol-lyonnes-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260405
 DTEND;VALUE=DATE:20260406
-SUMMARY:OL LYONNES | 프랑스 여자컵 | 준결승 | ✈️ | RC Strasbou
- rg Alsace 🇫🇷
+SUMMARY:LYONNES | 프랑스 여자컵 | 준결승 | ✈️ | RC Strasbourg 
+ 🇫🇷
 DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 프랑스 여자컵\n경기
  장: Parc des Sports Stadium N°1\, Molsheim
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrancefem-20260405-rc-strasbourg-alsace-ol-lyonnes@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215439Z
 DTSTART:20260405T140000Z
 DTEND:20260405T154500Z
-SUMMARY:RC Strasbourg Alsace 0-6 OL Lyonnes
+SUMMARY:RC Strasbourg 0-6 OL Lyonnes
 DESCRIPTION:프랑스 여자컵
 LOCATION:Parc des Sports Stadium N°1\, Molsheim
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260510-ol-lyonnes-paris-saint-germain-dia@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260510-ol-lyonnes-paris-saint-germain-fc-dia@sportca
+ l
+DTSTAMP:20261216T215439Z
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
-SUMMARY:OL LYONNES | 프랑스 여자컵 | 결승 | 🏟️ | Paris Saint-G
- ermain 🇫🇷
+SUMMARY:LYONNES | 프랑스 여자컵 | 결승 | 🏟️ | Paris Saint-Germ
+ ain 🇫🇷
 DESCRIPTION:킥오프: 15:30 (Europe/Madrid) · 프랑스 여자컵\n경기
  장: Stade du Hainaut\, Valenciennes
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrancefem-20260510-ol-lyonnes-paris-saint-germain@sportcal
-DTSTAMP:20261216T004403Z
+UID:coupedefrancefem-20260510-ol-lyonnes-paris-saint-germain-fc@sportcal
+DTSTAMP:20261216T215439Z
 DTSTART:20260510T133000Z
 DTEND:20260510T151500Z
 SUMMARY:OL Lyonnes 4-1 Paris Saint-Germain

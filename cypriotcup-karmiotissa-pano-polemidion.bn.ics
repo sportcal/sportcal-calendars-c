@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Karmiotissa Pano Polemidion · সাইপ্রাস কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nea-salamina-karmiotissa-pano-polemidion-dia@sportc
+ al
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:KARMIOTISSA PANO POLEMIDION | সাইপ্রাস কাপ | 
+ প্রথম রাউন্ড | ✈️ | Nea Salamina 🇨🇾
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · সাইপ্রা
+ স কাপ\nস্টেডিয়াম: Ammochostos Stadium\, Larna
+ ca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20131023-nea-salamina-karmiotissa-pano-polemidion@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131023T120000Z
+DTEND:20131023T134500Z
+SUMMARY:Nea Salamina 4-1 Karmiotissa Pano Polemidion
+DESCRIPTION:সাইপ্রাস কাপ
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+END:VCALENDAR

@@ -11,7 +11,7 @@ X-WR-CALDESC:Première Ligue (France) fixtures and results. Compiled by Mom
  nced time are date-only.
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-rc-strasbourg-us-saint-malo-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:STRASBOURG | Première Ligue | 第1轮 | 🏟️ | US Saint-Malo 
@@ -20,7 +20,7 @@ DESCRIPTION:Première Ligue\n球场: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260905-rc-strasbourg-us-saint-malo@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:RC Strasbourg 3-2 US Saint-Malo
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-paris-saint-germain-rc-strasbourg-dia@sportca
  l
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:STRASBOURG | Première Ligue | 第2轮 | ✈️ | Paris Saint-Germa
@@ -39,7 +39,7 @@ DESCRIPTION:Première Ligue\n球场: Campus PSG\, Poissy
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260912-paris-saint-germain-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Paris Saint-Germain 2-0 RC Strasbourg
@@ -48,7 +48,7 @@ LOCATION:Campus PSG\, Poissy
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-rc-strasbourg-paris-fc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:STRASBOURG | Première Ligue | 第3轮 | 🏟️ | Paris FC 🇫
@@ -57,7 +57,7 @@ DESCRIPTION:Première Ligue\n球场: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20260919-rc-strasbourg-paris-fc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:RC Strasbourg 0-2 Paris FC
@@ -67,42 +67,42 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-rc-strasbourg-olympique-de-marseille-dia@spor
  tcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-SUMMARY:STRASBOURG | Première Ligue | 第4轮 | 🏟️ | Olympique de Mar
- seille 🇫🇷
+SUMMARY:STRASBOURG | Première Ligue | 第4轮 | 🏟️ | Olympique Marsei
+ lle 🇫🇷
 DESCRIPTION:Première Ligue\n球场: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261003-rc-strasbourg-olympique-de-marseille@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-SUMMARY:RC Strasbourg 3-3 Olympique de Marseille
+SUMMARY:RC Strasbourg 3-3 Olympique Marseille
 DESCRIPTION:Première Ligue
 LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-rc-lens-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:STRASBOURG | Première Ligue | 第5轮 | ✈️ | RC Lens 🇫🇷
+SUMMARY:STRASBOURG | Première Ligue | 第5轮 | ✈️ | Lens 🇫🇷
 DESCRIPTION:Première Ligue\n球场: Stade François-Blin\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261017-rc-lens-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
-SUMMARY:RC Lens 1-3 RC Strasbourg
+SUMMARY:Lens 1-3 RC Strasbourg
 DESCRIPTION:Première Ligue
 LOCATION:Stade François-Blin\, Avion
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261024-fc-nantes-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:STRASBOURG | Première Ligue | 第6轮 | ✈️ | FC Nantes 🇫
@@ -111,7 +111,7 @@ DESCRIPTION:Première Ligue\n球场: Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261024-fc-nantes-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:FC Nantes 3-2 RC Strasbourg
@@ -120,25 +120,25 @@ LOCATION:Stade Marcel-Saupin\, Nantes
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-rc-strasbourg-le-havre-ac-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:STRASBOURG | Première Ligue | 第7轮 | 🏟️ | Le Havre AC 🇫
+SUMMARY:STRASBOURG | Première Ligue | 第7轮 | 🏟️ | Le Havre 🇫
  🇷
 DESCRIPTION:Première Ligue\n球场: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261031-rc-strasbourg-le-havre-ac@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
-SUMMARY:RC Strasbourg 0-0 Le Havre AC
+SUMMARY:RC Strasbourg 0-0 Le Havre
 DESCRIPTION:Première Ligue
 LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-fc-fleury-91-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:STRASBOURG | Première Ligue | 第8轮 | ✈️ | FC Fleury 91 🇫
@@ -147,7 +147,7 @@ DESCRIPTION:Première Ligue\n球场: Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261107-fc-fleury-91-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:FC Fleury 91 2-1 RC Strasbourg
@@ -156,25 +156,25 @@ LOCATION:Stade Robert Bobin\, Bondoufle
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-rc-strasbourg-toulouse-fc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:STRASBOURG | Première Ligue | 第9轮 | 🏟️ | Toulouse FC 🇫
+SUMMARY:STRASBOURG | Première Ligue | 第9轮 | 🏟️ | Toulouse 🇫
  🇷
 DESCRIPTION:Première Ligue\n球场: Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261114-rc-strasbourg-toulouse-fc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:RC Strasbourg 3-1 Toulouse FC
+SUMMARY:RC Strasbourg 3-1 Toulouse
 DESCRIPTION:Première Ligue
 LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-ol-lyonnes-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:STRASBOURG | Première Ligue | 第10轮 | ✈️ | OL Lyonnes 🇫
@@ -183,7 +183,7 @@ DESCRIPTION:Première Ligue\n球场: Groupama Stadium\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261121-ol-lyonnes-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:OL Lyonnes 5-2 RC Strasbourg
@@ -192,7 +192,7 @@ LOCATION:Groupama Stadium\, Décines-Charpieu
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-montpellier-hsc-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:STRASBOURG | Première Ligue | 第11轮 | ✈️ | Montpellier HSC 
@@ -201,7 +201,7 @@ DESCRIPTION:Première Ligue\n球场: Stade Bernard Gasset\, Montpellier
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261212-montpellier-hsc-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Montpellier HSC 1-2 RC Strasbourg
@@ -211,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-rc-strasbourg-paris-saint-germain-dia@sportca
  l
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:STRASBOURG | Première Ligue | 第12轮 | 🏟️ | Paris Saint-Ger
@@ -220,7 +220,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20261219-rc-strasbourg-paris-saint-germain@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:RC Strasbourg - Paris Saint-Germain · TBD
@@ -230,7 +230,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-rc-strasbourg-fc-nantes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:STRASBOURG | Première Ligue | 第13轮 | 🏟️ | FC Nantes 🇫
@@ -239,7 +239,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270116-rc-strasbourg-fc-nantes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:RC Strasbourg - FC Nantes · TBD
@@ -250,64 +250,63 @@ END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-olympique-de-marseille-rc-strasbourg-dia@spor
  tcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:STRASBOURG | Première Ligue | 第14轮 | ✈️ | Olympique de Mar
- seille 🇫🇷
+SUMMARY:STRASBOURG | Première Ligue | 第14轮 | ✈️ | Olympique Marsei
+ lle 🇫🇷
 DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270123-olympique-de-marseille-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Olympique de Marseille - RC Strasbourg · TBD
+SUMMARY:Olympique Marseille - RC Strasbourg · TBD
 DESCRIPTION:待确认：开赛时间尚未正式公布。 · Première Ligu
  e
 LOCATION:Stade Francis-Turcan\, Martigues
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-le-havre-ac-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:STRASBOURG | Première Ligue | 第15轮 | ✈️ | Le Havre AC 🇫
+SUMMARY:STRASBOURG | Première Ligue | 第15轮 | ✈️ | Le Havre 🇫
  🇷
 DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270206-le-havre-ac-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-SUMMARY:Le Havre AC - RC Strasbourg · TBD
+SUMMARY:Le Havre - RC Strasbourg · TBD
 DESCRIPTION:待确认：开赛时间尚未正式公布。 · Première Ligu
  e
 LOCATION:Stade Océane\, Le Havre
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-rc-strasbourg-rc-lens-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:STRASBOURG | Première Ligue | 第16轮 | 🏟️ | RC Lens 🇫
- 🇷
+SUMMARY:STRASBOURG | Première Ligue | 第16轮 | 🏟️ | Lens 🇫🇷
 DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270220-rc-strasbourg-rc-lens@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:RC Strasbourg - RC Lens · TBD
+SUMMARY:RC Strasbourg - Lens · TBD
 DESCRIPTION:待确认：开赛时间尚未正式公布。 · Première Ligu
  e
 LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-us-saint-malo-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:STRASBOURG | Première Ligue | 第17轮 | ✈️ | US Saint-Malo 
@@ -316,7 +315,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270313-us-saint-malo-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:US Saint-Malo - RC Strasbourg · TBD
@@ -326,7 +325,7 @@ LOCATION:Stade de Marville\, Saint-Malo
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-rc-strasbourg-ol-lyonnes-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:STRASBOURG | Première Ligue | 第18轮 | 🏟️ | OL Lyonnes 🇫
@@ -335,7 +334,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270320-rc-strasbourg-ol-lyonnes@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:RC Strasbourg - OL Lyonnes · TBD
@@ -345,7 +344,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-paris-fc-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:STRASBOURG | Première Ligue | 第19轮 | ✈️ | Paris FC 🇫
@@ -354,7 +353,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270327-paris-fc-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Paris FC - RC Strasbourg · TBD
@@ -364,7 +363,7 @@ LOCATION:Stade Sébastien-Charléty\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-rc-strasbourg-montpellier-hsc-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:STRASBOURG | Première Ligue | 第20轮 | 🏟️ | Montpellier HSC
@@ -373,7 +372,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270407-rc-strasbourg-montpellier-hsc@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 SUMMARY:RC Strasbourg - Montpellier HSC · TBD
@@ -383,7 +382,7 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-rc-strasbourg-fc-fleury-91-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:STRASBOURG | Première Ligue | 第21轮 | 🏟️ | FC Fleury 91 
@@ -392,7 +391,7 @@ DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270501-rc-strasbourg-fc-fleury-91@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:RC Strasbourg - FC Fleury 91 · TBD
@@ -402,19 +401,19 @@ LOCATION:Stade de la Meinau\, Strasbourg
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-toulouse-fc-rc-strasbourg-dia@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-SUMMARY:STRASBOURG | Première Ligue | 第22轮 | ✈️ | Toulouse FC 🇫
+SUMMARY:STRASBOURG | Première Ligue | 第22轮 | ✈️ | Toulouse 🇫
  🇷
 DESCRIPTION:开赛时间待确认 · Première Ligue
 END:VEVENT
 BEGIN:VEVENT
 UID:premiereliguefem-20270504-toulouse-fc-rc-strasbourg@sportcal
-DTSTAMP:20261216T144520Z
+DTSTAMP:20261216T183706Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
-SUMMARY:Toulouse FC - RC Strasbourg · TBD
+SUMMARY:Toulouse - RC Strasbourg · TBD
 DESCRIPTION:待确认：开赛时间尚未正式公布。 · Première Ligu
  e
 LOCATION:Stadium annexe\, Toulouse

@@ -8,8 +8,653 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)\; results from Wikipedia (en.wikipedia.org)\, licensed under CC BY
  -SA 4.0
 BEGIN:VEVENT
+UID:ekstraklasa-20240720-gks-katowice-radomiak-radom-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240720
+DTEND;VALUE=DATE:20240721
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第1輪 | 🏟️ | Radomiak Radom 
+ 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240720-gks-katowice-radomiak-radom@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240720T124500Z
+DTEND:20240720T143000Z
+SUMMARY:GKS Katowice 1-2 Radomiak Radom
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240727-stal-mielec-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240727
+DTEND;VALUE=DATE:20240728
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第2輪 | ✈️ | Stal Mielec 🇵
+ 🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240727-stal-mielec-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240727T124500Z
+DTEND:20240727T143000Z
+SUMMARY:Stal Mielec 0-1 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejskiego Ośrodka Sportu i Rekreacji w Mielcu\, Mielec
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240803-gks-katowice-rakow-czestochowa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240803
+DTEND;VALUE=DATE:20240804
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第3輪 | 🏟️ | Raków Częstochow
+ a 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240803-gks-katowice-rakow-czestochowa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240803T124500Z
+DTEND:20240803T143000Z
+SUMMARY:GKS Katowice 0-1 Raków Częstochowa
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240812-piast-gliwice-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240812
+DTEND;VALUE=DATE:20240813
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第4輪 | ✈️ | Piast Gliwice 🇵
+ 🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240812-piast-gliwice-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240812T170000Z
+DTEND:20240812T184500Z
+SUMMARY:Piast Gliwice 2-2 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski\, Gliwice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240816-gks-katowice-motor-lublin-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第5輪 | 🏟️ | Motor Lublin 🇵
+ 🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240816-gks-katowice-motor-lublin@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240816T183000Z
+DTEND:20240816T201500Z
+SUMMARY:GKS Katowice 0-0 Motor Lublin
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240824-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240824
+DTEND;VALUE=DATE:20240825
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第6輪 | 🏟️ | Jagiellonia Biały
+ stok 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240824-gks-katowice-jagiellonia-bia-ystok@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240824T124500Z
+DTEND:20240824T143000Z
+SUMMARY:GKS Katowice 3-1 Jagiellonia Białystok
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240831-zag-ebie-lubin-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240831
+DTEND;VALUE=DATE:20240901
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第7輪 | ✈️ | Zagłębie Lubin 
+ 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion Z
+ agłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240831-zag-ebie-lubin-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240831T153000Z
+DTEND:20240831T171500Z
+SUMMARY:Zagłębie Lubin 1-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Zagłębia Lubin\, Lubin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240913-gks-katowice-widzew-odz-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240913
+DTEND;VALUE=DATE:20240914
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第8輪 | 🏟️ | Widzew Łódź 
+ 🇵🇱
+DESCRIPTION:開賽: 20:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240913-gks-katowice-widzew-odz@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240913T183000Z
+DTEND:20240913T201500Z
+SUMMARY:GKS Katowice 2-2 Widzew Łódź
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240921-gornik-zabrze-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240921
+DTEND;VALUE=DATE:20240922
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第9輪 | ✈️ | Górnik Zabrze 🇵
+ 🇱
+DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion i
+ m. Ernesta Pohla\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240921-gornik-zabrze-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240921T181500Z
+DTEND:20240921T200000Z
+SUMMARY:Górnik Zabrze 3-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion im. Ernesta Pohla\, Zabrze
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240927-gks-katowice-pogon-szczecin-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240927
+DTEND;VALUE=DATE:20240928
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第10輪 | 🏟️ | Pogoń Szczecin 
+ 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20240927-gks-katowice-pogon-szczecin@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240927T160000Z
+DTEND:20240927T174500Z
+SUMMARY:GKS Katowice 3-1 Pogoń Szczecin
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241004-puszcza-niepo-omice-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第11輪 | ✈️ | Puszcza Niepołomi
+ ce 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion C
+ racovii im. Józefa Piłsudskiego\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241004-puszcza-niepo-omice-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241004T160000Z
+DTEND:20241004T174500Z
+SUMMARY:Puszcza Niepołomice 0-6 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241020-gks-katowice-slask-wroc-aw-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第12輪 | 🏟️ | Śląsk Wrocław 
+ 🇵🇱
+DESCRIPTION:開賽: 12:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241020-gks-katowice-slask-wroc-aw@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241020T101500Z
+DTEND:20241020T120000Z
+SUMMARY:GKS Katowice 0-0 Śląsk Wrocław
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241027-legia-warsaw-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第13輪 | ✈️ | Legia Warsaw 🇵
+ 🇱
+DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski Legii Warszawa im. Marszałka Józefa Piłsudskiego\, Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241027-legia-warsaw-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241027T191500Z
+DTEND:20241027T210000Z
+SUMMARY:Legia Warsaw 4-1 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski Legii Warszawa im. Marszałka Józefa Piłsudskieg
+ o\, Warszawa
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241104-gks-katowice-korona-kielce-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241104
+DTEND;VALUE=DATE:20241105
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第14輪 | 🏟️ | Korona Kielce 
+ 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241104-gks-katowice-korona-kielce@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241104T170000Z
+DTEND:20241104T184500Z
+SUMMARY:GKS Katowice 1-2 Korona Kielce
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241109-cracovia-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第15輪 | ✈️ | Cracovia 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion C
+ racovii im. Józefa Piłsudskiego\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241109-cracovia-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241109T134500Z
+DTEND:20241109T153000Z
+SUMMARY:Cracovia 3-4 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Cracovii im. Józefa Piłsudskiego\, Kraków
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241123-lech-poznan-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第16輪 | ✈️ | Lech Poznań 🇵
+ 🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion P
+ oznań\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241123-lech-poznan-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241123T163000Z
+DTEND:20241123T181500Z
+SUMMARY:Lech Poznań 2-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Poznań\, Poznań
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241130-gks-katowice-lechia-gdansk-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第17輪 | 🏟️ | Lechia Gdańsk 
+ 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241130-gks-katowice-lechia-gdansk@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241130T163000Z
+DTEND:20241130T181500Z
+SUMMARY:GKS Katowice 2-0 Lechia Gdańsk
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241206-radomiak-radom-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20241206
+DTEND;VALUE=DATE:20241207
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第18輪 | ✈️ | Radomiak Radom 
+ 🇵🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion i
+ m. Braci Czachorów\, Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20241206-radomiak-radom-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20241206T170000Z
+DTEND:20241206T184500Z
+SUMMARY:Radomiak Radom 1-1 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion im. Braci Czachorów\, Radom
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250131-gks-katowice-stal-mielec-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250131
+DTEND;VALUE=DATE:20250201
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第19輪 | 🏟️ | Stal Mielec 🇵
+ 🇱
+DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250131-gks-katowice-stal-mielec@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250131T170000Z
+DTEND:20250131T184500Z
+SUMMARY:GKS Katowice 1-0 Stal Mielec
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250208-rakow-czestochowa-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第20輪 | ✈️ | Raków Częstochow
+ a 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Miejski S
+ tadion Piłkarski Raków w Częstochowie\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250208-rakow-czestochowa-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250208T163000Z
+DTEND:20250208T181500Z
+SUMMARY:Raków Częstochowa 1-2 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Miejski Stadion Piłkarski Raków w Częstochowie\, Częstochowa
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250216-gks-katowice-piast-gliwice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250216
+DTEND;VALUE=DATE:20250217
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第21輪 | 🏟️ | Piast Gliwice 
+ 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250216-gks-katowice-piast-gliwice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250216T134500Z
+DTEND:20250216T153000Z
+SUMMARY:GKS Katowice 0-0 Piast Gliwice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250224-motor-lublin-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250224
+DTEND;VALUE=DATE:20250225
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第22輪 | ✈️ | Motor Lublin 🇵
+ 🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · Ekstraklasa\n球場: Arena Lub
+ lin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250224-motor-lublin-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250224T180000Z
+DTEND:20250224T194500Z
+SUMMARY:Motor Lublin 3-2 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Arena Lublin\, Lublin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250302-jagiellonia-bia-ystok-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250302
+DTEND;VALUE=DATE:20250303
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第23輪 | ✈️ | Jagiellonia Biały
+ stok 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250302-jagiellonia-bia-ystok-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250302T163000Z
+DTEND:20250302T181500Z
+SUMMARY:Jagiellonia Białystok 1-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski\, Białystok
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250309-gks-katowice-zag-ebie-lubin-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第24輪 | 🏟️ | Zagłębie Lubin 
+ 🇵🇱
+DESCRIPTION:開賽: 12:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250309-gks-katowice-zag-ebie-lubin@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250309T111500Z
+DTEND:20250309T130000Z
+SUMMARY:GKS Katowice 1-0 Zagłębie Lubin
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250315-widzew-odz-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250315
+DTEND;VALUE=DATE:20250316
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第25輪 | ✈️ | Widzew Łódź 
+ 🇵🇱
+DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion W
+ idzewa Łódź\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250315-widzew-odz-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250315T191500Z
+DTEND:20250315T210000Z
+SUMMARY:Widzew Łódź 1-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Widzewa Łódź\, Łódź
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250330-gks-katowice-gornik-zabrze-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250330
+DTEND;VALUE=DATE:20250331
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第26輪 | 🏟️ | Górnik Zabrze 
+ 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250330-gks-katowice-gornik-zabrze@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250330T153000Z
+DTEND:20250330T171500Z
+SUMMARY:GKS Katowice 2-1 Górnik Zabrze
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250406-pogon-szczecin-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250406
+DTEND;VALUE=DATE:20250407
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第27輪 | ✈️ | Pogoń Szczecin 
+ 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250406-pogon-szczecin-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250406T153000Z
+DTEND:20250406T171500Z
+SUMMARY:Pogoń Szczecin 4-0 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski im. Floriana Krygiera\, Szczecin
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250412-gks-katowice-puszcza-niepo-omice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250412
+DTEND;VALUE=DATE:20250413
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第28輪 | 🏟️ | Puszcza Niepołom
+ ice 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250412-gks-katowice-puszcza-niepo-omice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250412T124500Z
+DTEND:20250412T143000Z
+SUMMARY:GKS Katowice 3-1 Puszcza Niepołomice
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250419-slask-wroc-aw-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250419
+DTEND;VALUE=DATE:20250420
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第29輪 | ✈️ | Śląsk Wrocław 
+ 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Tarczyńs
+ ki Arena\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250419-slask-wroc-aw-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250419T124500Z
+DTEND:20250419T143000Z
+SUMMARY:Śląsk Wrocław 0-2 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Tarczyński Arena\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250426-gks-katowice-legia-warsaw-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250426
+DTEND;VALUE=DATE:20250427
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第30輪 | 🏟️ | Legia Warsaw 🇵
+ 🇱
+DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski w Katowicach\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250426-gks-katowice-legia-warsaw@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250426T181500Z
+DTEND:20250426T200000Z
+SUMMARY:GKS Katowice 1-3 Legia Warsaw
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski w Katowicach\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250505-korona-kielce-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250505
+DTEND;VALUE=DATE:20250506
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第31輪 | ✈️ | Korona Kielce 🇵
+ 🇱
+DESCRIPTION:開賽: 19:00 (Europe/Madrid) · Ekstraklasa\n球場: Exbud Are
+ na\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250505-korona-kielce-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250505T170000Z
+DTEND:20250505T184500Z
+SUMMARY:Korona Kielce 2-1 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Exbud Arena\, Kielce
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250511-gks-katowice-cracovia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250511
+DTEND;VALUE=DATE:20250512
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第32輪 | 🏟️ | Cracovia 🇵🇱
+DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
+ iejski w Katowicach\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250511-gks-katowice-cracovia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250511T124500Z
+DTEND:20250511T143000Z
+SUMMARY:GKS Katowice 2-1 Cracovia
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion Miejski w Katowicach\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250518-gks-katowice-lech-poznan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250518
+DTEND;VALUE=DATE:20250519
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第33輪 | 🏟️ | Lech Poznań 🇵
+ 🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
+ KS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250518-gks-katowice-lech-poznan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250518T153000Z
+DTEND:20250518T171500Z
+SUMMARY:GKS Katowice 2-2 Lech Poznań
+DESCRIPTION:Ekstraklasa
+LOCATION:Stadion GKS Katowice\, Katowice
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250524-lechia-gdansk-gks-katowice-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250524
+DTEND;VALUE=DATE:20250525
+SUMMARY:GKS KATOWICE | Ekstraklasa | 第34輪 | ✈️ | Lechia Gdańsk 
+ 🇵🇱
+DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Polsat Pl
+ us Arena Gdańsk\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
+UID:ekstraklasa-20250524-lechia-gdansk-gks-katowice@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20250524T153000Z
+DTEND:20250524T171500Z
+SUMMARY:Lechia Gdańsk 2-3 GKS Katowice
+DESCRIPTION:Ekstraklasa
+LOCATION:Polsat Plus Arena Gdańsk\, Gdańsk
+END:VEVENT
+BEGIN:VEVENT
 UID:ekstraklasa-20260726-wis-a-krakow-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第1輪 | ✈️ | Wisła Kraków 🇵
@@ -19,7 +664,7 @@ DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Henryk Re
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260726-wis-a-krakow-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260726T181500Z
 DTEND:20260726T200000Z
 SUMMARY:Wisła Kraków 2-1 GKS Katowice
@@ -28,7 +673,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-gks-katowice-radomiak-radom-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260802
 DTEND;VALUE=DATE:20260803
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第2輪 | 🏟️ | Radomiak Radom 
@@ -38,7 +683,7 @@ DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260802-gks-katowice-radomiak-radom@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260802T181500Z
 DTEND:20260802T200000Z
 SUMMARY:GKS Katowice 3-1 Radomiak Radom
@@ -47,7 +692,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第4輪 | ✈️ | Motor Lublin 🇵
@@ -57,7 +702,7 @@ DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Arena Lub
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260816-motor-lublin-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260816T124500Z
 DTEND:20260816T143000Z
 SUMMARY:Motor Lublin 1-0 GKS Katowice
@@ -66,7 +711,7 @@ LOCATION:Arena Lublin\, Lublin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260823-gks-katowice-wis-a-p-ock-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第5輪 | 🏟️ | Wisła Płock 🇵
@@ -76,7 +721,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260823-gks-katowice-wis-a-p-ock@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260823T153000Z
 DTEND:20260823T171500Z
 SUMMARY:GKS Katowice 5-0 Wisła Płock
@@ -85,7 +730,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-gornik-zabrze-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第6輪 | ✈️ | Górnik Zabrze 🇵
@@ -95,7 +740,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Arena Zab
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260830-gornik-zabrze-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260830T153000Z
 DTEND:20260830T171500Z
 SUMMARY:Górnik Zabrze 2-3 GKS Katowice
@@ -104,7 +749,7 @@ LOCATION:Arena Zabrze\, Zabrze
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260904-piast-gliwice-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第7輪 | ✈️ | Piast Gliwice 🇵
@@ -114,7 +759,7 @@ DESCRIPTION:開賽: 20:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260904-piast-gliwice-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260904T183000Z
 DTEND:20260904T201500Z
 SUMMARY:Piast Gliwice 3-0 GKS Katowice
@@ -123,7 +768,7 @@ LOCATION:Stadion Miejski im. Piotra Wieczorka\, Gliwice
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-zag-ebie-lubin-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第8輪 | ✈️ | Zagłębie Lubin 
@@ -133,7 +778,7 @@ DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion Z
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260912-zag-ebie-lubin-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260912T181500Z
 DTEND:20260912T200000Z
 SUMMARY:Zagłębie Lubin 2-1 GKS Katowice
@@ -142,7 +787,7 @@ LOCATION:Stadion Zagłębia Lubin\, Lubin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第9輪 | 🏟️ | Cracovia 🇵🇱
@@ -151,7 +796,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20260919-gks-katowice-cracovia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260919T153000Z
 DTEND:20260919T171500Z
 SUMMARY:GKS Katowice 3-2 Cracovia
@@ -160,7 +805,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261009-rakow-czestochowa-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261009
 DTEND;VALUE=DATE:20261010
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第10輪 | ✈️ | Raków Częstochow
@@ -170,7 +815,7 @@ DESCRIPTION:開賽: 20:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion M
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261009-rakow-czestochowa-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261009T183000Z
 DTEND:20261009T201500Z
 SUMMARY:Raków Częstochowa 1-4 GKS Katowice
@@ -179,7 +824,7 @@ LOCATION:Stadion Miejski\, Częstochowa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-gks-katowice-wieczysta-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261012
 DTEND;VALUE=DATE:20261013
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第3輪 | 🏟️ | Wieczysta Kraków 
@@ -189,7 +834,7 @@ DESCRIPTION:開賽: 20:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261012-gks-katowice-wieczysta-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261012T183000Z
 DTEND:20261012T201500Z
 SUMMARY:GKS Katowice 2-1 Wieczysta Kraków
@@ -198,7 +843,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-gks-katowice-pogon-szczecin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第11輪 | 🏟️ | Pogoń Szczecin 
@@ -208,7 +853,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261017-gks-katowice-pogon-szczecin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261017T153000Z
 DTEND:20261017T171500Z
 SUMMARY:GKS Katowice 0-1 Pogoń Szczecin
@@ -217,7 +862,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-korona-kielce-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第12輪 | ✈️ | Korona Kielce 🇵
@@ -227,7 +872,7 @@ DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Kielce Ci
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261024-korona-kielce-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261024T124500Z
 DTEND:20261024T143000Z
 SUMMARY:Korona Kielce 1-0 GKS Katowice
@@ -236,7 +881,7 @@ LOCATION:Kielce City Stadium\, Kielce
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-gks-katowice-widzew-odz-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第13輪 | 🏟️ | Widzew Łódź 
@@ -246,7 +891,7 @@ DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261031-gks-katowice-widzew-odz@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261031T191500Z
 DTEND:20261031T210000Z
 SUMMARY:GKS Katowice 3-2 Widzew Łódź
@@ -255,7 +900,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第14輪 | ✈️ | Jagiellonia Biały
@@ -265,7 +910,7 @@ DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Białysto
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261108-jagiellonia-bia-ystok-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261108T134500Z
 DTEND:20261108T153000Z
 SUMMARY:Jagiellonia Białystok 1-0 GKS Katowice
@@ -274,7 +919,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第15輪 | 🏟️ | Lech Poznań 🇵
@@ -284,7 +929,7 @@ DESCRIPTION:開賽: 14:45 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261122-gks-katowice-lech-poznan@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261122T134500Z
 DTEND:20261122T153000Z
 SUMMARY:GKS Katowice 0-1 Lech Poznań
@@ -293,7 +938,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第16輪 | ✈️ | Śląsk Wrocław 
@@ -303,7 +948,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Tarczyńs
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261128-slask-wroc-aw-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261128T163000Z
 DTEND:20261128T181500Z
 SUMMARY:Śląsk Wrocław 0-3 GKS Katowice
@@ -312,7 +957,7 @@ LOCATION:Tarczyński Arena Wrocław\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第17輪 | 🏟️ | Legia Warsaw 🇵
@@ -322,7 +967,7 @@ DESCRIPTION:開賽: 20:15 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261205-gks-katowice-legia-warsaw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261205T191500Z
 DTEND:20261205T210000Z
 SUMMARY:GKS Katowice 1-1 Legia Warsaw
@@ -331,7 +976,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-gks-katowice-wis-a-krakow-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第18輪 | 🏟️ | Wisła Kraków 
@@ -341,7 +986,7 @@ DESCRIPTION:開賽: 17:30 (Europe/Madrid) · Ekstraklasa\n球場: Stadion G
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20261213-gks-katowice-wis-a-krakow@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261213T163000Z
 DTEND:20261213T181500Z
 SUMMARY:GKS Katowice 5-3 Wisła Kraków
@@ -350,7 +995,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270129-radomiak-radom-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第19輪 | ✈️ | Radomiak Radom 
@@ -360,7 +1005,7 @@ DESCRIPTION:開賽: 18:00 (Europe/Madrid) · Ekstraklasa\n球場: Stadion L
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270129-radomiak-radom-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270129T170000Z
 DTEND:20270129T184500Z
 SUMMARY:Radomiak Radom - GKS Katowice
@@ -369,7 +1014,7 @@ LOCATION:Stadion Lekkoatletyczno-Piłkarski (Radom)\, Radom
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-wieczysta-krakow-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第20輪 | ✈️ | Wieczysta Kraków 
@@ -378,7 +1023,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270206-wieczysta-krakow-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wieczysta Kraków - GKS Katowice · TBD
@@ -387,7 +1032,7 @@ LOCATION:Henryk Reyman Municipal Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第21輪 | 🏟️ | Motor Lublin 🇵
@@ -396,7 +1041,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270213-gks-katowice-motor-lublin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:GKS Katowice - Motor Lublin · TBD
@@ -405,7 +1050,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wis-a-p-ock-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第22輪 | ✈️ | Wisła Płock 🇵
@@ -414,7 +1059,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270220-wis-a-p-ock-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Wisła Płock - GKS Katowice · TBD
@@ -423,7 +1068,7 @@ LOCATION:Kazimierz Górski Stadium\, Płock
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-gks-katowice-gornik-zabrze-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第23輪 | 🏟️ | Górnik Zabrze 
@@ -432,7 +1077,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270227-gks-katowice-gornik-zabrze@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:GKS Katowice - Górnik Zabrze · TBD
@@ -441,7 +1086,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gks-katowice-piast-gliwice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第24輪 | 🏟️ | Piast Gliwice 
@@ -450,7 +1095,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270306-gks-katowice-piast-gliwice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:GKS Katowice - Piast Gliwice · TBD
@@ -459,7 +1104,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-gks-katowice-zag-ebie-lubin-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第25輪 | 🏟️ | Zagłębie Lubin 
@@ -468,7 +1113,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270313-gks-katowice-zag-ebie-lubin@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:GKS Katowice - Zagłębie Lubin · TBD
@@ -477,7 +1122,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第26輪 | ✈️ | Cracovia 🇵🇱
@@ -485,7 +1130,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270320-cracovia-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Cracovia - GKS Katowice · TBD
@@ -494,7 +1139,7 @@ LOCATION:Marshal Józef Piłsudski Stadium\, Kraków
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gks-katowice-rakow-czestochowa-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第27輪 | 🏟️ | Raków Częstocho
@@ -503,7 +1148,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270403-gks-katowice-rakow-czestochowa@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:GKS Katowice - Raków Częstochowa · TBD
@@ -512,7 +1157,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-pogon-szczecin-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第28輪 | ✈️ | Pogoń Szczecin 
@@ -521,7 +1166,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270410-pogon-szczecin-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Pogoń Szczecin - GKS Katowice · TBD
@@ -530,7 +1175,7 @@ LOCATION:Stadion Florian Kryger\, Szczecin
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-gks-katowice-korona-kielce-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第29輪 | 🏟️ | Korona Kielce 
@@ -539,7 +1184,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270417-gks-katowice-korona-kielce@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:GKS Katowice - Korona Kielce · TBD
@@ -548,7 +1193,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-widzew-odz-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第30輪 | ✈️ | Widzew Łódź 
@@ -557,7 +1202,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270423-widzew-odz-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Widzew Łódź - GKS Katowice · TBD
@@ -566,7 +1211,7 @@ LOCATION:Widzew Łódź Stadium\, Łódź
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第31輪 | 🏟️ | Jagiellonia Biał
@@ -575,7 +1220,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270501-gks-katowice-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:GKS Katowice - Jagiellonia Białystok · TBD
@@ -584,7 +1229,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第32輪 | ✈️ | Lech Poznań 🇵
@@ -593,7 +1238,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270508-lech-poznan-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Lech Poznań - GKS Katowice · TBD
@@ -602,7 +1247,7 @@ LOCATION:Enea Stadion\, Poznań
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第33輪 | 🏟️ | Śląsk Wrocław 
@@ -611,7 +1256,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270515-gks-katowice-slask-wroc-aw@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:GKS Katowice - Śląsk Wrocław · TBD
@@ -620,7 +1265,7 @@ LOCATION:Stadion GKS Katowice\, Chorzów
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice-dia@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:GKS KATOWICE | Ekstraklasa | 第34輪 | ✈️ | Legia Warsaw 🇵
@@ -629,7 +1274,7 @@ DESCRIPTION:開賽時間待確認 · Ekstraklasa
 END:VEVENT
 BEGIN:VEVENT
 UID:ekstraklasa-20270522-legia-warsaw-gks-katowice@sportcal
-DTSTAMP:20261215T105234Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Legia Warsaw - GKS Katowice · TBD

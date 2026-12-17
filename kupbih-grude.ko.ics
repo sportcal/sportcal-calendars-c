@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grude · 보스니아 헤르체고비나 컵
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20130917-sloga-doboj-grude-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:GRUDE | 보스니아 헤르체고비나 컵 | 32강전 | ✈️ | S
+ loga Doboj 🇧🇦
+DESCRIPTION:보스니아 헤르체고비나 컵\n경기장: LUKE
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20130917-sloga-doboj-grude@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20130917
+DTEND;VALUE=DATE:20130918
+SUMMARY:Sloga Doboj 0-0 Grude
+DESCRIPTION:보스니아 헤르체고비나 컵\nGrude won 4–3 on penalti
+ es.
+LOCATION:LUKE
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131023-olimpic-sarajevo-grude-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131023
+DTEND;VALUE=DATE:20131024
+SUMMARY:GRUDE | 보스니아 헤르체고비나 컵 | 16강전 - 1차전 | 
+ ✈️ | Olimpic Sarajevo 🇧🇦
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 보스니아 헤르체고
+ 비나 컵\n경기장: Stadion Otoka\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131023-olimpic-sarajevo-grude@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131023T140000Z
+DTEND:20131023T154500Z
+SUMMARY:Olimpic Sarajevo 2-0 Grude
+DESCRIPTION:보스니아 헤르체고비나 컵
+LOCATION:Stadion Otoka\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131106-grude-olimpic-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:GRUDE | 보스니아 헤르체고비나 컵 | 16강전 - 2차전 | 
+ 🏟️ | Olimpic Sarajevo 🇧🇦
+DESCRIPTION:킥오프: 13:30 (Europe/Madrid) · 보스니아 헤르체고
+ 비나 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20131106-grude-olimpic-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20131106T123000Z
+DTEND:20131106T141500Z
+SUMMARY:Grude 0-1 Olimpic Sarajevo
+DESCRIPTION:보스니아 헤르체고비나 컵
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-grude-krupa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170920
+DTEND;VALUE=DATE:20170921
+SUMMARY:GRUDE | 보스니아 헤르체고비나 컵 | 32강전 | 🏟️ | 
+ Krupa 🇧🇦
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · 보스니아 헤르체고
+ 비나 컵\n경기장: Elić Luka\, Grude
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20170920-grude-krupa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170920T140000Z
+DTEND:20170920T154500Z
+SUMMARY:Grude 0-4 Krupa
+DESCRIPTION:보스니아 헤르체고비나 컵
+LOCATION:Elić Luka\, Grude
+END:VEVENT
+END:VCALENDAR

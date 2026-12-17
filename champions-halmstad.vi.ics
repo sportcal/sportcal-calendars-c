@@ -1,0 +1,84 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Halmstad · Champions League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19770914-dynamo-dresden-halmstad-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:HALMSTAD | Champions League | Vòng thứ nhất | ✈️ | Dynamo 
+ Dresden
+DESCRIPTION:UEFA Champions League\nSân vận động: Dynamostadion\, Dres
+ den
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770914-dynamo-dresden-halmstad@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19770914
+DTEND;VALUE=DATE:19770915
+SUMMARY:Dynamo Dresden 2-0 Halmstad
+DESCRIPTION:UEFA Champions League
+LOCATION:Dynamostadion\, Dresden
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770928-halmstad-dynamo-dresden-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:HALMSTAD | Champions League | Vòng thứ nhất | 🏟️ | Dynamo
+  Dresden
+DESCRIPTION:UEFA Champions League\nSân vận động: Örjans Vall\, Halms
+ tad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19770928-halmstad-dynamo-dresden@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19770928
+DTEND;VALUE=DATE:19770929
+SUMMARY:Halmstad 2-1 Dynamo Dresden
+DESCRIPTION:UEFA Champions League
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-halmstad-esbjerg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:HALMSTAD | Champions League | Vòng thứ nhất | 🏟️ | Esbjer
+ g
+DESCRIPTION:UEFA Champions League\nSân vận động: Örjans Vall\, Halms
+ tad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-halmstad-esbjerg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Halmstad 0-0 Esbjerg
+DESCRIPTION:UEFA Champions League
+LOCATION:Örjans Vall\, Halmstad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-esbjerg-halmstad-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:HALMSTAD | Champions League | Vòng thứ nhất | ✈️ | Esbjerg
+DESCRIPTION:UEFA Champions League\nSân vận động: Esbjerg Idrætspark\
+ , Esbjerg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-esbjerg-halmstad@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Esbjerg 3-2 Halmstad
+DESCRIPTION:UEFA Champions League
+LOCATION:Esbjerg Idrætspark\, Esbjerg
+END:VEVENT
+END:VCALENDAR

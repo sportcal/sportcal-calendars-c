@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Strasbourg · চ্যাম্পিয়ন্স লি
+ গ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19790919-start-strasbourg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ প্রথম রাউন্ড | ✈️ | Start
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Kristiansand Stadion\, Kristiansan
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19790919-start-strasbourg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19790919
+DTEND;VALUE=DATE:19790920
+SUMMARY:Start 1-2 Strasbourg
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Kristiansand Stadion\, Kristiansand
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791003-strasbourg-start-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ প্রথম রাউন্ড | 🏟️ | Start
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791003-strasbourg-start@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791003
+DTEND;VALUE=DATE:19791004
+SUMMARY:Strasbourg 4-0 Start
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791024-dukla-prague-strasbourg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ দ্বিতীয় রাউন্ড | ✈️ | Dukla Prague
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791024-dukla-prague-strasbourg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791024
+DTEND;VALUE=DATE:19791025
+SUMMARY:Dukla Prague 1-0 Strasbourg
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Na Litavce\, Příbram
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791107-strasbourg-dukla-prague-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ দ্বিতীয় রাউন্ড | 🏟️ | Dukla Prague
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19791107-strasbourg-dukla-prague@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19791107
+DTEND;VALUE=DATE:19791108
+SUMMARY:Strasbourg 2-0 Dukla Prague
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800305-strasbourg-ajax-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ কোয়ার্টার-ফাইনাল | 🏟️ | Ajax 🇳
+ 🇱
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800305-strasbourg-ajax@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800305
+DTEND;VALUE=DATE:19800306
+SUMMARY:Strasbourg 0-0 Ajax
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800319-ajax-strasbourg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:STRASBOURG | চ্যাম্পিয়ন্স লিগ | 
+ কোয়ার্টার-ফাইনাল | ✈️ | Ajax 🇳🇱
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ\nস্টেডিয়াম: Olympisch Stadion\, Amsterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800319-ajax-strasbourg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800319
+DTEND;VALUE=DATE:19800320
+SUMMARY:Ajax 4-0 Strasbourg
+DESCRIPTION:উয়েফা চ্যাম্পিয়ন্স ল
+ িগ
+LOCATION:Olympisch Stadion\, Amsterdam
+END:VEVENT
+END:VCALENDAR

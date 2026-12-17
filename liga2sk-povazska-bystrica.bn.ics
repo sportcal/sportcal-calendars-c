@@ -9,24 +9,26 @@ X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  -SA 4.0
 BEGIN:VEVENT
 UID:liga2sk-20260725-povazska-bystrica-inter-bratislava-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা1 | 🏟️ | Inter Bratislava 
  🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260725-povazska-bystrica-inter-bratislava@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Považská Bystrica 3-1 Inter Bratislava
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260731-pohronie-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা2 | ✈️ | Pohronie 🇸🇰
@@ -35,7 +37,7 @@ DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Mestský štadi
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260731-pohronie-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:Pohronie 2-1 Považská Bystrica
@@ -45,58 +47,64 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260810-povazska-bystrica-vion-zlate-moravce-vrable-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা3 | 🏟️ | ViOn Zlaté Morav
  ce-Vráble 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260810-povazska-bystrica-vion-zlate-moravce-vrable@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260810
 DTEND;VALUE=DATE:20260811
 SUMMARY:Považská Bystrica 2-1 ViOn Zlaté Moravce-Vráble
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260816-malzenice-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা4 | ✈️ | Malženice 🇸
  🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: OFK Dynamo Mal
+ ženice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260816-malzenice-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260816
 DTEND;VALUE=DATE:20260817
 SUMMARY:Malženice 1-2 Považská Bystrica
 DESCRIPTION:Slovak 2. Liga
+LOCATION:OFK Dynamo Malženice Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260822-povazska-bystrica-stk-1914-samorin-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা5 | 🏟️ | ŠTK 1914 Šamor
  ín 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260822-povazska-bystrica-stk-1914-samorin@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Považská Bystrica 1-4 ŠTK 1914 Šamorín
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260830-slovan-bratislava-b-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা6 | ✈️ | Slovan Bratislava 
@@ -106,7 +114,7 @@ DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión Pasie
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260830-slovan-bratislava-b-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:Slovan Bratislava B 1-1 Považská Bystrica
@@ -116,140 +124,156 @@ END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260905-povazska-bystrica-banik-lehota-pod-vtacnikom-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা7 | 🏟️ | Baník Lehota pod
   Vtáčnikom 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260905-povazska-bystrica-banik-lehota-pod-vtacnikom@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Považská Bystrica 2-1 Baník Lehota pod Vtáčnikom
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260912-povazska-bystrica-humenne-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা8 | 🏟️ | Humenné 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260912-povazska-bystrica-humenne@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Považská Bystrica 2-1 Humenné
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260920-zilina-b-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা9 | ✈️ | Žilina B 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión Strá
+ žov
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260920-zilina-b-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Žilina B 4-2 Považská Bystrica
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión Strážov
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260926-povazska-bystrica-bytca-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা10 | 🏟️ | Bytča 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20260926-povazska-bystrica-bytca@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260926
 DTEND;VALUE=DATE:20260927
 SUMMARY:Považská Bystrica 4-1 Bytča
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261003-slovan-galanta-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা11 | ✈️ | Slovan Galanta 
  🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión FC Sl
+ ovan Galanta
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261003-slovan-galanta-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
 SUMMARY:Slovan Galanta 2-3 Považská Bystrica
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión FC Slovan Galanta
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261010-povazska-bystrica-tatran-presov-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা12 | 🏟️ | Tatran Prešov 
  🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261010-povazska-bystrica-tatran-presov@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:Považská Bystrica 2-2 Tatran Prešov
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261017-zvolen-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা13 | ✈️ | Zvolen 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Futbal Aréna Z
+ volen
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261017-zvolen-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261017
 DTEND;VALUE=DATE:20261018
 SUMMARY:Zvolen 2-1 Považská Bystrica
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Futbal Aréna Zvolen
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261024-povazska-bystrica-tatran-liptovsky-mikulas-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা14 | 🏟️ | Tatran Liptovsk
  ý Mikuláš 🇸🇰
-DESCRIPTION:Slovak 2. Liga
+DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión MŠK 
+ Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261024-povazska-bystrica-tatran-liptovsky-mikulas@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Považská Bystrica 2-1 Tatran Liptovský Mikuláš
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261101-petrzalka-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা15 | ✈️ | Petržalka 🇸
@@ -259,7 +283,7 @@ DESCRIPTION:Slovak 2. Liga\nস্টেডিয়াম: Štadión FC Pe
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261101-petrzalka-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:Petržalka 0-1 Považská Bystrica
@@ -268,7 +292,7 @@ LOCATION:Štadión FC Petržalka
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261107-inter-bratislava-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা16 | ✈️ | Inter Bratislava 
@@ -278,7 +302,7 @@ DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · Slovak 2. Liga\nস
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261107-inter-bratislava-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261107T120000Z
 DTEND:20261107T134500Z
 SUMMARY:Inter Bratislava 3-1 Považská Bystrica
@@ -287,42 +311,46 @@ LOCATION:Štadión Pasienky
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261114-povazska-bystrica-pohronie-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা17 | 🏟️ | Pohronie 🇸
  🇰
-DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · Slovak 2. Liga
+DESCRIPTION:কিকঅফ: 13:00 (Europe/Madrid) · Slovak 2. Liga\nস
+ ্টেডিয়াম: Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20261114-povazska-bystrica-pohronie@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261114T120000Z
 DTEND:20261114T134500Z
 SUMMARY:Považská Bystrica 4-0 Pohronie
 DESCRIPTION:Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270227-vion-zlate-moravce-vrable-povazska-bystrica-dia@sportc
  al
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা18 | ✈️ | ViOn Zlaté Morav
  ce-Vráble 🇸🇰
-DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · Slovak 2. Liga
+DESCRIPTION:কিকঅফ: 14:00 (Europe/Madrid) · Slovak 2. Liga\nস
+ ্টেডিয়াম: ViOn Aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270227-vion-zlate-moravce-vrable-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270227T130000Z
 DTEND:20270227T144500Z
 SUMMARY:ViOn Zlaté Moravce-Vráble - Považská Bystrica
 DESCRIPTION:Slovak 2. Liga
+LOCATION:ViOn Aréna
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270306-povazska-bystrica-malzenice-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা19 | 🏟️ | Malženice 🇸
@@ -332,17 +360,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270306-povazska-bystrica-malzenice@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Považská Bystrica - Malženice · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270313-stk-1914-samorin-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা20 | ✈️ | ŠTK 1914 Šamor
@@ -352,17 +381,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270313-stk-1914-samorin-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:ŠTK 1914 Šamorín - Považská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Pomlé Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270320-povazska-bystrica-slovan-bratislava-b-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা21 | 🏟️ | Slovan Bratislav
@@ -372,18 +402,19 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270320-povazska-bystrica-slovan-bratislava-b@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Považská Bystrica - Slovan Bratislava B · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270327-banik-lehota-pod-vtacnikom-povazska-bystrica-dia@sport
  cal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা22 | ✈️ | Baník Lehota pod
@@ -393,17 +424,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270327-banik-lehota-pod-vtacnikom-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Baník Lehota pod Vtáčnikom - Považská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Futbalový štadión OFK Baník Lehota pod Vtáčnikom
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270403-humenne-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা23 | ✈️ | Humenné 🇸🇰
@@ -412,17 +444,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270403-humenne-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Humenné - Považská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión Humenné
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270410-povazska-bystrica-zilina-b-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা24 | 🏟️ | Žilina B 🇸
@@ -432,17 +465,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270410-povazska-bystrica-zilina-b@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Považská Bystrica - Žilina B · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270414-bytca-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা25 | ✈️ | Bytča 🇸🇰
@@ -451,17 +485,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270414-bytca-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 SUMMARY:Bytča - Považská Bystrica · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Futbalový štadión MFK Bytča
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270417-povazska-bystrica-slovan-galanta-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা26 | 🏟️ | Slovan Galanta 
@@ -471,17 +506,18 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270417-povazska-bystrica-slovan-galanta@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Považská Bystrica - Slovan Galanta · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270424-tatran-presov-povazska-bystrica-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা27 | ✈️ | Tatran Prešov 
@@ -491,7 +527,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270424-tatran-presov-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Tatran Prešov - Považská Bystrica · TBD
@@ -502,7 +538,7 @@ LOCATION:Štadión 1. FC Tatran Prešov
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270501-povazska-bystrica-zvolen-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা28 | 🏟️ | Zvolen 🇸🇰
@@ -511,18 +547,19 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270501-povazska-bystrica-zvolen@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Považská Bystrica - Zvolen · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270507-tatran-liptovsky-mikulas-povazska-bystrica-dia@sportca
  l
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা29 | ✈️ | Tatran Liptovský
@@ -532,7 +569,7 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270507-tatran-liptovsky-mikulas-povazska-bystrica@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270508
 SUMMARY:Tatran Liptovský Mikuláš - Považská Bystrica · TBD
@@ -543,7 +580,7 @@ LOCATION:Stadium Liptovský Mikuláš
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270514-povazska-bystrica-petrzalka-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:P. BYSTRICA | 2. Liga | ম্যা30 | 🏟️ | Petržalka 🇸
@@ -553,12 +590,13 @@ DESCRIPTION:সময় নিশ্চিতকরণ বাকি · Slo
 END:VEVENT
 BEGIN:VEVENT
 UID:liga2sk-20270514-povazska-bystrica-petrzalka@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Považská Bystrica - Petržalka · TBD
 DESCRIPTION:নিশ্চিতকরণ বাকি: কিকঅফে
  র সময় এখনো আনুষ্ঠানিক নয়। 
  · Slovak 2. Liga
+LOCATION:Štadión MŠK Považská Bystrica
 END:VEVENT
 END:VCALENDAR

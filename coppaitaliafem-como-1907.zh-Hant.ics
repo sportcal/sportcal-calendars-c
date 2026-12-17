@@ -3,44 +3,43 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Como 1907 · 意大利女子盃
+X-WR-CALNAME:Como · 意大利女子盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:coppaitaliafem-20250921-donna-rome-como-1907-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183704Z
 DTSTART;VALUE=DATE:20250921
 DTEND;VALUE=DATE:20250922
-SUMMARY:COMO 1907 | 意大利女子盃 | 第一輪 | ✈️ | Donna Rome 
- 🇮🇹
+SUMMARY:COMO | 意大利女子盃 | 第一輪 | ✈️ | Donna Rome 🇮
+ 🇹
 DESCRIPTION:開賽: 15:00 (Europe/Madrid) · 意大利女子盃\n球場: Ce
  ntro Sportivo Raimondo Vianello\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitaliafem-20250921-donna-rome-como-1907@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183704Z
 DTSTART:20250921T130000Z
 DTEND:20250921T144500Z
-SUMMARY:Donna Rome 2-3 Como 1907
+SUMMARY:Donna Rome 2-3 Como
 DESCRIPTION:意大利女子盃
 LOCATION:Centro Sportivo Raimondo Vianello\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitaliafem-20251221-como-1907-inter-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183704Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
-SUMMARY:COMO 1907 | 意大利女子盃 | 第二輪 | 🏟️ | Inter 🇮
- 🇹
+SUMMARY:COMO | 意大利女子盃 | 第二輪 | 🏟️ | Inter 🇮🇹
 DESCRIPTION:開賽: 14:30 (Europe/Madrid) · 意大利女子盃\n球場: Ce
  ntro Sportivo Lambrone\, Erba
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitaliafem-20251221-como-1907-inter@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T183704Z
 DTSTART:20251221T133000Z
 DTEND:20251221T151500Z
-SUMMARY:Como 1907 1-2 Inter
+SUMMARY:Como 1-2 Inter
 DESCRIPTION:意大利女子盃
 LOCATION:Centro Sportivo Lambrone\, Erba
 END:VEVENT

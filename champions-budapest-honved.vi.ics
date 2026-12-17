@@ -1,0 +1,541 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Budapest Honvéd · Champions League
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19561122-athletic-bilbao-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561122
+DTEND;VALUE=DATE:19561123
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Athletic Club 🇪🇸
+DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561122-athletic-bilbao-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561122T143000Z
+DTEND:19561122T161500Z
+SUMMARY:Athletic Club 3-2 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:San Mamés\, Bilbao
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561220-budapest-honved-athletic-bilbao-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561220
+DTEND;VALUE=DATE:19561221
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Athletic Club 🇪🇸
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561220-budapest-honved-athletic-bilbao@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561220T180000Z
+DTEND:19561220T194500Z
+SUMMARY:Budapest Honvéd 3-3 Athletic Club
+DESCRIPTION:UEFA Champions League
+LOCATION:Heysel Stadium\, Brussels
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800816-budapest-honved-valletta-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800816
+DTEND;VALUE=DATE:19800817
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng sơ loại | 🏟️ | 
+ Valletta
+DESCRIPTION:UEFA Champions League\nSân vận động: Népstadion\, Budape
+ st
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800816-budapest-honved-valletta@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800816
+DTEND;VALUE=DATE:19800817
+SUMMARY:Budapest Honvéd 8-0 Valletta
+DESCRIPTION:UEFA Champions League
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800903-valletta-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800903
+DTEND;VALUE=DATE:19800904
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng sơ loại | ✈️ | V
+ alletta
+DESCRIPTION:UEFA Champions League\nSân vận động: Empire Stadium\, Gż
+ ira
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800903-valletta-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800903
+DTEND;VALUE=DATE:19800904
+SUMMARY:Valletta 0-3 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Empire Stadium\, Gżira
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-sporting-portugal-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Sporting Portugal 🇵🇹
+DESCRIPTION:UEFA Champions League\nSân vận động: Estádio do Bonfim\,
+  Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19800917-sporting-portugal-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19800917
+DTEND;VALUE=DATE:19800918
+SUMMARY:Sporting Portugal 0-2 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Estádio do Bonfim\, Setúbal
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-budapest-honved-sporting-portugal-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Sporting Portugal 🇵🇹
+DESCRIPTION:UEFA Champions League\nSân vận động: Népstadion\, Budape
+ st
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801001-budapest-honved-sporting-portugal@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801001
+DTEND;VALUE=DATE:19801002
+SUMMARY:Budapest Honvéd 1-0 Sporting Portugal
+DESCRIPTION:UEFA Champions League
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801022-real-madrid-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | ✈️ | Re
+ al Madrid 🇪🇸
+DESCRIPTION:UEFA Champions League\nSân vận động: Santiago Bernabeu St
+ adium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801022-real-madrid-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801022
+DTEND;VALUE=DATE:19801023
+SUMMARY:Real Madrid 1-0 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Santiago Bernabeu Stadium\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801104-budapest-honved-real-madrid-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801104
+DTEND;VALUE=DATE:19801105
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | 🏟️ | R
+ eal Madrid 🇪🇸
+DESCRIPTION:UEFA Champions League\nSân vận động: Népstadion\, Budape
+ st
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19801104-budapest-honved-real-madrid@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19801104
+DTEND;VALUE=DATE:19801105
+SUMMARY:Budapest Honvéd 0-2 Real Madrid
+DESCRIPTION:UEFA Champions League
+LOCATION:Népstadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-grasshopper-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19840919
+DTEND;VALUE=DATE:19840920
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Grasshopper
+DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19840919-grasshopper-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19840919T180000Z
+DTEND:19840919T194500Z
+SUMMARY:Grasshopper 3-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Hardturm\, Zürich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-budapest-honved-grasshopper-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19841003
+DTEND;VALUE=DATE:19841004
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Grasshopper
+DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Szent Imre herceg útjai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19841003-budapest-honved-grasshopper@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19841003T120000Z
+DTEND:19841003T134500Z
+SUMMARY:Budapest Honvéd 2-1 Grasshopper
+DESCRIPTION:UEFA Champions League
+LOCATION:Szent Imre herceg útjai Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-budapest-honved-shamrock-rovers-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Shamrock Rovers
+DESCRIPTION:UEFA Champions League\nSân vận động: Illovszky Rudolf Sta
+ dion (1960)
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19850918-budapest-honved-shamrock-rovers@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19850918
+DTEND;VALUE=DATE:19850919
+SUMMARY:Budapest Honvéd 2-0 Shamrock Rovers
+DESCRIPTION:UEFA Champions League
+LOCATION:Illovszky Rudolf Stadion (1960)
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-shamrock-rovers-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Shamrock Rovers
+DESCRIPTION:UEFA Champions League\nSân vận động: Glenmalure Park\, Du
+ blin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851002-shamrock-rovers-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851002
+DTEND;VALUE=DATE:19851003
+SUMMARY:Shamrock Rovers 1-3 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Glenmalure Park\, Dublin
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851023-budapest-honved-fcsb-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | 🏟️ | F
+ CSB
+DESCRIPTION:UEFA Champions League\nSân vận động: Fáy utcai\, Budapes
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851023-budapest-honved-fcsb@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851023
+DTEND;VALUE=DATE:19851024
+SUMMARY:Budapest Honvéd 1-0 FCSB
+DESCRIPTION:UEFA Champions League
+LOCATION:Fáy utcai\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851106-fcsb-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | ✈️ | FC
+ SB
+DESCRIPTION:UEFA Champions League\nSân vận động: Stadionul Steaua\, B
+ ucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19851106-fcsb-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19851106
+DTEND;VALUE=DATE:19851107
+SUMMARY:FCSB 4-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Stadionul Steaua\, Bucharest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-br-ndby-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19860917
+DTEND;VALUE=DATE:19860918
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Brøndby
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Brøndby Stadium\, Brøndby
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19860917-br-ndby-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19860917T160000Z
+DTEND:19860917T174500Z
+SUMMARY:Brøndby 4-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Brøndby Stadium\, Brøndby
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-budapest-honved-br-ndby-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Brøndby
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19861001-budapest-honved-br-ndby@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19861001T160000Z
+DTEND:19861001T174500Z
+SUMMARY:Budapest Honvéd 2-2 Brøndby
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-budapest-honved-celtic-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19880907
+DTEND;VALUE=DATE:19880908
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Celtic 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19880907-budapest-honved-celtic@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19880907T170000Z
+DTEND:19880907T184500Z
+SUMMARY:Budapest Honvéd 1-0 Celtic
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-celtic-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Celtic 🇬🇧
+DESCRIPTION:UEFA Champions League\nSân vận động: Celtic Park\, Glasgo
+ w
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19881005-celtic-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19881005
+DTEND;VALUE=DATE:19881006
+SUMMARY:Celtic 4-0 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Celtic Park\, Glasgow
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-budapest-honved-vojvodina-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Vojvodina
+DESCRIPTION:UEFA Champions League\nSân vận động: Bozsik József Stadi
+ on\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890913-budapest-honved-vojvodina@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890913
+DTEND;VALUE=DATE:19890914
+SUMMARY:Budapest Honvéd 1-0 Vojvodina
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-vojvodina-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Vojvodina
+DESCRIPTION:UEFA Champions League\nSân vận động: Gradski Stadion\, No
+ vi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19890927-vojvodina-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19890927
+DTEND;VALUE=DATE:19890928
+SUMMARY:Vojvodina 2-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Gradski Stadion\, Novi Sad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19891018-budapest-honved-benfica-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | 🏟️ | B
+ enfica 🇵🇹
+DESCRIPTION:UEFA Champions League\nSân vận động: Bozsik József Stadi
+ on\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19891018-budapest-honved-benfica@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19891018
+DTEND;VALUE=DATE:19891019
+SUMMARY:Budapest Honvéd 0-2 Benfica
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19891101-benfica-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | ✈️ | Be
+ nfica 🇵🇹
+DESCRIPTION:UEFA Champions League\nSân vận động: Estádio do Sport Li
+ sboa e Benfica\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19891101-benfica-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19891101
+DTEND;VALUE=DATE:19891102
+SUMMARY:Benfica 7-0 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Estádio do Sport Lisboa e Benfica\, Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-budapest-honved-dundalk-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19910918
+DTEND;VALUE=DATE:19910919
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Dundalk
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19910918-budapest-honved-dundalk@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19910918T170000Z
+DTEND:19910918T184500Z
+SUMMARY:Budapest Honvéd 1-1 Dundalk
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-dundalk-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19911002
+DTEND;VALUE=DATE:19911003
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Dundalk
+DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911002-dundalk-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19911002T183000Z
+DTEND:19911002T201500Z
+SUMMARY:Dundalk 0-2 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Oriel Park\, Dundalk
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911023-budapest-honved-sampdoria-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19911023
+DTEND;VALUE=DATE:19911024
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | 🏟️ | S
+ ampdoria
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911023-budapest-honved-sampdoria@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19911023T180000Z
+DTEND:19911023T194500Z
+SUMMARY:Budapest Honvéd 2-1 Sampdoria
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911106-sampdoria-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19911106
+DTEND;VALUE=DATE:19911107
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ hai | ✈️ | Sa
+ mpdoria
+DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19911106-sampdoria-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19911106T193000Z
+DTEND:19911106T211500Z
+SUMMARY:Sampdoria 3-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Stadio Luigi Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930915-budapest-honved-manchester-united-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | 🏟️ 
+ | Manchester United 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 20:05 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930915-budapest-honved-manchester-united@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930915T180500Z
+DTEND:19930915T195000Z
+SUMMARY:Budapest Honvéd 2-3 Manchester United
+DESCRIPTION:UEFA Champions League
+LOCATION:Bozsik József Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-manchester-united-budapest-honved-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:BUDAPEST HONVÉD | Champions League | Vòng thứ nhất | ✈️ |
+  Manchester United 🇬🇧
+DESCRIPTION:Giờ bắt đầu: 19:05 (Europe/Madrid) · UEFA Champions Lea
+ gue\nSân vận động: Old Trafford\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19930929-manchester-united-budapest-honved@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19930929T180500Z
+DTEND:19930929T195000Z
+SUMMARY:Manchester United 2-1 Budapest Honvéd
+DESCRIPTION:UEFA Champions League
+LOCATION:Old Trafford\, Manchester
+END:VEVENT
+END:VCALENDAR

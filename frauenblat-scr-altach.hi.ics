@@ -1,0 +1,373 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SCR Altach · महिला बुंडेसलीगा
+X-WR-CALDESC:Austrian ADMIRAL Frauen-Bundesliga women's fixtures and result
+ s\, regular season (Grunddurchgang). Compiled by Momentum from official Oe
+ FB fixture-list facts (own CC0 compilation)\; results cross-checked agains
+ t Wikipedia (CC BY-SA). Kick-off times Europe/Vienna as published by OeFB\
+ ; fixtures whose OeFB time is still the 00:00 placeholder are date-only.
+BEGIN:VEVENT
+UID:frauenblat-20260801-sturm-graz-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै1 |
+  ✈️ | Sturm Graz 🇦🇹
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Messendorf Train
+ ingszentrum\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260801-sturm-graz-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260801T123000Z
+DTEND:20260801T141500Z
+SUMMARY:Sturm Graz 6-2 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Messendorf Trainingszentrum\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260816-skn-st-polten-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै3 |
+  ✈️ | SKN St. Pölten 🇦🇹
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260816-skn-st-polten-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260816T090000Z
+DTEND:20260816T104500Z
+SUMMARY:SKN St. Pölten 3-0 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260823-rapid-wien-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै4 |
+  ✈️ | Rapid Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Allianz Stadion 
+ Trainingsplatz West 1\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260823-rapid-wien-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260823T090000Z
+DTEND:20260823T104500Z
+SUMMARY:Rapid Wien 0-1 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Allianz Stadion Trainingsplatz West 1\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260829-scr-altach-lask-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै5 |
+  🏟️ | LASK 🇦🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260829-scr-altach-lask@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260829T130000Z
+DTEND:20260829T144500Z
+SUMMARY:SCR Altach 2-2 LASK
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260912-red-bull-salzburg-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै6 |
+  ✈️ | FC Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 14:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Akademie Lieferi
+ ng\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260912-red-bull-salzburg-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260912T123000Z
+DTEND:20260912T141500Z
+SUMMARY:FC Salzburg 1-3 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Akademie Liefering\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260920-scr-altach-first-vienna-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै7 |
+  🏟️ | First Vienna 🇦🇹
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260920-scr-altach-first-vienna@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260920T103000Z
+DTEND:20260920T121500Z
+SUMMARY:SCR Altach 4-0 First Vienna
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260927-sudburgenland-hartberg-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै8 |
+  ✈️ | Südburgenland/Hartberg 🇦🇹
+DESCRIPTION:किकऑफ़: 10:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: FußballArena Mi
+ schendorf\, Mischendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260927-sudburgenland-hartberg-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260927T083000Z
+DTEND:20260927T101500Z
+SUMMARY:Südburgenland/Hartberg 0-1 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:FußballArena Mischendorf\, Mischendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261003-scr-altach-blau-wei-linz-kleinmunchen-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै9 |
+  🏟️ | Blau-Weiß Linz/Kleinmünchen 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261003-scr-altach-blau-wei-linz-kleinmunchen@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261003T120000Z
+DTEND:20261003T134500Z
+SUMMARY:SCR Altach 6-1 Blau-Weiß Linz/Kleinmünchen
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261018-scr-altach-sturm-graz-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै10 
+ | 🏟️ | Sturm Graz 🇦🇹
+DESCRIPTION:किकऑफ़: 12:45 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261018-scr-altach-sturm-graz@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261018T104500Z
+DTEND:20261018T123000Z
+SUMMARY:SCR Altach 0-2 Sturm Graz
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261024-austria-wien-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै11 
+ | ✈️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Generali Arena\,
+  Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261024-austria-wien-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261024T110000Z
+DTEND:20261024T124500Z
+SUMMARY:Austria Wien 1-1 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261101-scr-altach-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै12 
+ | 🏟️ | SKN St. Pölten 🇦🇹
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261101-scr-altach-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261101T113000Z
+DTEND:20261101T131500Z
+SUMMARY:SCR Altach 0-4 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261115-scr-altach-rapid-wien-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै13 
+ | 🏟️ | Rapid Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261115-scr-altach-rapid-wien@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261115T100000Z
+DTEND:20261115T114500Z
+SUMMARY:SCR Altach 2-2 Rapid Wien
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261121-lask-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै14 
+ | ✈️ | LASK 🇦🇹
+DESCRIPTION:किकऑफ़: 17:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Sportanlage des 
+ OÖFV\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261121-lask-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261121T160000Z
+DTEND:20261121T174500Z
+SUMMARY:LASK 1-0 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Sportanlage des OÖFV\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261208-scr-altach-austria-wien-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै2 |
+  🏟️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261208-scr-altach-austria-wien@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261208T113000Z
+DTEND:20261208T131500Z
+SUMMARY:SCR Altach 0-4 Austria Wien
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270314-scr-altach-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै15 
+ | 🏟️ | FC Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270314-scr-altach-red-bull-salzburg@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270314T130000Z
+DTEND:20270314T144500Z
+SUMMARY:SCR Altach - FC Salzburg
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270321-first-vienna-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै16 
+ | ✈️ | First Vienna 🇦🇹
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Hohe Warte Stadi
+ um\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270321-first-vienna-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270321T120000Z
+DTEND:20270321T134500Z
+SUMMARY:First Vienna - SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Hohe Warte Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270404-scr-altach-sudburgenland-hartberg-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै17 
+ | 🏟️ | Südburgenland/Hartberg 🇦🇹
+DESCRIPTION:किकऑफ़: 10:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270404-scr-altach-sudburgenland-hartberg@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270404T083000Z
+DTEND:20270404T101500Z
+SUMMARY:SCR Altach - Südburgenland/Hartberg
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270411-blau-wei-linz-kleinmunchen-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:ALTACH | महिला बुंडेसलीगा | मै18 
+ | ✈️ | Blau-Weiß Linz/Kleinmünchen 🇦🇹
+DESCRIPTION:समय पुष्टि लंबित · महिला
+  बुंडेसलीगा
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270411-blau-wei-linz-kleinmunchen-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Blau-Weiß Linz/Kleinmünchen - SCR Altach · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · महिला बुंडेसलीगा
+LOCATION:Andrea Binder-Stadion\, Linz
+END:VEVENT
+END:VCALENDAR

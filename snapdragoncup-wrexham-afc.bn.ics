@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wrexham AFC · স্ন্যাপড্রাগন কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:snapdragoncup-20230726-manchester-united-wrexham-afc-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20230726
+DTEND;VALUE=DATE:20230727
+SUMMARY:WREXHAM | স্ন্যাপড্রাগন কাপ | ফ
+ াইনাল | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 04:30 (Europe/Madrid) · স্ন্যাপ
+ ড্রাগন কাপ\nস্টেডিয়াম: Snapdragon S
+ tadium\, San Diego\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20230726-manchester-united-wrexham-afc@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20230726T023000Z
+DTEND:20230726T041500Z
+SUMMARY:Manchester United 1-3 Wrexham AFC
+DESCRIPTION:স্ন্যাপড্রাগন কাপ
+LOCATION:Snapdragon Stadium\, San Diego\, United States
+END:VEVENT
+END:VCALENDAR

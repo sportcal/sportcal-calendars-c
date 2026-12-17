@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rapperswil-Jona · 女子スーパーリーグ
+X-WR-CALDESC:Swiss Women's Super League fixtures and results. Compiled by M
+ omentum from official SFV/ASF fixture-list facts (own CC0 compilation)\; r
+ esults cross-checked against Wikipedia (CC BY-SA). Kick-off times Europe/Z
+ urich are the official SFV times\; fixtures without an officially announce
+ d time are date-only.
+BEGIN:VEVENT
+UID:superleaguefemch-20260808-rapperswil-jona-st-gallen-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260808
+DTEND;VALUE=DATE:20260809
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第1節 | 🏟️ | St. 
+ Gallen 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260808-rapperswil-jona-st-gallen@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260808T160000Z
+DTEND:20260808T174500Z
+SUMMARY:Rapperswil-Jona 4-1 St. Gallen
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260816-grasshopper-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第2節 | ✈️ | Grass
+ hopper Club Zürich 🇨🇭
+DESCRIPTION:キックオフ: 16:30 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: GC-Campus\, Niederhasli
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260816-grasshopper-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260816T143000Z
+DTEND:20260816T161500Z
+SUMMARY:Grasshopper Club Zürich 6-0 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:GC-Campus\, Niederhasli
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260829-rapperswil-jona-young-boys-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第3節 | 🏟️ | Youn
+ g Boys 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260829-rapperswil-jona-young-boys@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260829T160000Z
+DTEND:20260829T174500Z
+SUMMARY:Rapperswil-Jona 1-1 Young Boys
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260905-rapperswil-jona-zurich-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第4節 | 🏟️ | Zür
+ ich 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260905-rapperswil-jona-zurich@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260905T160000Z
+DTEND:20260905T174500Z
+SUMMARY:Rapperswil-Jona 2-4 Zürich
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260909-luzern-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第5節 | ✈️ | Luzer
+ n 🇨🇭
+DESCRIPTION:キックオフ: 20:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Allmend\, Luzern
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260909-luzern-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260909T180000Z
+DTEND:20260909T194500Z
+SUMMARY:Luzern 2-0 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Allmend\, Luzern
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260912-rapperswil-jona-servette-chenois-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第6節 | 🏟️ | Serv
+ ette Chênois 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260912-rapperswil-jona-servette-chenois@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260912T160000Z
+DTEND:20260912T174500Z
+SUMMARY:Rapperswil-Jona 1-2 Servette Chênois
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260919-basel-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第7節 | ✈️ | Basel
+  🇨🇭
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Leichtathletik-Stadion St
+ . Jakob\, Münchenstein
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20260919-basel-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20260919T140000Z
+DTEND:20260919T154500Z
+SUMMARY:Basel 2-2 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Leichtathletik-Stadion St. Jakob\, Münchenstein
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261003-rapperswil-jona-aarau-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第8節 | 🏟️ | FC A
+ arau 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261003-rapperswil-jona-aarau@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261003T160000Z
+DTEND:20261003T174500Z
+SUMMARY:Rapperswil-Jona 5-2 FC Aarau
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261018-yverdon-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第9節 | ✈️ | Yverd
+ on Sport FC 🇨🇭
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stade Municipal\, Yverdon
+ -les-Bains
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261018-yverdon-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261018T123000Z
+DTEND:20261018T141500Z
+SUMMARY:Yverdon Sport FC 1-2 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stade Municipal\, Yverdon-les-Bains
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261101-servette-chenois-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第10節 | ✈️ | Serv
+ ette Chênois 🇨🇭
+DESCRIPTION:キックオフ: 16:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stade des Trois-Chêne\, 
+ Chêne-Bourg
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261101-servette-chenois-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261101T150000Z
+DTEND:20261101T164500Z
+SUMMARY:Servette Chênois 3-3 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stade des Trois-Chêne\, Chêne-Bourg
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261107-rapperswil-jona-luzern-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第11節 | 🏟️ | Luz
+ ern 🇨🇭
+DESCRIPTION:キックオフ: 18:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261107-rapperswil-jona-luzern@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261107T170000Z
+DTEND:20261107T184500Z
+SUMMARY:Rapperswil-Jona 4-0 Luzern
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261113-rapperswil-jona-grasshopper-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第12節 | 🏟️ | Gra
+ sshopper Club Zürich 🇨🇭
+DESCRIPTION:キックオフ: 19:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Stadion Grünfeld\, Rappe
+ rswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261113-rapperswil-jona-grasshopper@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261113T180000Z
+DTEND:20261113T194500Z
+SUMMARY:Rapperswil-Jona 2-2 Grasshopper Club Zürich
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Stadion Grünfeld\, Rapperswil-Jona
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261121-aarau-rapperswil-jona-dia@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:RAPPERSWIL | 女子スーパーリーグ | 第13節 | ✈️ | FC A
+ arau 🇨🇭
+DESCRIPTION:キックオフ: 17:00 (Europe/Madrid) · スイス・ウィメ
+ ンズ・スーパーリーグ\nスタジアム: Sportanlage Schachen\, Aa
+ rau
+END:VEVENT
+BEGIN:VEVENT
+UID:superleaguefemch-20261121-aarau-rapperswil-jona@sportcal
+DTSTAMP:20261216T183717Z
+DTSTART:20261121T160000Z
+DTEND:20261121T174500Z
+SUMMARY:FC Aarau 4-2 Rapperswil-Jona
+DESCRIPTION:スイス・ウィメンズ・スーパーリーグ
+LOCATION:Sportanlage Schachen\, Aarau
+END:VEVENT
+END:VCALENDAR

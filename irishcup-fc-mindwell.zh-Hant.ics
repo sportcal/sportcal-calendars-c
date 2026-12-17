@@ -8,24 +8,25 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-fivemiletown-united-fc-mindwell-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:FC MINDWELL | Northern Ireland盃 | 第一輪 | ✈️ | Fivemileto
  wn United 🇬🇧
-DESCRIPTION:Northern Ireland盃
+DESCRIPTION:Northern Ireland盃\n球場: Valley Stadium\, Fivemiletown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-fivemiletown-united-fc-mindwell@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Fivemiletown United 0-5 FC Mindwell
 DESCRIPTION:Northern Ireland盃
+LOCATION:Valley Stadium\, Fivemiletown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-18th-newtownabbey-old-boys-fc-mindwell-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:FC MINDWELL | Northern Ireland盃 | 第二輪 | ✈️ | 18th Newto
@@ -34,7 +35,7 @@ DESCRIPTION:Northern Ireland盃\n球場: Cloyne Crescent\, Newtownabbey
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-18th-newtownabbey-old-boys-fc-mindwell@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:18th Newtownabbey Old Boys 1-2 FC Mindwell

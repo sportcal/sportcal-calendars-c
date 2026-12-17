@@ -8,41 +8,45 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-saintfield-united-hanover-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:HANOVER | Cúp Northern Ireland | Vòng thứ nhất | ✈️ | Sai
  ntfield United 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: Saintfield High Scho
+ ol Playing Fields\, Saintfield
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-saintfield-united-hanover@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Saintfield United 0-2 Hanover
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:Saintfield High School Playing Fields\, Saintfield
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-hanover-laurelvale-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:HANOVER | Cúp Northern Ireland | Vòng thứ hai | 🏟️ | Laure
  lvale 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: Brownstown Park\, Po
+ rtadown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-hanover-laurelvale@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:Hanover 2-1 Laurelvale
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:Brownstown Park\, Portadown
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-wellington-rec-hanover-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:HANOVER | Cúp Northern Ireland | Vòng thứ ba | ✈️ | Welling
@@ -52,7 +56,7 @@ DESCRIPTION:Cúp Northern Ireland\nSân vận động: Brookvale Park\, Lar
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20261024-wellington-rec-hanover@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261025
 SUMMARY:Wellington Rec 5-1 Hanover

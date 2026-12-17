@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ST MATTHEWS | Cúp Northern Ireland | Vòng thứ nhất | ✈️ |
   Richhill 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: Richhill Recreation 
+ Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Richhill 0-5 St Matthews
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:Richhill Recreation Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ST MATTHEWS | Cúp Northern Ireland | Vòng thứ hai | 🏟️ | A
  lbert Foundry 🇬🇧
-DESCRIPTION:Cúp Northern Ireland
+DESCRIPTION:Cúp Northern Ireland\nSân vận động: Ormeau Park\, Belfas
+ t
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:St Matthews 2-3 Albert Foundry
 DESCRIPTION:Cúp Northern Ireland
+LOCATION:Ormeau Park\, Belfast
 END:VEVENT
 END:VCALENDAR

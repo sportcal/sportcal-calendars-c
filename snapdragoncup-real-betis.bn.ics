@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Real Betis · স্ন্যাপড্রাগন কা
+ প
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:snapdragoncup-20240801-manchester-united-real-betis-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240801
+DTEND;VALUE=DATE:20240802
+SUMMARY:BETIS | স্ন্যাপড্রাগন কাপ | ফা
+ ইনাল | ✈️ | Manchester United 🇬🇧
+DESCRIPTION:কিকঅফ: 04:00 (Europe/Madrid) · স্ন্যাপ
+ ড্রাগন কাপ\nস্টেডিয়াম: Snapdragon S
+ tadium\, San Diego\, United States
+END:VEVENT
+BEGIN:VEVENT
+UID:snapdragoncup-20240801-manchester-united-real-betis@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240801T020000Z
+DTEND:20240801T034500Z
+SUMMARY:Manchester United 3-2 Real Betis
+DESCRIPTION:স্ন্যাপড্রাগন কাপ
+LOCATION:Snapdragon Stadium\, San Diego\, United States
+END:VEVENT
+END:VCALENDAR

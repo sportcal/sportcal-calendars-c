@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FH · ซูเปอร์คัพ ไอซ์แลนด
+ ์
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:icelandicsupercup-20160425-fh-valur-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160425
+DTEND;VALUE=DATE:20160426
+SUMMARY:FH | ซูเปอร์คัพ ไอซ์แลนด์ | 
+ รอบชิงชนะเลิศ | 🏟️ | Valur 🇮🇸
+DESCRIPTION:ซูเปอร์คัพ ไอซ์แลนด์\nส
+ นาม: Valsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandicsupercup-20160425-fh-valur@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160425
+DTEND;VALUE=DATE:20160426
+SUMMARY:FH 3-3 Valur
+DESCRIPTION:ซูเปอร์คัพ ไอซ์แลนด์\nVal
+ ur won 4–1 on penalties.
+LOCATION:Valsvöllur
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandicsupercup-20170424-valur-fh-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20170424
+DTEND;VALUE=DATE:20170425
+SUMMARY:FH | ซูเปอร์คัพ ไอซ์แลนด์ | 
+ รอบชิงชนะเลิศ | ✈️ | Valur 🇮🇸
+DESCRIPTION:เริ่มแข่ง: 21:15 (Europe/Madrid) · ซูเ
+ ปอร์คัพ ไอซ์แลนด์\nสนาม: Hlíðare
+ ndi\, Reykjavík
+END:VEVENT
+BEGIN:VEVENT
+UID:icelandicsupercup-20170424-valur-fh@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20170424T191500Z
+DTEND:20170424T210000Z
+SUMMARY:Valur 1-0 FH
+DESCRIPTION:ซูเปอร์คัพ ไอซ์แลนด์
+LOCATION:Hlíðarendi\, Reykjavík
+END:VEVENT
+END:VCALENDAR

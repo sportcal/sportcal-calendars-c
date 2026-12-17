@@ -8,24 +8,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:welshcup-20230729-tata-steel-united-seven-sisters-onllwyn-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230729
 DTEND;VALUE=DATE:20230730
 SUMMARY:TATA STEEL UNITED | ถ้วย Wales | South West | 🏟️ | Sev
  en Sisters Onllwyn 🇬🇧
-DESCRIPTION:ถ้วย Wales
+DESCRIPTION:ถ้วย Wales\nสนาม: Tata Sports Ground\, Port Tal
+ bot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230729-tata-steel-united-seven-sisters-onllwyn@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230729
 DTEND;VALUE=DATE:20230730
 SUMMARY:Tata Steel United 4-2 Seven Sisters Onllwyn
 DESCRIPTION:ถ้วย Wales
+LOCATION:Tata Sports Ground\, Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230819-llantwit-fardre-tata-steel-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230819
 DTEND;VALUE=DATE:20230820
 SUMMARY:TATA STEEL UNITED | ถ้วย Wales | South West | ✈️ | Llan
@@ -34,7 +36,7 @@ DESCRIPTION:ถ้วย Wales
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20230819-llantwit-fardre-tata-steel-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20230819
 DTEND;VALUE=DATE:20230820
 SUMMARY:Llantwit Fardre 1-1 Tata Steel United
@@ -42,36 +44,40 @@ DESCRIPTION:ถ้วย Wales\nLlantwit Fardre won 4–3 on penalties.
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-tata-steel-united-rogerstone-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:TATA STEEL UNITED | ถ้วย Wales | รอบคัดเล
  ือกแรก | 🏟️ | Rogerstone 🇬🇧
-DESCRIPTION:ถ้วย Wales
+DESCRIPTION:ถ้วย Wales\nสนาม: Tata Sports Ground\, Port Tal
+ bot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260725-tata-steel-united-rogerstone@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Tata Steel United 3-2 Rogerstone
 DESCRIPTION:ถ้วย Wales
+LOCATION:Tata Sports Ground\, Port Talbot
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-penrhiwceiber-rangers-tata-steel-united-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:TATA STEEL UNITED | ถ้วย Wales | รอบคัดเล
  ือกที่สอง | ✈️ | Penrhiwceiber Rangers 🇬🇧
-DESCRIPTION:ถ้วย Wales
+DESCRIPTION:ถ้วย Wales\nสนาม: Glasbrook Field\, Penrhiwceib
+ er
 END:VEVENT
 BEGIN:VEVENT
 UID:welshcup-20260822-penrhiwceiber-rangers-tata-steel-united@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:Penrhiwceiber Rangers 3-0 Tata Steel United
 DESCRIPTION:ถ้วย Wales
+LOCATION:Glasbrook Field\, Penrhiwceiber
 END:VEVENT
 END:VCALENDAR

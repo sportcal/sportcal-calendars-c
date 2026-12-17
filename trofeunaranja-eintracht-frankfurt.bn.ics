@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eintracht Frankfurt · ট্রফেউ তারোনঝ
+ া
+X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
+ SA 4.0
+BEGIN:VEVENT
+UID:trofeunaranja-20240810-valencia-eintracht-frankfurt-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240810
+DTEND;VALUE=DATE:20240811
+SUMMARY:FRANKFURT | ট্রফেউ তারোনঝা | ফাইন
+ াল | ✈️ | Valencia 🇪🇸
+DESCRIPTION:কিকঅফ: 21:00 (Europe/Madrid) · ট্রফেউ 
+ তারোনঝা\nস্টেডিয়াম: Mestalla\, Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:trofeunaranja-20240810-valencia-eintracht-frankfurt@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20240810T190000Z
+DTEND:20240810T204500Z
+SUMMARY:Valencia 3-2 Eintracht Frankfurt
+DESCRIPTION:ট্রফেউ তারোনঝা
+LOCATION:Mestalla\, Valencia
+END:VEVENT
+END:VCALENDAR

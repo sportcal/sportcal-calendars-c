@@ -7,8 +7,331 @@ X-WR-CALNAME:Pafos · Cúp Síp
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
+UID:cypriotcup-20160106-pafos-asil-lysi-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160106
+DTEND;VALUE=DATE:20160107
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt đi | 🏟️ | ASIL 
+ Lysi 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Pafiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160106-pafos-asil-lysi@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160106T130000Z
+DTEND:20160106T144500Z
+SUMMARY:Pafos 3-0 ASIL Lysi
+DESCRIPTION:Cúp Síp
+LOCATION:Pafiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160126-asil-lysi-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160126
+DTEND;VALUE=DATE:20160127
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt về | ✈️ | ASIL 
+ Lysi 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160126-asil-lysi-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160126T130000Z
+DTEND:20160126T144500Z
+SUMMARY:ASIL Lysi 0-2 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Ammochostos Stadium\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160203-omonia-nicosia-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160203
+DTEND;VALUE=DATE:20160204
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt đi | ✈️ | Omonia Nico
+ sia 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160203-omonia-nicosia-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160203T150000Z
+DTEND:20160203T164500Z
+SUMMARY:Omonia Nicosia 4-0 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:GSP Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160217-pafos-omonia-nicosia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160217
+DTEND;VALUE=DATE:20160218
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt về | 🏟️ | Omonia Ni
+ cosia 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Pafiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20160217-pafos-omonia-nicosia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160217T150000Z
+DTEND:20160217T164500Z
+SUMMARY:Pafos 0-4 Omonia Nicosia
+DESCRIPTION:Cúp Síp
+LOCATION:Pafiako Stadium\, Pafos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161123-pafos-anagennisi-deryneia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161123
+DTEND;VALUE=DATE:20161124
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ nhất | 🏟️ | Anagennisi Deryn
+ eia 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Pafiako Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20161123-pafos-anagennisi-deryneia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161123T150000Z
+DTEND:20161123T164500Z
+SUMMARY:Pafos 2-3 Anagennisi Deryneia
+DESCRIPTION:Cúp Síp
+LOCATION:Pafiako Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171213-digenis-oroklinis-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20171213
+DTEND;VALUE=DATE:20171214
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ nhất | ✈️ | Digenis Oroklinis
+  🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: AEK Arena\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20171213-digenis-oroklinis-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20171213T130000Z
+DTEND:20171213T144500Z
+SUMMARY:Digenis Oroklinis 0-3 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:AEK Arena\, Larnaca
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180117-enosis-neon-paralimni-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180117
+DTEND;VALUE=DATE:20180118
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt đi | ✈️ | Enosis
+  Neon Paralimni 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Paralimni Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180117-enosis-neon-paralimni-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180117T150000Z
+DTEND:20180117T164500Z
+SUMMARY:Enosis Neon Paralimni 3-2 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Paralimni Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-pafos-enosis-neon-paralimni-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180221
+DTEND;VALUE=DATE:20180222
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt về | 🏟️ | Enos
+ is Neon Paralimni 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180221-pafos-enosis-neon-paralimni@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180221T150000Z
+DTEND:20180221T164500Z
+SUMMARY:Pafos 2-0 Enosis Neon Paralimni
+DESCRIPTION:Cúp Síp
+LOCATION:Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180228-doxa-katokopias-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180228
+DTEND;VALUE=DATE:20180301
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt đi | ✈️ | Doxa Katoko
+ pias 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180228-doxa-katokopias-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180228T170000Z
+DTEND:20180228T184500Z
+SUMMARY:Doxa Katokopias 2-2 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180307-pafos-doxa-katokopias-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180307
+DTEND;VALUE=DATE:20180308
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt về | 🏟️ | Doxa Kato
+ kopias 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180307-pafos-doxa-katokopias@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180307T170000Z
+DTEND:20180307T184500Z
+SUMMARY:Pafos 2-1 Doxa Katokopias
+DESCRIPTION:Cúp Síp
+LOCATION:Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180418-apollon-limassol-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180418
+DTEND;VALUE=DATE:20180419
+SUMMARY:PAFOS | Cúp Síp | Bán kết - Lượt đi | ✈️ | Apollon Lim
+ assol 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180418-apollon-limassol-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180418T150000Z
+DTEND:20180418T164500Z
+SUMMARY:Apollon Limassol 4-0 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180425-pafos-apollon-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180425
+DTEND;VALUE=DATE:20180426
+SUMMARY:PAFOS | Cúp Síp | Bán kết - Lượt về | 🏟️ | Apollon L
+ imassol 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20180425-pafos-apollon-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180425T150000Z
+DTEND:20180425T164500Z
+SUMMARY:Pafos 1-4 Apollon Limassol
+DESCRIPTION:Cúp Síp
+LOCATION:Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-olympiakos-nicosia-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20181205
+DTEND;VALUE=DATE:20181206
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ nhất | ✈️ | Olympiakos Nicosi
+ a 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20181205-olympiakos-nicosia-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20181205T160000Z
+DTEND:20181205T174500Z
+SUMMARY:Olympiakos Nicosia 0-5 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Makario Stadium\, Nicosia
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-aris-limassol-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190116
+DTEND;VALUE=DATE:20190117
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt đi | ✈️ | Aris L
+ imassol 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190116-aris-limassol-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190116T130000Z
+DTEND:20190116T144500Z
+SUMMARY:Aris Limassol 2-1 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Tsirio Stadium\, Limassol
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190123-pafos-aris-limassol-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190123
+DTEND;VALUE=DATE:20190124
+SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai - Lượt về | 🏟️ | Aris
+  Limassol 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190123-pafos-aris-limassol@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190123T150000Z
+DTEND:20190123T164500Z
+SUMMARY:Pafos 4-1 Aris Limassol
+DESCRIPTION:Cúp Síp
+LOCATION:Stelios Kyriakides\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-pafos-enosis-neon-paralimni-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190220
+DTEND;VALUE=DATE:20190221
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt đi | 🏟️ | Enosis Neo
+ n Paralimni 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190220-pafos-enosis-neon-paralimni@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190220T130000Z
+DTEND:20190220T144500Z
+SUMMARY:Pafos 2-2 Enosis Neon Paralimni
+DESCRIPTION:Cúp Síp
+LOCATION:Stelios Kyriakides Stadium\, Paphos
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-enosis-neon-paralimni-pafos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190227
+DTEND;VALUE=DATE:20190228
+SUMMARY:PAFOS | Cúp Síp | Tứ kết - Lượt về | ✈️ | Enosis Neo
+ n Paralimni 🇨🇾
+DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Síp\nSân v
+ ận động: Paralimni Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
+UID:cypriotcup-20190227-enosis-neon-paralimni-pafos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20190227T130000Z
+DTEND:20190227T144500Z
+SUMMARY:Enosis Neon Paralimni 1-1 Pafos
+DESCRIPTION:Cúp Síp
+LOCATION:Paralimni Stadium\, Paralimni
+END:VEVENT
+BEGIN:VEVENT
 UID:cypriotcup-20270127-nea-salamis-famagusta-pafos-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:PAFOS | Cúp Síp | Vòng thứ hai | ✈️ | Nea Salamis Famagust
@@ -17,7 +340,7 @@ DESCRIPTION:Chờ xác nhận giờ · Cúp Síp
 END:VEVENT
 BEGIN:VEVENT
 UID:cypriotcup-20270127-nea-salamis-famagusta-pafos@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Nea Salamis Famagusta - Pafos · TBD

@@ -1,0 +1,286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baník Ostrava · Liga Žen
+X-WR-CALDESC:Czech 1. liga žen (FORTUNA LYGA) women's fixtures and results
+ \, regular season. Compiled by Momentum from official FAČR fixture-list f
+ acts (own CC0 compilation). Kick-off times Europe/Prague as published by F
+ AČR\; fixtures without a published kick-off time are date-only.
+BEGIN:VEVENT
+UID:ligazeny-20260816-slovacko-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第1節 | ✈️ | 1.FC Slovácko 🇨
+ 🇿
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Městský fotbalový s
+ tadion Miroslava Valenty\, Uherské Hradiště
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260816-slovacko-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260816T123000Z
+DTEND:20260816T141500Z
+SUMMARY:1.FC Slovácko 1-1 Baník Ostrava
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Městský fotbalový stadion Miroslava Valenty\, Uherské Hradišt
+ ě
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260822-banik-ostrava-slavia-prague-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第2節 | 🏟️ | Slavia Praha 🇨
+ 🇿
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260822-banik-ostrava-slavia-prague@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260822T110000Z
+DTEND:20260822T124500Z
+SUMMARY:Baník Ostrava 0-6 Slavia Praha
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260829-viktoria-plzen-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第3節 | ✈️ | Viktoria Plzeň 
+ 🇨🇿
+DESCRIPTION:キックオフ: 14:30 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Stadion Dobřany\, Dob
+ řany
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260829-viktoria-plzen-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260829T123000Z
+DTEND:20260829T141500Z
+SUMMARY:Viktoria Plzeň 1-0 Baník Ostrava
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Stadion Dobřany\, Dobřany
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260905-prague-raptors-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第4節 | ✈️ | Prague Raptors 🇨
+ 🇿
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Sportareál Satalice\,
+  Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260905-prague-raptors-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260905T120000Z
+DTEND:20260905T134500Z
+SUMMARY:Prague Raptors 3-0 Baník Ostrava
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Sportareál Satalice\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260912-banik-ostrava-lokomotiva-brno-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第5節 | 🏟️ | Lokomotiva Brno 
+ 🇨🇿
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260912-banik-ostrava-lokomotiva-brno@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260912T110000Z
+DTEND:20260912T124500Z
+SUMMARY:Baník Ostrava 7-0 Lokomotiva Brno
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260919-sparta-prague-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第6節 | ✈️ | Sparta Praha 🇨
+ 🇿
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Stadion SK Prosek\, Pr
+ ague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260919-sparta-prague-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260919T110000Z
+DTEND:20260919T124500Z
+SUMMARY:Sparta Praha 8-0 Baník Ostrava
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Stadion SK Prosek\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260926-banik-ostrava-slovan-liberec-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第7節 | 🏟️ | Slovan Liberec 
+ 🇨🇿
+DESCRIPTION:キックオフ: 11:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20260926-banik-ostrava-slovan-liberec@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20260926T090000Z
+DTEND:20260926T104500Z
+SUMMARY:Baník Ostrava 1-2 Slovan Liberec
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261017-banik-ostrava-slovacko-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20261017
+DTEND;VALUE=DATE:20261018
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第8節 | 🏟️ | 1.FC Slovácko 
+ 🇨🇿
+DESCRIPTION:キックオフ: 15:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261017-banik-ostrava-slovacko@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20261017T130000Z
+DTEND:20261017T144500Z
+SUMMARY:Baník Ostrava 0-3 1.FC Slovácko
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261024-slavia-prague-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第9節 | ✈️ | Slavia Praha 🇨
+ 🇿
+DESCRIPTION:キックオフ: 14:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: SK Horní Měcholupy\,
+  Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261024-slavia-prague-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20261024T120000Z
+DTEND:20261024T134500Z
+SUMMARY:Slavia Praha 3-0 Baník Ostrava
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:SK Horní Měcholupy\, Prague
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261031-banik-ostrava-viktoria-plzen-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第10節 | 🏟️ | Viktoria Plzeň 
+ 🇨🇿
+DESCRIPTION:キックオフ: 11:30 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261031-banik-ostrava-viktoria-plzen@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20261031T103000Z
+DTEND:20261031T121500Z
+SUMMARY:Baník Ostrava 0-0 Viktoria Plzeň
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261107-banik-ostrava-prague-raptors-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第11節 | 🏟️ | Prague Raptors 
+ 🇨🇿
+DESCRIPTION:キックオフ: 13:00 (Europe/Madrid) · チェコ・ウィメ
+ ンズ・ファーストリーグ\nスタジアム: Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20261107-banik-ostrava-prague-raptors@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART:20261107T120000Z
+DTEND:20261107T134500Z
+SUMMARY:Baník Ostrava 2-0 Prague Raptors
+DESCRIPTION:チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270220-lokomotiva-brno-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第12節 | ✈️ | Lokomotiva Brno 
+ 🇨🇿
+DESCRIPTION:開始時刻未確定 · チェコ・ウィメンズ・ファ
+ ーストリーグ
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270220-lokomotiva-brno-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Lokomotiva Brno - Baník Ostrava · TBD
+DESCRIPTION:未確定：開始時刻はまだ公式発表されていませ
+ ん。 · チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Horní Heršpice\, Brno
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270313-banik-ostrava-sparta-prague-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第13節 | 🏟️ | Sparta Praha 🇨
+ 🇿
+DESCRIPTION:開始時刻未確定 · チェコ・ウィメンズ・ファ
+ ーストリーグ
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270313-banik-ostrava-sparta-prague@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Baník Ostrava - Sparta Praha · TBD
+DESCRIPTION:未確定：開始時刻はまだ公式発表されていませ
+ ん。 · チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Bazaly\, Ostrava
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270320-slovan-liberec-banik-ostrava-dia@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:BANÍK OSTRAVA | Liga Žen | 第14節 | ✈️ | Slovan Liberec 
+ 🇨🇿
+DESCRIPTION:開始時刻未確定 · チェコ・ウィメンズ・ファ
+ ーストリーグ
+END:VEVENT
+BEGIN:VEVENT
+UID:ligazeny-20270320-slovan-liberec-banik-ostrava@sportcal
+DTSTAMP:20261216T183720Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Slovan Liberec - Baník Ostrava · TBD
+DESCRIPTION:未確定：開始時刻はまだ公式発表されていませ
+ ん。 · チェコ・ウィメンズ・ファーストリーグ
+LOCATION:Městský stadion Donín\, Hrádek nad Nisou
+END:VEVENT
+END:VCALENDAR

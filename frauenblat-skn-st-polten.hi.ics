@@ -1,0 +1,376 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SKN St. Pölten · महिला बुंडेसलीग
+ ा
+X-WR-CALDESC:Austrian ADMIRAL Frauen-Bundesliga women's fixtures and result
+ s\, regular season (Grunddurchgang). Compiled by Momentum from official Oe
+ FB fixture-list facts (own CC0 compilation)\; results cross-checked agains
+ t Wikipedia (CC BY-SA). Kick-off times Europe/Vienna as published by OeFB\
+ ; fixtures whose OeFB time is still the 00:00 placeholder are date-only.
+BEGIN:VEVENT
+UID:frauenblat-20260801-austria-wien-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै1 | ✈️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Generali Arena\,
+  Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260801-austria-wien-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260801T120000Z
+DTEND:20260801T134500Z
+SUMMARY:Austria Wien 0-1 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Generali Arena\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260816-skn-st-polten-scr-altach-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै3 | 🏟️ | SCR Altach 🇦🇹
+DESCRIPTION:किकऑफ़: 11:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260816-skn-st-polten-scr-altach@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260816T090000Z
+DTEND:20260816T104500Z
+SUMMARY:SKN St. Pölten 3-0 SCR Altach
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260822-lask-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260822
+DTEND;VALUE=DATE:20260823
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै4 | ✈️ | LASK 🇦🇹
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Sportanlage des 
+ OÖFV\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260822-lask-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260822T103000Z
+DTEND:20260822T121500Z
+SUMMARY:LASK 0-2 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Sportanlage des OÖFV\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260829-skn-st-polten-red-bull-salzburg-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै5 | 🏟️ | FC Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260829-skn-st-polten-red-bull-salzburg@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260829T120000Z
+DTEND:20260829T134500Z
+SUMMARY:SKN St. Pölten 2-0 FC Salzburg
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260912-first-vienna-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260912
+DTEND;VALUE=DATE:20260913
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै6 | ✈️ | First Vienna 🇦🇹
+DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Hohe Warte Stadi
+ um\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260912-first-vienna-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260912T140000Z
+DTEND:20260912T154500Z
+SUMMARY:First Vienna 1-4 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Hohe Warte Stadium\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260919-skn-st-polten-sudburgenland-hartberg-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै7 | 🏟️ | Südburgenland/Hartberg 🇦🇹
+DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260919-skn-st-polten-sudburgenland-hartberg@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260919T180000Z
+DTEND:20260919T194500Z
+SUMMARY:SKN St. Pölten 9-1 Südburgenland/Hartberg
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260926-skn-st-polten-blau-wei-linz-kleinmunchen-dia@sportc
+ al
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20260926
+DTEND;VALUE=DATE:20260927
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै8 | 🏟️ | Blau-Weiß Linz/Kleinmünchen 🇦🇹
+DESCRIPTION:किकऑफ़: 15:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20260926-skn-st-polten-blau-wei-linz-kleinmunchen@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20260926T130000Z
+DTEND:20260926T144500Z
+SUMMARY:SKN St. Pölten 4-0 Blau-Weiß Linz/Kleinmünchen
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261004-skn-st-polten-sturm-graz-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै9 | 🏟️ | Sturm Graz 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261004-skn-st-polten-sturm-graz@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261004T120000Z
+DTEND:20261004T134500Z
+SUMMARY:SKN St. Pölten 2-2 Sturm Graz
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261018-skn-st-polten-austria-wien-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै10 | 🏟️ | Austria Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 13:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261018-skn-st-polten-austria-wien@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261018T110000Z
+DTEND:20261018T124500Z
+SUMMARY:SKN St. Pölten 0-3 Austria Wien
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261024-skn-st-polten-rapid-wien-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै11 | 🏟️ | Rapid Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261024-skn-st-polten-rapid-wien@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261024T120000Z
+DTEND:20261024T134500Z
+SUMMARY:SKN St. Pölten 4-0 Rapid Wien
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261101-scr-altach-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै12 | ✈️ | SCR Altach 🇦🇹
+DESCRIPTION:किकऑफ़: 12:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Stadion Schnabel
+ holz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261101-scr-altach-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261101T113000Z
+DTEND:20261101T131500Z
+SUMMARY:SCR Altach 0-4 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Stadion Schnabelholz\, Altach
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261104-rapid-wien-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै2 | ✈️ | Rapid Wien 🇦🇹
+DESCRIPTION:किकऑफ़: 19:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Allianz Stadion 
+ Trainingsplatz West 1\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261104-rapid-wien-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261104T180000Z
+DTEND:20261104T194500Z
+SUMMARY:Rapid Wien 0-3 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Allianz Stadion Trainingsplatz West 1\, Vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261114-skn-st-polten-lask-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै13 | 🏟️ | LASK 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261114-skn-st-polten-lask@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261114T130000Z
+DTEND:20261114T144500Z
+SUMMARY:SKN St. Pölten 2-0 LASK
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261121-red-bull-salzburg-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै14 | ✈️ | FC Salzburg 🇦🇹
+DESCRIPTION:किकऑफ़: 14:00 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Akademie Lieferi
+ ng\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20261121-red-bull-salzburg-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20261121T130000Z
+DTEND:20261121T144500Z
+SUMMARY:FC Salzburg 0-1 SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Akademie Liefering\, Salzburg
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270312-skn-st-polten-first-vienna-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै15 | 🏟️ | First Vienna 🇦🇹
+DESCRIPTION:किकऑफ़: 20:45 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: NV Arena\, St. P
+ ölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270312-skn-st-polten-first-vienna@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270312T194500Z
+DTEND:20270312T213000Z
+SUMMARY:SKN St. Pölten - First Vienna
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:NV Arena\, St. Pölten
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270321-sudburgenland-hartberg-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै16 | ✈️ | Südburgenland/Hartberg 🇦🇹
+DESCRIPTION:किकऑफ़: 13:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: FußballArena Mi
+ schendorf\, Mischendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270321-sudburgenland-hartberg-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270321T123000Z
+DTEND:20270321T141500Z
+SUMMARY:Südburgenland/Hartberg - SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:FußballArena Mischendorf\, Mischendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270404-blau-wei-linz-kleinmunchen-skn-st-polten-dia@sportc
+ al
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै17 | ✈️ | Blau-Weiß Linz/Kleinmünchen 🇦🇹
+DESCRIPTION:समय पुष्टि लंबित · महिला
+  बुंडेसलीगा
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270404-blau-wei-linz-kleinmunchen-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Blau-Weiß Linz/Kleinmünchen - SKN St. Pölten · TBD
+DESCRIPTION:पुष्टि लंबित है: किकऑफ़ 
+ का समय अभी आधिकारिक नहीं है।
+  · महिला बुंडेसलीगा
+LOCATION:Andrea Binder-Stadion\, Linz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270409-sturm-graz-skn-st-polten-dia@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:ST. PÖLTEN | महिला बुंडेसलीगा | म
+ ै18 | ✈️ | Sturm Graz 🇦🇹
+DESCRIPTION:किकऑफ़: 18:30 (Europe/Madrid) · महिला 
+ बुंडेसलीगा\nस्टेडियम: Messendorf Train
+ ingszentrum\, Graz
+END:VEVENT
+BEGIN:VEVENT
+UID:frauenblat-20270409-sturm-graz-skn-st-polten@sportcal
+DTSTAMP:20261216T183711Z
+DTSTART:20270409T163000Z
+DTEND:20270409T181500Z
+SUMMARY:Sturm Graz - SKN St. Pölten
+DESCRIPTION:महिला बुंडेसलीगा
+LOCATION:Messendorf Trainingszentrum\, Graz
+END:VEVENT
+END:VCALENDAR

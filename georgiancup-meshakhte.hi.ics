@@ -8,37 +8,41 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260725-gonio-meshakhte-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:MESHAKHTE | जॉर्जिया कप | तीसरा द
  ौर | ✈️ | Gonio 🇬🇪
-DESCRIPTION:जॉर्जिया कप
+DESCRIPTION:जॉर्जिया कप\nस्टेडियम: Cent
+ ral Stadium\, Gonio
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260725-gonio-meshakhte@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:Gonio 1-2 Meshakhte
 DESCRIPTION:जॉर्जिया कप
+LOCATION:Central Stadium\, Gonio
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:MESHAKHTE | जॉर्जिया कप | राउंड ऑ
  फ़ 16 | ✈️ | Samgurali 🇬🇪
-DESCRIPTION:जॉर्जिया कप
+DESCRIPTION:जॉर्जिया कप\nस्टेडियम: 26 M
+ ay Stadium\, Tskaltubo
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260801-samgurali-meshakhte@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Samgurali 1-0 Meshakhte
 DESCRIPTION:जॉर्जिया कप\nअतिरिक्त स
  मय के बाद।
+LOCATION:26 May Stadium\, Tskaltubo
 END:VEVENT
 END:VCALENDAR

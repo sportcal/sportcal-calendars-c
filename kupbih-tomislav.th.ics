@@ -8,8 +8,30 @@ X-WR-CALNAME:Tomislav · ถ้วย บอสเนียและเฮ
 X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
  lation)
 BEGIN:VEVENT
+UID:kupbih-20120919-sloga-doboj-tomislav-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20120919
+DTEND;VALUE=DATE:20120920
+SUMMARY:TOMISLAV | ถ้วย บอสเนียและเฮอร
+ ์เซโกวีนา | รอบ 32 ทีม | ✈️ | Sloga Dobo
+ j 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Luke\, Doboj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20120919-sloga-doboj-tomislav@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20120919T140000Z
+DTEND:20120919T154500Z
+SUMMARY:Sloga Doboj 4-0 Tomislav
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+LOCATION:Luke\, Doboj
+END:VEVENT
+BEGIN:VEVENT
 UID:kupbih-20261027-tomislav-sarajevo-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:TOMISLAV | ถ้วย บอสเนียและเฮอร
@@ -21,7 +43,7 @@ DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ถ้ว
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20261027-tomislav-sarajevo@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261027T120000Z
 DTEND:20261027T134500Z
 SUMMARY:Tomislav 1-1 Sarajevo
@@ -31,7 +53,7 @@ LOCATION:Gradski stadion Tomislavgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-tomislav-travnik-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:TOMISLAV | ถ้วย บอสเนียและเฮอร
@@ -42,7 +64,7 @@ DESCRIPTION:รอยืนยันเวลา · ถ้วย บอส
 END:VEVENT
 BEGIN:VEVENT
 UID:kupbih-20270130-tomislav-travnik@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Tomislav - Travnik · TBD

@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Goražde · Cúp Bosnia và Herzegovina
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20150923
+DTEND;VALUE=DATE:20150924
+SUMMARY:GORAŽDE | Cúp Bosnia và Herzegovina | Vòng 1/16 | 🏟️ | Slo
+ boda Tuzla 🇧🇦
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bosnia và He
+ rzegovina\nSân vận động: Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20150923-gorazde-sloboda-tuzla@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20150923T140000Z
+DTEND:20150923T154500Z
+SUMMARY:Goražde 0-2 Sloboda Tuzla
+DESCRIPTION:Cúp Bosnia và Herzegovina
+LOCATION:Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160921
+DTEND;VALUE=DATE:20160922
+SUMMARY:GORAŽDE | Cúp Bosnia và Herzegovina | Vòng 1/16 | 🏟️ | Zvi
+ jezda Gradačac 🇧🇦
+DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bosnia và He
+ rzegovina\nSân vận động: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20160921-gorazde-zvijezda-gradacac@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160921T140000Z
+DTEND:20160921T154500Z
+SUMMARY:Goražde 1-1 Zvijezda Gradačac
+DESCRIPTION:Cúp Bosnia và Herzegovina\nGoražde won 5–3 on penalties.
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161019
+DTEND;VALUE=DATE:20161020
+SUMMARY:GORAŽDE | Cúp Bosnia và Herzegovina | Vòng 1/8 - Lượt đi | 
+ ✈️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Bosnia và He
+ rzegovina\nSân vận động: Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161019-zeljeznicar-sarajevo-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161019T170000Z
+DTEND:20161019T184500Z
+SUMMARY:Željezničar Sarajevo 5-1 Goražde
+DESCRIPTION:Cúp Bosnia và Herzegovina
+LOCATION:Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20161026
+DTEND;VALUE=DATE:20161027
+SUMMARY:GORAŽDE | Cúp Bosnia và Herzegovina | Vòng 1/8 - Lượt về |
+  🏟️ | Željezničar Sarajevo 🇧🇦
+DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bosnia và He
+ rzegovina\nSân vận động: Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20161026-gorazde-zeljeznicar-sarajevo@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20161026T130000Z
+DTEND:20161026T144500Z
+SUMMARY:Goražde 0-3 Željezničar Sarajevo
+DESCRIPTION:Cúp Bosnia và Herzegovina
+LOCATION:Midhat Drljević\, Goražde
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20180919
+DTEND;VALUE=DATE:20180920
+SUMMARY:GORAŽDE | Cúp Bosnia và Herzegovina | Vòng 1/16 | ✈️ | TOŠ
+ K Tešanj 🇧🇦
+DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bosnia và He
+ rzegovina\nSân vận động: Gradski stadion\, Tešanj
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20180919-tosk-tesanj-gorazde@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20180919T143000Z
+DTEND:20180919T161500Z
+SUMMARY:TOŠK Tešanj 3-0 Goražde
+DESCRIPTION:Cúp Bosnia và Herzegovina
+LOCATION:Gradski stadion\, Tešanj
+END:VEVENT
+END:VCALENDAR

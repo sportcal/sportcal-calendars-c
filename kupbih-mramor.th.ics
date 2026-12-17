@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mramor · ถ้วย บอสเนียและเฮอ
+ ร์เซโกวีนา
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20110914-mramor-radnik-bijeljina-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:MRAMOR | ถ้วย บอสเนียและเฮอร์
+ เซโกวีนา | รอบ 32 ทีม | 🏟️ | Radnik Bijel
+ jina 🇧🇦
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110914-mramor-radnik-bijeljina@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110914
+DTEND;VALUE=DATE:20110915
+SUMMARY:Mramor 1-0 Radnik Bijeljina
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-mramor-krajisnik-velika-kladusa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110928
+DTEND;VALUE=DATE:20110929
+SUMMARY:MRAMOR | ถ้วย บอสเนียและเฮอร์
+ เซโกวีนา | รอบ 16 ทีม - เลกแรก | 
+ 🏟️ | Krajišnik Velika Kladuša 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 15:30 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Stadion NK Mramor\, Mramor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20110928-mramor-krajisnik-velika-kladusa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20110928T133000Z
+DTEND:20110928T151500Z
+SUMMARY:Mramor 1-1 Krajišnik Velika Kladuša
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+LOCATION:Stadion NK Mramor\, Mramor
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-krajisnik-velika-kladusa-mramor-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20111019
+DTEND;VALUE=DATE:20111020
+SUMMARY:MRAMOR | ถ้วย บอสเนียและเฮอร์
+ เซโกวีนา | รอบ 16 ทีม - เลกที่ส
+ อง | ✈️ | Krajišnik Velika Kladuša 🇧🇦
+DESCRIPTION:เริ่มแข่ง: 15:00 (Europe/Madrid) · ถ้ว
+ ย บอสเนียและเฮอร์เซโกวีนา\
+ nสนาม: Gradski stadion\, Velika Kladuša
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20111019-krajisnik-velika-kladusa-mramor@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20111019T130000Z
+DTEND:20111019T144500Z
+SUMMARY:Krajišnik Velika Kladuša 2-1 Mramor
+DESCRIPTION:ถ้วย บอสเนียและเฮอร์เ
+ ซโกวีนา
+LOCATION:Gradski stadion\, Velika Kladuša
+END:VEVENT
+END:VCALENDAR

@@ -8,19 +8,21 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:georgiancup-20260426-sulori-torpedo-2-dia@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:SULORI | जॉर्जिया कप | प्रारंभि
  क दौर | 🏟️ | Torpedo-2 🇬🇪
-DESCRIPTION:जॉर्जिया कप
+DESCRIPTION:जॉर्जिया कप\nस्टेडियम: Grig
+ ol Nikoleishvili Stadium\, Vani
 END:VEVENT
 BEGIN:VEVENT
 UID:georgiancup-20260426-sulori-torpedo-2@sportcal
-DTSTAMP:20261212T025246Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
 SUMMARY:Sulori 0-1 Torpedo-2
 DESCRIPTION:जॉर्जिया कप
+LOCATION:Grigol Nikoleishvili Stadium\, Vani
 END:VEVENT
 END:VCALENDAR

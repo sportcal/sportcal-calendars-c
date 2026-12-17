@@ -3,45 +3,45 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Deportivo Abanca · 西班牙女王盃
+X-WR-CALNAME:RC Deportivo · 西班牙女王盃
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:copadelareina-20251105-guiniguada-apolinario-deportivo-abanca-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART;VALUE=DATE:20251105
 DTEND;VALUE=DATE:20251106
-SUMMARY:DEPORTIVO ABANCA | 西班牙女王盃 | 第三輪 | ✈️ | Guinig
- uada Apolinario 🇪🇸
+SUMMARY:DÉPOR | 西班牙女王盃 | 第三輪 | ✈️ | Guiniguada Apoli
+ nario 🇪🇸
 DESCRIPTION:開賽: 20:00 (Europe/Madrid) · 西班牙女王盃\n球場: Mu
  nicipal Parque Atlantico\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251105-guiniguada-apolinario-deportivo-abanca@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART:20251105T190000Z
 DTEND:20251105T204500Z
-SUMMARY:Guiniguada Apolinario 1-3 Deportivo Abanca
+SUMMARY:Guiniguada Apolinario 1-3 RC Deportivo
 DESCRIPTION:西班牙女王盃
 LOCATION:Municipal Parque Atlantico\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251221-deportivo-abanca-real-sociedad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
-SUMMARY:DEPORTIVO ABANCA | 西班牙女王盃 | 16強賽 | 🏟️ | Real S
- ociedad 🇪🇸
+SUMMARY:DÉPOR | 西班牙女王盃 | 16強賽 | 🏟️ | Real Sociedad 
+ 🇪🇸
 DESCRIPTION:開賽: 12:00 (Europe/Madrid) · 西班牙女王盃\n球場: Ci
  udad deportiva de Abegondo\, Abegondo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251221-deportivo-abanca-real-sociedad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART:20251221T110000Z
 DTEND:20251221T124500Z
-SUMMARY:Deportivo Abanca 1-4 Real Sociedad
+SUMMARY:RC Deportivo 1-4 Real Sociedad
 DESCRIPTION:西班牙女王盃
 LOCATION:Ciudad deportiva de Abegondo\, Abegondo
 END:VEVENT

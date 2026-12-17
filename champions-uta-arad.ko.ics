@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UTA Arad · 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:champions-19690917-uta-arad-legia-warszawa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:UTA ARAD | 챔피언스리그 | 첫 번째 라운드 | 🏟️ | Le
+ gia Warszawa
+DESCRIPTION:UEFA 챔피언스리그\n경기장: Francisc von Neumann Stadiu
+ m\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19690917-uta-arad-legia-warszawa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19690917
+DTEND;VALUE=DATE:19690918
+SUMMARY:UTA Arad 1-2 Legia Warszawa
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Francisc von Neumann Stadium\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19691001-legia-warszawa-uta-arad-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:UTA ARAD | 챔피언스리그 | 첫 번째 라운드 | ✈️ | Leg
+ ia Warszawa
+DESCRIPTION:UEFA 챔피언스리그\n경기장: Stadion Wojska Polskiego\, 
+ Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19691001-legia-warszawa-uta-arad@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:Legia Warszawa 8-0 UTA Arad
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700916-feyenoord-uta-arad-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:UTA ARAD | 챔피언스리그 | 첫 번째 라운드 | ✈️ | Fey
+ enoord 🇳🇱
+DESCRIPTION:UEFA 챔피언스리그\n경기장: De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700916-feyenoord-uta-arad@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:Feyenoord 1-1 UTA Arad
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:De Kuip\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700930-uta-arad-feyenoord-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:UTA ARAD | 챔피언스리그 | 첫 번째 라운드 | 🏟️ | Fe
+ yenoord 🇳🇱
+DESCRIPTION:UEFA 챔피언스리그\n경기장: Stadionul Francisc von Neum
+ an\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700930-uta-arad-feyenoord@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:UTA Arad 0-0 Feyenoord
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Stadionul Francisc von Neuman\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701021-red-star-belgrade-uta-arad-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:UTA ARAD | 챔피언스리그 | 두 번째 라운드 | ✈️ | Red
+  Star Belgrade 🇷🇸
+DESCRIPTION:UEFA 챔피언스리그\n경기장: Stadion Crvena Zvezda\, Bel
+ grade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701021-red-star-belgrade-uta-arad@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:Red Star Belgrade 3-0 UTA Arad
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Stadion Crvena Zvezda\, Belgrade
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701104-uta-arad-red-star-belgrade-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:UTA ARAD | 챔피언스리그 | 두 번째 라운드 | 🏟️ | Re
+ d Star Belgrade 🇷🇸
+DESCRIPTION:UEFA 챔피언스리그\n경기장: Stadionul Francisc von Neum
+ an\, Arad
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701104-uta-arad-red-star-belgrade@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:UTA Arad 1-3 Red Star Belgrade
+DESCRIPTION:UEFA 챔피언스리그
+LOCATION:Stadionul Francisc von Neuman\, Arad
+END:VEVENT
+END:VCALENDAR

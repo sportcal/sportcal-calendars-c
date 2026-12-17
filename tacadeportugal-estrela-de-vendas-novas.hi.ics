@@ -9,7 +9,7 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:tacadeportugal-20210925-estrela-de-vendas-novas-paredes-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20210925
 DTEND;VALUE=DATE:20210926
 SUMMARY:ESTRELA DE VENDAS NOVAS | तासा दे पुर्तगा
@@ -20,7 +20,7 @@ DESCRIPTION:किकऑफ़: 16:00 (Europe/Madrid) · तासा द
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20210925-estrela-de-vendas-novas-paredes@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20210925T140000Z
 DTEND:20210925T154500Z
 SUMMARY:Estrela de Vendas Novas 0-2 Paredes
@@ -29,24 +29,26 @@ LOCATION:Estádio Municipal Vendas Novas\, Vendas Novas
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240908-madalena-estrela-de-vendas-novas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240908
 DTEND;VALUE=DATE:20240909
 SUMMARY:ESTRELA DE VENDAS NOVAS | तासा दे पुर्तगा
  ल | पहला दौर | ✈️ | Madalena 🇵🇹
-DESCRIPTION:तासा दे पुर्तगाल
+DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
+ ियम: Estádio Municipal da Madalena\, Madalena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240908-madalena-estrela-de-vendas-novas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240908
 DTEND;VALUE=DATE:20240909
 SUMMARY:Madalena 0-2 Estrela de Vendas Novas
 DESCRIPTION:तासा दे पुर्तगाल
+LOCATION:Estádio Municipal da Madalena\, Madalena
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240922-sintrense-estrela-de-vendas-novas-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:ESTRELA DE VENDAS NOVAS | तासा दे पुर्तगा
@@ -56,7 +58,7 @@ DESCRIPTION:तासा दे पुर्तगाल\nस्टेड
 END:VEVENT
 BEGIN:VEVENT
 UID:tacadeportugal-20240922-sintrense-estrela-de-vendas-novas@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240922
 DTEND;VALUE=DATE:20240923
 SUMMARY:Sintrense 2-1 Estrela de Vendas Novas

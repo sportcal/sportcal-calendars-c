@@ -9,24 +9,26 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kaerch-luxembourg-city-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:LUXEMBOURG CITY | লাক্সেমবার্গ কাপ | 
  দ্বিতীয় রাউন্ড | ✈️ | Käerch 🇱🇺
-DESCRIPTION:লাক্সেমবার্গ কাপ
+DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
+ িয়াম: Stadion Déckebierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20260920-kaerch-luxembourg-city@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Käerch 0-1 Luxembourg City
 DESCRIPTION:লাক্সেমবার্গ কাপ
+LOCATION:Stadion Déckebierg
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach-dia@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LUXEMBOURG CITY | লাক্সেমবার্গ কাপ | 
@@ -36,7 +38,7 @@ DESCRIPTION:লাক্সেমবার্গ কাপ\nস্টেড
 END:VEVENT
 BEGIN:VEVENT
 UID:luxembourgcup-20261108-luxembourg-city-jeunesse-canach@sportcal
-DTSTAMP:20261215T012532Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Luxembourg City 1-2 Jeunesse Canach

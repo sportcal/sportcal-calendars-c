@@ -7,8 +7,289 @@ X-WR-CALNAME:SK Slovan Bratislava · 欧冠
 X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
  bL 1.0
 BEGIN:VEVENT
+UID:champions-19560912-sk-slovan-bratislava-legia-warszawa-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19560912
+DTEND;VALUE=DATE:19560913
+SUMMARY:SLOVAN | 欧冠 | 预赛轮 | 🏟️ | Legia Warszawa
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
+ helné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560912-sk-slovan-bratislava-legia-warszawa@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19560912T190000Z
+DTEND:19560912T204500Z
+SUMMARY:SK Slovan Bratislava 4-0 Legia Warszawa
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560919-legia-warszawa-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19560919
+DTEND;VALUE=DATE:19560920
+SUMMARY:SLOVAN | 欧冠 | 预赛轮 | ✈️ | Legia Warszawa
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: St
+ adion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19560919-legia-warszawa-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19560919T190000Z
+DTEND:19560919T204500Z
+SUMMARY:Legia Warszawa 2-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Stadion Wojska Polskiego\, Warsaw
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561024-sk-slovan-bratislava-grasshopper-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561024
+DTEND;VALUE=DATE:19561025
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | 🏟️ | Grasshopper
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
+ helné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561024-sk-slovan-bratislava-grasshopper@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561024T190000Z
+DTEND:19561024T204500Z
+SUMMARY:SK Slovan Bratislava 1-0 Grasshopper
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561212-grasshopper-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19561212
+DTEND;VALUE=DATE:19561213
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | ✈️ | Grasshopper
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Gr
+ ünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19561212-grasshopper-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19561212T190000Z
+DTEND:19561212T204500Z
+SUMMARY:Grasshopper 2-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Grünwalder Stadion\, Munich
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700916-sk-slovan-bratislava-boldklubben-1903-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | 🏟️ | Boldklubben 1903
+DESCRIPTION:欧洲冠军联赛\n球场: Tehelné Pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700916-sk-slovan-bratislava-boldklubben-1903@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700916
+DTEND;VALUE=DATE:19700917
+SUMMARY:SK Slovan Bratislava 2-1 Boldklubben 1903
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné Pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700930-boldklubben-1903-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | ✈️ | Boldklubben 1903
+DESCRIPTION:欧洲冠军联赛\n球场: Idrætsparken\, København
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19700930-boldklubben-1903-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19700930
+DTEND;VALUE=DATE:19701001
+SUMMARY:Boldklubben 1903 2-2 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Idrætsparken\, København
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701021-panathinaikos-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:SLOVAN | 欧冠 | 第二轮 | ✈️ | Panathinaikos 🇬🇷
+DESCRIPTION:欧洲冠军联赛\n球场: Leoforos Alexandras Stadium\, Athen
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701021-panathinaikos-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701021
+DTEND;VALUE=DATE:19701022
+SUMMARY:Panathinaikos 3-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Leoforos Alexandras Stadium\, Athens
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701104-sk-slovan-bratislava-panathinaikos-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:SLOVAN | 欧冠 | 第二轮 | 🏟️ | Panathinaikos 🇬🇷
+DESCRIPTION:欧洲冠军联赛\n球场: Tehelné Pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19701104-sk-slovan-bratislava-panathinaikos@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19701104
+DTEND;VALUE=DATE:19701105
+SUMMARY:SK Slovan Bratislava 2-1 Panathinaikos
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné Pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19740918-sk-slovan-bratislava-rsc-anderlecht-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | 🏟️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:欧洲冠军联赛\n球场: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19740918-sk-slovan-bratislava-rsc-anderlecht@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19740918
+DTEND;VALUE=DATE:19740919
+SUMMARY:SK Slovan Bratislava 4-2 RSC Anderlecht
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19741002-rsc-anderlecht-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | ✈️ | RSC Anderlecht 🇧🇪
+DESCRIPTION:欧洲冠军联赛\n球场: Stade Émile Versé\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19741002-rsc-anderlecht-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19741002
+DTEND;VALUE=DATE:19741003
+SUMMARY:RSC Anderlecht 3-1 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Stade Émile Versé\, Anderlecht
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750917-sk-slovan-bratislava-derby-county-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | 🏟️ | Derby County
+DESCRIPTION:欧洲冠军联赛\n球场: Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19750917-sk-slovan-bratislava-derby-county@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19750917
+DTEND;VALUE=DATE:19750918
+SUMMARY:SK Slovan Bratislava 1-0 Derby County
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19751001-derby-county-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | ✈️ | Derby County
+DESCRIPTION:欧洲冠军联赛\n球场: Baseball Ground\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19751001-derby-county-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19751001
+DTEND;VALUE=DATE:19751002
+SUMMARY:Derby County 3-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Baseball Ground\, Derby
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920916-sk-slovan-bratislava-ferencvarosi-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19920916
+DTEND;VALUE=DATE:19920917
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | 🏟️ | Ferencvarosi 🇭🇺
+DESCRIPTION:开赛: 17:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
+ helné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920916-sk-slovan-bratislava-ferencvarosi@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19920916T150000Z
+DTEND:19920916T164500Z
+SUMMARY:SK Slovan Bratislava 4-1 Ferencvarosi
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920930-ferencvarosi-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19920930
+DTEND;VALUE=DATE:19921001
+SUMMARY:SLOVAN | 欧冠 | 第一轮 | ✈️ | Ferencvarosi 🇭🇺
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Ü
+ llői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19920930-ferencvarosi-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19920930T170000Z
+DTEND:19920930T184500Z
+SUMMARY:Ferencvarosi 0-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Üllői úti Stadion\, Budapest
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19921021-sk-slovan-bratislava-ac-milan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19921021
+DTEND;VALUE=DATE:19921022
+SUMMARY:SLOVAN | 欧冠 | 第二轮 | 🏟️ | AC Milan 🇮🇹
+DESCRIPTION:开赛: 19:15 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
+ helné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19921021-sk-slovan-bratislava-ac-milan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19921021T181500Z
+DTEND:19921021T200000Z
+SUMMARY:SK Slovan Bratislava 0-1 AC Milan
+DESCRIPTION:欧洲冠军联赛
+LOCATION:Tehelné pole\, Bratislava
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19921104-ac-milan-sk-slovan-bratislava-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:19921104
+DTEND;VALUE=DATE:19921105
+SUMMARY:SLOVAN | 欧冠 | 第二轮 | ✈️ | AC Milan 🇮🇹
+DESCRIPTION:开赛: 20:30 (Europe/Madrid) · 欧洲冠军联赛\n球场: Sa
+ n Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:champions-19921104-ac-milan-sk-slovan-bratislava@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:19921104T193000Z
+DTEND:19921104T211500Z
+SUMMARY:AC Milan 4-0 SK Slovan Bratislava
+DESCRIPTION:欧洲冠军联赛
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-20240918-celtic-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20240918
 DTEND;VALUE=DATE:20240919
 SUMMARY:SLOVAN | 欧冠 | 第1轮 | ✈️ | Celtic 🇬🇧
@@ -16,7 +297,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20240918-celtic-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20240918T190000Z
 DTEND:20240918T204500Z
 SUMMARY:Celtic 5-1 SK Slovan Bratislava
@@ -24,7 +305,7 @@ DESCRIPTION:欧洲冠军联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-sk-slovan-bratislava-manchester-city-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241001
 DTEND;VALUE=DATE:20241002
 SUMMARY:SLOVAN | 欧冠 | 第2轮 | 🏟️ | Manchester City 🇬🇧
@@ -33,7 +314,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241001-sk-slovan-bratislava-manchester-city@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241001T190000Z
 DTEND:20241001T204500Z
 SUMMARY:SK Slovan Bratislava 0-4 Manchester City
@@ -42,7 +323,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241022-girona-fc-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241022
 DTEND;VALUE=DATE:20241023
 SUMMARY:SLOVAN | 欧冠 | 第3轮 | ✈️ | Girona FC
@@ -50,7 +331,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241022-girona-fc-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241022T190000Z
 DTEND:20241022T204500Z
 SUMMARY:Girona FC 2-0 SK Slovan Bratislava
@@ -58,7 +339,7 @@ DESCRIPTION:欧洲冠军联赛
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241105-sk-slovan-bratislava-dinamo-zagreb-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241105
 DTEND;VALUE=DATE:20241106
 SUMMARY:SLOVAN | 欧冠 | 第4轮 | 🏟️ | Dinamo Zagreb 🇭🇷
@@ -67,7 +348,7 @@ DESCRIPTION:开赛: 18:45 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241105-sk-slovan-bratislava-dinamo-zagreb@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241105T174500Z
 DTEND:20241105T193000Z
 SUMMARY:SK Slovan Bratislava 1-4 Dinamo Zagreb
@@ -76,7 +357,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-sk-slovan-bratislava-ac-milan-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241126
 DTEND;VALUE=DATE:20241127
 SUMMARY:SLOVAN | 欧冠 | 第5轮 | 🏟️ | AC Milan 🇮🇹
@@ -85,7 +366,7 @@ DESCRIPTION:开赛: 18:45 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241126-sk-slovan-bratislava-ac-milan@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241126T174500Z
 DTEND:20241126T193000Z
 SUMMARY:SK Slovan Bratislava 2-3 AC Milan
@@ -94,7 +375,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241211-atletico-madrid-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20241211
 DTEND;VALUE=DATE:20241212
 SUMMARY:SLOVAN | 欧冠 | 第6轮 | ✈️ | Atlético de Madrid 🇪🇸
@@ -103,7 +384,7 @@ DESCRIPTION:开赛: 18:45 (Europe/Madrid) · 欧洲冠军联赛\n球场: Ri
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20241211-atletico-madrid-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20241211T174500Z
 DTEND:20241211T193000Z
 SUMMARY:Atlético de Madrid 3-1 SK Slovan Bratislava
@@ -112,7 +393,7 @@ LOCATION:Riyadh Air Metropolitano\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250121-sk-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250121
 DTEND;VALUE=DATE:20250122
 SUMMARY:SLOVAN | 欧冠 | 第7轮 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -121,7 +402,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250121-sk-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250121T200000Z
 DTEND:20250121T214500Z
 SUMMARY:SK Slovan Bratislava 1-3 VfB Stuttgart
@@ -130,7 +411,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-bayern-munchen-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20250129
 DTEND;VALUE=DATE:20250130
 SUMMARY:SLOVAN | 欧冠 | 第8轮 | ✈️ | Bayern München 🇩🇪
@@ -139,7 +420,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Al
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20250129-bayern-munchen-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20250129T200000Z
 DTEND:20250129T214500Z
 SUMMARY:Bayern München 3-1 SK Slovan Bratislava
@@ -149,7 +430,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava-dia@sportca
  l
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:SLOVAN | 欧冠 | 第1轮 | ✈️ | Paris Saint-Germain 🇫🇷
@@ -158,7 +439,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20260909-paris-saint-germain-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20260909T190000Z
 DTEND:20260909T204500Z
 SUMMARY:Paris Saint-Germain 6-1 SK Slovan Bratislava
@@ -167,7 +448,7 @@ LOCATION:Parc des Princes\, Paris
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261014
 DTEND;VALUE=DATE:20261015
 SUMMARY:SLOVAN | 欧冠 | 第2轮 | 🏟️ | VfB Stuttgart 🇩🇪
@@ -176,7 +457,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261014-sk-slovan-bratislava-vfb-stuttgart@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261014T190000Z
 DTEND:20261014T204500Z
 SUMMARY:SK Slovan Bratislava 0-3 VfB Stuttgart
@@ -185,7 +466,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:SLOVAN | 欧冠 | 第3轮 | ✈️ | AS Roma 🇮🇹
@@ -194,7 +475,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: St
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261020-as-roma-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261020T190000Z
 DTEND:20261020T204500Z
 SUMMARY:AS Roma 4-0 SK Slovan Bratislava
@@ -203,7 +484,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:SLOVAN | 欧冠 | 第4轮 | ✈️ | LASK Linz 🇦🇹
@@ -212,7 +493,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Li
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261103-lask-linz-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261103T200000Z
 DTEND:20261103T214500Z
 SUMMARY:LASK Linz 4-0 SK Slovan Bratislava
@@ -221,7 +502,7 @@ LOCATION:Linzer Stadion\, Linz
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:SLOVAN | 欧冠 | 第5轮 | 🏟️ | Real Betis 🇪🇸
@@ -230,7 +511,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261124-sk-slovan-bratislava-real-betis@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261124T200000Z
 DTEND:20261124T214500Z
 SUMMARY:SK Slovan Bratislava 0-2 Real Betis
@@ -239,7 +520,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:SLOVAN | 欧冠 | 第6轮 | 🏟️ | Shakhtar Donetsk 🇺🇦
@@ -248,7 +529,7 @@ DESCRIPTION:开赛: 18:45 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20261209-sk-slovan-bratislava-shakhtar-donetsk@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20261209T174500Z
 DTEND:20261209T193000Z
 SUMMARY:SK Slovan Bratislava 0-3 Shakhtar Donetsk
@@ -257,7 +538,7 @@ LOCATION:Tehelné pole\, Bratislava
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SLOVAN | 欧冠 | 第7轮 | ✈️ | Lille 🇫🇷
@@ -266,7 +547,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: De
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270119-lille-sk-slovan-bratislava@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270119T200000Z
 DTEND:20270119T214500Z
 SUMMARY:Lille - SK Slovan Bratislava
@@ -275,7 +556,7 @@ LOCATION:Decathlon Arena – Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter-dia@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:SLOVAN | 欧冠 | 第8轮 | 🏟️ | Inter 🇮🇹
@@ -284,7 +565,7 @@ DESCRIPTION:开赛: 21:00 (Europe/Madrid) · 欧洲冠军联赛\n球场: Te
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20270127-sk-slovan-bratislava-inter@sportcal
-DTSTAMP:20261215T182745Z
+DTSTAMP:20261216T160113Z
 DTSTART:20270127T200000Z
 DTEND:20270127T214500Z
 SUMMARY:SK Slovan Bratislava - Inter

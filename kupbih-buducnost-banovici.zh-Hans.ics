@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Budućnost Banovići · 波斯尼亚和黑塞哥维那杯
+X-WR-CALDESC:Fixtures\, dates and times compiled by Momentum (own CC0 compi
+ lation)
+BEGIN:VEVENT
+UID:kupbih-20190918-buducnost-banovici-siroki-brijeg-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:BUDUĆNOST BANOVIĆI | 波斯尼亚和黑塞哥维那杯 | 32强赛
+  | 🏟️ | Široki Brijeg 🇧🇦
+DESCRIPTION:波斯尼亚和黑塞哥维那杯
+END:VEVENT
+BEGIN:VEVENT
+UID:kupbih-20190918-buducnost-banovici-siroki-brijeg@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190918
+DTEND;VALUE=DATE:20190919
+SUMMARY:Budućnost Banovići 1-1 Široki Brijeg
+DESCRIPTION:波斯尼亚和黑塞哥维那杯
+END:VEVENT
+END:VCALENDAR

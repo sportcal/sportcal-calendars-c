@@ -8,36 +8,40 @@ X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:ST MATTHEWS | Northern Ireland कप | पहला दौर | 
  ✈️ | Richhill 🇬🇧
-DESCRIPTION:Northern Ireland कप
+DESCRIPTION:Northern Ireland कप\nस्टेडियम: Richhill Rec
+ reation Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260808-richhill-st-matthews@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260809
 SUMMARY:Richhill 0-5 St Matthews
 DESCRIPTION:Northern Ireland कप
+LOCATION:Richhill Recreation Centre\, Richhill
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry-dia@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:ST MATTHEWS | Northern Ireland कप | दूसरा दौर |
   🏟️ | Albert Foundry 🇬🇧
-DESCRIPTION:Northern Ireland कप
+DESCRIPTION:Northern Ireland कप\nस्टेडियम: Ormeau Park\
+ , Belfast
 END:VEVENT
 BEGIN:VEVENT
 UID:irishcup-20260912-st-matthews-albert-foundry@sportcal
-DTSTAMP:20261212T025345Z
+DTSTAMP:20261216T160113Z
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
 SUMMARY:St Matthews 2-3 Albert Foundry
 DESCRIPTION:Northern Ireland कप
+LOCATION:Ormeau Park\, Belfast
 END:VEVENT
 END:VCALENDAR

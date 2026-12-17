@@ -3,47 +3,47 @@ VERSION:2.0
 PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Deportivo Abanca · कोपा दे ला रेना
+X-WR-CALNAME:RC Deportivo · कोपा दे ला रेना
 X-WR-CALDESC:Data from Wikipedia (en.wikipedia.org)\, licensed under CC BY-
  SA 4.0
 BEGIN:VEVENT
 UID:copadelareina-20251105-guiniguada-apolinario-deportivo-abanca-dia@sport
  cal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART;VALUE=DATE:20251105
 DTEND;VALUE=DATE:20251106
-SUMMARY:DEPORTIVO ABANCA | कोपा दे ला रेना | ती
- सरा दौर | ✈️ | Guiniguada Apolinario 🇪🇸
+SUMMARY:DÉPOR | कोपा दे ला रेना | तीसरा 
+ दौर | ✈️ | Guiniguada Apolinario 🇪🇸
 DESCRIPTION:किकऑफ़: 20:00 (Europe/Madrid) · कोपा द
  े ला रेना\nस्टेडियम: Municipal Parque Atlant
  ico\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251105-guiniguada-apolinario-deportivo-abanca@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART:20251105T190000Z
 DTEND:20251105T204500Z
-SUMMARY:Guiniguada Apolinario 1-3 Deportivo Abanca
+SUMMARY:Guiniguada Apolinario 1-3 RC Deportivo
 DESCRIPTION:कोपा दे ला रेना
 LOCATION:Municipal Parque Atlantico\, Las Palmas
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251221-deportivo-abanca-real-sociedad-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART;VALUE=DATE:20251221
 DTEND;VALUE=DATE:20251222
-SUMMARY:DEPORTIVO ABANCA | कोपा दे ला रेना | रा
- उंड ऑफ़ 16 | 🏟️ | Real Sociedad 🇪🇸
+SUMMARY:DÉPOR | कोपा दे ला रेना | राउंड 
+ ऑफ़ 16 | 🏟️ | Real Sociedad 🇪🇸
 DESCRIPTION:किकऑफ़: 12:00 (Europe/Madrid) · कोपा द
  े ला रेना\nस्टेडियम: Ciudad deportiva de Abe
  gondo\, Abegondo
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelareina-20251221-deportivo-abanca-real-sociedad@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261216T215239Z
 DTSTART:20251221T110000Z
 DTEND:20251221T124500Z
-SUMMARY:Deportivo Abanca 1-4 Real Sociedad
+SUMMARY:RC Deportivo 1-4 Real Sociedad
 DESCRIPTION:कोपा दे ला रेना
 LOCATION:Ciudad deportiva de Abegondo\, Abegondo
 END:VEVENT
