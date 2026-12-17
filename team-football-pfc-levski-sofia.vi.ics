@@ -10,7 +10,7 @@ X-SPORTCAL-COMBINED:bulgariancup,bulgariansupercup,champions,cupwinnerscup,
  europa,firstleaguebg
 BEGIN:VEVENT
 UID:champions-19650912-djurgarden-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650912
 DTEND;VALUE=DATE:19650913
 SUMMARY:LEVSKI | Champions League | Vòng sơ loại | ✈️ | Djurgården
@@ -19,7 +19,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Olympiastadion\, Sto
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19650912-djurgarden-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19650912
 DTEND;VALUE=DATE:19650913
 SUMMARY:Djurgården 2-1 PFC Levski Sofia
@@ -28,7 +28,7 @@ LOCATION:Olympiastadion\, Stockholm
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651003-pfc-levski-sofia-djurgarden-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651003
 DTEND;VALUE=DATE:19651004
 SUMMARY:LEVSKI | Champions League | Vòng sơ loại | 🏟️ | Djurgårde
@@ -38,7 +38,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Stadion Levski\, Sof
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651003-pfc-levski-sofia-djurgarden@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651003
 DTEND;VALUE=DATE:19651004
 SUMMARY:PFC Levski Sofia 6-0 Djurgården
@@ -47,7 +47,7 @@ LOCATION:Stadion Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651110-pfc-levski-sofia-benfica-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651110
 DTEND;VALUE=DATE:19651111
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | Benfica 
@@ -57,7 +57,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Stadion Levski\, Sof
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651110-pfc-levski-sofia-benfica@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651110
 DTEND;VALUE=DATE:19651111
 SUMMARY:PFC Levski Sofia 2-2 Benfica
@@ -66,7 +66,7 @@ LOCATION:Stadion Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651208-benfica-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651208
 DTEND;VALUE=DATE:19651209
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | Benfica 
@@ -76,7 +76,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Estádio da Luz\, Li
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19651208-benfica-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19651208
 DTEND;VALUE=DATE:19651209
 SUMMARY:Benfica 3-2 PFC Levski Sofia
@@ -85,7 +85,7 @@ LOCATION:Estádio da Luz\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-ac-milan-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | AC Milan 
@@ -94,7 +94,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19670920-ac-milan-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19670920
 DTEND;VALUE=DATE:19670921
 SUMMARY:AC Milan 5-1 PFC Levski Sofia
@@ -103,7 +103,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671011-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | AC Milan
@@ -113,7 +113,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Nat
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19671011-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19671011
 DTEND;VALUE=DATE:19671012
 SUMMARY:PFC Levski Sofia 1-1 AC Milan
@@ -121,8 +121,116 @@ DESCRIPTION:European Cup Winners' Cup
 LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19690830-ibv-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690830
+DTEND;VALUE=DATE:19690831
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | ÍBV
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Hásteinsvöllur
+ \, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19690830-ibv-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19690830
+DTEND;VALUE=DATE:19690831
+SUMMARY:ÍBV 0-4 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Hásteinsvöllur\, Vestmannaeyjar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-pfc-levski-sofia-ibv-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | ÍBV
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Nat
+ ional Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691001-pfc-levski-sofia-ibv@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691001
+DTEND;VALUE=DATE:19691002
+SUMMARY:PFC Levski Sofia 4-0 ÍBV
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-pfc-levski-sofia-st-gallen-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ hai | 🏟️ | St. Gallen
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Nat
+ ional Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691112-pfc-levski-sofia-st-gallen@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691112
+DTEND;VALUE=DATE:19691113
+SUMMARY:PFC Levski Sofia 4-0 St. Gallen
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-st-gallen-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ hai | ✈️ | St. Gallen
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Espenmoos\, St. 
+ Gallen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19691126-st-gallen-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19691126
+DTEND;VALUE=DATE:19691127
+SUMMARY:St. Gallen 0-0 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Espenmoos\, St. Gallen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-pfc-levski-sofia-gornik-zabrze-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:LEVSKI | Cup Winners' Cup | Tứ kết | 🏟️ | Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Nat
+ ional Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700304-pfc-levski-sofia-gornik-zabrze@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700304
+DTEND;VALUE=DATE:19700305
+SUMMARY:PFC Levski Sofia 3-2 Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski National Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-gornik-zabrze-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:LEVSKI | Cup Winners' Cup | Tứ kết | ✈️ | Górnik Zabrze
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Silesian Stadium
+ \, Chorzów
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19700318-gornik-zabrze-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19700318
+DTEND;VALUE=DATE:19700319
+SUMMARY:Górnik Zabrze 2-1 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Silesian Stadium\, Chorzów
+END:VEVENT
+BEGIN:VEVENT
 UID:champions-19700818-pfc-levski-sofia-austria-wien-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700818
 DTEND;VALUE=DATE:19700819
 SUMMARY:LEVSKI | Champions League | Vòng sơ loại | 🏟️ | Austria Wi
@@ -132,7 +240,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Natsionalen Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700818-pfc-levski-sofia-austria-wien@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700818
 DTEND;VALUE=DATE:19700819
 SUMMARY:PFC Levski Sofia 3-1 Austria Wien
@@ -141,7 +249,7 @@ LOCATION:Natsionalen Stadion Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700902-austria-wien-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700902
 DTEND;VALUE=DATE:19700903
 SUMMARY:LEVSKI | Champions League | Vòng sơ loại | ✈️ | Austria Wie
@@ -150,7 +258,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Praterstadion\, Wien
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19700902-austria-wien-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19700902
 DTEND;VALUE=DATE:19700903
 SUMMARY:Austria Wien 3-0 PFC Levski Sofia
@@ -158,8 +266,46 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Praterstadion\, Wien
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19710916-pfc-levski-sofia-sparta-rotterdam-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710916
+DTEND;VALUE=DATE:19710917
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | Sparta R
+ otterdam
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski\, S
+ ofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710916-pfc-levski-sofia-sparta-rotterdam@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710916
+DTEND;VALUE=DATE:19710917
+SUMMARY:PFC Levski Sofia 1-1 Sparta Rotterdam
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710929-sparta-rotterdam-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | Sparta Ro
+ tterdam
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Stadion Spangen\
+ , Rotterdam
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19710929-sparta-rotterdam-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19710929
+DTEND;VALUE=DATE:19710930
+SUMMARY:Sparta Rotterdam 2-0 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadion Spangen\, Rotterdam
+END:VEVENT
+BEGIN:VEVENT
 UID:europa-19720913-universitatea-cluj-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19720913
 DTEND;VALUE=DATE:19720914
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Universitate
@@ -169,7 +315,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Stadionul Municipal\, C
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19720913-universitatea-cluj-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19720913
 DTEND;VALUE=DATE:19720914
 SUMMARY:Universitatea Cluj 4-1 PFC Levski Sofia
@@ -178,7 +324,7 @@ LOCATION:Stadionul Municipal\, Cluj-Napoca
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721004-pfc-levski-sofia-universitatea-cluj-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721004
 DTEND;VALUE=DATE:19721005
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Universitat
@@ -187,7 +333,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Levski Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721004-pfc-levski-sofia-universitatea-cluj@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721004
 DTEND;VALUE=DATE:19721005
 SUMMARY:PFC Levski Sofia 5-1 Universitatea Cluj
@@ -196,7 +342,7 @@ LOCATION:Levski Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721025-bfc-dynamo-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721025
 DTEND;VALUE=DATE:19721026
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | BFC Dynamo
@@ -205,7 +351,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Dynamo-Stadion im Sport
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721025-bfc-dynamo-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721025
 DTEND;VALUE=DATE:19721026
 SUMMARY:BFC Dynamo 3-0 PFC Levski Sofia
@@ -214,7 +360,7 @@ LOCATION:Dynamo-Stadion im Sportforum\, East Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721107-pfc-levski-sofia-bfc-dynamo-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721107
 DTEND;VALUE=DATE:19721108
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | BFC Dynamo
@@ -223,7 +369,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Stadion Georgi Asparuho
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19721107-pfc-levski-sofia-bfc-dynamo@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19721107
 DTEND;VALUE=DATE:19721108
 SUMMARY:PFC Levski Sofia 2-0 BFC Dynamo
@@ -232,7 +378,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-pfc-levski-sofia-ujpest-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | Újpest
@@ -241,7 +387,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Georgi Asparuhov Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19740918-pfc-levski-sofia-ujpest@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19740918
 DTEND;VALUE=DATE:19740919
 SUMMARY:PFC Levski Sofia 0-3 Újpest
@@ -250,7 +396,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-ujpest-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | Újpest
@@ -259,7 +405,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Megyeri úti Stadion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19741002-ujpest-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19741002
 DTEND;VALUE=DATE:19741003
 SUMMARY:Újpest 4-1 PFC Levski Sofia
@@ -268,7 +414,7 @@ LOCATION:Megyeri úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770914-pfc-levski-sofia-slask-wroc-aw-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19770914
 DTEND;VALUE=DATE:19770915
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | Śląsk 
@@ -278,7 +424,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Georgi Asparuhov Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770914-pfc-levski-sofia-slask-wroc-aw@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19770914
 DTEND;VALUE=DATE:19770915
 SUMMARY:PFC Levski Sofia 3-0 Śląsk Wrocław
@@ -287,7 +433,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770928-slask-wroc-aw-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19770928
 DTEND;VALUE=DATE:19770929
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | Śląsk W
@@ -297,7 +443,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Olympic Stadium\, Wr
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19770928-slask-wroc-aw-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19770928
 DTEND;VALUE=DATE:19770929
 SUMMARY:Śląsk Wrocław 2-2 PFC Levski Sofia
@@ -306,7 +452,7 @@ LOCATION:Olympic Stadium\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771019-pfc-levski-sofia-ajax-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19771019
 DTEND;VALUE=DATE:19771020
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | 🏟️ | Ajax 🇳
@@ -316,7 +462,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Vasil Levski Nationa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771019-pfc-levski-sofia-ajax@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19771019
 DTEND;VALUE=DATE:19771020
 SUMMARY:PFC Levski Sofia 1-2 Ajax
@@ -325,7 +471,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771102-ajax-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19771102
 DTEND;VALUE=DATE:19771103
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | ✈️ | Ajax 🇳
@@ -335,7 +481,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Olympisch Stadion\,
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19771102-ajax-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19771102
 DTEND;VALUE=DATE:19771103
 SUMMARY:Ajax 2-1 PFC Levski Sofia
@@ -344,7 +490,7 @@ LOCATION:Olympisch Stadion\, Amsterdam
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19780914-olympiakos-piraeus-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780914
 DTEND;VALUE=DATE:19780915
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Olympiakos P
@@ -354,7 +500,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Karaiskakis Stadium\, P
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19780914-olympiakos-piraeus-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780914
 DTEND;VALUE=DATE:19780915
 SUMMARY:Olympiakos Piraeus 2-1 PFC Levski Sofia
@@ -363,7 +509,7 @@ LOCATION:Karaiskakis Stadium\, Piraeus
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19780928-pfc-levski-sofia-olympiakos-piraeus-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780928
 DTEND;VALUE=DATE:19780929
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Olympiakos 
@@ -373,7 +519,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Vasil Levski National S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19780928-pfc-levski-sofia-olympiakos-piraeus@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19780928
 DTEND;VALUE=DATE:19780929
 SUMMARY:PFC Levski Sofia 3-1 Olympiakos Piraeus
@@ -382,7 +528,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19781019-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781019
 DTEND;VALUE=DATE:19781020
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | AC Milan 🇮
@@ -392,7 +538,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Vasil Levski National S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19781019-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781019
 DTEND;VALUE=DATE:19781020
 SUMMARY:PFC Levski Sofia 1-1 AC Milan
@@ -401,7 +547,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19781101-ac-milan-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | AC Milan 🇮
@@ -410,7 +556,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19781101-ac-milan-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19781101
 DTEND;VALUE=DATE:19781102
 SUMMARY:AC Milan 3-0 PFC Levski Sofia
@@ -419,7 +565,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19790919-pfc-levski-sofia-real-madrid-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19790919
 DTEND;VALUE=DATE:19790920
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | Real Mad
@@ -429,7 +575,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Vasil Levski Nationa
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19790919-pfc-levski-sofia-real-madrid@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19790919
 DTEND;VALUE=DATE:19790920
 SUMMARY:PFC Levski Sofia 0-1 Real Madrid
@@ -438,7 +584,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791003-real-madrid-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19791003
 DTEND;VALUE=DATE:19791004
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | Real Madr
@@ -448,7 +594,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: Santiago Bernabéu S
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19791003-real-madrid-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19791003
 DTEND;VALUE=DATE:19791004
 SUMMARY:Real Madrid 2-0 PFC Levski Sofia
@@ -457,7 +603,7 @@ LOCATION:Santiago Bernabéu Stadium\, Madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19800917-dynamo-kyiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19800917
 DTEND;VALUE=DATE:19800918
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Dynamo Kyiv
@@ -466,7 +612,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19800917-dynamo-kyiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19800917T170000Z
 DTEND:19800917T184500Z
 SUMMARY:Dynamo Kyiv 1-1 PFC Levski Sofia
@@ -475,7 +621,7 @@ LOCATION:Republican Stadium\, Kyiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801001-pfc-levski-sofia-dynamo-kyiv-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Dynamo Kyiv
@@ -484,7 +630,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Vasil Levski National S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801001-pfc-levski-sofia-dynamo-kyiv@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801001
 DTEND;VALUE=DATE:19801002
 SUMMARY:PFC Levski Sofia 0-0 Dynamo Kyiv
@@ -493,7 +639,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801021-pfc-levski-sofia-az-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801021
 DTEND;VALUE=DATE:19801022
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | AZ 🇳🇱
@@ -502,7 +648,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801021-pfc-levski-sofia-az@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19801021T150000Z
 DTEND:19801021T164500Z
 SUMMARY:PFC Levski Sofia 1-1 AZ
@@ -511,7 +657,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801104-az-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801104
 DTEND;VALUE=DATE:19801105
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | AZ 🇳🇱
@@ -520,7 +666,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Alkmaarderhout\, Alkmaa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19801104-az-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19801104
 DTEND;VALUE=DATE:19801105
 SUMMARY:AZ 5-0 PFC Levski Sofia
@@ -529,7 +675,7 @@ LOCATION:Alkmaarderhout\, Alkmaar
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19810916-dinamo-bucuresti-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810916
 DTEND;VALUE=DATE:19810917
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Dinamo Bucur
@@ -539,7 +685,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19810916-dinamo-bucuresti-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19810916T153000Z
 DTEND:19810916T171500Z
 SUMMARY:Dinamo București 3-0 PFC Levski Sofia
@@ -548,7 +694,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19810929-pfc-levski-sofia-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19810929
 DTEND;VALUE=DATE:19810930
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Dinamo Bucu
@@ -558,7 +704,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19810929-pfc-levski-sofia-dinamo-bucuresti@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19810929T153000Z
 DTEND:19810929T171500Z
 SUMMARY:PFC Levski Sofia 2-1 Dinamo București
@@ -567,7 +713,7 @@ LOCATION:Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19820915-sevilla-fc-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820915
 DTEND;VALUE=DATE:19820916
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Sevilla FC
@@ -576,7 +722,7 @@ DESCRIPTION:Giờ bắt đầu: 22:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19820915-sevilla-fc-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19820915T200000Z
 DTEND:19820915T214500Z
 SUMMARY:Sevilla FC 3-1 PFC Levski Sofia
@@ -585,7 +731,7 @@ LOCATION:Estadio Ramón Sánchez Pizjuán\, Seville
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19820928-pfc-levski-sofia-sevilla-fc-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19820928
 DTEND;VALUE=DATE:19820929
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Sevilla FC
@@ -594,7 +740,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19820928-pfc-levski-sofia-sevilla-fc@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19820928T153000Z
 DTEND:19820928T171500Z
 SUMMARY:PFC Levski Sofia 0-3 Sevilla FC
@@ -603,7 +749,7 @@ LOCATION:Stadion Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19830914-stuttgart-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830914
 DTEND;VALUE=DATE:19830915
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Stuttgart
@@ -612,7 +758,7 @@ DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19830914-stuttgart-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19830914T180000Z
 DTEND:19830914T194500Z
 SUMMARY:Stuttgart 1-1 PFC Levski Sofia
@@ -621,7 +767,7 @@ LOCATION:Neckarstadion\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19830928-pfc-levski-sofia-stuttgart-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19830928
 DTEND;VALUE=DATE:19830929
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Stuttgart
@@ -630,7 +776,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19830928-pfc-levski-sofia-stuttgart@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19830928T173000Z
 DTEND:19830928T191500Z
 SUMMARY:PFC Levski Sofia 1-0 Stuttgart
@@ -639,7 +785,7 @@ LOCATION:Stadion Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19831019-watford-fc-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19831019
 DTEND;VALUE=DATE:19831020
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | Watford FC
@@ -648,7 +794,7 @@ DESCRIPTION:Giờ bắt đầu: 19:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19831019-watford-fc-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19831019T184500Z
 DTEND:19831019T203000Z
 SUMMARY:Watford FC 1-1 PFC Levski Sofia
@@ -657,7 +803,7 @@ LOCATION:Vicarage Road\, Watford
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19831102-pfc-levski-sofia-watford-fc-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19831102
 DTEND;VALUE=DATE:19831103
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | Watford FC
@@ -666,7 +812,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19831102-pfc-levski-sofia-watford-fc@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19831102T163000Z
 DTEND:19831102T181500Z
 SUMMARY:PFC Levski Sofia 1-3 Watford FC
@@ -675,7 +821,7 @@ LOCATION:Stadion Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-pfc-levski-sofia-vfb-stuttgart-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19840919
 DTEND;VALUE=DATE:19840920
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | VfB Stut
@@ -685,7 +831,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19840919-pfc-levski-sofia-vfb-stuttgart@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19840919T160000Z
 DTEND:19840919T174500Z
 SUMMARY:PFC Levski Sofia 1-1 VfB Stuttgart
@@ -694,7 +840,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-vfb-stuttgart-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841003
 DTEND;VALUE=DATE:19841004
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | VfB Stutt
@@ -704,7 +850,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841003-vfb-stuttgart-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841003T180000Z
 DTEND:19841003T194500Z
 SUMMARY:VfB Stuttgart 2-2 PFC Levski Sofia
@@ -713,7 +859,7 @@ LOCATION:Neckarstadion\, Stuttgart
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841024-pfc-levski-sofia-dnipro-dnipropetrovsk-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841024
 DTEND;VALUE=DATE:19841025
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | 🏟️ | Dnipro Dnip
@@ -723,7 +869,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841024-pfc-levski-sofia-dnipro-dnipropetrovsk@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841024T163000Z
 DTEND:19841024T181500Z
 SUMMARY:PFC Levski Sofia 3-1 Dnipro Dnipropetrovsk
@@ -732,7 +878,7 @@ LOCATION:Georgi Asparukhov Stadion\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841107-dnipro-dnipropetrovsk-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19841107
 DTEND;VALUE=DATE:19841108
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | ✈️ | Dnipro Dnipr
@@ -742,7 +888,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19841107-dnipro-dnipropetrovsk-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19841107T160000Z
 DTEND:19841107T174500Z
 SUMMARY:Dnipro Dnipropetrovsk 2-0 PFC Levski Sofia
@@ -750,8 +896,118 @@ DESCRIPTION:UEFA Champions League
 LOCATION:Stadion Metalurh\, Kryvyi Rih
 END:VEVENT
 BEGIN:VEVENT
+UID:cupwinnerscup-19860916-b-1903-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | B 1903
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Gentofte Stadion
+ \, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19860916-b-1903-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19860916
+DTEND;VALUE=DATE:19860917
+SUMMARY:B 1903 1-0 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gentofte Stadion\, Copenhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861001-pfc-levski-sofia-b-1903-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | B 1903
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Sta
+ dium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861001-pfc-levski-sofia-b-1903@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861001
+DTEND;VALUE=DATE:19861002
+SUMMARY:PFC Levski Sofia 2-0 B 1903
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861022-pfc-levski-sofia-fk-velez-mostar-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ hai | 🏟️ | FK Velež M
+ ostar
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Sta
+ dium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861022-pfc-levski-sofia-fk-velez-mostar@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861022
+DTEND;VALUE=DATE:19861023
+SUMMARY:PFC Levski Sofia 2-0 FK Velež Mostar
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861105-fk-velez-mostar-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ hai | ✈️ | FK Velež Mo
+ star
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Gradski Stadium\
+ , Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19861105-fk-velez-mostar-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19861105
+DTEND;VALUE=DATE:19861106
+SUMMARY:FK Velež Mostar 4-3 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Gradski Stadium\, Mostar
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870304-real-zaragoza-pfc-levski-sofia-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19870304
+DTEND;VALUE=DATE:19870305
+SUMMARY:LEVSKI | Cup Winners' Cup | Tứ kết | ✈️ | Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: La Romareda\, Za
+ ragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870304-real-zaragoza-pfc-levski-sofia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19870304
+DTEND;VALUE=DATE:19870305
+SUMMARY:Real Zaragoza 2-0 PFC Levski Sofia
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:La Romareda\, Zaragoza
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870318-pfc-levski-sofia-real-zaragoza-dia@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19870318
+DTEND;VALUE=DATE:19870319
+SUMMARY:LEVSKI | Cup Winners' Cup | Tứ kết | 🏟️ | Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski Sta
+ dium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19870318-pfc-levski-sofia-real-zaragoza@sportcal
+DTSTAMP:20261217T161226Z
+DTSTART;VALUE=DATE:19870318
+DTEND;VALUE=DATE:19870319
+SUMMARY:PFC Levski Sofia 0-2 Real Zaragoza
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Vasil Levski Stadium\, Sofia
+END:VEVENT
+BEGIN:VEVENT
 UID:cupwinnerscup-19870916-pfc-levski-sofia-ofi-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | OFI 🇬
@@ -761,7 +1017,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: Vasil Levski\, S
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870916-pfc-levski-sofia-ofi@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870916
 DTEND;VALUE=DATE:19870917
 SUMMARY:PFC Levski Sofia 1-0 OFI
@@ -770,7 +1026,7 @@ LOCATION:Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-ofi-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | OFI 🇬
@@ -780,7 +1036,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: Yedi Kule\, Hera
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19870930-ofi-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19870930
 DTEND;VALUE=DATE:19871001
 SUMMARY:OFI 3-1 PFC Levski Sofia
@@ -789,7 +1045,7 @@ LOCATION:Yedi Kule\, Heraklion
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19880907-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19880907
 DTEND;VALUE=DATE:19880908
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | AC Milan
@@ -799,7 +1055,7 @@ DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19880907-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19880907T173000Z
 DTEND:19880907T191500Z
 SUMMARY:PFC Levski Sofia 0-2 AC Milan
@@ -808,7 +1064,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881006-ac-milan-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881006
 DTEND;VALUE=DATE:19881007
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | AC Milan 
@@ -817,7 +1073,7 @@ DESCRIPTION:UEFA Champions League\nSân vận động: San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19881006-ac-milan-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19881006
 DTEND;VALUE=DATE:19881007
 SUMMARY:AC Milan 5-2 PFC Levski Sofia
@@ -826,7 +1082,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19890912-pfc-levski-sofia-antwerp-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Antwerp
@@ -835,7 +1091,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Vasil Levski National S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19890912-pfc-levski-sofia-antwerp@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890912
 DTEND;VALUE=DATE:19890913
 SUMMARY:PFC Levski Sofia 0-0 Antwerp
@@ -844,7 +1100,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19890926-antwerp-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Antwerp
@@ -852,7 +1108,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19890926-antwerp-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19890926
 DTEND;VALUE=DATE:19890927
 SUMMARY:Antwerp 4-3 PFC Levski Sofia
@@ -861,7 +1117,7 @@ LOCATION:Bosuilstadion\, Antwerp
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | Ferencva
@@ -871,7 +1127,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: Stadion Georgi A
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19910918-pfc-levski-sofia-ferencvarosi@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19910918
 DTEND;VALUE=DATE:19910919
 SUMMARY:PFC Levski Sofia 2-3 Ferencvarosi
@@ -880,7 +1136,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | Ferencvar
@@ -890,7 +1146,7 @@ DESCRIPTION:European Cup Winners' Cup\nSân vận động: Üllői úti Sta
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19911002-ferencvarosi-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19911002
 DTEND;VALUE=DATE:19911003
 SUMMARY:Ferencvarosi 4-1 PFC Levski Sofia
@@ -899,7 +1155,7 @@ LOCATION:Üllői úti Stadion\, Budapest
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920916-pfc-levski-sofia-luzern-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19920916
 DTEND;VALUE=DATE:19920917
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | Luzern
@@ -908,7 +1164,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920916-pfc-levski-sofia-luzern@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19920916T150000Z
 DTEND:19920916T164500Z
 SUMMARY:PFC Levski Sofia 2-1 Luzern
@@ -917,7 +1173,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920930-luzern-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19920930
 DTEND;VALUE=DATE:19921001
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | Luzern
@@ -926,7 +1182,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19920930-luzern-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19920930T180000Z
 DTEND:19920930T194500Z
 SUMMARY:Luzern 1-0 PFC Levski Sofia
@@ -935,7 +1191,7 @@ LOCATION:Stadion Allmend\, Lucerne
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930915-rangers-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930915
 DTEND;VALUE=DATE:19930916
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | ✈️ | Rangers
@@ -944,7 +1200,7 @@ DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930915-rangers-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930915T180000Z
 DTEND:19930915T194500Z
 SUMMARY:Rangers 3-2 PFC Levski Sofia
@@ -953,7 +1209,7 @@ LOCATION:Ibrox Park\, Glasgow
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930929-pfc-levski-sofia-rangers-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19930929
 DTEND;VALUE=DATE:19930930
 SUMMARY:LEVSKI | Champions League | Vòng thứ nhất | 🏟️ | Rangers
@@ -962,7 +1218,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19930929-pfc-levski-sofia-rangers@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19930929T170000Z
 DTEND:19930929T184500Z
 SUMMARY:PFC Levski Sofia 2-1 Rangers
@@ -971,7 +1227,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19931020-pfc-levski-sofia-werder-bremen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19931020
 DTEND;VALUE=DATE:19931021
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | 🏟️ | Werder Brem
@@ -981,7 +1237,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19931020-pfc-levski-sofia-werder-bremen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19931020T180000Z
 DTEND:19931020T194500Z
 SUMMARY:PFC Levski Sofia 2-2 Werder Bremen
@@ -990,7 +1246,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19931103-werder-bremen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19931103
 DTEND;VALUE=DATE:19931104
 SUMMARY:LEVSKI | Champions League | Vòng thứ hai | ✈️ | Werder Breme
@@ -1000,7 +1256,7 @@ DESCRIPTION:Giờ bắt đầu: 19:15 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-19931103-werder-bremen-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:19931103T181500Z
 DTEND:19931103T200000Z
 SUMMARY:Werder Bremen 1-0 PFC Levski Sofia
@@ -1009,7 +1265,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19940809-olimpija-ljubljana-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940809
 DTEND;VALUE=DATE:19940810
 SUMMARY:LEVSKI | Europa League | Vòng sơ loại | ✈️ | Olimpija Ljubl
@@ -1019,7 +1275,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19940809-olimpija-ljubljana-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940809T181500Z
 DTEND:19940809T200000Z
 SUMMARY:Olimpija Ljubljana 3-2 PFC Levski Sofia
@@ -1028,7 +1284,7 @@ LOCATION:Bežigrad Stadium\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19940823-pfc-levski-sofia-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19940823
 DTEND;VALUE=DATE:19940824
 SUMMARY:LEVSKI | Europa League | Vòng sơ loại | 🏟️ | Olimpija Ljub
@@ -1038,7 +1294,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19940823-pfc-levski-sofia-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19940823T170000Z
 DTEND:19940823T184500Z
 SUMMARY:PFC Levski Sofia 1-2 Olimpija Ljubljana
@@ -1047,7 +1303,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950808-dinamo-bucuresti-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950808
 DTEND;VALUE=DATE:19950809
 SUMMARY:LEVSKI | Europa League | Vòng sơ loại | ✈️ | Dinamo Bucure
@@ -1057,7 +1313,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950808-dinamo-bucuresti-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950808T150000Z
 DTEND:19950808T164500Z
 SUMMARY:Dinamo București 0-1 PFC Levski Sofia
@@ -1066,7 +1322,7 @@ LOCATION:Stadionul Dinamo\, Bucharest
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950822-pfc-levski-sofia-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950822
 DTEND;VALUE=DATE:19950823
 SUMMARY:LEVSKI | Europa League | Vòng sơ loại | 🏟️ | Dinamo Bucure
@@ -1076,7 +1332,7 @@ DESCRIPTION:UEFA Europa League\nSân vận động: Vasil Levski National S
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950822-pfc-levski-sofia-dinamo-bucuresti@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950822
 DTEND;VALUE=DATE:19950823
 SUMMARY:PFC Levski Sofia 1-1 Dinamo București
@@ -1085,7 +1341,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950912-pfc-levski-sofia-eendracht-aalst-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950912
 DTEND;VALUE=DATE:19950913
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Eendracht A
@@ -1095,7 +1351,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950912-pfc-levski-sofia-eendracht-aalst@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950912T163000Z
 DTEND:19950912T181500Z
 SUMMARY:PFC Levski Sofia 1-2 Eendracht Aalst
@@ -1104,7 +1360,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950926-eendracht-aalst-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19950926
 DTEND;VALUE=DATE:19950927
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Eendracht Aa
@@ -1114,7 +1370,7 @@ DESCRIPTION:Giờ bắt đầu: 19:15 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19950926-eendracht-aalst-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19950926T181500Z
 DTEND:19950926T200000Z
 SUMMARY:Eendracht Aalst 1-0 PFC Levski Sofia
@@ -1123,7 +1379,7 @@ LOCATION:Pierre Cornelisstadion\, Aalst
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960808-olimpija-ljubljana-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19960808
 DTEND;VALUE=DATE:19960809
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | ✈️ | Olimpija Ljublj
@@ -1133,7 +1389,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960808-olimpija-ljubljana-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19960808T181500Z
 DTEND:19960808T200000Z
 SUMMARY:Olimpija Ljubljana 1-0 PFC Levski Sofia
@@ -1142,7 +1398,7 @@ LOCATION:Stadion Bežigrad\, Ljubljana
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-pfc-levski-sofia-olimpija-ljubljana-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19960822
 DTEND;VALUE=DATE:19960823
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | 🏟️ | Olimpija Ljubl
@@ -1152,7 +1408,7 @@ DESCRIPTION:Giờ bắt đầu: 20:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19960822-pfc-levski-sofia-olimpija-ljubljana@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19960822T180000Z
 DTEND:19960822T194500Z
 SUMMARY:PFC Levski Sofia 1-0 Olimpija Ljubljana
@@ -1162,7 +1418,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-pfc-levski-sofia-sk-slovan-bratislava-dia@sportc
  al
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19970814
 DTEND;VALUE=DATE:19970815
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | 🏟️ | SK Slovan Brat
@@ -1172,7 +1428,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970814-pfc-levski-sofia-sk-slovan-bratislava@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19970814T160000Z
 DTEND:19970814T174500Z
 SUMMARY:PFC Levski Sofia 1-1 SK Slovan Bratislava
@@ -1182,7 +1438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-sk-slovan-bratislava-pfc-levski-sofia-dia@sportc
  al
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19970828
 DTEND;VALUE=DATE:19970829
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | ✈️ | SK Slovan Brati
@@ -1192,7 +1448,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19970828-sk-slovan-bratislava-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19970828T160000Z
 DTEND:19970828T174500Z
 SUMMARY:SK Slovan Bratislava 2-1 PFC Levski Sofia
@@ -1202,7 +1458,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980813-pfc-levski-sofia-lokomotiv-96-vitebsk-dia@sportc
  al
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19980813
 DTEND;VALUE=DATE:19980814
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | 🏟️ | Lokomotiv-96 V
@@ -1212,7 +1468,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980813-pfc-levski-sofia-lokomotiv-96-vitebsk@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19980813T170000Z
 DTEND:19980813T184500Z
 SUMMARY:PFC Levski Sofia 8-1 Lokomotiv-96 Vitebsk
@@ -1222,7 +1478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980827-lokomotiv-96-vitebsk-pfc-levski-sofia-dia@sportc
  al
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19980827
 DTEND;VALUE=DATE:19980828
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng loại | ✈️ | Lokomotiv-96 Vi
@@ -1232,7 +1488,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980827-lokomotiv-96-vitebsk-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19980827T170000Z
 DTEND:19980827T184500Z
 SUMMARY:Lokomotiv-96 Vitebsk 1-1 PFC Levski Sofia
@@ -1241,7 +1497,7 @@ LOCATION:Dinamo Stadium\, Minsk
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980917-pfc-levski-sofia-fc-kopenhagen-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19980917
 DTEND;VALUE=DATE:19980918
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | 🏟️ | FC Kopen
@@ -1251,7 +1507,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19980917-pfc-levski-sofia-fc-kopenhagen@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19980917T170000Z
 DTEND:19980917T184500Z
 SUMMARY:PFC Levski Sofia 0-2 FC Kopenhagen
@@ -1260,7 +1516,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19981001-fc-kopenhagen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART;VALUE=DATE:19981001
 DTEND;VALUE=DATE:19981002
 SUMMARY:LEVSKI | Cup Winners' Cup | Vòng thứ nhất | ✈️ | FC Kopenh
@@ -1270,7 +1526,7 @@ DESCRIPTION:Giờ bắt đầu: 19:05 (Europe/Madrid) · European Cup Winne
 END:VEVENT
 BEGIN:VEVENT
 UID:cupwinnerscup-19981001-fc-kopenhagen-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T013910Z
+DTSTAMP:20261217T161226Z
 DTSTART:19981001T170500Z
 DTEND:19981001T185000Z
 SUMMARY:FC Kopenhagen 4-1 PFC Levski Sofia
@@ -1279,7 +1535,7 @@ LOCATION:Parken Stadium\, Copenhagen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19990916-hajduk-split-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19990916
 DTEND;VALUE=DATE:19990917
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Hajduk Split
@@ -1289,7 +1545,7 @@ DESCRIPTION:Giờ bắt đầu: 17:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19990916-hajduk-split-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19990916T154500Z
 DTEND:19990916T173000Z
 SUMMARY:Hajduk Split 0-0 PFC Levski Sofia
@@ -1298,7 +1554,7 @@ LOCATION:Stadion Poljud\, Split
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19990930-pfc-levski-sofia-hajduk-split-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19990930
 DTEND;VALUE=DATE:19991001
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Hajduk Spli
@@ -1308,7 +1564,7 @@ DESCRIPTION:Giờ bắt đầu: 14:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19990930-pfc-levski-sofia-hajduk-split@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19990930T124500Z
 DTEND:19990930T143000Z
 SUMMARY:PFC Levski Sofia 3-0 Hajduk Split
@@ -1317,7 +1573,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19991021-pfc-levski-sofia-juventus-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19991021
 DTEND;VALUE=DATE:19991022
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | Juventus 🇮
@@ -1327,7 +1583,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19991021-pfc-levski-sofia-juventus@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19991021T160000Z
 DTEND:19991021T174500Z
 SUMMARY:PFC Levski Sofia 1-3 Juventus
@@ -1336,7 +1592,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19991104-juventus-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:19991104
 DTEND;VALUE=DATE:19991105
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | Juventus 🇮
@@ -1346,7 +1602,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-19991104-juventus-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:19991104T194500Z
 DTEND:19991104T213000Z
 SUMMARY:Juventus 1-1 PFC Levski Sofia
@@ -1355,7 +1611,7 @@ LOCATION:Stadio delle Alpi\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20010920-chelsea-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20010920
 DTEND;VALUE=DATE:20010921
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Chelsea
@@ -1364,7 +1620,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20010920-chelsea-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20010920T190000Z
 DTEND:20010920T204500Z
 SUMMARY:Chelsea 3-0 PFC Levski Sofia
@@ -1373,7 +1629,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20010927-pfc-levski-sofia-chelsea-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20010927
 DTEND;VALUE=DATE:20010928
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Chelsea
@@ -1382,7 +1638,7 @@ DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20010927-pfc-levski-sofia-chelsea@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20010927T173000Z
 DTEND:20010927T191500Z
 SUMMARY:PFC Levski Sofia 0-2 Chelsea
@@ -1391,7 +1647,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20020919-pfc-levski-sofia-br-ndby-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20020919
 DTEND;VALUE=DATE:20020920
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Brøndby
@@ -1400,7 +1656,7 @@ DESCRIPTION:Giờ bắt đầu: 18:15 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20020919-pfc-levski-sofia-br-ndby@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20020919T161500Z
 DTEND:20020919T180000Z
 SUMMARY:PFC Levski Sofia 4-1 Brøndby
@@ -1409,7 +1665,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021003-br-ndby-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20021003
 DTEND;VALUE=DATE:20021004
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Brøndby
@@ -1418,7 +1674,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021003-br-ndby-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20021003T181500Z
 DTEND:20021003T200000Z
 SUMMARY:Brøndby 1-1 PFC Levski Sofia
@@ -1427,7 +1683,7 @@ LOCATION:Brøndby Stadium\, Brøndbyvester
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021031-sk-sturm-graz-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20021031
 DTEND;VALUE=DATE:20021101
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | SK Sturm Graz 
@@ -1437,7 +1693,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021031-sk-sturm-graz-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20021031T170000Z
 DTEND:20021031T184500Z
 SUMMARY:SK Sturm Graz 1-0 PFC Levski Sofia
@@ -1446,7 +1702,7 @@ LOCATION:Stadion Graz-Liebenau\, Graz
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021114-pfc-levski-sofia-sk-sturm-graz-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20021114
 DTEND;VALUE=DATE:20021115
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | SK Sturm Graz 
@@ -1456,7 +1712,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20021114-pfc-levski-sofia-sk-sturm-graz@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20021114T170000Z
 DTEND:20021114T184500Z
 SUMMARY:PFC Levski Sofia 1-0 SK Sturm Graz
@@ -1465,7 +1721,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20030924
 DTEND;VALUE=DATE:20030925
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Hapoel Ramat
@@ -1475,7 +1731,7 @@ DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20030924-hapoel-ramat-gan-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20030924T133000Z
 DTEND:20030924T151500Z
 SUMMARY:Hapoel Ramat Gan 0-1 PFC Levski Sofia
@@ -1484,7 +1740,7 @@ LOCATION:Mestský Stadion\, Dunajská Streda\, Slovakia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20031015
 DTEND;VALUE=DATE:20031016
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Hapoel Rama
@@ -1494,7 +1750,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031015-pfc-levski-sofia-hapoel-ramat-gan@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20031015T153000Z
 DTEND:20031015T171500Z
 SUMMARY:PFC Levski Sofia 4-0 Hapoel Ramat Gan
@@ -1503,7 +1759,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031106-sk-slavia-praha-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20031106
 DTEND;VALUE=DATE:20031107
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | ✈️ | SK Slavia Praha
@@ -1513,7 +1769,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031106-sk-slavia-praha-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20031106T160000Z
 DTEND:20031106T174500Z
 SUMMARY:SK Slavia Praha 2-2 PFC Levski Sofia
@@ -1522,7 +1778,7 @@ LOCATION:Stadion Evžena Rošického\, Prague
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031127-pfc-levski-sofia-sk-slavia-praha-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20031127
 DTEND;VALUE=DATE:20031128
 SUMMARY:LEVSKI | Europa League | Vòng thứ hai | 🏟️ | SK Slavia Prah
@@ -1532,7 +1788,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20031127-pfc-levski-sofia-sk-slavia-praha@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20031127T150000Z
 DTEND:20031127T164500Z
 SUMMARY:PFC Levski Sofia 0-0 SK Slavia Praha
@@ -1541,7 +1797,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040226-liverpool-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040226
 DTEND;VALUE=DATE:20040227
 SUMMARY:LEVSKI | Europa League | Vòng thứ ba | ✈️ | Liverpool 🇬
@@ -1551,7 +1807,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040226-liverpool-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040226T200000Z
 DTEND:20040226T214500Z
 SUMMARY:Liverpool 2-0 PFC Levski Sofia
@@ -1560,7 +1816,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040303-pfc-levski-sofia-liverpool-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040303
 DTEND;VALUE=DATE:20040304
 SUMMARY:LEVSKI | Europa League | Vòng thứ ba | 🏟️ | Liverpool 🇬
@@ -1570,7 +1826,7 @@ DESCRIPTION:Giờ bắt đầu: 20:10 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040303-pfc-levski-sofia-liverpool@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040303T191000Z
 DTEND:20040303T205500Z
 SUMMARY:PFC Levski Sofia 2-4 Liverpool
@@ -1579,7 +1835,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040916-pfc-levski-sofia-ksk-beveren-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040916
 DTEND;VALUE=DATE:20040917
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | KSK Beveren
@@ -1588,7 +1844,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040916-pfc-levski-sofia-ksk-beveren@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040916T163000Z
 DTEND:20040916T181500Z
 SUMMARY:PFC Levski Sofia 1-1 KSK Beveren
@@ -1597,7 +1853,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040930-ksk-beveren-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20040930
 DTEND;VALUE=DATE:20041001
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | KSK Beveren
@@ -1606,7 +1862,7 @@ DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20040930-ksk-beveren-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20040930T183000Z
 DTEND:20040930T201500Z
 SUMMARY:KSK Beveren 1-0 PFC Levski Sofia
@@ -1615,7 +1871,7 @@ LOCATION:Freethiel Stadion\, Beveren
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20050915-auxerre-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20050915
 DTEND;VALUE=DATE:20050916
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Auxerre
@@ -1624,7 +1880,7 @@ DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20050915-auxerre-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20050915T183000Z
 DTEND:20050915T201500Z
 SUMMARY:Auxerre 2-1 PFC Levski Sofia
@@ -1633,7 +1889,7 @@ LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20050929-pfc-levski-sofia-auxerre-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20050929
 DTEND;VALUE=DATE:20050930
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Auxerre
@@ -1642,7 +1898,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20050929-pfc-levski-sofia-auxerre@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20050929T163000Z
 DTEND:20050929T181500Z
 SUMMARY:PFC Levski Sofia 1-0 Auxerre
@@ -1651,7 +1907,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051103-pfc-levski-sofia-dinamo-bucuresti-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20051103
 DTEND;VALUE=DATE:20051104
 SUMMARY:LEVSKI | Europa League | V2 | 🏟️ | Dinamo București
@@ -1660,7 +1916,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051103-pfc-levski-sofia-dinamo-bucuresti@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20051103T170000Z
 DTEND:20051103T184500Z
 SUMMARY:PFC Levski Sofia 1-0 Dinamo București
@@ -1669,7 +1925,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051124-cska-moscow-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20051124
 DTEND;VALUE=DATE:20051125
 SUMMARY:LEVSKI | Europa League | V3 | ✈️ | CSKA Moscow
@@ -1678,7 +1934,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051124-cska-moscow-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20051124T153000Z
 DTEND:20051124T171500Z
 SUMMARY:CSKA Moscow 2-1 PFC Levski Sofia
@@ -1687,7 +1943,7 @@ LOCATION:Dynamo Stadium\, Moscow
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051201-pfc-levski-sofia-olympique-marseille-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20051201
 DTEND;VALUE=DATE:20051202
 SUMMARY:LEVSKI | Europa League | V4 | 🏟️ | Olympique Marseille 🇫
@@ -1697,7 +1953,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051201-pfc-levski-sofia-olympique-marseille@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20051201T173000Z
 DTEND:20051201T191500Z
 SUMMARY:PFC Levski Sofia 1-0 Olympique Marseille
@@ -1706,7 +1962,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051214-sc-heerenveen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20051214
 DTEND;VALUE=DATE:20051215
 SUMMARY:LEVSKI | Europa League | V5 | ✈️ | sc Heerenveen
@@ -1715,7 +1971,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20051214-sc-heerenveen-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20051214T194500Z
 DTEND:20051214T213000Z
 SUMMARY:sc Heerenveen 2-1 PFC Levski Sofia
@@ -1724,7 +1980,7 @@ LOCATION:Abe Lenstra Stadion\, Heerenveen
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060215-artmedia-bratislava-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060215
 DTEND;VALUE=DATE:20060216
 SUMMARY:LEVSKI | Europa League | Vòng 1/16 | ✈️ | Artmedia Bratislava
@@ -1733,7 +1989,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060215-artmedia-bratislava-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060215T163000Z
 DTEND:20060215T181500Z
 SUMMARY:Artmedia Bratislava 0-1 PFC Levski Sofia
@@ -1742,7 +1998,7 @@ LOCATION:Štadión Antona Malatinského\, Trnava
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060223-pfc-levski-sofia-artmedia-bratislava-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060223
 DTEND;VALUE=DATE:20060224
 SUMMARY:LEVSKI | Europa League | Vòng 1/16 | 🏟️ | Artmedia Bratislava
@@ -1751,7 +2007,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060223-pfc-levski-sofia-artmedia-bratislava@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060223T160000Z
 DTEND:20060223T174500Z
 SUMMARY:PFC Levski Sofia 2-0 Artmedia Bratislava
@@ -1760,7 +2016,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060309-udinese-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060309
 DTEND;VALUE=DATE:20060310
 SUMMARY:LEVSKI | Europa League | Vòng 1/8 | ✈️ | Udinese
@@ -1769,7 +2025,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060309-udinese-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060309T194500Z
 DTEND:20060309T213000Z
 SUMMARY:Udinese 0-0 PFC Levski Sofia
@@ -1778,7 +2034,7 @@ LOCATION:Stadio Friuli\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060316-pfc-levski-sofia-udinese-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060316
 DTEND;VALUE=DATE:20060317
 SUMMARY:LEVSKI | Europa League | Vòng 1/8 | 🏟️ | Udinese
@@ -1787,7 +2043,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060316-pfc-levski-sofia-udinese@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060316T163000Z
 DTEND:20060316T181500Z
 SUMMARY:PFC Levski Sofia 2-1 Udinese
@@ -1796,7 +2052,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060330-pfc-levski-sofia-schalke-04-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060330
 DTEND;VALUE=DATE:20060331
 SUMMARY:LEVSKI | Europa League | Tứ kết | 🏟️ | Schalke 04
@@ -1805,7 +2061,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060330-pfc-levski-sofia-schalke-04@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060330T170000Z
 DTEND:20060330T184500Z
 SUMMARY:PFC Levski Sofia 1-3 Schalke 04
@@ -1814,7 +2070,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060406-schalke-04-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060406
 DTEND;VALUE=DATE:20060407
 SUMMARY:LEVSKI | Europa League | Tứ kết | ✈️ | Schalke 04
@@ -1823,7 +2079,7 @@ DESCRIPTION:Giờ bắt đầu: 20:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20060406-schalke-04-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060406T183000Z
 DTEND:20060406T201500Z
 SUMMARY:Schalke 04 1-1 PFC Levski Sofia
@@ -1832,7 +2088,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060912-fc-barcelona-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060912
 DTEND;VALUE=DATE:20060913
 SUMMARY:LEVSKI | Champions League | V1 | ✈️ | FC Barcelona 🇪🇸
@@ -1841,7 +2097,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060912-fc-barcelona-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060912T184500Z
 DTEND:20060912T203000Z
 SUMMARY:FC Barcelona 5-0 PFC Levski Sofia
@@ -1850,7 +2106,7 @@ LOCATION:Camp Nou\, Barcelona
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060927-pfc-levski-sofia-chelsea-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20060927
 DTEND;VALUE=DATE:20060928
 SUMMARY:LEVSKI | Champions League | V2 | 🏟️ | Chelsea
@@ -1859,7 +2115,7 @@ DESCRIPTION:Giờ bắt đầu: 19:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20060927-pfc-levski-sofia-chelsea@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20060927T174500Z
 DTEND:20060927T193000Z
 SUMMARY:PFC Levski Sofia 1-3 Chelsea
@@ -1868,7 +2124,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061018-werder-bremen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061018
 DTEND;VALUE=DATE:20061019
 SUMMARY:LEVSKI | Champions League | V3 | ✈️ | Werder Bremen
@@ -1877,7 +2133,7 @@ DESCRIPTION:Giờ bắt đầu: 20:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061018-werder-bremen-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061018T184500Z
 DTEND:20061018T203000Z
 SUMMARY:Werder Bremen 2-0 PFC Levski Sofia
@@ -1886,7 +2142,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061031-pfc-levski-sofia-werder-bremen-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061031
 DTEND;VALUE=DATE:20061101
 SUMMARY:LEVSKI | Champions League | V4 | 🏟️ | Werder Bremen
@@ -1895,7 +2151,7 @@ DESCRIPTION:Giờ bắt đầu: 19:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061031-pfc-levski-sofia-werder-bremen@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061031T184500Z
 DTEND:20061031T203000Z
 SUMMARY:PFC Levski Sofia 0-3 Werder Bremen
@@ -1904,7 +2160,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061122-pfc-levski-sofia-fc-barcelona-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061122
 DTEND;VALUE=DATE:20061123
 SUMMARY:LEVSKI | Champions League | V5 | 🏟️ | FC Barcelona 🇪🇸
@@ -1913,7 +2169,7 @@ DESCRIPTION:Giờ bắt đầu: 19:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061122-pfc-levski-sofia-fc-barcelona@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061122T184500Z
 DTEND:20061122T203000Z
 SUMMARY:PFC Levski Sofia 0-2 FC Barcelona
@@ -1922,7 +2178,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061205-chelsea-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20061205
 DTEND;VALUE=DATE:20061206
 SUMMARY:LEVSKI | Champions League | V6 | ✈️ | Chelsea
@@ -1931,7 +2187,7 @@ DESCRIPTION:Giờ bắt đầu: 21:45 (Europe/Madrid) · UEFA Champions Lea
 END:VEVENT
 BEGIN:VEVENT
 UID:champions-20061205-chelsea-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20061205T204500Z
 DTEND:20061205T223000Z
 SUMMARY:Chelsea 2-0 PFC Levski Sofia
@@ -1940,7 +2196,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20080918-zilina-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20080918
 DTEND;VALUE=DATE:20080919
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | ✈️ | Žilina
@@ -1949,7 +2205,7 @@ DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20080918-zilina-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20080918T173000Z
 DTEND:20080918T191500Z
 SUMMARY:Žilina 1-1 PFC Levski Sofia
@@ -1958,7 +2214,7 @@ LOCATION:Stadium Pod Dubňom\, Žilina
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20081002-pfc-levski-sofia-zilina-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20081002
 DTEND;VALUE=DATE:20081003
 SUMMARY:LEVSKI | Europa League | Vòng thứ nhất | 🏟️ | Žilina
@@ -1967,7 +2223,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20081002-pfc-levski-sofia-zilina@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20081002T163000Z
 DTEND:20081002T181500Z
 SUMMARY:PFC Levski Sofia 0-1 Žilina
@@ -1976,7 +2232,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20090917-villarreal-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20090917
 DTEND;VALUE=DATE:20090918
 SUMMARY:LEVSKI | Europa League | V1 | ✈️ | Villarreal 🇪🇸
@@ -1985,7 +2241,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20090917-villarreal-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20090917T190500Z
 DTEND:20090917T205000Z
 SUMMARY:Villarreal 1-0 PFC Levski Sofia
@@ -1994,7 +2250,7 @@ LOCATION:El Madrigal\, Villarreal
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091001-pfc-levski-sofia-s-s-lazio-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091001
 DTEND;VALUE=DATE:20091002
 SUMMARY:LEVSKI | Europa League | V2 | 🏟️ | S.S. Lazio
@@ -2003,7 +2259,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091001-pfc-levski-sofia-s-s-lazio@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091001T170000Z
 DTEND:20091001T184500Z
 SUMMARY:PFC Levski Sofia 0-4 S.S. Lazio
@@ -2012,7 +2268,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091022-rb-salzburg-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091022
 DTEND;VALUE=DATE:20091023
 SUMMARY:LEVSKI | Europa League | V3 | ✈️ | RB Salzburg 🇦🇹
@@ -2021,7 +2277,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091022-rb-salzburg-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091022T170000Z
 DTEND:20091022T184500Z
 SUMMARY:RB Salzburg 1-0 PFC Levski Sofia
@@ -2030,7 +2286,7 @@ LOCATION:Red Bull Arena\, Salzburg
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091105-pfc-levski-sofia-rb-salzburg-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091105
 DTEND;VALUE=DATE:20091106
 SUMMARY:LEVSKI | Europa League | V4 | 🏟️ | RB Salzburg 🇦🇹
@@ -2039,7 +2295,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091105-pfc-levski-sofia-rb-salzburg@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091105T200500Z
 DTEND:20091105T215000Z
 SUMMARY:PFC Levski Sofia 0-1 RB Salzburg
@@ -2048,7 +2304,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091202-pfc-levski-sofia-villarreal-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091202
 DTEND;VALUE=DATE:20091203
 SUMMARY:LEVSKI | Europa League | V5 | 🏟️ | Villarreal 🇪🇸
@@ -2057,7 +2313,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091202-pfc-levski-sofia-villarreal@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091202T180000Z
 DTEND:20091202T194500Z
 SUMMARY:PFC Levski Sofia 0-2 Villarreal
@@ -2066,7 +2322,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091217-s-s-lazio-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20091217
 DTEND;VALUE=DATE:20091218
 SUMMARY:LEVSKI | Europa League | V6 | ✈️ | S.S. Lazio
@@ -2075,7 +2331,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20091217-s-s-lazio-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20091217T200500Z
 DTEND:20091217T215000Z
 SUMMARY:S.S. Lazio 0-1 PFC Levski Sofia
@@ -2084,7 +2340,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100916
 DTEND;VALUE=DATE:20100917
 SUMMARY:LEVSKI | Europa League | V1 | 🏟️ | KAA Gent 🇧🇪
@@ -2093,7 +2349,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100916-pfc-levski-sofia-kaa-gent@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100916T170000Z
 DTEND:20100916T184500Z
 SUMMARY:PFC Levski Sofia 3-2 KAA Gent
@@ -2102,7 +2358,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sporting-portugal-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20100930
 DTEND;VALUE=DATE:20101001
 SUMMARY:LEVSKI | Europa League | V2 | ✈️ | Sporting Portugal 🇵🇹
@@ -2111,7 +2367,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20100930-sporting-portugal-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20100930T190500Z
 DTEND:20100930T205000Z
 SUMMARY:Sporting Portugal 5-0 PFC Levski Sofia
@@ -2120,7 +2376,7 @@ LOCATION:Estádio José Alvalade\, Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-lille-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101021
 DTEND;VALUE=DATE:20101022
 SUMMARY:LEVSKI | Europa League | V3 | ✈️ | Lille 🇫🇷
@@ -2129,7 +2385,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101021-lille-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101021T190500Z
 DTEND:20101021T205000Z
 SUMMARY:Lille 1-0 PFC Levski Sofia
@@ -2138,7 +2394,7 @@ LOCATION:Stadium Lille Métropole\, Villeneuve-d'Ascq
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-pfc-levski-sofia-lille-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101104
 DTEND;VALUE=DATE:20101105
 SUMMARY:LEVSKI | Europa League | V4 | 🏟️ | Lille 🇫🇷
@@ -2147,7 +2403,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101104-pfc-levski-sofia-lille@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101104T180000Z
 DTEND:20101104T194500Z
 SUMMARY:PFC Levski Sofia 2-2 Lille
@@ -2156,7 +2412,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101120-bansko-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101120
 DTEND;VALUE=DATE:20101121
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ hai | ✈️ | Bansko 🇧🇬
@@ -2165,7 +2421,7 @@ DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101120-bansko-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101120T113000Z
 DTEND:20101120T131500Z
 SUMMARY:Bansko 1-3 PFC Levski Sofia
@@ -2174,7 +2430,7 @@ LOCATION:Saint Peter\, Bansko
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101201
 DTEND;VALUE=DATE:20101202
 SUMMARY:LEVSKI | Europa League | V5 | ✈️ | KAA Gent 🇧🇪
@@ -2183,7 +2439,7 @@ DESCRIPTION:Giờ bắt đầu: 21:05 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101201-kaa-gent-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101201T200500Z
 DTEND:20101201T215000Z
 SUMMARY:KAA Gent 1-0 PFC Levski Sofia
@@ -2192,7 +2448,7 @@ LOCATION:Jules Ottenstadion\, Ghent
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101208-pfc-levski-sofia-beroe-stara-zagora-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101208
 DTEND;VALUE=DATE:20101209
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ ba | 🏟️ | Beroe Stara Zag
@@ -2202,7 +2458,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20101208-pfc-levski-sofia-beroe-stara-zagora@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101208T140000Z
 DTEND:20101208T154500Z
 SUMMARY:PFC Levski Sofia 1-0 Beroe Stara Zagora
@@ -2211,7 +2467,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-pfc-levski-sofia-sporting-portugal-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20101216
 DTEND;VALUE=DATE:20101217
 SUMMARY:LEVSKI | Europa League | V6 | 🏟️ | Sporting Portugal 🇵🇹
@@ -2220,7 +2476,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20101216-pfc-levski-sofia-sporting-portugal@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20101216T180000Z
 DTEND:20101216T194500Z
 SUMMARY:PFC Levski Sofia 1-0 Sporting Portugal
@@ -2229,7 +2485,7 @@ LOCATION:Georgi Asparuhov Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20110406-litex-lovech-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20110406
 DTEND;VALUE=DATE:20110407
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Litex Lovech 🇧
@@ -2239,7 +2495,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20110406-litex-lovech-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20110406T160000Z
 DTEND:20110406T174500Z
 SUMMARY:Litex Lovech 1-1 PFC Levski Sofia
@@ -2248,7 +2504,7 @@ LOCATION:Gradski\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111123-bansko-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111123
 DTEND;VALUE=DATE:20111124
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ hai | ✈️ | Bansko 🇧🇬
@@ -2257,7 +2513,7 @@ DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111123-bansko-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111123T113000Z
 DTEND:20111123T131500Z
 SUMMARY:Bansko 0-1 PFC Levski Sofia
@@ -2266,7 +2522,7 @@ LOCATION:St. Peter\, Bansko
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111203-etar-1924-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20111203
 DTEND;VALUE=DATE:20111204
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ ba | ✈️ | Etar 1924 🇧
@@ -2276,7 +2532,7 @@ DESCRIPTION:Giờ bắt đầu: 11:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20111203-etar-1924-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20111203T103000Z
 DTEND:20111203T121500Z
 SUMMARY:Etar 1924 0-3 PFC Levski Sofia
@@ -2285,7 +2541,7 @@ LOCATION:Ivaylo\, Veliko Tarnovo
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20120315-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20120315
 DTEND;VALUE=DATE:20120316
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Lokomotiv Plovdiv 
@@ -2295,7 +2551,7 @@ DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20120315-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20120315T110000Z
 DTEND:20120315T124500Z
 SUMMARY:Lokomotiv Plovdiv 2-1 PFC Levski Sofia
@@ -2304,7 +2560,7 @@ LOCATION:Lauta\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121031-pfc-levski-sofia-pirin-razlog-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121031
 DTEND;VALUE=DATE:20121101
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Pirin Razlog 🇧
@@ -2314,7 +2570,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121031-pfc-levski-sofia-pirin-razlog@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121031T150000Z
 DTEND:20121031T164500Z
 SUMMARY:PFC Levski Sofia 3-0 Pirin Razlog
@@ -2323,7 +2579,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121124-pirin-razlog-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121124
 DTEND;VALUE=DATE:20121125
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Pirin Razlog 🇧
@@ -2333,7 +2589,7 @@ DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121124-pirin-razlog-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121124T110000Z
 DTEND:20121124T124500Z
 SUMMARY:Pirin Razlog 0-1 PFC Levski Sofia
@@ -2342,7 +2598,7 @@ LOCATION:Gradski\, Razlog
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121202-pfc-levski-sofia-cherno-more-varna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121202
 DTEND;VALUE=DATE:20121203
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Cherno More Varna 
@@ -2352,7 +2608,7 @@ DESCRIPTION:Giờ bắt đầu: 14:45 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121202-pfc-levski-sofia-cherno-more-varna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121202T134500Z
 DTEND:20121202T153000Z
 SUMMARY:PFC Levski Sofia 4-0 Cherno More Varna
@@ -2361,7 +2617,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121215-cherno-more-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20121215
 DTEND;VALUE=DATE:20121216
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Cherno More Varna 
@@ -2371,7 +2627,7 @@ DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20121215-cherno-more-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20121215T110000Z
 DTEND:20121215T124500Z
 SUMMARY:Cherno More Varna 1-0 PFC Levski Sofia
@@ -2380,7 +2636,7 @@ LOCATION:Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130313-pfc-levski-sofia-litex-lovech-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130313
 DTEND;VALUE=DATE:20130314
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Litex Lovech 🇧
@@ -2390,7 +2646,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130313-pfc-levski-sofia-litex-lovech@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130313T160000Z
 DTEND:20130313T174500Z
 SUMMARY:PFC Levski Sofia 1-0 Litex Lovech
@@ -2399,7 +2655,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130403-litex-lovech-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130403
 DTEND;VALUE=DATE:20130404
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Litex Lovech 🇧
@@ -2409,7 +2665,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130403-litex-lovech-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130403T160000Z
 DTEND:20130403T174500Z
 SUMMARY:Litex Lovech 2-1 PFC Levski Sofia
@@ -2418,7 +2674,7 @@ LOCATION:Lovech\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130417-pfc-levski-sofia-lokomotiv-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130417
 DTEND;VALUE=DATE:20130418
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Lokomotiv Sofia 
@@ -2428,7 +2684,7 @@ DESCRIPTION:Giờ bắt đầu: 17:45 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130417-pfc-levski-sofia-lokomotiv-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130417T154500Z
 DTEND:20130417T173000Z
 SUMMARY:PFC Levski Sofia 3-1 Lokomotiv Sofia
@@ -2437,7 +2693,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130424-lokomotiv-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130424
 DTEND;VALUE=DATE:20130425
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Lokomotiv Sofia 
@@ -2447,7 +2703,7 @@ DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130424-lokomotiv-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130424T133000Z
 DTEND:20130424T151500Z
 SUMMARY:Lokomotiv Sofia 0-0 PFC Levski Sofia
@@ -2456,7 +2712,7 @@ LOCATION:Lokomotiv\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130515-beroe-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130515
 DTEND;VALUE=DATE:20130516
 SUMMARY:LEVSKI | Cúp Bulgaria | Chung kết | ✈️ | Beroe 🇧🇬
@@ -2465,7 +2721,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130515-beroe-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130515T153000Z
 DTEND:20130515T171500Z
 SUMMARY:Beroe 3-3 PFC Levski Sofia
@@ -2474,7 +2730,7 @@ LOCATION:Gradski\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130918-pfc-levski-sofia-pirin-gotse-delchev-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20130918
 DTEND;VALUE=DATE:20130919
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Pirin Gotse Delchev
@@ -2484,7 +2740,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20130918-pfc-levski-sofia-pirin-gotse-delchev@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20130918T143000Z
 DTEND:20130918T161500Z
 SUMMARY:PFC Levski Sofia 4-0 Pirin Gotse Delchev
@@ -2493,7 +2749,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131012-pirin-gotse-delchev-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131012
 DTEND;VALUE=DATE:20131013
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Pirin Gotse Delchev
@@ -2503,7 +2759,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131012-pirin-gotse-delchev-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131012T130000Z
 DTEND:20131012T144500Z
 SUMMARY:Pirin Gotse Delchev 0-5 PFC Levski Sofia
@@ -2512,7 +2768,7 @@ LOCATION:Gradski\, Gotse Delchev
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131116-cska-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131116
 DTEND;VALUE=DATE:20131117
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | CSKA Sofia 🇧🇬
@@ -2521,7 +2777,7 @@ DESCRIPTION:Giờ bắt đầu: 14:15 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131116-cska-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131116T131500Z
 DTEND:20131116T150000Z
 SUMMARY:CSKA Sofia 0-0 PFC Levski Sofia
@@ -2530,7 +2786,7 @@ LOCATION:Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131219-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20131219
 DTEND;VALUE=DATE:20131220
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | CSKA Sofia 🇧
@@ -2540,7 +2796,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20131219-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20131219T140000Z
 DTEND:20131219T154500Z
 SUMMARY:PFC Levski Sofia 0-0 CSKA Sofia
@@ -2549,7 +2805,7 @@ LOCATION:Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140312-pfc-levski-sofia-botev-plovdiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140312
 DTEND;VALUE=DATE:20140313
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Botev Plovdiv 🇧
@@ -2559,7 +2815,7 @@ DESCRIPTION:Giờ bắt đầu: 15:15 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140312-pfc-levski-sofia-botev-plovdiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140312T141500Z
 DTEND:20140312T160000Z
 SUMMARY:PFC Levski Sofia 3-1 Botev Plovdiv
@@ -2568,7 +2824,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140319-botev-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140319
 DTEND;VALUE=DATE:20140320
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Botev Plovdiv 🇧
@@ -2578,7 +2834,7 @@ DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140319-botev-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140319T120000Z
 DTEND:20140319T134500Z
 SUMMARY:Botev Plovdiv 2-0 PFC Levski Sofia
@@ -2587,7 +2843,7 @@ LOCATION:Botev 1912 Football Complex\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140923-spartak-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20140923
 DTEND;VALUE=DATE:20140924
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ nhất | ✈️ | Spartak Varn
@@ -2597,7 +2853,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20140923-spartak-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20140923T130000Z
 DTEND:20140923T144500Z
 SUMMARY:Spartak Varna 1-7 PFC Levski Sofia
@@ -2606,7 +2862,7 @@ LOCATION:Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20141029-montana-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141029
 DTEND;VALUE=DATE:20141030
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | Montana 🇧🇬
@@ -2615,7 +2871,7 @@ DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20141029-montana-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141029T120000Z
 DTEND:20141029T134500Z
 SUMMARY:Montana 2-0 PFC Levski Sofia
@@ -2624,7 +2880,7 @@ LOCATION:Ogosta\, Montana
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20141203-pfc-levski-sofia-montana-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20141203
 DTEND;VALUE=DATE:20141204
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | Montana 🇧🇬
@@ -2633,7 +2889,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20141203-pfc-levski-sofia-montana@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20141203T140000Z
 DTEND:20141203T154500Z
 SUMMARY:PFC Levski Sofia 4-0 Montana
@@ -2642,7 +2898,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150221-pfc-levski-sofia-haskovo-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150221
 DTEND;VALUE=DATE:20150222
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | 🏟️ | Haskovo 🇧🇬
@@ -2651,7 +2907,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150221-pfc-levski-sofia-haskovo@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150221T150000Z
 DTEND:20150221T164500Z
 SUMMARY:PFC Levski Sofia 3-0 Haskovo
@@ -2660,7 +2916,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150303-haskovo-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150303
 DTEND;VALUE=DATE:20150304
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | ✈️ | Haskovo 🇧🇬
@@ -2669,7 +2925,7 @@ DESCRIPTION:Giờ bắt đầu: 13:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150303-haskovo-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150303T120000Z
 DTEND:20150303T134500Z
 SUMMARY:Haskovo 1-1 PFC Levski Sofia
@@ -2678,7 +2934,7 @@ LOCATION:Haskovo\, Haskovo
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150408-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150408
 DTEND;VALUE=DATE:20150409
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | Ludogorets Razgrad 
@@ -2688,7 +2944,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150408-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150408T160000Z
 DTEND:20150408T174500Z
 SUMMARY:Ludogorets Razgrad 0-0 PFC Levski Sofia
@@ -2697,7 +2953,7 @@ LOCATION:Ludogorets Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150429-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150429
 DTEND;VALUE=DATE:20150430
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | Ludogorets Razgrad
@@ -2707,7 +2963,7 @@ DESCRIPTION:Giờ bắt đầu: 17:45 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150429-pfc-levski-sofia-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150429T154500Z
 DTEND:20150429T173000Z
 SUMMARY:PFC Levski Sofia 1-0 Ludogorets Razgrad
@@ -2716,7 +2972,7 @@ LOCATION:Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150530-pfc-levski-sofia-cherno-more-varna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150530
 DTEND;VALUE=DATE:20150531
 SUMMARY:LEVSKI | Cúp Bulgaria | Chung kết | 🏟️ | Cherno More Varna 
@@ -2726,7 +2982,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150530-pfc-levski-sofia-cherno-more-varna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150530T170000Z
 DTEND:20150530T184500Z
 SUMMARY:PFC Levski Sofia 1-2 Cherno More Varna
@@ -2735,7 +2991,7 @@ LOCATION:Lazur Stadium\, Burgas
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150924-pomorie-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20150924
 DTEND;VALUE=DATE:20150925
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ nhất | ✈️ | Pomorie 🇧
@@ -2745,7 +3001,7 @@ DESCRIPTION:Giờ bắt đầu: 17:45 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20150924-pomorie-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20150924T154500Z
 DTEND:20150924T173000Z
 SUMMARY:Pomorie 0-0 PFC Levski Sofia
@@ -2754,7 +3010,7 @@ LOCATION:Stadion Lazur\, Burgas
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20151028-nesebar-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151028
 DTEND;VALUE=DATE:20151029
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng thứ hai | ✈️ | Nesebar 🇧
@@ -2764,7 +3020,7 @@ DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20151028-nesebar-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151028T113000Z
 DTEND:20151028T131500Z
 SUMMARY:Nesebar 1-3 PFC Levski Sofia
@@ -2773,7 +3029,7 @@ LOCATION:Gradski stadion\, Nesebar
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20151208-litex-lovech-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20151208
 DTEND;VALUE=DATE:20151209
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Litex Lovech 🇧
@@ -2783,7 +3039,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20151208-litex-lovech-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20151208T153000Z
 DTEND:20151208T171500Z
 SUMMARY:Litex Lovech 3-0 PFC Levski Sofia
@@ -2792,7 +3048,7 @@ LOCATION:Stadion Lovech\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20160922-tsarsko-selo-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20160922
 DTEND;VALUE=DATE:20160923
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Tsarsko Selo Sofia 
@@ -2802,7 +3058,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20160922-tsarsko-selo-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20160922T130000Z
 DTEND:20160922T144500Z
 SUMMARY:Tsarsko Selo Sofia 0-2 PFC Levski Sofia
@@ -2811,7 +3067,7 @@ LOCATION:Stadion Lokomotiv\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20161026-pfc-levski-sofia-cherno-more-varna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20161026
 DTEND;VALUE=DATE:20161027
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Cherno More Varna 
@@ -2821,7 +3077,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20161026-pfc-levski-sofia-cherno-more-varna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20161026T160000Z
 DTEND:20161026T174500Z
 SUMMARY:PFC Levski Sofia 2-3 Cherno More Varna
@@ -2830,7 +3086,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20170919-botev-galabovo-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20170919
 DTEND;VALUE=DATE:20170920
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Botev Galabovo 🇧
@@ -2840,7 +3096,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20170919-botev-galabovo-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20170919T160000Z
 DTEND:20170919T174500Z
 SUMMARY:Botev Galabovo 0-1 PFC Levski Sofia
@@ -2849,7 +3105,7 @@ LOCATION:Trace Arena\, Stara Zagora
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171025-montana-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171025
 DTEND;VALUE=DATE:20171026
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | ✈️ | Montana 🇧🇬
@@ -2858,7 +3114,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171025-montana-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171025T150000Z
 DTEND:20171025T164500Z
 SUMMARY:Montana 0-1 PFC Levski Sofia
@@ -2867,7 +3123,7 @@ LOCATION:Vivacom Arena - Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171215-dunav-ruse-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20171215
 DTEND;VALUE=DATE:20171216
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Dunav Ruse 🇧🇬
@@ -2876,7 +3132,7 @@ DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20171215-dunav-ruse-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20171215T143000Z
 DTEND:20171215T161500Z
 SUMMARY:Dunav Ruse 0-2 PFC Levski Sofia
@@ -2885,7 +3141,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180411-cska-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180411
 DTEND;VALUE=DATE:20180412
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | CSKA Sofia 🇧🇬
@@ -2894,7 +3150,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180411-cska-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180411T150000Z
 DTEND:20180411T164500Z
 SUMMARY:CSKA Sofia 0-2 PFC Levski Sofia
@@ -2903,7 +3159,7 @@ LOCATION:Natsionalen stadion Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180425-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180425
 DTEND;VALUE=DATE:20180426
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | CSKA Sofia 🇧
@@ -2913,7 +3169,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180425-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180425T153000Z
 DTEND:20180425T171500Z
 SUMMARY:PFC Levski Sofia 2-2 CSKA Sofia
@@ -2922,7 +3178,7 @@ LOCATION:Natsionalen stadion Vasil Levski\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180509-slavia-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180509
 DTEND;VALUE=DATE:20180510
 SUMMARY:LEVSKI | Cúp Bulgaria | Chung kết | ✈️ | Slavia Sofia 🇧
@@ -2932,7 +3188,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180509-slavia-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180509T163000Z
 DTEND:20180509T181500Z
 SUMMARY:Slavia Sofia 0-0 PFC Levski Sofia
@@ -2941,7 +3197,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180925-atletik-kuklen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20180925
 DTEND;VALUE=DATE:20180926
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Atletik Kuklen 🇧
@@ -2951,7 +3207,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20180925-atletik-kuklen-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20180925T130000Z
 DTEND:20180925T144500Z
 SUMMARY:Atletik Kuklen 0-6 PFC Levski Sofia
@@ -2960,7 +3216,7 @@ LOCATION:Stadion Lokomotiv\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20181031-cherno-more-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20181031
 DTEND;VALUE=DATE:20181101
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | ✈️ | Cherno More Varna 
@@ -2970,7 +3226,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20181031-cherno-more-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20181031T140000Z
 DTEND:20181031T154500Z
 SUMMARY:Cherno More Varna 2-2 PFC Levski Sofia
@@ -2979,7 +3235,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20190925-spartak-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20190925
 DTEND;VALUE=DATE:20190926
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Spartak Varna 🇧
@@ -2989,7 +3245,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20190925-spartak-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20190925T130000Z
 DTEND:20190925T144500Z
 SUMMARY:Spartak Varna 1-5 PFC Levski Sofia
@@ -2998,7 +3254,7 @@ LOCATION:Stadion Balchik\, Balchik
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20191204-pfc-levski-sofia-cherno-more-varna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20191204
 DTEND;VALUE=DATE:20191205
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Cherno More Varna 
@@ -3008,7 +3264,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20191204-pfc-levski-sofia-cherno-more-varna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20191204T153000Z
 DTEND:20191204T171500Z
 SUMMARY:PFC Levski Sofia 1-0 Cherno More Varna
@@ -3017,7 +3273,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200305-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200305
 DTEND;VALUE=DATE:20200306
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | 🏟️ | Ludogorets Razgrad 
@@ -3027,7 +3283,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200305-pfc-levski-sofia-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200305T170000Z
 DTEND:20200305T184500Z
 SUMMARY:PFC Levski Sofia 0-0 Ludogorets Razgrad
@@ -3036,7 +3292,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200609-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200609
 DTEND;VALUE=DATE:20200610
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | Lokomotiv Plovdiv 
@@ -3046,7 +3302,7 @@ DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200609-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200609T173000Z
 DTEND:20200609T191500Z
 SUMMARY:Lokomotiv Plovdiv 2-0 PFC Levski Sofia
@@ -3055,7 +3311,7 @@ LOCATION:Stadion Lokomotiv\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200623-pfc-levski-sofia-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20200623
 DTEND;VALUE=DATE:20200624
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | Lokomotiv Plovdiv 
@@ -3065,7 +3321,7 @@ DESCRIPTION:Giờ bắt đầu: 19:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20200623-pfc-levski-sofia-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20200623T173000Z
 DTEND:20200623T191500Z
 SUMMARY:PFC Levski Sofia 0-0 Lokomotiv Plovdiv
@@ -3075,7 +3331,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20201021-partizan-cherven-bryag-pfc-levski-sofia-dia@sport
  cal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20201021
 DTEND;VALUE=DATE:20201022
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Partizan Cherven Bry
@@ -3085,7 +3341,7 @@ DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20201021-partizan-cherven-bryag-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20201021T113000Z
 DTEND:20201021T131500Z
 SUMMARY:Partizan Cherven Bryag 1-4 PFC Levski Sofia
@@ -3094,7 +3350,7 @@ LOCATION:Gradski stadion\, Cherven Bryag
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210303-pfc-levski-sofia-beroe-stara-zagora-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210303
 DTEND;VALUE=DATE:20210304
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Beroe Stara Zagora 
@@ -3104,7 +3360,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210303-pfc-levski-sofia-beroe-stara-zagora@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210303T160000Z
 DTEND:20210303T174500Z
 SUMMARY:PFC Levski Sofia 3-1 Beroe Stara Zagora
@@ -3113,7 +3369,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210317-slavia-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210317
 DTEND;VALUE=DATE:20210318
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Slavia Sofia 🇧
@@ -3123,7 +3379,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210317-slavia-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210317T163000Z
 DTEND:20210317T181500Z
 SUMMARY:Slavia Sofia 2-1 PFC Levski Sofia
@@ -3132,7 +3388,7 @@ LOCATION:Stadion Slavia\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210922-marek-dupnitsa-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20210922
 DTEND;VALUE=DATE:20210923
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Marek Dupnitsa 🇧
@@ -3142,7 +3398,7 @@ DESCRIPTION:Giờ bắt đầu: 12:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20210922-marek-dupnitsa-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20210922T100000Z
 DTEND:20210922T114500Z
 SUMMARY:Marek Dupnitsa 0-2 PFC Levski Sofia
@@ -3151,7 +3407,7 @@ LOCATION:Stadion Bonchuk\, Dupnitsa
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20211026-pfc-levski-sofia-septemvri-simitli-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20211026
 DTEND;VALUE=DATE:20211027
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Septemvri Simitli 
@@ -3161,7 +3417,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20211026-pfc-levski-sofia-septemvri-simitli@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20211026T160000Z
 DTEND:20211026T174500Z
 SUMMARY:PFC Levski Sofia 7-0 Septemvri Simitli
@@ -3170,7 +3426,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220302
 DTEND;VALUE=DATE:20220303
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Septemvri Sofia 🇧
@@ -3180,7 +3436,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220302-septemvri-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220302T153000Z
 DTEND:20220302T171500Z
 SUMMARY:Septemvri Sofia 0-2 PFC Levski Sofia
@@ -3189,7 +3445,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220413-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220413
 DTEND;VALUE=DATE:20220414
 SUMMARY:LEVSKI | Cúp Bulgaria | First legs | ✈️ | Ludogorets Razgrad 
@@ -3199,7 +3455,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220413-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220413T160000Z
 DTEND:20220413T174500Z
 SUMMARY:Ludogorets Razgrad 2-3 PFC Levski Sofia
@@ -3208,7 +3464,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220422-pfc-levski-sofia-ludogorets-razgrad-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220422
 DTEND;VALUE=DATE:20220423
 SUMMARY:LEVSKI | Cúp Bulgaria | Second legs | 🏟️ | Ludogorets Razgrad
@@ -3218,7 +3474,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220422-pfc-levski-sofia-ludogorets-razgrad@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220422T160000Z
 DTEND:20220422T174500Z
 SUMMARY:PFC Levski Sofia 1-0 Ludogorets Razgrad
@@ -3227,7 +3483,7 @@ LOCATION:Stadion Vivacom Arena - Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220515-cska-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220515
 DTEND;VALUE=DATE:20220516
 SUMMARY:LEVSKI | Cúp Bulgaria | Chung kết | ✈️ | CSKA Sofia 🇧🇬
@@ -3236,7 +3492,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20220515-cska-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220515T140000Z
 DTEND:20220515T154500Z
 SUMMARY:CSKA Sofia 0-1 PFC Levski Sofia
@@ -3246,7 +3502,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20220901-ludogorets-razgrad-pfc-levski-sofia-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20220901
 DTEND;VALUE=DATE:20220902
 SUMMARY:LEVSKI | Siêu cúp Bulgaria | Chung kết | ✈️ | Ludogorets Ra
@@ -3256,7 +3512,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Siêu cúp Bulgari
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20220901-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20220901T170000Z
 DTEND:20220901T184500Z
 SUMMARY:Ludogorets Razgrad 2-2 PFC Levski Sofia
@@ -3265,7 +3521,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221119-vihren-sandanski-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221119
 DTEND;VALUE=DATE:20221120
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Vihren Sandanski 
@@ -3275,7 +3531,7 @@ DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221119-vihren-sandanski-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221119T113000Z
 DTEND:20221119T131500Z
 SUMMARY:Vihren Sandanski 1-4 PFC Levski Sofia
@@ -3284,7 +3540,7 @@ LOCATION:Stadion Spartak\, Sandanski
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221204-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20221204
 DTEND;VALUE=DATE:20221205
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | ✈️ | Ludogorets Razgrad 
@@ -3294,7 +3550,7 @@ DESCRIPTION:Giờ bắt đầu: 12:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20221204-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20221204T113000Z
 DTEND:20221204T131500Z
 SUMMARY:Ludogorets Razgrad 2-1 PFC Levski Sofia
@@ -3303,7 +3559,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231122-dunav-ruse-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231122
 DTEND;VALUE=DATE:20231123
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Dunav Ruse 🇧🇬
@@ -3312,7 +3568,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231122-dunav-ruse-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231122T160000Z
 DTEND:20231122T174500Z
 SUMMARY:Dunav Ruse 1-3 PFC Levski Sofia
@@ -3321,7 +3577,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231206-hebar-pazardzhik-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20231206
 DTEND;VALUE=DATE:20231207
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | ✈️ | Hebar Pazardzhik 🇧
@@ -3331,7 +3587,7 @@ DESCRIPTION:Giờ bắt đầu: 13:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20231206-hebar-pazardzhik-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20231206T123000Z
 DTEND:20231206T141500Z
 SUMMARY:Hebar Pazardzhik 2-1 PFC Levski Sofia
@@ -3340,7 +3596,7 @@ LOCATION:Stadion Georgi Benkovski\, Pazardzhik
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241030-pirin-blagoevgrad-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241030
 DTEND;VALUE=DATE:20241031
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Pirin Blagoevgrad 
@@ -3350,7 +3606,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241030-pirin-blagoevgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241030T150000Z
 DTEND:20241030T164500Z
 SUMMARY:Pirin Blagoevgrad 0-2 PFC Levski Sofia
@@ -3359,7 +3615,7 @@ LOCATION:Stadion Hristo Botev\, Blagoevgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241214-pfc-levski-sofia-dunav-ruse-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20241214
 DTEND;VALUE=DATE:20241215
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Dunav Ruse 🇧🇬
@@ -3368,7 +3624,7 @@ DESCRIPTION:Giờ bắt đầu: 15:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20241214-pfc-levski-sofia-dunav-ruse@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20241214T140000Z
 DTEND:20241214T154500Z
 SUMMARY:PFC Levski Sofia 1-0 Dunav Ruse
@@ -3377,7 +3633,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250226-cherno-more-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20250226
 DTEND;VALUE=DATE:20250227
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Cherno More 🇧🇬
@@ -3386,7 +3642,7 @@ DESCRIPTION:Giờ bắt đầu: 14:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20250226-cherno-more-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20250226T130000Z
 DTEND:20250226T144500Z
 SUMMARY:Cherno More 1-0 PFC Levski Sofia
@@ -3395,7 +3651,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-hebar-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251029
 DTEND;VALUE=DATE:20251030
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Hebar 🇧🇬
@@ -3404,7 +3660,7 @@ DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251029-hebar-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251029T143000Z
 DTEND:20251029T161500Z
 SUMMARY:Hebar 0-3 PFC Levski Sofia
@@ -3413,7 +3669,7 @@ LOCATION:Stadion Georgi Benkovski\, Pazardzhik
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20251211
 DTEND;VALUE=DATE:20251212
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Vitosha Bistritsa 
@@ -3423,7 +3679,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20251211-pfc-levski-sofia-vitosha-bistritsa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20251211T153000Z
 DTEND:20251211T171500Z
 SUMMARY:PFC Levski Sofia 3-0 Vitosha Bistritsa
@@ -3433,7 +3689,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260203-ludogorets-razgrad-pfc-levski-sofia-dia@spor
  tcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260203
 DTEND;VALUE=DATE:20260204
 SUMMARY:LEVSKI | Siêu cúp Bulgaria | Chung kết | ✈️ | Ludogorets Ra
@@ -3443,7 +3699,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Siêu cúp Bulgari
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260203-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260203T150000Z
 DTEND:20260203T164500Z
 SUMMARY:Ludogorets Razgrad 1-0 PFC Levski Sofia
@@ -3452,7 +3708,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20260211-ludogorets-razgrad-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260211
 DTEND;VALUE=DATE:20260212
 SUMMARY:LEVSKI | Cúp Bulgaria | Tứ kết | ✈️ | Ludogorets Razgrad 
@@ -3462,7 +3718,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20260211-ludogorets-razgrad-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260211T160000Z
 DTEND:20260211T174500Z
 SUMMARY:Ludogorets Razgrad 1-0 PFC Levski Sofia
@@ -3471,7 +3727,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260717
 DTEND;VALUE=DATE:20260718
 SUMMARY:LEVSKI | Giải Hạng Nhất | V1 | 🏟️ | Dunav Ruse 🇧🇬
@@ -3480,7 +3736,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260717-pfc-levski-sofia-dunav-ruse@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260717T181500Z
 DTEND:20260717T200000Z
 SUMMARY:PFC Levski Sofia 2-1 Dunav Ruse
@@ -3489,7 +3745,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-lokomotiv-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260725
 DTEND;VALUE=DATE:20260726
 SUMMARY:LEVSKI | Giải Hạng Nhất | V2 | ✈️ | Lokomotiv Sofia 🇧
@@ -3499,7 +3755,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260725-lokomotiv-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260725T181500Z
 DTEND:20260725T200000Z
 SUMMARY:Lokomotiv Sofia 1-2 PFC Levski Sofia
@@ -3508,7 +3764,7 @@ LOCATION:Lokomotiv Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:LEVSKI | Giải Hạng Nhất | V3 | 🏟️ | Septemvri Sofia 🇧
@@ -3518,7 +3774,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260801-pfc-levski-sofia-septemvri-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260801T160000Z
 DTEND:20260801T174500Z
 SUMMARY:PFC Levski Sofia 3-0 Septemvri Sofia
@@ -3527,7 +3783,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260807-pfc-levski-sofia-lokomotiv-plovdiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:LEVSKI | Giải Hạng Nhất | V4 | 🏟️ | Lokomotiv Plovdiv 
@@ -3537,7 +3793,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260807-pfc-levski-sofia-lokomotiv-plovdiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260807T181500Z
 DTEND:20260807T200000Z
 SUMMARY:PFC Levski Sofia 2-0 Lokomotiv Plovdiv
@@ -3546,7 +3802,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260822-pfc-levski-sofia-spartak-varna-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
 SUMMARY:LEVSKI | Giải Hạng Nhất | V6 | 🏟️ | Spartak Varna 🇧
@@ -3556,7 +3812,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260822-pfc-levski-sofia-spartak-varna@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260822T181500Z
 DTEND:20260822T200000Z
 SUMMARY:PFC Levski Sofia 6-0 Spartak Varna
@@ -3565,7 +3821,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260830-botev-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260830
 DTEND;VALUE=DATE:20260831
 SUMMARY:LEVSKI | Giải Hạng Nhất | V7 | ✈️ | Botev Plovdiv 🇧
@@ -3575,7 +3831,7 @@ DESCRIPTION:Giờ bắt đầu: 18:00 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260830-botev-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260830T160000Z
 DTEND:20260830T174500Z
 SUMMARY:Botev Plovdiv 1-3 PFC Levski Sofia
@@ -3584,7 +3840,7 @@ LOCATION:Hristo Botev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260902-slavia-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260902
 DTEND;VALUE=DATE:20260903
 SUMMARY:LEVSKI | Giải Hạng Nhất | V5 | ✈️ | Slavia Sofia 🇧🇬
@@ -3593,7 +3849,7 @@ DESCRIPTION:Giờ bắt đầu: 19:00 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260902-slavia-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260902T170000Z
 DTEND:20260902T184500Z
 SUMMARY:Slavia Sofia 1-2 PFC Levski Sofia
@@ -3602,7 +3858,7 @@ LOCATION:Stadion Aleksandar Shalamanov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260905-pfc-levski-sofia-cska-1948-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:LEVSKI | Giải Hạng Nhất | V8 | 🏟️ | CSKA 1948 🇧🇬
@@ -3611,7 +3867,7 @@ DESCRIPTION:Giờ bắt đầu: 20:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260905-pfc-levski-sofia-cska-1948@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260905T181500Z
 DTEND:20260905T200000Z
 SUMMARY:PFC Levski Sofia 1-0 CSKA 1948
@@ -3620,7 +3876,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260909
 DTEND;VALUE=DATE:20260910
 SUMMARY:LEVSKI | Siêu cúp Bulgaria | Chung kết | 🏟️ | CSKA Sofia 
@@ -3630,7 +3886,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Siêu cúp Bulgari
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariansupercup-20260909-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260909T153000Z
 DTEND:20260909T171500Z
 SUMMARY:PFC Levski Sofia 2-4 CSKA Sofia
@@ -3639,7 +3895,7 @@ LOCATION:Vasil Levski National Stadium\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260913
 DTEND;VALUE=DATE:20260914
 SUMMARY:LEVSKI | Giải Hạng Nhất | V9 | ✈️ | Botev Vratsa 🇧🇬
@@ -3648,7 +3904,7 @@ DESCRIPTION:Giờ bắt đầu: 16:45 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20260913-botev-vratsa-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260913T144500Z
 DTEND:20260913T163000Z
 SUMMARY:Botev Vratsa 0-0 PFC Levski Sofia
@@ -3657,7 +3913,7 @@ LOCATION:Hristo Botev Stadium\, Vratsa
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20260917
 DTEND;VALUE=DATE:20260918
 SUMMARY:LEVSKI | Europa League | V1 | 🏟️ | RB Salzburg 🇦🇹
@@ -3666,7 +3922,7 @@ DESCRIPTION:Giờ bắt đầu: 18:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260917-pfc-levski-sofia-rb-salzburg@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20260917T164500Z
 DTEND:20260917T183000Z
 SUMMARY:PFC Levski Sofia 0-1 RB Salzburg
@@ -3675,7 +3931,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-cherno-more-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261011
 DTEND;VALUE=DATE:20261012
 SUMMARY:LEVSKI | Giải Hạng Nhất | V11 | ✈️ | Cherno More 🇧🇬
@@ -3684,7 +3940,7 @@ DESCRIPTION:Giờ bắt đầu: 16:30 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261011-cherno-more-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261011T143000Z
 DTEND:20261011T161500Z
 SUMMARY:Cherno More 0-2 PFC Levski Sofia
@@ -3693,7 +3949,7 @@ LOCATION:Stadion Ticha\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:LEVSKI | Europa League | V2 | ✈️ | N.E.C. 🇳🇱
@@ -3702,7 +3958,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-n-e-c-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:N.E.C. 1-1 PFC Levski Sofia
@@ -3711,7 +3967,7 @@ LOCATION:Goffertstadion
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/16 | ✈️ | Spartak Pleven 🇧
@@ -3721,7 +3977,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261018-spartak-pleven-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261018T150000Z
 DTEND:20261018T164500Z
 SUMMARY:Spartak Pleven 0-2 PFC Levski Sofia
@@ -3730,7 +3986,7 @@ LOCATION:Gradski stadion\, Lovech
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:LEVSKI | Europa League | V3 | ✈️ | FC Viktoria Plzen 🇨🇿
@@ -3739,7 +3995,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-viktoria-plzen-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261022T190000Z
 DTEND:20261022T204500Z
 SUMMARY:FC Viktoria Plzen 1-2 PFC Levski Sofia
@@ -3748,7 +4004,7 @@ LOCATION:Doosan Arena\, Plzeň
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-arda-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:LEVSKI | Giải Hạng Nhất | V12 | ✈️ | Arda 🇧🇬
@@ -3757,7 +4013,7 @@ DESCRIPTION:Giờ bắt đầu: 18:30 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261027-arda-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261027T173000Z
 DTEND:20261027T191500Z
 SUMMARY:Arda 1-1 PFC Levski Sofia
@@ -3766,7 +4022,7 @@ LOCATION:Arena Arda\, Kardzhali
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261101
 SUMMARY:LEVSKI | Giải Hạng Nhất | V14 | ✈️ | Dunav Ruse 🇧🇬
@@ -3775,7 +4031,7 @@ DESCRIPTION:Giờ bắt đầu: 15:30 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261031-dunav-ruse-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261031T143000Z
 DTEND:20261031T161500Z
 SUMMARY:Dunav Ruse 0-1 PFC Levski Sofia
@@ -3784,7 +4040,7 @@ LOCATION:Gradski stadion\, Ruse
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:LEVSKI | Europa League | V4 | 🏟️ | Jagiellonia Białystok 🇵
@@ -3794,7 +4050,7 @@ DESCRIPTION:Giờ bắt đầu: 18:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-pfc-levski-sofia-jagiellonia-bia-ystok@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261105T174500Z
 DTEND:20261105T193000Z
 SUMMARY:PFC Levski Sofia 1-0 Jagiellonia Białystok
@@ -3803,7 +4059,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261108-pfc-levski-sofia-cska-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:LEVSKI | Giải Hạng Nhất | V13 | 🏟️ | CSKA Sofia 🇧🇬
@@ -3812,7 +4068,7 @@ DESCRIPTION:Giờ bắt đầu: 16:00 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261108-pfc-levski-sofia-cska-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261108T150000Z
 DTEND:20261108T164500Z
 SUMMARY:PFC Levski Sofia 0-3 CSKA Sofia
@@ -3821,7 +4077,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-pfc-levski-sofia-lokomotiv-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:LEVSKI | Giải Hạng Nhất | V15 | 🏟️ | Lokomotiv Sofia 
@@ -3831,7 +4087,7 @@ DESCRIPTION:Giờ bắt đầu: 14:30 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261122-pfc-levski-sofia-lokomotiv-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261122T133000Z
 DTEND:20261122T151500Z
 SUMMARY:PFC Levski Sofia 4-1 Lokomotiv Sofia
@@ -3840,7 +4096,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:LEVSKI | Europa League | V5 | ✈️ | Olympique Marseille 🇫🇷
@@ -3849,7 +4105,7 @@ DESCRIPTION:Giờ bắt đầu: 18:45 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-olympique-marseille-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:Olympique Marseille 1-0 PFC Levski Sofia
@@ -3858,7 +4114,7 @@ LOCATION:Orange Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261203-pfc-levski-sofia-ludogorets-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:LEVSKI | Giải Hạng Nhất | V10 | 🏟️ | Ludogorets 🇧🇬
@@ -3867,7 +4123,7 @@ DESCRIPTION:Giờ bắt đầu: 17:30 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261203-pfc-levski-sofia-ludogorets@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261203T163000Z
 DTEND:20261203T181500Z
 SUMMARY:PFC Levski Sofia 0-1 Ludogorets
@@ -3876,7 +4132,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261206-lokomotiv-plovdiv-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:LEVSKI | Giải Hạng Nhất | V17 | ✈️ | Lokomotiv Plovdiv 
@@ -3886,7 +4142,7 @@ DESCRIPTION:Giờ bắt đầu: 14:15 (Europe/Madrid) · Giải Hạng Nh
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20261206-lokomotiv-plovdiv-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261206T131500Z
 DTEND:20261206T150000Z
 SUMMARY:Lokomotiv Plovdiv 1-1 PFC Levski Sofia
@@ -3895,7 +4151,7 @@ LOCATION:Hristo Bonev Stadium\, Plovdiv
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:LEVSKI | Europa League | V6 | 🏟️ | Lillestrom 🇳🇴
@@ -3904,7 +4160,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-pfc-levski-sofia-lillestrom@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261210T200000Z
 DTEND:20261210T214500Z
 SUMMARY:PFC Levski Sofia 3-3 Lillestrom
@@ -3913,7 +4169,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:LEVSKI | Cúp Bulgaria | Vòng 1/8 | 🏟️ | Ludogorets 🇧🇬
@@ -3922,7 +4178,7 @@ DESCRIPTION:Giờ bắt đầu: 17:00 (Europe/Madrid) · Cúp Bulgaria\nSâ
 END:VEVENT
 BEGIN:VEVENT
 UID:bulgariancup-20261215-pfc-levski-sofia-ludogorets@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART:20261215T160000Z
 DTEND:20261215T174500Z
 SUMMARY:PFC Levski Sofia 2-1 Ludogorets
@@ -3931,7 +4187,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:LEVSKI | Europa League | V7 | 🏟️ | AC Milan 🇮🇹
@@ -3940,7 +4196,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-pfc-levski-sofia-ac-milan@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270121T200000Z
 DTEND:20270121T214500Z
 SUMMARY:PFC Levski Sofia - AC Milan
@@ -3949,7 +4205,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:LEVSKI | Europa League | V8 | ✈️ | Sunderland 🇬🇧
@@ -3958,7 +4214,7 @@ DESCRIPTION:Giờ bắt đầu: 21:00 (Europe/Madrid) · UEFA Europa League
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-sunderland-pfc-levski-sofia@sportcal
-DTSTAMP:20261217T074327Z
+DTSTAMP:20261217T075950Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:Sunderland - PFC Levski Sofia
@@ -3967,7 +4223,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-pfc-levski-sofia-slavia-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:LEVSKI | Giải Hạng Nhất | V18 | 🏟️ | Slavia Sofia 🇧
@@ -3976,7 +4232,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270213-pfc-levski-sofia-slavia-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:PFC Levski Sofia - Slavia Sofia · TBD
@@ -3986,7 +4242,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-spartak-varna-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:LEVSKI | Giải Hạng Nhất | V19 | ✈️ | Spartak Varna 🇧
@@ -3995,7 +4251,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270220-spartak-varna-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Spartak Varna - PFC Levski Sofia · TBD
@@ -4005,7 +4261,7 @@ LOCATION:Stadion Spartak\, Varna
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-pfc-levski-sofia-botev-plovdiv-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:LEVSKI | Giải Hạng Nhất | V20 | 🏟️ | Botev Plovdiv 🇧
@@ -4014,7 +4270,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270227-pfc-levski-sofia-botev-plovdiv@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:PFC Levski Sofia - Botev Plovdiv · TBD
@@ -4024,7 +4280,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-cska-1948-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:LEVSKI | Giải Hạng Nhất | V21 | ✈️ | CSKA 1948 🇧🇬
@@ -4032,7 +4288,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270306-cska-1948-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:CSKA 1948 - PFC Levski Sofia · TBD
@@ -4042,7 +4298,7 @@ LOCATION:Stadion Bistritsa\, Bistritsa
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:LEVSKI | Giải Hạng Nhất | V22 | 🏟️ | Botev Vratsa 🇧
@@ -4051,7 +4307,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270313-pfc-levski-sofia-botev-vratsa@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:PFC Levski Sofia - Botev Vratsa · TBD
@@ -4061,7 +4317,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-ludogorets-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:LEVSKI | Giải Hạng Nhất | V23 | ✈️ | Ludogorets 🇧🇬
@@ -4069,7 +4325,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270320-ludogorets-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Ludogorets - PFC Levski Sofia · TBD
@@ -4079,7 +4335,7 @@ LOCATION:Huvepharma Arena\, Razgrad
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-pfc-levski-sofia-cherno-more-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:LEVSKI | Giải Hạng Nhất | V24 | 🏟️ | Cherno More 🇧
@@ -4088,7 +4344,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270403-pfc-levski-sofia-cherno-more@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:PFC Levski Sofia - Cherno More · TBD
@@ -4098,7 +4354,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-pfc-levski-sofia-arda-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:LEVSKI | Giải Hạng Nhất | V25 | 🏟️ | Arda 🇧🇬
@@ -4106,7 +4362,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270410-pfc-levski-sofia-arda@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:PFC Levski Sofia - Arda · TBD
@@ -4116,7 +4372,7 @@ LOCATION:Stadion Georgi Asparuhov\, Sofia
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-cska-sofia-pfc-levski-sofia-dia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:LEVSKI | Giải Hạng Nhất | V26 | ✈️ | CSKA Sofia 🇧🇬
@@ -4124,7 +4380,7 @@ DESCRIPTION:Chờ xác nhận giờ · Giải Hạng Nhất Bulgaria
 END:VEVENT
 BEGIN:VEVENT
 UID:firstleaguebg-20270417-cska-sofia-pfc-levski-sofia@sportcal
-DTSTAMP:20261216T160113Z
+DTSTAMP:20261217T075950Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:CSKA Sofia - PFC Levski Sofia · TBD
