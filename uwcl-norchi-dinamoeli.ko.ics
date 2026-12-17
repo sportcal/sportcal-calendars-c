@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Norchi Dinamoeli · 여자 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20090730-gintra-norchi-dinamoeli-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090730
+DTEND;VALUE=DATE:20090731
+SUMMARY:NORCHI DINAMOELI | 여자 챔피언스리그 | 예선 라운드 | 
+ ✈️ | Gintra
+DESCRIPTION:킥오프: 18:00 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-gintra-norchi-dinamoeli@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090730T160000Z
+DTEND:20090730T174500Z
+SUMMARY:Gintra 7-1 Norchi Dinamoeli
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-bayern-munchen-frauen-norchi-dinamoeli-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090801
+DTEND;VALUE=DATE:20090802
+SUMMARY:NORCHI DINAMOELI | 여자 챔피언스리그 | 예선 라운드 | 
+ ✈️ | Bayern München 🇩🇪
+DESCRIPTION:킥오프: 14:00 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-bayern-munchen-frauen-norchi-dinamoeli@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090801T120000Z
+DTEND:20090801T134500Z
+SUMMARY:Bayern München 19-0 Norchi Dinamoeli
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-norchi-dinamoeli-glasgow-city-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090804
+DTEND;VALUE=DATE:20090805
+SUMMARY:NORCHI DINAMOELI | 여자 챔피언스리그 | 예선 라운드 | 
+ 🏟️ | Glasgow City
+DESCRIPTION:킥오프: 16:00 (Europe/Madrid) · UEFA 여자 챔피언스리
+ 그\n경기장: Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-norchi-dinamoeli-glasgow-city@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090804T140000Z
+DTEND:20090804T154500Z
+SUMMARY:Norchi Dinamoeli 0-9 Glasgow City
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Aukštaitija Stadium\, Panevėžys
+END:VEVENT
+END:VCALENDAR

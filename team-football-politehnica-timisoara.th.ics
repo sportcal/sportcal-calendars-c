@@ -1,0 +1,153 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Politehnica Timișoara · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Cupa României\, Cup Winners' Cup.
+X-SPORTCAL-COMBINED:cuparomaniei,cupwinnerscup
+BEGIN:VEVENT
+UID:cupwinnerscup-19810819-politehnica-timisoara-lokomotive-leipzig-dia@spo
+ rtcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810819
+DTEND;VALUE=DATE:19810820
+SUMMARY:POLI TIMIȘOARA | Cup Winners' Cup | รอบเบื้องต
+ ้น | 🏟️ | Lokomotive Leipzig
+DESCRIPTION:European Cup Winners' Cup\nสนาม: Stadionul 1 Mai\, Timi
+ șoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810819-politehnica-timisoara-lokomotive-leipzig@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810819
+DTEND;VALUE=DATE:19810820
+SUMMARY:Politehnica Timișoara 2-0 Lokomotive Leipzig
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul 1 Mai\, Timișoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810826-lokomotive-leipzig-politehnica-timisoara-dia@spo
+ rtcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810826
+DTEND;VALUE=DATE:19810827
+SUMMARY:POLI TIMIȘOARA | Cup Winners' Cup | รอบเบื้องต
+ ้น | ✈️ | Lokomotive Leipzig
+DESCRIPTION:European Cup Winners' Cup\nสนาม: Zentralstadion\, Leipz
+ ig
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19810826-lokomotive-leipzig-politehnica-timisoara@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19810826
+DTEND;VALUE=DATE:19810827
+SUMMARY:Lokomotive Leipzig 5-0 Politehnica Timișoara
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Zentralstadion\, Leipzig
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-politehnica-timisoara-dumbravita-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260813
+SUMMARY:POLI TIMIȘOARA | คูปา โรมานิเอ | รอบ
+ ที่สาม | 🏟️ | Dumbrăvița 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · คูป
+ า โรมานิเอ\nสนาม: Electrica\, Timișoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260812-politehnica-timisoara-dumbravita@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20260812T143000Z
+DTEND:20260812T161500Z
+SUMMARY:Politehnica Timișoara 1-0 Dumbrăvița
+DESCRIPTION:คูปา โรมานิเอ
+LOCATION:Electrica\, Timișoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-politehnica-timisoara-asa-targu-mures-dia@sportca
+ l
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:POLI TIMIȘOARA | คูปา โรมานิเอ | รอบ
+ เพลย์ออฟ | 🏟️ | ASA Târgu Mureș 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 16:30 (Europe/Madrid) · คูป
+ า โรมานิเอ\nสนาม: Electrica\, Timișoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260819-politehnica-timisoara-asa-targu-mures@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20260819T143000Z
+DTEND:20260819T161500Z
+SUMMARY:Politehnica Timișoara 2-1 ASA Târgu Mureș
+DESCRIPTION:คูปา โรมานิเอ
+LOCATION:Electrica\, Timișoara
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260903-politehnica-timisoara-rapid-bucuresti-dia@sportca
+ l
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:POLI TIMIȘOARA | คูปา โรมานิเอ | รอบ
+ แบ่งกลุ่ม - กลุ่ม A | 🏟️ | Rapid Bucureș
+ ti 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 19:30 (Europe/Madrid) · คูป
+ า โรมานิเอ\nสนาม: Municipal\, Sibiu
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20260903-politehnica-timisoara-rapid-bucuresti@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20260903T173000Z
+DTEND:20260903T191500Z
+SUMMARY:Politehnica Timișoara 0-2 Rapid București
+DESCRIPTION:คูปา โรมานิเอ
+LOCATION:Municipal\, Sibiu
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261028-minerul-lupeni-politehnica-timisoara-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:POLI TIMIȘOARA | คูปา โรมานิเอ | รอบ
+ แบ่งกลุ่ม - กลุ่ม A | ✈️ | Minerul Lupeni 
+ 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 14:00 (Europe/Madrid) · คูป
+ า โรมานิเอ\nสนาม: Minerul\, Lupeni
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261028-minerul-lupeni-politehnica-timisoara@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20261028T130000Z
+DTEND:20261028T144500Z
+SUMMARY:Minerul Lupeni 1-1 Politehnica Timișoara
+DESCRIPTION:คูปา โรมานิเอ
+LOCATION:Minerul\, Lupeni
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261202-politehnica-timisoara-corvinul-hunedoara-dia@spor
+ tcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:POLI TIMIȘOARA | คูปา โรมานิเอ | รอบ
+ แบ่งกลุ่ม - กลุ่ม A | 🏟️ | Corvinul Huned
+ oara 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 18:30 (Europe/Madrid) · คูป
+ า โรมานิเอ\nสนาม: Municipal\, Drobeta-Turnu Seve
+ rin
+END:VEVENT
+BEGIN:VEVENT
+UID:cuparomaniei-20261202-politehnica-timisoara-corvinul-hunedoara@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20261202T173000Z
+DTEND:20261202T191500Z
+SUMMARY:Politehnica Timișoara 1-1 Corvinul Hunedoara
+DESCRIPTION:คูปา โรมานิเอ
+LOCATION:Municipal\, Drobeta-Turnu Severin
+END:VEVENT
+END:VCALENDAR

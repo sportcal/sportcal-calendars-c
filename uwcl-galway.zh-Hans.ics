@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Galway · 女足欧冠
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20080904-sfk-2000-sarajevo-galway-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080904
+DTEND;VALUE=DATE:20080905
+SUMMARY:GALWAY | 女足欧冠 | 第一资格赛轮 | ✈️ | SFK 2000 Sara
+ jevo
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲女子冠军联赛\n球
+ 场: Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080904-sfk-2000-sarajevo-galway@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080904T140000Z
+DTEND:20080904T154500Z
+SUMMARY:SFK 2000 Sarajevo 0-0 Galway
+DESCRIPTION:欧洲女子冠军联赛
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-universitet-vitebsk-galway-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080906
+DTEND;VALUE=DATE:20080907
+SUMMARY:GALWAY | 女足欧冠 | 第一资格赛轮 | ✈️ | Universitet V
+ itebsk
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲女子冠军联赛\n球
+ 场: Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080906-universitet-vitebsk-galway@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080906T140000Z
+DTEND:20080906T154500Z
+SUMMARY:Universitet Vitebsk 0-2 Galway
+DESCRIPTION:欧洲女子冠军联赛
+LOCATION:Stadion Grbavica\, Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-galway-fc-zurich-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20080909
+DTEND;VALUE=DATE:20080910
+SUMMARY:GALWAY | 女足欧冠 | 第一资格赛轮 | 🏟️ | Zürich
+DESCRIPTION:开赛: 16:00 (Europe/Madrid) · 欧洲女子冠军联赛\n球
+ 场: City Stadium SRC Slavija\, Istočno Sarajevo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20080909-galway-fc-zurich-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20080909T140000Z
+DTEND:20080909T154500Z
+SUMMARY:Galway 0-2 Zürich
+DESCRIPTION:欧洲女子冠军联赛
+LOCATION:City Stadium SRC Slavija\, Istočno Sarajevo
+END:VEVENT
+END:VCALENDAR

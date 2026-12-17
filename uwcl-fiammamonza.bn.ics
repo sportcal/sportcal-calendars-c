@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fiammamonza · মহিলা চ্যাম্পিয়
+ ন্স লিগ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20060808-sfk-2000-sarajevo-fiammamonza-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:FIAMMAMONZA | মহিলা চ্যাম্পিয়ন্
+ স লিগ | প্রথম বাছাই পর্ব | ✈️ | SF
+ K 2000 Sarajevo
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ\nস্টেডিয়াম: Savivaldybė Stadi
+ um\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060808-sfk-2000-sarajevo-fiammamonza@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060808
+DTEND;VALUE=DATE:20060809
+SUMMARY:SFK 2000 Sarajevo 0-1 Fiammamonza
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-universitet-vitebsk-fiammamonza-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:FIAMMAMONZA | মহিলা চ্যাম্পিয়ন্
+ স লিগ | প্রথম বাছাই পর্ব | ✈️ | Un
+ iversitet Vitebsk
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ\nস্টেডিয়াম: Savivaldybė Stadi
+ um\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060810-universitet-vitebsk-fiammamonza@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060810
+DTEND;VALUE=DATE:20060811
+SUMMARY:Universitet Vitebsk 1-0 Fiammamonza
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-fiammamonza-gintra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:FIAMMAMONZA | মহিলা চ্যাম্পিয়ন্
+ স লিগ | প্রথম বাছাই পর্ব | 🏟️ | G
+ intra
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ\nস্টেডিয়াম: Savivaldybė Stadi
+ um\, Šiauliai
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20060813-fiammamonza-gintra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20060813
+DTEND;VALUE=DATE:20060814
+SUMMARY:Fiammamonza 3-0 Gintra
+DESCRIPTION:উয়েফা মহিলা চ্যাম্পিয
+ ়ন্স লিগ
+LOCATION:Savivaldybė Stadium\, Šiauliai
+END:VEVENT
+END:VCALENDAR

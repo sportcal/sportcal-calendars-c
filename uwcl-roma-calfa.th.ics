@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Roma Calfa · ยูฟ่า วีเมนส์ แชม
+ เปียนส์ลีก
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20090730-linkoping-roma-calfa-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090730
+DTEND;VALUE=DATE:20090731
+SUMMARY:ROMA CALFA | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบคัดเลือก | ✈️ | Li
+ nköping
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Folkungavallen\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090730-linkoping-roma-calfa@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090730T160000Z
+DTEND:20090730T174500Z
+SUMMARY:Linköping 11-0 Roma Calfa
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Folkungavallen\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-roma-calfa-cff-clujana-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090801
+DTEND;VALUE=DATE:20090802
+SUMMARY:ROMA CALFA | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบคัดเลือก | 🏟️ | C
+ FF Clujana
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Folkungavallen\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090801-roma-calfa-cff-clujana@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090801T110000Z
+DTEND:20090801T124500Z
+SUMMARY:Roma Calfa 0-9 CFF Clujana
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Folkungavallen\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-glentoran-roma-calfa-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20090804
+DTEND;VALUE=DATE:20090805
+SUMMARY:ROMA CALFA | ยูฟ่า วีเมนส์ แชมเป
+ ียนส์ลีก | รอบคัดเลือก | ✈️ | Gl
+ entoran
+DESCRIPTION:เริ่มแข่ง: 13:00 (Europe/Madrid) · ยูฟ
+ ่า วีเมนส์ แชมเปียนส์ลีก\nส
+ นาม: Folkungavallen\, Linköping
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20090804-glentoran-roma-calfa@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART:20090804T110000Z
+DTEND:20090804T124500Z
+SUMMARY:Glentoran 2-0 Roma Calfa
+DESCRIPTION:ยูฟ่า วีเมนส์ แชมเปียน
+ ส์ลีก
+LOCATION:Folkungavallen\, Linköping
+END:VEVENT
+END:VCALENDAR

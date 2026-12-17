@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lombardini Skopje · 女足歐冠
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030715-lombardini-skopje-ziar-nad-hronom-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030715
+DTEND;VALUE=DATE:20030716
+SUMMARY:LOMBARDINI SKOPJE | 女足歐冠 | 第一資格賽輪 | 🏟️ | 
+ Žiar nad Hronom
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Gradska Plaža Stadium\, Stru
+ ga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030715-lombardini-skopje-ziar-nad-hronom@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030715
+DTEND;VALUE=DATE:20030716
+SUMMARY:Lombardini Skopje 1-12 Žiar nad Hronom
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030717-lombardini-skopje-paok-ledra-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030717
+DTEND;VALUE=DATE:20030718
+SUMMARY:LOMBARDINI SKOPJE | 女足歐冠 | 第一資格賽輪 | 🏟️ | P
+ AOK Ledra
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Gradska Plaža Stadium\, Stru
+ ga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030717-lombardini-skopje-paok-ledra@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030717
+DTEND;VALUE=DATE:20030718
+SUMMARY:Lombardini Skopje 5-0 PAOK Ledra
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030719-lombardini-skopje-neulengbach-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:LOMBARDINI SKOPJE | 女足歐冠 | 第一資格賽輪 | 🏟️ | N
+ eulengbach
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Gradska Plaža Stadium\, Stru
+ ga
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030719-lombardini-skopje-neulengbach@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030719
+DTEND;VALUE=DATE:20030720
+SUMMARY:Lombardini Skopje 0-7 Neulengbach
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Gradska Plaža Stadium\, Struga
+END:VEVENT
+END:VCALENDAR

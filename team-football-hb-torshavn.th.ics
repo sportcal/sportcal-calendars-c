@@ -1,0 +1,316 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:HB Tórshavn · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Cup Winners' Cup\, Faroe Super Cup.
+X-SPORTCAL-COMBINED:cupwinnerscup,faroesupercup
+BEGIN:VEVENT
+UID:cupwinnerscup-19930817-raf-jelgava-hb-torshavn-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930817
+DTEND;VALUE=DATE:19930818
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบคัดเลือก
+  | ✈️ | RAF Jelgava
+DESCRIPTION:เริ่มแข่ง: 16:00 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Daugava Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930817-raf-jelgava-hb-torshavn@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930817T140000Z
+DTEND:19930817T154500Z
+SUMMARY:RAF Jelgava 1-0 HB Tórshavn
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Daugava Stadium\, Riga
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930901-hb-torshavn-raf-jelgava-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930901
+DTEND;VALUE=DATE:19930902
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบคัดเลือก
+  | 🏟️ | RAF Jelgava
+DESCRIPTION:เริ่มแข่ง: 17:30 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930901-hb-torshavn-raf-jelgava@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930901T153000Z
+DTEND:19930901T171500Z
+SUMMARY:HB Tórshavn 3-0 RAF Jelgava
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930915-cs-universitatea-craiova-hb-torshavn-dia@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930915
+DTEND;VALUE=DATE:19930916
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบแรก | ✈️ | CS 
+ Universitatea Craiova 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930915-cs-universitatea-craiova-hb-torshavn@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930915T150000Z
+DTEND:19930915T164500Z
+SUMMARY:CS Universitatea Craiova 4-0 HB Tórshavn
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stadionul Central\, Craiova
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930929-hb-torshavn-cs-universitatea-craiova-dia@sportca
+ l
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19930929
+DTEND;VALUE=DATE:19930930
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบแรก | 🏟️ | CS
+  Universitatea Craiova 🇷🇴
+DESCRIPTION:เริ่มแข่ง: 14:30 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19930929-hb-torshavn-cs-universitatea-craiova@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19930929T133000Z
+DTEND:19930929T151500Z
+SUMMARY:HB Tórshavn 0-3 CS Universitatea Craiova
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960808-dinamo-batumi-hb-torshavn-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960808
+DTEND;VALUE=DATE:19960809
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบคัดเลือก
+  | ✈️ | Dinamo Batumi
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Central Stadium\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960808-dinamo-batumi-hb-torshavn@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960808T160000Z
+DTEND:19960808T174500Z
+SUMMARY:Dinamo Batumi 6-0 HB Tórshavn
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Central Stadium\, Batumi
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960822-hb-torshavn-dinamo-batumi-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19960822
+DTEND;VALUE=DATE:19960823
+SUMMARY:HB TÓRSHAVN | Cup Winners' Cup | รอบคัดเลือก
+  | 🏟️ | Dinamo Batumi
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · European 
+ Cup Winners' Cup\nสนาม: Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19960822-hb-torshavn-dinamo-batumi@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART:19960822T160000Z
+DTEND:19960822T174500Z
+SUMMARY:HB Tórshavn 0-3 Dinamo Batumi
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Svangaskarð\, Toftir
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20100314-hb-torshavn-vikingur-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | 🏟️ | Vík
+ ingur 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20100314-hb-torshavn-vikingur@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20100314
+DTEND;VALUE=DATE:20100315
+SUMMARY:HB Tórshavn 2-1 Víkingur
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20110327-eb-streymur-hb-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20110327
+DTEND;VALUE=DATE:20110328
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | ✈️ | EB/St
+ reymur 🇫🇴
+DESCRIPTION:เริ่มแข่ง: 17:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ หมู่เกาะแฟโร\nสนาม: 
+ Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20110327-eb-streymur-hb-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20110327T150000Z
+DTEND:20110327T164500Z
+SUMMARY:EB/Streymur 2-0 HB Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20140310-hb-torshavn-vikingur-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20140310
+DTEND;VALUE=DATE:20140311
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | 🏟️ | Vík
+ ingur 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20140310-hb-torshavn-vikingur@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20140310
+DTEND;VALUE=DATE:20140311
+SUMMARY:HB Tórshavn 1-2 Víkingur
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Gundadalur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20190303-hb-torshavn-b36-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190303
+DTEND;VALUE=DATE:20190304
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | 🏟️ | B36 
+ Tórshavn 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20190303-hb-torshavn-b36-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20190303
+DTEND;VALUE=DATE:20190304
+SUMMARY:HB Tórshavn 1-0 B36 Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20200303-ki-klaksvik-hb-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20200303
+DTEND;VALUE=DATE:20200304
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | ✈️ | KÍ K
+ laksvík 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20200303-ki-klaksvik-hb-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20200303
+DTEND;VALUE=DATE:20200304
+SUMMARY:KÍ Klaksvík 1-1 HB Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nKÍ Klaksvík won 5–4 on penalties.
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20210228-hb-torshavn-nsi-runavik-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20210228
+DTEND;VALUE=DATE:20210301
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | 🏟️ | NSÍ
+  Runavík 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20210228-hb-torshavn-nsi-runavik@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20210228
+DTEND;VALUE=DATE:20210301
+SUMMARY:HB Tórshavn 3-1 NSÍ Runavík
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20240302-ki-klaksvik-hb-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | ✈️ | KÍ K
+ laksvík 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20240302-ki-klaksvik-hb-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20240302
+DTEND;VALUE=DATE:20240303
+SUMMARY:KÍ Klaksvík 2-3 HB Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20250301-vikingur-hb-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | ✈️ | Víki
+ ngur 🇫🇴
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร\nสนาม: Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20250301-vikingur-hb-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:Víkingur 0-2 HB Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20260228-ki-klaksvik-hb-torshavn-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:HB TÓRSHAVN | ซูเปอร์คัพ หมู่เกา
+ ะแฟโร | รอบชิงชนะเลิศ | ✈️ | KÍ K
+ laksvík 🇫🇴
+DESCRIPTION:เริ่มแข่ง: 18:00 (Europe/Madrid) · ซูเ
+ ปอร์คัพ หมู่เกาะแฟโร\nสนาม: 
+ Tórsvøllur\, Tórshavn
+END:VEVENT
+BEGIN:VEVENT
+UID:faroesupercup-20260228-ki-klaksvik-hb-torshavn@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20260228T170000Z
+DTEND:20260228T184500Z
+SUMMARY:KÍ Klaksvík 1-0 HB Tórshavn
+DESCRIPTION:ซูเปอร์คัพ หมู่เกาะแฟ
+ โร
+LOCATION:Tórsvøllur\, Tórshavn
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dinamo Tbilisi · 여자 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20070809-zhytlobud-1-kharkiv-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:DINAMO TBILISI | 여자 챔피언스리그 | 첫 번째 예선 라
+ 운드 | ✈️ | Zhytlobud-1 Kharkiv
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Stadion Rossiyanka\,
+  Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070809-zhytlobud-1-kharkiv-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070809
+DTEND;VALUE=DATE:20070810
+SUMMARY:Zhytlobud-1 Kharkiv 14-0 Dinamo Tbilisi
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Stadion Rossiyanka\, Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-rossiyanka-dinamo-tbilisi-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:DINAMO TBILISI | 여자 챔피언스리그 | 첫 번째 예선 라
+ 운드 | ✈️ | Rossiyanka
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Stadion Rossiyanka\,
+  Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070811-rossiyanka-dinamo-tbilisi@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070811
+DTEND;VALUE=DATE:20070812
+SUMMARY:Rossiyanka 18-0 Dinamo Tbilisi
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Stadion Rossiyanka\, Krasnoarmeysk
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-dinamo-tbilisi-napredak-krusevac-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:DINAMO TBILISI | 여자 챔피언스리그 | 첫 번째 예선 라
+ 운드 | 🏟️ | Napredak Kruševac
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Podmoskovie Stadium\
+ , Shchyolkovo
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20070814-dinamo-tbilisi-napredak-krusevac@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20070814
+DTEND;VALUE=DATE:20070815
+SUMMARY:Dinamo Tbilisi 2-6 Napredak Kruševac
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Podmoskovie Stadium\, Shchyolkovo
+END:VEVENT
+END:VCALENDAR

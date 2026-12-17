@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Foroni Verona · 女子チャンピオンズリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20030821-foroni-verona-osijek-women-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:FORONI VERONA | 女子チャンピオンズリーグ | 予選第2
+ ラウンド | 🏟️ | Osijek
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Tsen
+ tralnyi Profsoyuz Stadion\, Voronezh
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030821-foroni-verona-osijek-women@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030821
+DTEND;VALUE=DATE:20030822
+SUMMARY:Foroni Verona 10-0 Osijek
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Tsentralnyi Profsoyuz Stadion\, Voronezh
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-energy-voronezh-foroni-verona-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:FORONI VERONA | 女子チャンピオンズリーグ | 予選第2
+ ラウンド | ✈️ | Energy Voronezh
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Tsen
+ tralnyi Profsoyuz Stadion\, Voronezh
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030823-energy-voronezh-foroni-verona@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030823
+DTEND;VALUE=DATE:20030824
+SUMMARY:Energy Voronezh 0-0 Foroni Verona
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Tsentralnyi Profsoyuz Stadion\, Voronezh
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-foroni-verona-femina-budapest-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:FORONI VERONA | 女子チャンピオンズリーグ | 予選第2
+ ラウンド | 🏟️ | Femina Budapest
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Fake
+ l Stadium\, Voronezh
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20030825-foroni-verona-femina-budapest@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20030825
+DTEND;VALUE=DATE:20030826
+SUMMARY:Foroni Verona 4-0 Femina Budapest
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Fakel Stadium\, Voronezh
+END:VEVENT
+END:VCALENDAR

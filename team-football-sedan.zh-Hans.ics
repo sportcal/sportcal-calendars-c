@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sedan · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Coupe de France\, Cup Winners' Cup.
+X-SPORTCAL-COMBINED:coupedefrance,cupwinnerscup
+BEGIN:VEVENT
+UID:cupwinnerscup-19610913-sedan-atletico-madrid-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610913
+DTEND;VALUE=DATE:19610914
+SUMMARY:SEDAN | Cup Winners' Cup | 预赛轮 | 🏟️ | Atlético de Madri
+ d 🇪🇸
+DESCRIPTION:European Cup Winners' Cup\n球场: Stade Émile Albeau\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610913-sedan-atletico-madrid@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610913
+DTEND;VALUE=DATE:19610914
+SUMMARY:Sedan 2-3 Atlético de Madrid
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Stade Émile Albeau\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-atletico-madrid-sedan-dia@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:SEDAN | Cup Winners' Cup | 预赛轮 | ✈️ | Atlético de Madrid
+  🇪🇸
+DESCRIPTION:European Cup Winners' Cup\n球场: Estadio Metropolitano\, Madr
+ id
+END:VEVENT
+BEGIN:VEVENT
+UID:cupwinnerscup-19610927-atletico-madrid-sedan@sportcal
+DTSTAMP:20261217T013910Z
+DTSTART;VALUE=DATE:19610927
+DTEND;VALUE=DATE:19610928
+SUMMARY:Atlético de Madrid 4-1 Sedan
+DESCRIPTION:European Cup Winners' Cup
+LOCATION:Estadio Metropolitano\, Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-afc-creil-sedan-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20151114
+DTEND;VALUE=DATE:20151115
+SUMMARY:SEDAN | 法国杯 | 第7轮 | ✈️ | AFC Creil 🇫🇷
+DESCRIPTION:开赛: 20:00 (Europe/Madrid) · 法国杯\n球场: Stade Vélo
+ drome\, Creil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151114-afc-creil-sedan@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20151114T190000Z
+DTEND:20151114T204500Z
+SUMMARY:AFC Creil 1-4 Sedan
+DESCRIPTION:法国杯
+LOCATION:Stade Vélodrome\, Creil
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-sedan-croix-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20151205
+DTEND;VALUE=DATE:20151206
+SUMMARY:SEDAN | 法国杯 | 第8轮 | 🏟️ | Croix 🇫🇷
+DESCRIPTION:开赛: 18:00 (Europe/Madrid) · 法国杯\n球场: Stade Louis
+  Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20151205-sedan-croix@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20151205T170000Z
+DTEND:20151205T184500Z
+SUMMARY:Sedan 2-1 Croix
+DESCRIPTION:法国杯
+LOCATION:Stade Louis Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160102-sedan-bastia-dia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART;VALUE=DATE:20160102
+DTEND;VALUE=DATE:20160103
+SUMMARY:SEDAN | 法国杯 | 64强赛 | 🏟️ | Bastia 🇫🇷
+DESCRIPTION:开赛: 20:45 (Europe/Madrid) · 法国杯\n球场: Stade Louis
+  Dugauguez\, Sedan
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-20160102-sedan-bastia@sportcal
+DTSTAMP:20261216T160113Z
+DTSTART:20160102T194500Z
+DTEND:20160102T213000Z
+SUMMARY:Sedan 0-2 Bastia
+DESCRIPTION:法国杯
+LOCATION:Stade Louis Dugauguez\, Sedan
+END:VEVENT
+END:VCALENDAR

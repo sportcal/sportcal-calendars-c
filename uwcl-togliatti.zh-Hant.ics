@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Togliatti · 女足歐冠
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20050913-br-ndby-togliatti-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050913
+DTEND;VALUE=DATE:20050914
+SUMMARY:TOGLIATTI | 女足歐冠 | 第二資格賽輪 | ✈️ | Brøndby
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Brøndby Idrætsanlæg\, Brø
+ ndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050913-br-ndby-togliatti@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050913
+DTEND;VALUE=DATE:20050914
+SUMMARY:Brøndby 2-0 Togliatti
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Brøndby Idrætsanlæg\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050915-arsenal-women-togliatti-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:TOGLIATTI | 女足歐冠 | 第二資格賽輪 | ✈️ | Arsenal 
+ 🇬🇧
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Brøndby Idrætsanlæg\, Brø
+ ndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050915-arsenal-women-togliatti@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050915
+DTEND;VALUE=DATE:20050916
+SUMMARY:Arsenal 1-0 Togliatti
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Brøndby Idrætsanlæg\, Brøndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050917-togliatti-azs-wroc-aw-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050917
+DTEND;VALUE=DATE:20050918
+SUMMARY:TOGLIATTI | 女足歐冠 | 第二資格賽輪 | 🏟️ | AZS Wroc
+ ław
+DESCRIPTION:歐洲女子冠軍聯賽\n球場: Brøndby Idrætsanlæg\, Brø
+ ndbyvester
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20050917-togliatti-azs-wroc-aw@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20050917
+DTEND;VALUE=DATE:20050918
+SUMMARY:Togliatti 3-3 AZS Wrocław
+DESCRIPTION:歐洲女子冠軍聯賽
+LOCATION:Brøndby Idrætsanlæg\, Brøndbyvester
+END:VEVENT
+END:VCALENDAR

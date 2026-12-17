@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Progrès Niedercorn · 여자 챔피언스리그
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20010920-progres-niedercorn-masinac-nis-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:PROGRÈS NIEDERCORN | 여자 챔피언스리그 | 두 번째 예선
+  라운드 | 🏟️ | Mašinac Niš
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Odense Atletik Stadi
+ on\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010920-progres-niedercorn-masinac-nis@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010920
+DTEND;VALUE=DATE:20010921
+SUMMARY:Progrès Niedercorn 0-11 Mašinac Niš
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Odense Atletik Stadion\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010922-odense-progres-niedercorn-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010922
+DTEND;VALUE=DATE:20010923
+SUMMARY:PROGRÈS NIEDERCORN | 여자 챔피언스리그 | 두 번째 예선
+  라운드 | ✈️ | Odense
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Bolbro GIF\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010922-odense-progres-niedercorn@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010922
+DTEND;VALUE=DATE:20010923
+SUMMARY:Odense 13-0 Progrès Niedercorn
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Bolbro GIF\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010924-gatoes-progres-niedercorn-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010924
+DTEND;VALUE=DATE:20010925
+SUMMARY:PROGRÈS NIEDERCORN | 여자 챔피언스리그 | 두 번째 예선
+  라운드 | ✈️ | Gatões
+DESCRIPTION:UEFA 여자 챔피언스리그\n경기장: Odense Atletik Stadi
+ on\, Odense
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20010924-gatoes-progres-niedercorn@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20010924
+DTEND;VALUE=DATE:20010925
+SUMMARY:Gatões 8-0 Progrès Niedercorn
+DESCRIPTION:UEFA 여자 챔피언스리그
+LOCATION:Odense Atletik Stadion\, Odense
+END:VEVENT
+END:VCALENDAR

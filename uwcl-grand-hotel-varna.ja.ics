@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grand Hotel Varna · 女子チャンピオンズリーグ
+X-WR-CALDESC:Daten von OpenLigaDB (www.openligadb.de)\, lizenziert unter OD
+ bL 1.0
+BEGIN:VEVENT
+UID:uwcl-20011003-grand-hotel-varna-femina-budapest-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011003
+DTEND;VALUE=DATE:20011004
+SUMMARY:GRAND HOTEL VARNA | 女子チャンピオンズリーグ | 予選
+ 第2ラウンド | 🏟️ | Femina Budapest
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Gamm
+ liavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011003-grand-hotel-varna-femina-budapest@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011003
+DTEND;VALUE=DATE:20011004
+SUMMARY:Grand Hotel Varna 0-4 Femina Budapest
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011005-umea-grand-hotel-varna-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011005
+DTEND;VALUE=DATE:20011006
+SUMMARY:GRAND HOTEL VARNA | 女子チャンピオンズリーグ | 予選
+ 第2ラウンド | ✈️ | Umeå
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Gamm
+ liavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011005-umea-grand-hotel-varna@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011005
+DTEND;VALUE=DATE:20011006
+SUMMARY:Umeå 3-0 Grand Hotel Varna
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Gammliavallen\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011007-sparta-prague-women-grand-hotel-varna-dia@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011007
+DTEND;VALUE=DATE:20011008
+SUMMARY:GRAND HOTEL VARNA | 女子チャンピオンズリーグ | 予選
+ 第2ラウンド | ✈️ | Sparta Praha
+DESCRIPTION:UEFA女子チャンピオンズリーグ\nスタジアム: Tegs
+ tunet\, Umeå
+END:VEVENT
+BEGIN:VEVENT
+UID:uwcl-20011007-sparta-prague-women-grand-hotel-varna@sportcal
+DTSTAMP:20261217T015243Z
+DTSTART;VALUE=DATE:20011007
+DTEND;VALUE=DATE:20011008
+SUMMARY:Sparta Praha 7-0 Grand Hotel Varna
+DESCRIPTION:UEFA女子チャンピオンズリーグ
+LOCATION:Tegstunet\, Umeå
+END:VEVENT
+END:VCALENDAR
