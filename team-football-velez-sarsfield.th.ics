@@ -10,19 +10,19 @@ X-SPORTCAL-COMBINED:copaargentina,intercontinental,libertadores,sudamerican
  a
 BEGIN:VEVENT
 UID:intercontinental-19941201-ac-milan-velez-sarsfield-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:19941201
 DTEND;VALUE=DATE:19941202
-SUMMARY:VÉLEZ SARSFIELD | อินเตอร์คอนติเนน
- ทัลคัพ | รอบชิงชนะเลิศ | ✈️ | AC
-  Milan 🇮🇹
+SUMMARY:VÉLEZ | อินเตอร์คอนติเนนทัล
+ คัพ | รอบชิงชนะเลิศ | ✈️ | AC Milan 
+ 🇮🇹
 DESCRIPTION:เริ่มแข่ง: 11:15 (Europe/Madrid) · ฟีฟ
  ่า อินเตอร์คอนติเนนทัลคัพ\
  nสนาม: National Stadium\, Tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:intercontinental-19941201-ac-milan-velez-sarsfield@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:19941201T101500Z
 DTEND:19941201T120000Z
 SUMMARY:AC Milan 0-2 Vélez Sarsfield
@@ -32,7 +32,7 @@ LOCATION:National Stadium\, Tokyo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110215-velez-sarsfield-caracas-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110215
 DTEND;VALUE=DATE:20110216
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Caracas 🇻🇪
@@ -41,7 +41,7 @@ DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110215-velez-sarsfield-caracas@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110215T223000Z
 DTEND:20110216T001500Z
 SUMMARY:Vélez Sarsfield 3-0 Caracas
@@ -50,7 +50,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110304-velez-sarsfield-universidad-catolica@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110303T231500Z
 DTEND:20110304T010000Z
 SUMMARY:Vélez Sarsfield 3-4 Universidad Católica
@@ -59,7 +59,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110304-velez-sarsfield-universidad-catolica-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110304
 DTEND;VALUE=DATE:20110305
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Universidad Católica
@@ -68,7 +68,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110310-union-espanola-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110310
 DTEND;VALUE=DATE:20110311
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Unión Española
@@ -77,7 +77,7 @@ DESCRIPTION:เริ่มแข่ง: 23:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110310-union-espanola-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110310T221500Z
 DTEND:20110311T000000Z
 SUMMARY:Unión Española 2-1 Vélez Sarsfield
@@ -86,7 +86,7 @@ LOCATION:Estadio Santa Laura\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110325-velez-sarsfield-union-espanola-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110325
 DTEND;VALUE=DATE:20110326
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Unión Española
@@ -95,7 +95,7 @@ DESCRIPTION:เริ่มแข่ง: 01:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110325-velez-sarsfield-union-espanola@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110325T004500Z
 DTEND:20110325T023000Z
 SUMMARY:Vélez Sarsfield 2-1 Unión Española
@@ -104,7 +104,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110408-universidad-catolica-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110408
 DTEND;VALUE=DATE:20110409
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Universidad Católica
@@ -113,7 +113,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110408-universidad-catolica-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110408T003000Z
 DTEND:20110408T021500Z
 SUMMARY:Universidad Católica 0-0 Vélez Sarsfield
@@ -122,7 +122,7 @@ LOCATION:Estadio San Carlos de Apoquindo\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110415-caracas-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110414T233000Z
 DTEND:20110415T011500Z
 SUMMARY:Caracas 0-3 Vélez Sarsfield
@@ -131,7 +131,7 @@ LOCATION:Estadio Olímpico de la UCV\, Caracas
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110415-caracas-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110415
 DTEND;VALUE=DATE:20110416
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Caracas 🇻🇪
@@ -140,7 +140,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110427-velez-sarsfield-ldu-quito-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110427
 DTEND;VALUE=DATE:20110428
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | LDU Quit
@@ -150,7 +150,7 @@ DESCRIPTION:เริ่มแข่ง: 02:50 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110427-velez-sarsfield-ldu-quito@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110427T005000Z
 DTEND:20110427T023500Z
 SUMMARY:Vélez Sarsfield 3-0 LDU Quito
@@ -159,7 +159,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110506-ldu-quito-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110506
 DTEND;VALUE=DATE:20110507
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | LDU Quito
@@ -169,7 +169,7 @@ DESCRIPTION:เริ่มแข่ง: 03:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110506-ldu-quito-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110506T014500Z
 DTEND:20110506T033000Z
 SUMMARY:LDU Quito 0-2 Vélez Sarsfield
@@ -178,7 +178,7 @@ LOCATION:Estadio Casa Blanca\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110513-velez-sarsfield-libertad@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110512T231500Z
 DTEND:20110513T010000Z
 SUMMARY:Vélez Sarsfield 3-0 Libertad
@@ -187,7 +187,7 @@ LOCATION:Estadio Alberto J. Armando\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110513-velez-sarsfield-libertad-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110513
 DTEND;VALUE=DATE:20110514
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -197,7 +197,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110519-libertad-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110518T223000Z
 DTEND:20110519T001500Z
 SUMMARY:Libertad 2-4 Vélez Sarsfield
@@ -206,7 +206,7 @@ LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110519-libertad-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110519
 DTEND;VALUE=DATE:20110520
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -216,7 +216,7 @@ DESCRIPTION:เริ่มแข่ง: 00:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110527-penarol-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110527
 DTEND;VALUE=DATE:20110528
 SUMMARY:VÉLEZ | Libertadores | รอบรองชนะเลิศ | 
@@ -226,7 +226,7 @@ DESCRIPTION:เริ่มแข่ง: 02:50 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110527-penarol-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110527T005000Z
 DTEND:20110527T023500Z
 SUMMARY:Peñarol 1-0 Vélez Sarsfield
@@ -235,7 +235,7 @@ LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110603-velez-sarsfield-penarol-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110603
 DTEND;VALUE=DATE:20110604
 SUMMARY:VÉLEZ | Libertadores | รอบรองชนะเลิศ | 
@@ -245,7 +245,7 @@ DESCRIPTION:เริ่มแข่ง: 02:50 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20110603-velez-sarsfield-penarol@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110603T005000Z
 DTEND:20110603T023500Z
 SUMMARY:Vélez Sarsfield 2-1 Peñarol
@@ -254,7 +254,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110902-argentinos-juniors-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110901T231500Z
 DTEND:20110902T010000Z
 SUMMARY:Argentinos Juniors 0-0 Vélez Sarsfield
@@ -263,7 +263,7 @@ LOCATION:Estadio Diego Armando Maradona\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110902-argentinos-juniors-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110902
 DTEND;VALUE=DATE:20110903
 SUMMARY:VÉLEZ | Sudamericana | Second stage | ✈️ | Argentinos Juniors
@@ -272,7 +272,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110909-velez-sarsfield-argentinos-juniors@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20110908T221500Z
 DTEND:20110909T000000Z
 SUMMARY:Vélez Sarsfield 4-0 Argentinos Juniors
@@ -281,7 +281,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20110909-velez-sarsfield-argentinos-juniors-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20110909
 DTEND;VALUE=DATE:20110910
 SUMMARY:VÉLEZ | Sudamericana | Second stage | 🏟️ | Argentinos Juniors
@@ -290,7 +290,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111006-universidad-catolica-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111005T221500Z
 DTEND:20111006T000000Z
 SUMMARY:Universidad Católica 0-2 Vélez Sarsfield
@@ -299,7 +299,7 @@ LOCATION:Estadio San Carlos de Apoquindo\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111006-universidad-catolica-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111006
 DTEND;VALUE=DATE:20111007
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | ✈️ | Universid
@@ -309,7 +309,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111021-velez-sarsfield-universidad-catolica@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111020T221500Z
 DTEND:20111021T000000Z
 SUMMARY:Vélez Sarsfield 1-1 Universidad Católica
@@ -318,7 +318,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111021-velez-sarsfield-universidad-catolica-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111021
 DTEND;VALUE=DATE:20111022
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | 🏟️ | Universi
@@ -328,7 +328,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111102-santa-fe-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111102
 DTEND;VALUE=DATE:20111103
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -338,7 +338,7 @@ DESCRIPTION:เริ่มแข่ง: 02:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111102-santa-fe-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111102T011500Z
 DTEND:20111102T030000Z
 SUMMARY:Santa Fe 1-1 Vélez Sarsfield
@@ -347,7 +347,7 @@ LOCATION:Estadio Nemesio Camacho "El Campín"\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111111-velez-sarsfield-santa-fe-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111111
 DTEND;VALUE=DATE:20111112
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -357,7 +357,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111111-velez-sarsfield-santa-fe@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111111T001500Z
 DTEND:20111111T020000Z
 SUMMARY:Vélez Sarsfield 3-2 Santa Fe
@@ -366,7 +366,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111125-ldu-quito-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111125
 DTEND;VALUE=DATE:20111126
 SUMMARY:VÉLEZ | Sudamericana | รอบรองชนะเลิศ | 
@@ -376,7 +376,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111125-ldu-quito-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111125T001500Z
 DTEND:20111125T020000Z
 SUMMARY:LDU Quito 2-0 Vélez Sarsfield
@@ -385,7 +385,7 @@ LOCATION:Estadio Casa Blanca\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111130-velez-sarsfield-ldu-quito-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20111130
 DTEND;VALUE=DATE:20111201
 SUMMARY:VÉLEZ | Sudamericana | รอบรองชนะเลิศ | 
@@ -395,7 +395,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20111130-velez-sarsfield-ldu-quito@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20111130T001500Z
 DTEND:20111130T020000Z
 SUMMARY:Vélez Sarsfield 0-1 LDU Quito
@@ -404,7 +404,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120207-defensor-sporting-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120207
 DTEND;VALUE=DATE:20120208
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | ✈️ | Defensor Sporting
@@ -413,7 +413,7 @@ DESCRIPTION:เริ่มแข่ง: 22:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120207-defensor-sporting-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120207T214500Z
 DTEND:20120207T233000Z
 SUMMARY:Defensor Sporting 0-3 Vélez Sarsfield
@@ -422,7 +422,7 @@ LOCATION:Estadio Luis Franzini\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120223-velez-sarsfield-guadalajara-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120223
 DTEND;VALUE=DATE:20120224
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | 🏟️ | Guadalajara
@@ -431,7 +431,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120223-velez-sarsfield-guadalajara@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120223T010000Z
 DTEND:20120223T024500Z
 SUMMARY:Vélez Sarsfield 3-0 Guadalajara
@@ -440,7 +440,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120307-deportivo-quito-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120307
 DTEND;VALUE=DATE:20120308
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | ✈️ | Deportivo Quito
@@ -449,7 +449,7 @@ DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120307-deportivo-quito-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120307T224500Z
 DTEND:20120308T003000Z
 SUMMARY:Deportivo Quito 3-0 Vélez Sarsfield
@@ -458,7 +458,7 @@ LOCATION:Estadio Olímpico Atahualpa\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120322-velez-sarsfield-deportivo-quito-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120322
 DTEND;VALUE=DATE:20120323
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | 🏟️ | Deportivo Quito
@@ -467,7 +467,7 @@ DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120322-velez-sarsfield-deportivo-quito@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120322T224500Z
 DTEND:20120323T003000Z
 SUMMARY:Vélez Sarsfield 1-0 Deportivo Quito
@@ -476,7 +476,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120412-guadalajara-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120411T224500Z
 DTEND:20120412T003000Z
 SUMMARY:Guadalajara 0-2 Vélez Sarsfield
@@ -485,7 +485,7 @@ LOCATION:Estadio Omnilife\, Zapopan
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120412-guadalajara-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120412
 DTEND;VALUE=DATE:20120413
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | ✈️ | Guadalajara
@@ -494,7 +494,7 @@ DESCRIPTION:เริ่มแข่ง: 00:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120418-velez-sarsfield-defensor-sporting@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120417T231500Z
 DTEND:20120418T010000Z
 SUMMARY:Vélez Sarsfield 1-3 Defensor Sporting
@@ -503,7 +503,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120418-velez-sarsfield-defensor-sporting-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120418
 DTEND;VALUE=DATE:20120419
 SUMMARY:VÉLEZ | Libertadores | Grup 7 | 🏟️ | Defensor Sporting
@@ -512,7 +512,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120502-atletico-nacional-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120502
 DTEND;VALUE=DATE:20120503
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | Atlético
@@ -522,7 +522,7 @@ DESCRIPTION:เริ่มแข่ง: 02:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120502-atletico-nacional-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120502T001500Z
 DTEND:20120502T020000Z
 SUMMARY:Atlético Nacional 0-1 Vélez Sarsfield
@@ -531,7 +531,7 @@ LOCATION:Estadio Atanasio Girardot\, Medellín
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120509-velez-sarsfield-atletico-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120508T230000Z
 DTEND:20120509T004500Z
 SUMMARY:Vélez Sarsfield 1-1 Atlético Nacional
@@ -540,7 +540,7 @@ LOCATION:José Amalfitani Stadium\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120509-velez-sarsfield-atletico-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120509
 DTEND;VALUE=DATE:20120510
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | Atlétic
@@ -550,7 +550,7 @@ DESCRIPTION:เริ่มแข่ง: 01:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120518-velez-sarsfield-santos-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120518
 DTEND;VALUE=DATE:20120519
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -560,7 +560,7 @@ DESCRIPTION:เริ่มแข่ง: 03:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120518-velez-sarsfield-santos@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120518T010000Z
 DTEND:20120518T024500Z
 SUMMARY:Vélez Sarsfield 1-0 Santos
@@ -569,7 +569,7 @@ LOCATION:José Amalfitani Stadium\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120525-santos-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20120524T230000Z
 DTEND:20120525T004500Z
 SUMMARY:Santos 1-0 Vélez Sarsfield
@@ -578,7 +578,7 @@ LOCATION:Estádio Urbano Caldeira (Vila Belmiro)\, Santos
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20120525-santos-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20120525
 DTEND;VALUE=DATE:20120526
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -588,7 +588,7 @@ DESCRIPTION:เริ่มแข่ง: 01:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130213-emelec-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130213
 DTEND;VALUE=DATE:20130214
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Emelec
@@ -597,7 +597,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130213-emelec-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130213T003000Z
 DTEND:20130213T021500Z
 SUMMARY:Emelec 1-0 Vélez Sarsfield
@@ -606,7 +606,7 @@ LOCATION:Estadio George Capwell\, Guayaquil
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130220-velez-sarsfield-deportes-iquique-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130220
 DTEND;VALUE=DATE:20130221
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Deportes Iquique
@@ -615,7 +615,7 @@ DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130220-velez-sarsfield-deportes-iquique@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130220T224500Z
 DTEND:20130221T003000Z
 SUMMARY:Vélez Sarsfield 3-0 Deportes Iquique
@@ -624,7 +624,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130226-penarol-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130226
 DTEND;VALUE=DATE:20130227
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Peñarol
@@ -633,7 +633,7 @@ DESCRIPTION:เริ่มแข่ง: 23:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130226-penarol-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130226T223000Z
 DTEND:20130227T001500Z
 SUMMARY:Peñarol 0-1 Vélez Sarsfield
@@ -642,7 +642,7 @@ LOCATION:Estadio Centenario\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130312-velez-sarsfield-penarol-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130312
 DTEND;VALUE=DATE:20130313
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Peñarol
@@ -651,7 +651,7 @@ DESCRIPTION:เริ่มแข่ง: 23:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130312-velez-sarsfield-penarol@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130312T221500Z
 DTEND:20130313T000000Z
 SUMMARY:Vélez Sarsfield 3-1 Peñarol
@@ -660,7 +660,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130403-deportes-iquique-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130402T221500Z
 DTEND:20130403T000000Z
 SUMMARY:Deportes Iquique 1-3 Vélez Sarsfield
@@ -669,7 +669,7 @@ LOCATION:Estadio Tierra de Campeones\, Iquique
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130403-deportes-iquique-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130403
 DTEND;VALUE=DATE:20130404
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | ✈️ | Deportes Iquique
@@ -678,7 +678,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130410-velez-sarsfield-emelec@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130409T221500Z
 DTEND:20130410T000000Z
 SUMMARY:Vélez Sarsfield 0-0 Emelec
@@ -687,7 +687,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130410-velez-sarsfield-emelec-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130410
 DTEND;VALUE=DATE:20130411
 SUMMARY:VÉLEZ | Libertadores | Grup 4 | 🏟️ | Emelec
@@ -696,7 +696,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130425-newell-s-old-boys-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130425
 DTEND;VALUE=DATE:20130426
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | Newell's 
@@ -706,7 +706,7 @@ DESCRIPTION:เริ่มแข่ง: 02:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130425-newell-s-old-boys-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130425T001500Z
 DTEND:20130425T020000Z
 SUMMARY:Newell's Old Boys 0-1 Vélez Sarsfield
@@ -715,7 +715,7 @@ LOCATION:Estadio Marcelo Bielsa\, Rosario
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130516-velez-sarsfield-newell-s-old-boys@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130515T221500Z
 DTEND:20130516T000000Z
 SUMMARY:Vélez Sarsfield 1-2 Newell's Old Boys
@@ -724,7 +724,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20130516-velez-sarsfield-newell-s-old-boys-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130516
 DTEND;VALUE=DATE:20130517
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | Newell's
@@ -734,7 +734,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130814-belgrano-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130814
 DTEND;VALUE=DATE:20130815
 SUMMARY:VÉLEZ | Sudamericana | Second stage | ✈️ | Belgrano 🇦🇷
@@ -743,7 +743,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130814-belgrano-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130814T003000Z
 DTEND:20130814T021500Z
 SUMMARY:Belgrano 1-0 Vélez Sarsfield
@@ -752,7 +752,7 @@ LOCATION:Estadio Julio César Villagra\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130830-velez-sarsfield-belgrano-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130830
 DTEND;VALUE=DATE:20130831
 SUMMARY:VÉLEZ | Sudamericana | Second stage | 🏟️ | Belgrano 🇦🇷
@@ -761,7 +761,7 @@ DESCRIPTION:เริ่มแข่ง: 02:50 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130830-velez-sarsfield-belgrano@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130830T005000Z
 DTEND:20130830T023500Z
 SUMMARY:Vélez Sarsfield 2-0 Belgrano
@@ -770,7 +770,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130919-la-equidad-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20130919
 DTEND;VALUE=DATE:20130920
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | ✈️ | La Equida
@@ -780,7 +780,7 @@ DESCRIPTION:เริ่มแข่ง: 03:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20130919-la-equidad-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20130919T013000Z
 DTEND:20130919T031500Z
 SUMMARY:La Equidad 1-2 Vélez Sarsfield
@@ -789,7 +789,7 @@ LOCATION:Estadio Metropolitano de Techo\, Bogotá
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131003-velez-sarsfield-la-equidad-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131003
 DTEND;VALUE=DATE:20131004
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | 🏟️ | La Equid
@@ -799,7 +799,7 @@ DESCRIPTION:เริ่มแข่ง: 02:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131003-velez-sarsfield-la-equidad@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20131003T001500Z
 DTEND:20131003T020000Z
 SUMMARY:Vélez Sarsfield 2-1 La Equidad
@@ -808,7 +808,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131031-ponte-preta-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131031
 DTEND;VALUE=DATE:20131101
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -818,7 +818,7 @@ DESCRIPTION:เริ่มแข่ง: 23:15 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131031-ponte-preta-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20131031T221500Z
 DTEND:20131101T000000Z
 SUMMARY:Ponte Preta 0-0 Vélez Sarsfield
@@ -827,7 +827,7 @@ LOCATION:Estádio Moisés Lucarelli\, Campinas
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131107-velez-sarsfield-ponte-preta-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20131107
 DTEND;VALUE=DATE:20131108
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -837,7 +837,7 @@ DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20131107-velez-sarsfield-ponte-preta@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20131107T224500Z
 DTEND:20131108T003000Z
 SUMMARY:Vélez Sarsfield 0-2 Ponte Preta
@@ -846,7 +846,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140212-universitario-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140212
 DTEND;VALUE=DATE:20140213
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | ✈️ | Universitario 🇵🇪
@@ -855,7 +855,7 @@ DESCRIPTION:เริ่มแข่ง: 03:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140212-universitario-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140212T023000Z
 DTEND:20140212T041500Z
 SUMMARY:Universitario 0-1 Vélez Sarsfield
@@ -864,7 +864,7 @@ LOCATION:Estadio Monumental "U"\, Lima
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140225-velez-sarsfield-athletico-paranaense-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140225
 DTEND;VALUE=DATE:20140226
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | 🏟️ | Athletico Paranaense
@@ -873,7 +873,7 @@ DESCRIPTION:เริ่มแข่ง: 23:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140225-velez-sarsfield-athletico-paranaense@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140225T224500Z
 DTEND:20140226T003000Z
 SUMMARY:Vélez Sarsfield 2-0 Athletico Paranaense
@@ -882,7 +882,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140312-the-strongest-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140312
 DTEND;VALUE=DATE:20140313
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | ✈️ | The Strongest
@@ -891,7 +891,7 @@ DESCRIPTION:เริ่มแข่ง: 01:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140312-the-strongest-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140312T001500Z
 DTEND:20140312T020000Z
 SUMMARY:The Strongest 2-0 Vélez Sarsfield
@@ -900,7 +900,7 @@ LOCATION:Estadio Hernando Siles\, La Paz
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140319-velez-sarsfield-the-strongest-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140319
 DTEND;VALUE=DATE:20140320
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | 🏟️ | The Strongest
@@ -909,7 +909,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140319-velez-sarsfield-the-strongest@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140319T010000Z
 DTEND:20140319T024500Z
 SUMMARY:Vélez Sarsfield 2-0 The Strongest
@@ -918,7 +918,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140327-athletico-paranaense-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140327
 DTEND;VALUE=DATE:20140328
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | ✈️ | Athletico Paranaense
@@ -927,7 +927,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140327-athletico-paranaense-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140327T010000Z
 DTEND:20140327T024500Z
 SUMMARY:Athletico Paranaense 1-3 Vélez Sarsfield
@@ -936,7 +936,7 @@ LOCATION:Estádio Vila Capanema\, Curitiba
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140409-velez-sarsfield-universitario@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140408T224500Z
 DTEND:20140409T003000Z
 SUMMARY:Vélez Sarsfield 1-0 Universitario
@@ -945,7 +945,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140409-velez-sarsfield-universitario-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140409
 DTEND;VALUE=DATE:20140410
 SUMMARY:VÉLEZ | Libertadores | Grup 1 | 🏟️ | Universitario 🇵🇪
@@ -954,7 +954,7 @@ DESCRIPTION:เริ่มแข่ง: 00:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140424-nacional-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140423T224500Z
 DTEND:20140424T003000Z
 SUMMARY:Nacional 1-0 Vélez Sarsfield
@@ -963,7 +963,7 @@ LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140424-nacional-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140424
 DTEND;VALUE=DATE:20140425
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | Nacional 
@@ -973,7 +973,7 @@ DESCRIPTION:เริ่มแข่ง: 00:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140430-velez-sarsfield-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140430
 DTEND;VALUE=DATE:20140501
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | Nacional
@@ -983,7 +983,7 @@ DESCRIPTION:เริ่มแข่ง: 02:45 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20140430-velez-sarsfield-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140430T004500Z
 DTEND:20140430T023000Z
 SUMMARY:Vélez Sarsfield 2-2 Nacional
@@ -992,7 +992,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140725-velez-sarsfield-estudiantes-ba@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20140724T221500Z
 DTEND:20140725T000000Z
 SUMMARY:Vélez Sársfield 0-2 Estudiantes (BA)
@@ -1001,7 +1001,7 @@ LOCATION:Estadio Ciudad de Lanús\, Lanús\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20140725-velez-sarsfield-estudiantes-ba-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20140725
 DTEND;VALUE=DATE:20140726
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1012,7 +1012,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150422-velez-sarsfield-la-emilia-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150422
 DTEND;VALUE=DATE:20150423
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1023,7 +1023,7 @@ DESCRIPTION:เริ่มแข่ง: 20:00 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150422-velez-sarsfield-la-emilia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150422T180000Z
 DTEND:20150422T194500Z
 SUMMARY:Vélez Sársfield 3-0 La Emilia
@@ -1032,7 +1032,7 @@ LOCATION:Estadio Florencio Sola\, Banfield\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150812-acassuso-velez-sarsfield-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150812
 DTEND;VALUE=DATE:20150813
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1043,7 +1043,7 @@ DESCRIPTION:เริ่มแข่ง: 22:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150812-acassuso-velez-sarsfield@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150812T203000Z
 DTEND:20150812T221500Z
 SUMMARY:Acassuso 0-3 Vélez Sársfield
@@ -1053,7 +1053,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150902-gimnasia-y-esgrima-lp-velez-sarsfield-dia@sportc
  al
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150902
 DTEND;VALUE=DATE:20150903
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1064,7 +1064,7 @@ DESCRIPTION:เริ่มแข่ง: 21:30 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150902-gimnasia-y-esgrima-lp-velez-sarsfield@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150902T193000Z
 DTEND:20150902T211500Z
 SUMMARY:Gimnasia y Esgrima (LP) 0-1 Vélez Sársfield
@@ -1073,7 +1073,7 @@ LOCATION:Estadio Presidente Perón\, Córdoba\, Pcia. de Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150910-lanus-velez-sarsfield@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20150909T220000Z
 DTEND:20150909T234500Z
 SUMMARY:Lanús 1-1 Vélez Sársfield
@@ -1083,7 +1083,7 @@ LOCATION:Estadio Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20150910-lanus-velez-sarsfield-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20150910
 DTEND;VALUE=DATE:20150911
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1095,7 +1095,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160512-velez-sarsfield-sportivo-barracas-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160512
 DTEND;VALUE=DATE:20160513
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1106,7 +1106,7 @@ DESCRIPTION:เริ่มแข่ง: 02:10 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160512-velez-sarsfield-sportivo-barracas@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160512T001000Z
 DTEND:20160512T015500Z
 SUMMARY:Vélez Sársfield 1-0 Sportivo Barracas
@@ -1115,7 +1115,7 @@ LOCATION:Estadio Antonio Romero\, Formosa\, Pcia. de Formosa
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160816-juventud-unida-g-velez-sarsfield-dia@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20160816
 DTEND;VALUE=DATE:20160817
 SUMMARY:VÉLEZ SÁRSFIELD | โกปา อาร์เจนตินา 
@@ -1126,7 +1126,7 @@ DESCRIPTION:เริ่มแข่ง: 23:10 (Europe/Madrid) · โกป
 END:VEVENT
 BEGIN:VEVENT
 UID:copaargentina-20160816-juventud-unida-g-velez-sarsfield@sportcal
-DTSTAMP:20261217T075950Z
+DTSTAMP:20261218T081318Z
 DTSTART:20160816T211000Z
 DTEND:20160816T225500Z
 SUMMARY:Juventud Unida (G) 1-1 Vélez Sársfield
@@ -1136,7 +1136,7 @@ LOCATION:Estadio Julio Humberto Grondona\, Sarandí\, Pcia. de Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200205-velez-sarsfield-aucas-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200205
 DTEND;VALUE=DATE:20200206
 SUMMARY:VÉLEZ | Sudamericana | First stage | 🏟️ | Aucas
@@ -1145,7 +1145,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200205-velez-sarsfield-aucas@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200205T003000Z
 DTEND:20200205T021500Z
 SUMMARY:Vélez Sarsfield 1-0 Aucas
@@ -1154,7 +1154,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200219-aucas-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200219
 DTEND;VALUE=DATE:20200220
 SUMMARY:VÉLEZ | Sudamericana | First stage | ✈️ | Aucas
@@ -1163,7 +1163,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20200219-aucas-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20200219T003000Z
 DTEND:20200219T021500Z
 SUMMARY:Aucas 2-1 Vélez Sarsfield
@@ -1172,7 +1172,7 @@ LOCATION:Estadio Gonzalo Pozo Ripalda\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201029-velez-sarsfield-penarol-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201029
 DTEND;VALUE=DATE:20201030
 SUMMARY:VÉLEZ | Sudamericana | Second stage | 🏟️ | Peñarol
@@ -1181,7 +1181,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201029-velez-sarsfield-penarol@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201029T003000Z
 DTEND:20201029T021500Z
 SUMMARY:Vélez Sarsfield 0-0 Peñarol
@@ -1190,7 +1190,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201105-penarol-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201105
 DTEND;VALUE=DATE:20201106
 SUMMARY:VÉLEZ | Sudamericana | Second stage | ✈️ | Peñarol
@@ -1199,7 +1199,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201105-penarol-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201105T003000Z
 DTEND:20201105T021500Z
 SUMMARY:Peñarol 1-1 Vélez Sarsfield
@@ -1208,7 +1208,7 @@ LOCATION:Estadio Campeón del Siglo\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201125-velez-sarsfield-deportivo-cali-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201125
 DTEND;VALUE=DATE:20201126
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | 🏟️ | Deportiv
@@ -1218,7 +1218,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201125-velez-sarsfield-deportivo-cali@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201125T003000Z
 DTEND:20201125T021500Z
 SUMMARY:Vélez Sarsfield 2-0 Deportivo Cali
@@ -1227,7 +1227,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201202-deportivo-cali-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201202
 DTEND;VALUE=DATE:20201203
 SUMMARY:VÉLEZ | Sudamericana | รอบ 16 ทีม | ✈️ | Deportivo
@@ -1237,7 +1237,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201202-deportivo-cali-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201202T003000Z
 DTEND:20201202T021500Z
 SUMMARY:Deportivo Cali 1-5 Vélez Sarsfield
@@ -1246,7 +1246,7 @@ LOCATION:Estadio Deportivo Cali\, Palmira
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201209-velez-sarsfield-universidad-catolica-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201209
 DTEND;VALUE=DATE:20201210
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -1256,7 +1256,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201209-velez-sarsfield-universidad-catolica@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201209T003000Z
 DTEND:20201209T021500Z
 SUMMARY:Vélez Sarsfield 1-2 Universidad Católica
@@ -1265,7 +1265,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201216-universidad-catolica-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20201216
 DTEND;VALUE=DATE:20201217
 SUMMARY:VÉLEZ | Sudamericana | รอบก่อนรองชนะเ
@@ -1275,7 +1275,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20201216-universidad-catolica-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20201216T003000Z
 DTEND:20201216T021500Z
 SUMMARY:Universidad Católica 1-3 Vélez Sarsfield
@@ -1284,7 +1284,7 @@ LOCATION:Estadio San Carlos de Apoquindo\, Santiago
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20210107-velez-sarsfield-lanus-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210107
 DTEND;VALUE=DATE:20210108
 SUMMARY:VÉLEZ | Sudamericana | รอบรองชนะเลิศ | 
@@ -1294,7 +1294,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20210107-velez-sarsfield-lanus@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210107T003000Z
 DTEND:20210107T021500Z
 SUMMARY:Vélez Sarsfield 0-1 Lanús
@@ -1303,7 +1303,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20210114-lanus-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210114
 DTEND;VALUE=DATE:20210115
 SUMMARY:VÉLEZ | Sudamericana | รอบรองชนะเลิศ | 
@@ -1313,7 +1313,7 @@ DESCRIPTION:เริ่มแข่ง: 01:30 (Europe/Madrid) · Copa Suda
 END:VEVENT
 BEGIN:VEVENT
 UID:sudamericana-20210114-lanus-velez-sarsfield@sportcal
-DTSTAMP:20261218T031804Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210114T003000Z
 DTEND:20210114T021500Z
 SUMMARY:Lanús 3-0 Vélez Sarsfield
@@ -1322,7 +1322,7 @@ LOCATION:Estadio Ciudad de Lanús\, Lanús
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210421-velez-sarsfield-flamengo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210421
 DTEND;VALUE=DATE:20210422
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | 🏟️ | Flamengo
@@ -1331,7 +1331,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210421-velez-sarsfield-flamengo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210421T003000Z
 DTEND:20210421T021500Z
 SUMMARY:Vélez Sarsfield 2-3 Flamengo
@@ -1340,7 +1340,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210428-ldu-quito-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210427T221500Z
 DTEND:20210428T000000Z
 SUMMARY:LDU Quito 3-1 Vélez Sarsfield
@@ -1349,7 +1349,7 @@ LOCATION:Estadio Rodrigo Paz Delgado\, Quito
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210428-ldu-quito-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210428
 DTEND;VALUE=DATE:20210429
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | ✈️ | LDU Quito 🇪
@@ -1359,7 +1359,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210505-union-la-calera-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210504T221500Z
 DTEND:20210505T000000Z
 SUMMARY:Unión La Calera 0-2 Vélez Sarsfield
@@ -1368,7 +1368,7 @@ LOCATION:Estadio Municipal Nicolás Chahuán Nazar\, La Calera
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210505-union-la-calera-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210505
 DTEND;VALUE=DATE:20210506
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | ✈️ | Unión La Cale
@@ -1379,7 +1379,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210514-velez-sarsfield-ldu-quito@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210513T220000Z
 DTEND:20210513T234500Z
 SUMMARY:Vélez Sarsfield 3-1 LDU Quito
@@ -1388,7 +1388,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210514-velez-sarsfield-ldu-quito-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210514
 DTEND;VALUE=DATE:20210515
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | 🏟️ | LDU Quito 
@@ -1398,7 +1398,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210520-velez-sarsfield-union-la-calera@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210519T220000Z
 DTEND:20210519T234500Z
 SUMMARY:Vélez Sarsfield 2-1 Unión La Calera
@@ -1407,7 +1407,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210520-velez-sarsfield-union-la-calera-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210520
 DTEND;VALUE=DATE:20210521
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | 🏟️ | Unión La Cal
@@ -1417,7 +1417,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210528-flamengo-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210528
 DTEND;VALUE=DATE:20210529
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม G | ✈️ | Flamengo
@@ -1426,7 +1426,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210528-flamengo-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210528T000000Z
 DTEND:20210528T014500Z
 SUMMARY:Flamengo 0-0 Vélez Sarsfield
@@ -1435,7 +1435,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210715-velez-sarsfield-barcelona-sc@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210714T221500Z
 DTEND:20210715T000000Z
 SUMMARY:Vélez Sarsfield 1-0 Barcelona SC
@@ -1444,7 +1444,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210715-velez-sarsfield-barcelona-sc-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210715
 DTEND;VALUE=DATE:20210716
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | Barcelon
@@ -1454,7 +1454,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210722-barcelona-sc-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20210721T221500Z
 DTEND:20210722T000000Z
 SUMMARY:Barcelona SC 3-1 Vélez Sarsfield
@@ -1463,7 +1463,7 @@ LOCATION:Estadio Monumental Isidro Romero Carbo\, Guayaquil
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20210722-barcelona-sc-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20210722
 DTEND;VALUE=DATE:20210723
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | Barcelona
@@ -1473,7 +1473,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220408-estudiantes-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220408
 DTEND;VALUE=DATE:20220409
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | ✈️ | Estudiantes
@@ -1482,7 +1482,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220408-estudiantes-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220408T000000Z
 DTEND:20220408T014500Z
 SUMMARY:Estudiantes 4-1 Vélez Sarsfield
@@ -1491,7 +1491,7 @@ LOCATION:Estadio Jorge Luis Hirschi\, La Plata
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220415-velez-sarsfield-red-bull-bragantino-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220415
 DTEND;VALUE=DATE:20220416
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | 🏟️ | Red Bull Brag
@@ -1501,7 +1501,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220415-velez-sarsfield-red-bull-bragantino@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220415T000000Z
 DTEND:20220415T014500Z
 SUMMARY:Vélez Sarsfield 2-2 Red Bull Bragantino
@@ -1510,7 +1510,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220427-velez-sarsfield-nacional@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220426T221500Z
 DTEND:20220427T000000Z
 SUMMARY:Vélez Sarsfield 1-2 Nacional
@@ -1519,7 +1519,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220427-velez-sarsfield-nacional-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220427
 DTEND;VALUE=DATE:20220428
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | 🏟️ | Nacional 🇺
@@ -1529,7 +1529,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220506-red-bull-bragantino-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220506
 DTEND;VALUE=DATE:20220507
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | ✈️ | Red Bull Braga
@@ -1539,7 +1539,7 @@ DESCRIPTION:เริ่มแข่ง: 02:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220506-red-bull-bragantino-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220506T000000Z
 DTEND:20220506T014500Z
 SUMMARY:Red Bull Bragantino 1-1 Vélez Sarsfield
@@ -1548,7 +1548,7 @@ LOCATION:Estádio Nabi Abi Chedid\, Bragança Paulista
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220519-nacional-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220518T220000Z
 DTEND:20220518T234500Z
 SUMMARY:Nacional 2-3 Vélez Sarsfield
@@ -1557,7 +1557,7 @@ LOCATION:Estadio Gran Parque Central\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220519-nacional-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220519
 DTEND;VALUE=DATE:20220520
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | ✈️ | Nacional 🇺
@@ -1567,7 +1567,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220525-velez-sarsfield-estudiantes@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220524T221500Z
 DTEND:20220525T000000Z
 SUMMARY:Vélez Sarsfield 4-0 Estudiantes
@@ -1576,7 +1576,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220525-velez-sarsfield-estudiantes-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220525
 DTEND;VALUE=DATE:20220526
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม C | 🏟️ | Estudiantes
@@ -1585,7 +1585,7 @@ DESCRIPTION:เริ่มแข่ง: 00:15 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220630-velez-sarsfield-river-plate-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220630
 DTEND;VALUE=DATE:20220701
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | River Pl
@@ -1595,7 +1595,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220630-velez-sarsfield-river-plate@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220630T003000Z
 DTEND:20220630T021500Z
 SUMMARY:Vélez Sarsfield 1-0 River Plate
@@ -1604,7 +1604,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220707-river-plate-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220707
 DTEND;VALUE=DATE:20220708
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | River Pla
@@ -1615,7 +1615,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220707-river-plate-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220707T003000Z
 DTEND:20220707T021500Z
 SUMMARY:River Plate 0-0 Vélez Sarsfield
@@ -1624,7 +1624,7 @@ LOCATION:Estadio Monumental Antonio Vespucio Liberti\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220804-velez-sarsfield-talleres-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220804
 DTEND;VALUE=DATE:20220805
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -1634,7 +1634,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220804-velez-sarsfield-talleres@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220804T003000Z
 DTEND:20220804T021500Z
 SUMMARY:Vélez Sarsfield 3-2 Talleres
@@ -1643,7 +1643,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220811-talleres-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220811
 DTEND;VALUE=DATE:20220812
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -1653,7 +1653,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220811-talleres-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220811T003000Z
 DTEND:20220811T021500Z
 SUMMARY:Talleres 0-1 Vélez Sarsfield
@@ -1662,7 +1662,7 @@ LOCATION:Estadio Mario Alberto Kempes\, Córdoba
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220901-velez-sarsfield-flamengo-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220901
 DTEND;VALUE=DATE:20220902
 SUMMARY:VÉLEZ | Libertadores | รอบรองชนะเลิศ | 
@@ -1672,7 +1672,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220901-velez-sarsfield-flamengo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220901T003000Z
 DTEND:20220901T021500Z
 SUMMARY:Vélez Sarsfield 0-4 Flamengo
@@ -1681,7 +1681,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220908-flamengo-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20220908
 DTEND;VALUE=DATE:20220909
 SUMMARY:VÉLEZ | Libertadores | รอบรองชนะเลิศ | 
@@ -1691,7 +1691,7 @@ DESCRIPTION:เริ่มแข่ง: 02:30 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20220908-flamengo-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20220908T003000Z
 DTEND:20220908T021500Z
 SUMMARY:Flamengo 2-1 Vélez Sarsfield
@@ -1700,7 +1700,7 @@ LOCATION:Estádio do Maracanã\, Rio de Janeiro
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250403-velez-sarsfield-penarol@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250402T220000Z
 DTEND:20250402T234500Z
 SUMMARY:Vélez Sarsfield 2-1 Peñarol
@@ -1709,7 +1709,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250403-velez-sarsfield-penarol-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250403
 DTEND;VALUE=DATE:20250404
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | 🏟️ | Peñarol
@@ -1718,7 +1718,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250410-olimpia-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250409T220000Z
 DTEND:20250409T234500Z
 SUMMARY:Olimpia 0-4 Vélez Sarsfield
@@ -1727,7 +1727,7 @@ LOCATION:Estadio Defensores del Chaco\, Asunción
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250410-olimpia-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250410
 DTEND;VALUE=DATE:20250411
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | ✈️ | Olimpia 🇵
@@ -1737,7 +1737,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250424-san-antonio-bulo-bulo-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250423T220000Z
 DTEND:20250423T234500Z
 SUMMARY:San Antonio Bulo Bulo 2-1 Vélez Sarsfield
@@ -1747,7 +1747,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250424-san-antonio-bulo-bulo-velez-sarsfield-dia@sportca
  l
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250424
 DTEND;VALUE=DATE:20250425
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | ✈️ | San Antonio Bu
@@ -1757,7 +1757,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250509-velez-sarsfield-olimpia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250508T220000Z
 DTEND:20250508T234500Z
 SUMMARY:Vélez Sarsfield 1-1 Olimpia
@@ -1766,7 +1766,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250509-velez-sarsfield-olimpia-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250509
 DTEND;VALUE=DATE:20250510
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | 🏟️ | Olimpia 🇵
@@ -1776,7 +1776,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250515-velez-sarsfield-san-antonio-bulo-bulo@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250514T220000Z
 DTEND:20250514T234500Z
 SUMMARY:Vélez Sarsfield 3-0 San Antonio Bulo Bulo
@@ -1786,7 +1786,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250515-velez-sarsfield-san-antonio-bulo-bulo-dia@sportca
  l
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250515
 DTEND;VALUE=DATE:20250516
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | 🏟️ | San Antonio B
@@ -1796,7 +1796,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250530-penarol-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250529T220000Z
 DTEND:20250529T234500Z
 SUMMARY:Peñarol 0-0 Vélez Sarsfield
@@ -1805,7 +1805,7 @@ LOCATION:Estadio Campeón del Siglo\, Montevideo
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250530-penarol-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250530
 DTEND;VALUE=DATE:20250531
 SUMMARY:VÉLEZ | Libertadores | กลุ่ม H | ✈️ | Peñarol
@@ -1814,7 +1814,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250813-fortaleza-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250812T220000Z
 DTEND:20250812T234500Z
 SUMMARY:Fortaleza 0-0 Vélez Sarsfield
@@ -1823,7 +1823,7 @@ LOCATION:Castelão\, Fortaleza
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250813-fortaleza-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250813
 DTEND;VALUE=DATE:20250814
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | ✈️ | Fortaleza
@@ -1832,7 +1832,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250820-velez-sarsfield-fortaleza@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250819T220000Z
 DTEND:20250819T234500Z
 SUMMARY:Vélez Sarsfield 2-0 Fortaleza
@@ -1841,7 +1841,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250820-velez-sarsfield-fortaleza-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250820
 DTEND;VALUE=DATE:20250821
 SUMMARY:VÉLEZ | Libertadores | รอบ 16 ทีม | 🏟️ | Fortalez
@@ -1851,7 +1851,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250917-velez-sarsfield-racing@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250916T220000Z
 DTEND:20250916T234500Z
 SUMMARY:Vélez Sarsfield 0-1 Racing
@@ -1860,7 +1860,7 @@ LOCATION:Estadio José Amalfitani\, Buenos Aires
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250917-velez-sarsfield-racing-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250917
 DTEND;VALUE=DATE:20250918
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
@@ -1870,7 +1870,7 @@ DESCRIPTION:เริ่มแข่ง: 00:00 (Europe/Madrid) · Copa Libe
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250924-racing-velez-sarsfield@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART:20250923T220000Z
 DTEND:20250923T234500Z
 SUMMARY:Racing 1-0 Vélez Sarsfield
@@ -1879,7 +1879,7 @@ LOCATION:El Cilindro\, Avellaneda
 END:VEVENT
 BEGIN:VEVENT
 UID:libertadores-20250924-racing-velez-sarsfield-dia@sportcal
-DTSTAMP:20261218T031754Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250924
 DTEND;VALUE=DATE:20250925
 SUMMARY:VÉLEZ | Libertadores | รอบก่อนรองชนะเ
