@@ -4,8 +4,214 @@ PRODID:-//SportCal//Calendaris//CA
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Atlas · Totes les competicions
-X-WR-CALDESC:Totes les competicions: Champions Cup\, Leagues Cup.
-X-SPORTCAL-COMBINED:concacafcc,leaguescup
+X-WR-CALDESC:Totes les competicions: Champions Cup\, Copa Argentina\, Leagu
+ es Cup.
+X-SPORTCAL-COMBINED:concacafcc,copaargentina,leaguescup
+BEGIN:VEVENT
+UID:copaargentina-20110831-atlas-claypole-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110831
+DTEND;VALUE=DATE:20110901
+SUMMARY:ATLAS | 코파 아르헨티나 | 첫 번째 라운드 | 🏟️ | C
+ laypole 🇦🇷
+DESCRIPTION:킥오프: 20:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Estadio Ricardo Puga\, General Rodríguez\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20110831-atlas-claypole@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20110831T180000Z
+DTEND:20110831T194500Z
+SUMMARY:Atlas 0-0 Claypole
+DESCRIPTION:코파 아르헨티나\nClaypole won 5–4 on penalties.
+LOCATION:Estadio Ricardo Puga\, General Rodríguez\, Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-atlas-yupanqui-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:ATLAS | 코파 아르헨티나 | 첫 번째 라운드 | 🏟️ | Y
+ upanqui 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121031-atlas-yupanqui@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20121031
+DTEND;VALUE=DATE:20121101
+SUMMARY:Atlas 1-0 Yupanqui
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-brown-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:ATLAS | 코파 아르헨티나 | 두 번째 라운드 | ✈️ | Br
+ own 🇦🇷
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20121107-brown-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20121107
+DTEND;VALUE=DATE:20121108
+SUMMARY:Brown 3-2 Atlas
+DESCRIPTION:코파 아르헨티나
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-atlas-ituzaingo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:ATLAS | 코파 아르헨티나 | Metropolitan Initial Round I | 
+ 🏟️ | Ituzaingó 🇦🇷
+DESCRIPTION:코파 아르헨티나\n경기장: Ricardo Puga\, Gral. Rodríg
+ uez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131106-atlas-ituzaingo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20131106
+DTEND;VALUE=DATE:20131107
+SUMMARY:Atlas 0-0 Ituzaingó
+DESCRIPTION:코파 아르헨티나\nAtlas won 7–6 on penalties.
+LOCATION:Ricardo Puga\, Gral. Rodríguez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-atlas-defensores-unidos-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:ATLAS | 코파 아르헨티나 | Primera C/D Zone | 🏟️ | Defen
+ sores Unidos 🇦🇷
+DESCRIPTION:코파 아르헨티나\n경기장: Ricardo Puga\, Gral. Rodríg
+ uez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20131204-atlas-defensores-unidos@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20131204
+DTEND;VALUE=DATE:20131205
+SUMMARY:Atlas 0-2 Defensores Unidos
+DESCRIPTION:코파 아르헨티나
+LOCATION:Ricardo Puga\, Gral. Rodríguez\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141203-claypole-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20141203
+DTEND;VALUE=DATE:20141204
+SUMMARY:ATLAS | 코파 아르헨티나 | Round I | ✈️ | Claypole 🇦
+ 🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Rodolfo Capocasa\, Claypole\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20141203-claypole-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20141203T200000Z
+DTEND:20141203T214500Z
+SUMMARY:Claypole 0-3 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Rodolfo Capocasa\, Claypole\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150307-yupanqui-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150307
+DTEND;VALUE=DATE:20150308
+SUMMARY:ATLAS | 코파 아르헨티나 | Round II | ✈️ | Yupanqui 🇦
+ 🇷
+DESCRIPTION:킥오프: 21:00 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Juan Antonio Arias\, La Matanza\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150307-yupanqui-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150307T200000Z
+DTEND:20150307T214500Z
+SUMMARY:Yupanqui 1-2 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Juan Antonio Arias\, La Matanza\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150402-chacarita-juniors-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150402
+DTEND;VALUE=DATE:20150403
+SUMMARY:ATLAS | 코파 아르헨티나 | Metropolitan Final Stage | ✈️ 
+ | Chacarita Juniors 🇦🇷
+DESCRIPTION:킥오프: 21:30 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Chacarita Juniors\, Villa Maipú\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20150402-chacarita-juniors-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150402T193000Z
+DTEND:20150402T211500Z
+SUMMARY:Chacarita Juniors 1-0 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Chacarita Juniors\, Villa Maipú\, Greater Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160716-estudiantes-lp-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160716
+DTEND;VALUE=DATE:20160717
+SUMMARY:ATLAS | 코파 아르헨티나 | 64강전 | ✈️ | Estudiantes (L
+ P) 🇦🇷
+DESCRIPTION:킥오프: 22:10 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20160716-estudiantes-lp-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20160716T201000Z
+DTEND:20160716T215500Z
+SUMMARY:Estudiantes (LP) 3-0 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Estadio Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170816-river-plate-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170816
+DTEND;VALUE=DATE:20170817
+SUMMARY:ATLAS | 코파 아르헨티나 | 64강전 | ✈️ | River Plate 
+ 🇦🇷
+DESCRIPTION:킥오프: 02:10 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20170816-river-plate-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170816T001000Z
+DTEND:20170816T015500Z
+SUMMARY:River Plate 3-0 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Padre Ernesto Martearena\, Salta\, Pcia. de Salta
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190306-independiente-atlas-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20190306
+DTEND;VALUE=DATE:20190307
+SUMMARY:ATLAS | 코파 아르헨티나 | 64강전 | ✈️ | Independiente 
+ 🇦🇷
+DESCRIPTION:킥오프: 23:30 (Europe/Madrid) · 코파 아르헨티나\n경
+ 기장: Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:copaargentina-20190306-independiente-atlas@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20190306T223000Z
+DTEND:20190307T001500Z
+SUMMARY:Independiente 4-0 Atlas
+DESCRIPTION:코파 아르헨티나
+LOCATION:Florencio Sola\, Banfield\, Pcia. de Buenos Aires
+END:VEVENT
 BEGIN:VEVENT
 UID:concacafcc-20230309-olimpia-atlas-dia@sportcal
 DTSTAMP:20261218T015731Z
