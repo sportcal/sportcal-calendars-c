@@ -1,0 +1,751 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SportCal//Calendaris//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Náutico · Totes les competicions
+X-WR-CALDESC:Totes les competicions: Copa do Brasil\, Sudamericana.
+X-SPORTCAL-COMBINED:copadobrasil,sudamericana
+BEGIN:VEVENT
+UID:copadobrasil-20110223-trem-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | First phase - Grup 20 | 
+ ✈️ | Trem 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Municipa
+ l Glicério de Souza Marques (Glicerão)\, Macapá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110223-trem-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110223
+DTEND;VALUE=DATE:20110224
+SUMMARY:Trem 2-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Municipal Glicério de Souza Marques (Glicerão)\, Macap
+ á
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110303-nautico-trem-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110303
+DTEND;VALUE=DATE:20110304
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | First phase - Grup 20 | 
+ 🏟️ | Trem 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Eládio 
+ de Barros Carvalho (Aflitos)\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110303-nautico-trem@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110303
+DTEND;VALUE=DATE:20110304
+SUMMARY:Náutico 6-0 Trem
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Eládio de Barros Carvalho (Aflitos)\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110316-bangu-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Second phase - Grup 42 | 
+ ✈️ | Bangu 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Proletá
+ rio Guilherme da Silveira (Moça Bonita)\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110316-bangu-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110316
+DTEND;VALUE=DATE:20110317
+SUMMARY:Bangu 0-2 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Proletário Guilherme da Silveira (Moça Bonita)\, Rio de
+  Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110413-nautico-vasco-da-gama-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110413
+DTEND;VALUE=DATE:20110414
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | ラウンド16 - Grup 53 |
+  🏟️ | Vasco da Gama 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Eládio 
+ de Barros Carvalho (Aflitos)\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110413-nautico-vasco-da-gama@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110413
+DTEND;VALUE=DATE:20110414
+SUMMARY:Náutico 0-3 Vasco da Gama
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Eládio de Barros Carvalho (Aflitos)\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110427-vasco-da-gama-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110427
+DTEND;VALUE=DATE:20110428
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | ラウンド16 - Grup 53 |
+  ✈️ | Vasco da Gama 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio São Jan
+ uário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20110427-vasco-da-gama-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20110427
+DTEND;VALUE=DATE:20110428
+SUMMARY:Vasco da Gama 0-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio São Januário\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130411-crac-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130411
+DTEND;VALUE=DATE:20130412
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド - 第1戦
+  | ✈️ | CRAC 🇧🇷
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130411-crac-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20130411T010000Z
+DTEND:20130411T024500Z
+SUMMARY:CRAC 3-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Genervino da Fonseca\, Catalão
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130419-nautico-crac@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20130418T233000Z
+DTEND:20130419T011500Z
+SUMMARY:Náutico 1-1 CRAC
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20130419-nautico-crac-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20130419
+DTEND;VALUE=DATE:20130420
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド - 第2戦
+  | 🏟️ | CRAC 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130821-sport-recife-nautico@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130820T223000Z
+DTEND:20130821T001500Z
+SUMMARY:Sport Recife 2-0 Náutico
+DESCRIPTION:Copa Sudamericana
+LOCATION:Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130821-sport-recife-nautico-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130821
+DTEND;VALUE=DATE:20130822
+SUMMARY:NÁUTICO | Sudamericana | Second stage | ✈️ | Sport Recife
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · Copa Sudamericana\n
+ スタジアム: Estádio Ilha do Retiro\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130829-nautico-sport-recife-dia@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART;VALUE=DATE:20130829
+DTEND;VALUE=DATE:20130830
+SUMMARY:NÁUTICO | Sudamericana | Second stage | 🏟️ | Sport Recife
+DESCRIPTION:キックオフ: 02:50 (Europe/Madrid) · Copa Sudamericana\n
+ スタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:sudamericana-20130829-nautico-sport-recife@sportcal
+DTSTAMP:20261218T031804Z
+DTSTART:20130829T005000Z
+DTEND:20130829T023500Z
+SUMMARY:Náutico 2-0 Sport Recife
+DESCRIPTION:Copa Sudamericana
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140313-sergipe-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20140312T233000Z
+DTEND:20140313T011500Z
+SUMMARY:Sergipe 1-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Presidente Médici\, Itabaiana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140313-nautico-ponte-preta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Ponte Preta 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Raimundo Ribeiro\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140313-sergipe-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20140313
+DTEND;VALUE=DATE:20140314
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Sergipe 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Presidente Médici\, Itabaiana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140313-nautico-ponte-preta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20140313T003000Z
+DTEND:20140313T021500Z
+SUMMARY:Náutico 1-4 Ponte Preta
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Raimundo Ribeiro\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140410-nautico-sergipe@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20140409T223000Z
+DTEND:20140410T001500Z
+SUMMARY:Náutico 1-0 Sergipe
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140410-nautico-sergipe-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20140410
+DTEND;VALUE=DATE:20140411
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Sergipe 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140507-america-de-natal-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20140507
+DTEND;VALUE=DATE:20140508
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第2ラウンド | ✈️ 
+ | América de Natal 🇧🇷
+DESCRIPTION:キックオフ: 02:50 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena das Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140507-america-de-natal-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20140507T005000Z
+DTEND:20140507T023500Z
+SUMMARY:América de Natal 3-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena das Dunas\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140514-nautico-america-de-natal@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20140513T223000Z
+DTEND:20140514T001500Z
+SUMMARY:Náutico 2-0 América de Natal
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20140514-nautico-america-de-natal-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20140514
+DTEND;VALUE=DATE:20140515
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第2ラウンド | 🏟️
+  | América de Natal 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150403-brasilia-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150402T223000Z
+DTEND:20150403T001500Z
+SUMMARY:Brasília 0-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Elmo Serejo Farias\, Taguatinga
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150403-brasilia-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150403
+DTEND;VALUE=DATE:20150404
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Brasília 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Elmo Serejo Farias\, Taguatinga
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150416-nautico-brasilia-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150416
+DTEND;VALUE=DATE:20150417
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Brasília 🇧🇷
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150416-nautico-brasilia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150416T010000Z
+DTEND:20150416T024500Z
+SUMMARY:Náutico 2-0 Brasília
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150501-jacuipense-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150430T223000Z
+DTEND:20150501T001500Z
+SUMMARY:Jacuipense 0-2 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Eliel Martins (Valfredão)\, Riachão do Jacuípe
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150501-jacuipense-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150501
+DTEND;VALUE=DATE:20150502
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第2ラウンド | ✈️ 
+ | Jacuipense 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Eliel Martins (Valfredão)\, Riachão do
+  Jacuípe
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150528-flamengo-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150528
+DTEND;VALUE=DATE:20150529
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第3ラウンド | ✈️ 
+ | Flamengo 🇧🇷
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150528-flamengo-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150528T010000Z
+DTEND:20150528T024500Z
+SUMMARY:Flamengo 1-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Maracanã Stadium\, Rio de Janeiro
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150716-nautico-flamengo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20150716
+DTEND;VALUE=DATE:20150717
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第3ラウンド | 🏟️
+  | Flamengo 🇧🇷
+DESCRIPTION:キックオフ: 03:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20150716-nautico-flamengo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20150716T010000Z
+DTEND:20150716T024500Z
+SUMMARY:Náutico 0-2 Flamengo
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160317-vitoria-da-conquista-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160317
+DTEND;VALUE=DATE:20160318
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Vitória da Conquista 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Lomanto 
+ Júnior\, Vitória da Conquista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160317-vitoria-da-conquista-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160317
+DTEND;VALUE=DATE:20160318
+SUMMARY:Vitória da Conquista 0-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Lomanto Júnior\, Vitória da Conquista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160407-nautico-vitoria-da-conquista-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160407
+DTEND;VALUE=DATE:20160408
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Vitória da Conquista 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Arena Pernambuco\
+ , São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160407-nautico-vitoria-da-conquista@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160407
+DTEND;VALUE=DATE:20160408
+SUMMARY:Náutico 1-1 Vitória da Conquista
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160413-nautico-vitoria-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | 🏟️
+  | Vitória 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Estádio Flamario
+ n Vasconcelos\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160413-nautico-vitoria@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160413
+DTEND;VALUE=DATE:20160414
+SUMMARY:Náutico 2-3 Vitória
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Flamarion Vasconcelos\, Boa Vista
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160427-vitoria-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Vitória 🇧🇷
+DESCRIPTION:コパ・ド・ブラジル\nスタジアム: Arena Fonte Nova\
+ , Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20160427-vitoria-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20160427
+DTEND;VALUE=DATE:20160428
+SUMMARY:Vitória 3-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Fonte Nova\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170216-guarani-de-juazeiro-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20170215T233000Z
+DTEND:20170216T011500Z
+SUMMARY:Guarani de Juazeiro 1-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Mauro Sampaio\, Juazeiro do Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20170216-guarani-de-juazeiro-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20170216
+DTEND;VALUE=DATE:20170217
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Guarani de Juazeiro 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Mauro Sampaio\, Juazeiro do Norte
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180201-cordino-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180201
+DTEND;VALUE=DATE:20180202
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | First Stage | ✈️ | Cor
+ dino 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Castelão\, São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180201-cordino-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180201T003000Z
+DTEND:20180201T021500Z
+SUMMARY:Cordino 1-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Castelão\, São Luís
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180215-fluminense-de-feira-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180215
+DTEND;VALUE=DATE:20180216
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Second Stage | ✈️ | Fl
+ uminense de Feira 🇧🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Joia da Princesa\, Feira de Santana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180215-fluminense-de-feira-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180215T013000Z
+DTEND:20180215T031500Z
+SUMMARY:Fluminense de Feira 0-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Joia da Princesa\, Feira de Santana
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180228-nautico-cuiaba-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180228
+DTEND;VALUE=DATE:20180301
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Third Stage | 🏟️ | Cu
+ iabá 🇧🇷
+DESCRIPTION:キックオフ: 23:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180228-nautico-cuiaba@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180228T223000Z
+DTEND:20180301T001500Z
+SUMMARY:Náutico 2-1 Cuiabá
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180315-cuiaba-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180315
+DTEND;VALUE=DATE:20180316
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Third Stage | ✈️ | Cui
+ abá 🇧🇷
+DESCRIPTION:キックオフ: 01:45 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180315-cuiaba-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180315T004500Z
+DTEND:20180315T023000Z
+SUMMARY:Cuiabá 0-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pantanal\, Cuiabá
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180412-ponte-preta-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180412
+DTEND;VALUE=DATE:20180413
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Fourth Stage | ✈️ | Po
+ nte Preta 🇧🇷
+DESCRIPTION:キックオフ: 02:45 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Moisés Lucarelli\, Campinas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180412-ponte-preta-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180412T004500Z
+DTEND:20180412T023000Z
+SUMMARY:Ponte Preta 3-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Moisés Lucarelli\, Campinas
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180419-nautico-ponte-preta-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20180419
+DTEND;VALUE=DATE:20180420
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Fourth Stage | 🏟️ | P
+ onte Preta 🇧🇷
+DESCRIPTION:キックオフ: 02:45 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20180419-nautico-ponte-preta@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20180419T004500Z
+DTEND:20180419T023000Z
+SUMMARY:Náutico 1-0 Ponte Preta
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Arena Pernambuco\, São Lourenço da Mata
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190213-imperatriz-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20190213
+DTEND;VALUE=DATE:20190214
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | First Stage | ✈️ | Imp
+ eratriz 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190213-imperatriz-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20190213T003000Z
+DTEND:20190213T021500Z
+SUMMARY:Imperatriz 1-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Frei Epifânio D'Abadia\, Imperatriz
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-santa-cruz-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20190221
+DTEND;VALUE=DATE:20190222
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Second Stage | ✈️ | Sa
+ nta Cruz 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio do Arruda\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20190221-santa-cruz-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20190221T003000Z
+DTEND:20190221T021500Z
+SUMMARY:Santa Cruz 1-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル\nSanta Cruz won 4–2 on penalties.
+LOCATION:Estádio do Arruda\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-toledo-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20200213
+DTEND;VALUE=DATE:20200214
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | First Stage | ✈️ | Tol
+ edo 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio Municipal 14 de Dezembro\, Toledo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200213-toledo-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20200213T003000Z
+DTEND:20200213T021500Z
+SUMMARY:Toledo 0-2 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio Municipal 14 de Dezembro\, Toledo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200220-nautico-botafogo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20200220
+DTEND;VALUE=DATE:20200221
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Second Stage | 🏟️ | B
+ otafogo 🇧🇷
+DESCRIPTION:キックオフ: 01:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20200220-nautico-botafogo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20200220T003000Z
+DTEND:20200220T021500Z
+SUMMARY:Náutico 1-1 Botafogo
+DESCRIPTION:コパ・ド・ブラジル\nBotafogo won 4–3 on penalties.
+LOCATION:Estádio dos Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220224-tocantinopolis-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20220223T233000Z
+DTEND:20220224T011500Z
+SUMMARY:Tocantinópolis 1-0 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Estádio João Ribeiro\, Tocantinópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20220224-tocantinopolis-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20220224
+DTEND;VALUE=DATE:20220225
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | Matches | ✈️ | Tocanti
+ nópolis 🇧🇷
+DESCRIPTION:キックオフ: 00:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Estádio João Ribeiro\, Tocantinópolis
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250219-santa-cruz-de-natal-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250220
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第1ラウンド | ✈️ 
+ | Santa Cruz de Natal 🇧🇷
+DESCRIPTION:キックオフ: 23:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Frasqueirão\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250219-santa-cruz-de-natal-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20250219T220000Z
+DTEND:20250219T234500Z
+SUMMARY:Santa Cruz de Natal 0-4 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Frasqueirão\, Natal
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-vitoria-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20250312
+DTEND;VALUE=DATE:20250313
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第2ラウンド | ✈️ 
+ | Vitória 🇧🇷
+DESCRIPTION:キックオフ: 23:00 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Barradão\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250312-vitoria-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20250312T220000Z
+DTEND:20250312T234500Z
+SUMMARY:Vitória 0-2 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Barradão\, Salvador
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250430-sao-paulo-nautico-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20250430
+DTEND;VALUE=DATE:20250501
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第3ラウンド - 第1戦
+  | ✈️ | São Paulo 🇧🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250430-sao-paulo-nautico@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20250430T003000Z
+DTEND:20250430T021500Z
+SUMMARY:São Paulo 2-1 Náutico
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Morumbi\, São Paulo
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250521-nautico-sao-paulo-dia@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:NÁUTICO | コパ・ド・ブラジル | 第3ラウンド - 第2戦
+  | 🏟️ | São Paulo 🇧🇷
+DESCRIPTION:キックオフ: 02:30 (Europe/Madrid) · コパ・ド・ブラ
+ ジル\nスタジアム: Aflitos\, Recife
+END:VEVENT
+BEGIN:VEVENT
+UID:copadobrasil-20250521-nautico-sao-paulo@sportcal
+DTSTAMP:20261217T075950Z
+DTSTART:20250521T003000Z
+DTEND:20250521T021500Z
+SUMMARY:Náutico 1-2 São Paulo
+DESCRIPTION:コパ・ド・ブラジル
+LOCATION:Aflitos\, Recife
+END:VEVENT
+END:VCALENDAR
