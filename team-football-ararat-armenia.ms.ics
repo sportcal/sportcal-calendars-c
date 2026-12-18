@@ -8,8 +8,122 @@ X-WR-CALDESC:Totes les competicions: Armenian Cup\, Armenian Supercup\, Eur
  opa League\, Premier League.
 X-SPORTCAL-COMBINED:armeniancup,armeniansupercup,europa,premierleagueam
 BEGIN:VEVENT
+UID:armeniancup-20180920-yerevan-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20180920
+DTEND;VALUE=DATE:20180921
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan pertama | ✈️ | Yereva
+ n 🇦🇲
+DESCRIPTION:Sepak mula: 14:00 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20180920-yerevan-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20180920T120000Z
+DTEND:20180920T134500Z
+SUMMARY:Yerevan 1-4 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-armenia-yerevan-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181003
+DTEND;VALUE=DATE:20181004
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan pertama | 🏟️ | Yerev
+ an 🇦🇲
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Armenia\nStadium: Va
+ zgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181003-ararat-armenia-yerevan@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20181003T140000Z
+DTEND:20181003T154500Z
+SUMMARY:Ararat-Armenia 5-0 Yerevan
+DESCRIPTION:Piala Armenia
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181024-ararat-armenia-gandzasar-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181024
+DTEND;VALUE=DATE:20181025
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Quarter–finals | 🏟️ | Gandz
+ asar 🇦🇲
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Armenia\nStadium: Va
+ zgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181024-ararat-armenia-gandzasar@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20181024T140000Z
+DTEND:20181024T154500Z
+SUMMARY:Ararat-Armenia 1-1 Gandzasar
+DESCRIPTION:Piala Armenia
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181107-gandzasar-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20181107
+DTEND;VALUE=DATE:20181108
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Quarter–finals | ✈️ | Gandza
+ sar 🇦🇲
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20181107-gandzasar-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20181107T140000Z
+DTEND:20181107T154500Z
+SUMMARY:Gandzasar 0-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20190403-ararat-armenia-alashkert-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190403
+DTEND;VALUE=DATE:20190404
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | 🏟️ | Alashker
+ t 🇦🇲
+DESCRIPTION:Sepak mula: 12:00 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20190403-ararat-armenia-alashkert@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190403T100000Z
+DTEND:20190403T114500Z
+SUMMARY:Ararat-Armenia 2-2 Alashkert
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20190422-alashkert-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20190422
+DTEND;VALUE=DATE:20190423
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | ✈️ | Alashkert
+  🇦🇲
+DESCRIPTION:Sepak mula: 14:00 (Europe/Madrid) · Piala Armenia\nStadium: Al
+ ashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20190422-alashkert-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20190422T120000Z
+DTEND:20190422T134500Z
+SUMMARY:Alashkert 0-0 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Alashkert Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniansupercup-20190924-fc-ararat-armenia-alashkert-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190924
 DTEND;VALUE=DATE:20190925
 SUMMARY:ARARAT | Piala Super Armenia | Akhir | 🏟️ | Alashkert 🇦🇲
@@ -18,7 +132,7 @@ DESCRIPTION:Piala Super Armenia\nStadium: Vazgen Sargsyan Republican Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20190924-fc-ararat-armenia-alashkert@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20190924
 DTEND;VALUE=DATE:20190925
 SUMMARY:FC Ararat-Armenia 3-2 Alashkert
@@ -26,8 +140,102 @@ DESCRIPTION:Piala Super Armenia
 LOCATION:Vazgen Sargsyan Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:armeniancup-20191103-west-armenia-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20191103
+DTEND;VALUE=DATE:20191104
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan kedua | ✈️ | West Arm
+ enia 🇦🇲
+DESCRIPTION:Sepak mula: 11:30 (Europe/Madrid) · Piala Armenia\nStadium: Dz
+ oraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191103-west-armenia-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20191103T103000Z
+DTEND:20191103T121500Z
+SUMMARY:West Armenia 0-5 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Dzoraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-sevan-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20191127
+DTEND;VALUE=DATE:20191128
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Quarter–finals | ✈️ | Sevan 
+ 🇦🇲
+DESCRIPTION:Sepak mula: 11:00 (Europe/Madrid) · Piala Armenia\nStadium: Dz
+ oraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20191127-sevan-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20191127T100000Z
+DTEND:20191127T114500Z
+SUMMARY:Sevan 2-11 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Dzoraghbyur Training Centre\, Dzoraghbyur
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-ararat-armenia-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200311
+DTEND;VALUE=DATE:20200312
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | 🏟️ | Gandzasa
+ r Kapan 🇦🇲
+DESCRIPTION:Sepak mula: 11:30 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200311-ararat-armenia-gandzasar-kapan@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20200311T103000Z
+DTEND:20200311T121500Z
+SUMMARY:Ararat-Armenia 1-0 Gandzasar Kapan
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-gandzasar-kapan-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200624
+DTEND;VALUE=DATE:20200625
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | ✈️ | Gandzasar
+  Kapan 🇦🇲
+DESCRIPTION:Sepak mula: 17:45 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200624-gandzasar-kapan-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20200624T154500Z
+DTEND:20200624T173000Z
+SUMMARY:Gandzasar Kapan 0-2 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200710-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20200710
+DTEND;VALUE=DATE:20200711
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Akhir | ✈️ | Noah 🇦🇲
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20200710-noah-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20200710T150000Z
+DTEND:20200710T164500Z
+SUMMARY:Noah 5-5 Ararat-Armenia
+DESCRIPTION:Piala Armenia\nNoah won 7–6 on penalties.
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniansupercup-20200809-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200809
 DTEND;VALUE=DATE:20200810
 SUMMARY:ARARAT | Piala Super Armenia | Akhir | ✈️ | Noah 🇦🇲
@@ -35,7 +243,7 @@ DESCRIPTION:Piala Super Armenia\nStadium: Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20200809-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20200809
 DTEND;VALUE=DATE:20200810
 SUMMARY:Noah 2-1 FC Ararat-Armenia
@@ -43,8 +251,272 @@ DESCRIPTION:Piala Super Armenia
 LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:armeniancup-20210312-van-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210312
+DTEND;VALUE=DATE:20210313
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | ✈️ | Van 🇦🇲
+DESCRIPTION:Sepak mula: 11:00 (Europe/Madrid) · Piala Armenia\nStadium: Ch
+ arentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210312-van-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210312T100000Z
+DTEND:20210312T114500Z
+SUMMARY:Van 0-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210404-ararat-armenia-van-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210404
+DTEND;VALUE=DATE:20210405
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | 🏟️ | Van 🇦
+ 🇲
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Armenia\nStadium: FF
+ A Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210404-ararat-armenia-van@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210404T110000Z
+DTEND:20210404T124500Z
+SUMMARY:Ararat-Armenia 0-1 Van
+DESCRIPTION:Piala Armenia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210420-ararat-yerevan-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210420
+DTEND;VALUE=DATE:20210421
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | ✈️ | Ararat Ye
+ revan 🇦🇲
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Piala Armenia\nStadium: Re
+ publican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210420-ararat-yerevan-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210420T143000Z
+DTEND:20210420T161500Z
+SUMMARY:Ararat Yerevan 2-0 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210501-ararat-armenia-ararat-yerevan-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210501
+DTEND;VALUE=DATE:20210502
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | 🏟️ | Ararat Y
+ erevan 🇦🇲
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Armenia\nStadium: FF
+ A Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210501-ararat-armenia-ararat-yerevan@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210501T110000Z
+DTEND:20210501T124500Z
+SUMMARY:Ararat-Armenia 2-1 Ararat Yerevan
+DESCRIPTION:Piala Armenia
+LOCATION:FFA Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210916-lernayin-artsakh-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20210916
+DTEND;VALUE=DATE:20210917
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan pertama | ✈️ | Lernay
+ in Artsakh 🇦🇲
+DESCRIPTION:Sepak mula: 13:30 (Europe/Madrid) · Piala Armenia\nStadium: Si
+ sian City Stadium\, Sisian
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20210916-lernayin-artsakh-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20210916T113000Z
+DTEND:20210916T131500Z
+SUMMARY:Lernayin Artsakh 1-2 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Sisian City Stadium\, Sisian
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211124-noravank-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20211124
+DTEND;VALUE=DATE:20211125
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | ✈️ | Noravank 
+ 🇦🇲
+DESCRIPTION:Sepak mula: 11:00 (Europe/Madrid) · Piala Armenia\nStadium: Ch
+ arentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20211124-noravank-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20211124T100000Z
+DTEND:20211124T114500Z
+SUMMARY:Noravank 2-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221004-ararat-yerevan-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20221004
+DTEND;VALUE=DATE:20221005
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan pertama | ✈️ | Ararat
+  Yerevan 🇦🇲
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Armenia\nStadium: Ar
+ mavir City Stadium\, Armavir
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221004-ararat-yerevan-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20221004T110000Z
+DTEND:20221004T124500Z
+SUMMARY:Ararat Yerevan 0-4 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Armavir City Stadium\, Armavir
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20221126
+DTEND;VALUE=DATE:20221127
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | 🏟️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Sepak mula: 14:00 (Europe/Madrid) · Piala Armenia\nStadium: FF
+ A Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20221126-ararat-armenia-urartu@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20221126T130000Z
+DTEND:20221126T144500Z
+SUMMARY:Ararat-Armenia 0-4 Urartu
+DESCRIPTION:Piala Armenia
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231124-ararat-armenia-gandzasar-kapan-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20231124
+DTEND;VALUE=DATE:20231125
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Pusingan kedua | 🏟️ | Gandzas
+ ar Kapan 🇦🇲
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Armenia\nStadium: FF
+ A Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20231124-ararat-armenia-gandzasar-kapan@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20231124T140000Z
+DTEND:20231124T154500Z
+SUMMARY:Ararat-Armenia 1-0 Gandzasar Kapan
+DESCRIPTION:Piala Armenia
+LOCATION:FFA Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240311-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240311
+DTEND;VALUE=DATE:20240312
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | ✈️ | Noah 🇦
+ 🇲
+DESCRIPTION:Sepak mula: 15:00 (Europe/Madrid) · Piala Armenia\nStadium: Ci
+ ty Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240311-noah-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240311T140000Z
+DTEND:20240311T154500Z
+SUMMARY:Noah 2-3 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:City Stadium\, Abovyan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240408-pyunik-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240408
+DTEND;VALUE=DATE:20240409
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Semi–finals | ✈️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Armenia\nStadium: Ju
+ nior Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240408-pyunik-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240408T110000Z
+DTEND:20240408T124500Z
+SUMMARY:Pyunik 0-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Junior Sports Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240512-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20240512
+DTEND;VALUE=DATE:20240513
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Akhir | 🏟️ | Urartu 🇦🇲
+DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Armenia\nStadium: Va
+ zgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20240512-ararat-armenia-urartu@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20240512T140000Z
+DTEND:20240512T154500Z
+SUMMARY:Ararat-Armenia 1-1 Urartu
+DESCRIPTION:Piala Armenia\nArarat-Armenia won 5–3 on penalties.
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250305-urartu-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | ✈️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Sepak mula: 13:00 (Europe/Madrid) · Piala Armenia\nStadium: Ch
+ arentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250305-urartu-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250305T120000Z
+DTEND:20250305T134500Z
+SUMMARY:Urartu 0-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Charentsavan City Stadium\, Charentsavan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250401-ararat-armenia-urartu-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250401
+DTEND;VALUE=DATE:20250402
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Suku akhir | 🏟️ | Urartu 🇦
+ 🇲
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250401-ararat-armenia-urartu@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250401T150000Z
+DTEND:20250401T164500Z
+SUMMARY:Ararat-Armenia 2-1 Urartu
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniansupercup-20250409-fc-ararat-armenia-pyunik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250409
 DTEND;VALUE=DATE:20250410
 SUMMARY:ARARAT | Piala Super Armenia | Akhir | 🏟️ | Pyunik 🇦🇲
@@ -53,7 +525,7 @@ DESCRIPTION:Piala Super Armenia\nStadium: Vazgen Sargsyan Republican Stadiu
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20250409-fc-ararat-armenia-pyunik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20250409
 DTEND;VALUE=DATE:20250410
 SUMMARY:FC Ararat-Armenia 4-0 Pyunik
@@ -61,8 +533,64 @@ DESCRIPTION:Piala Super Armenia
 LOCATION:Vazgen Sargsyan Republican Stadium
 END:VEVENT
 BEGIN:VEVENT
+UID:armeniancup-20250415-pyunik-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250415
+DTEND;VALUE=DATE:20250416
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Separuh akhir | ✈️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Piala Armenia\nStadium: Va
+ zgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250415-pyunik-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250415T143000Z
+DTEND:20250415T161500Z
+SUMMARY:Pyunik 0-2 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250429-ararat-armenia-pyunik-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250429
+DTEND;VALUE=DATE:20250430
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Separuh akhir | 🏟️ | Pyunik 
+ 🇦🇲
+DESCRIPTION:Sepak mula: 16:30 (Europe/Madrid) · Piala Armenia\nStadium: Ye
+ revan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250429-ararat-armenia-pyunik@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250429T143000Z
+DTEND:20250429T161500Z
+SUMMARY:Ararat-Armenia 0-2 Pyunik
+DESCRIPTION:Piala Armenia
+LOCATION:Yerevan Football Academy Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250513-noah-ararat-armenia-dia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART;VALUE=DATE:20250513
+DTEND;VALUE=DATE:20250514
+SUMMARY:ARARAT-ARMENIA | Piala Armenia | Akhir | ✈️ | Noah 🇦🇲
+DESCRIPTION:Sepak mula: 17:00 (Europe/Madrid) · Piala Armenia\nStadium: Va
+ zgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
+UID:armeniancup-20250513-noah-ararat-armenia@sportcal
+DTSTAMP:20261218T081318Z
+DTSTART:20250513T150000Z
+DTEND:20250513T164500Z
+SUMMARY:Noah 3-1 Ararat-Armenia
+DESCRIPTION:Piala Armenia
+LOCATION:Vazgen Sargsyan Republican Stadium\, Yerevan
+END:VEVENT
+BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:ARARAT | Piala Super Armenia | Akhir | ✈️ | Noah 🇦🇲
@@ -71,7 +599,7 @@ DESCRIPTION:Sepak mula: 16:00 (Europe/Madrid) · Piala Super Armenia\nStadi
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniansupercup-20260312-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260312T150000Z
 DTEND:20260312T164500Z
 SUMMARY:Noah 1-1 FC Ararat-Armenia
@@ -80,7 +608,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-gandzasar-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:ARARAT | Liga Perdana Belarus | HP1 | ✈️ | Gandzasar 🇦🇲
@@ -88,7 +616,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260801-gandzasar-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260801
 DTEND;VALUE=DATE:20260802
 SUMMARY:Gandzasar 3-4 FC Ararat-Armenia
@@ -97,7 +625,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-fc-ararat-armenia-urartu-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:ARARAT | Liga Perdana Belarus | HP2 | 🏟️ | Urartu 🇦🇲
@@ -106,7 +634,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260807-fc-ararat-armenia-urartu@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260807
 DTEND;VALUE=DATE:20260808
 SUMMARY:FC Ararat-Armenia 2-1 Urartu
@@ -115,7 +643,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-fc-ararat-armenia-van-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:ARARAT | Liga Perdana Belarus | HP3 | 🏟️ | Van 🇦🇲
@@ -124,7 +652,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260815-fc-ararat-armenia-van@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
 SUMMARY:FC Ararat-Armenia 2-0 Van
@@ -133,7 +661,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-fc-ararat-armenia-sardarapat-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:ARARAT | Liga Perdana Belarus | HP4 | 🏟️ | Sardarapat 🇦🇲
@@ -142,7 +670,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260823-fc-ararat-armenia-sardarapat@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
 SUMMARY:FC Ararat-Armenia 1-1 Sardarapat
@@ -151,7 +679,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260831-pyunik-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:ARARAT | Liga Perdana Belarus | HP5 | ✈️ | Pyunik 🇦🇲
@@ -159,7 +687,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260831-pyunik-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:Pyunik 2-1 FC Ararat-Armenia
@@ -168,7 +696,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260905-ararat-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:ARARAT | Liga Perdana Belarus | HP6 | ✈️ | Ararat Yerevan 🇦
@@ -177,7 +705,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260905-ararat-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
 SUMMARY:Ararat Yerevan 0-1 FC Ararat-Armenia
@@ -186,7 +714,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260911-fc-ararat-armenia-syunik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:ARARAT | Liga Perdana Belarus | HP7 | 🏟️ | Syunik 🇦🇲
@@ -195,7 +723,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260911-fc-ararat-armenia-syunik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:FC Ararat-Armenia 3-0 Syunik
@@ -204,7 +732,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-fc-ararat-armenia-sparta-praag-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:ARARAT | Liga Europa | HP1 | 🏟️ | Sparta Praag 🇨🇿
@@ -213,7 +741,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20260916-fc-ararat-armenia-sparta-praag@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20260916T164500Z
 DTEND:20260916T183000Z
 SUMMARY:FC Ararat-Armenia 1-4 Sparta Praag
@@ -222,7 +750,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-shirak-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:ARARAT | Liga Perdana Belarus | HP8 | ✈️ | Shirak 🇦🇲
@@ -230,7 +758,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20260920-shirak-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
 SUMMARY:Shirak 1-3 FC Ararat-Armenia
@@ -239,7 +767,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261010-fc-ararat-armenia-alashkert-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:ARARAT | Liga Perdana Belarus | HP9 | 🏟️ | Alashkert 🇦🇲
@@ -248,7 +776,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261010-fc-ararat-armenia-alashkert@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
 SUMMARY:FC Ararat-Armenia 1-1 Alashkert
@@ -257,7 +785,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-jagiellonia-bia-ystok-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:ARARAT | Liga Europa | HP2 | ✈️ | Jagiellonia Białystok 🇵
@@ -267,7 +795,7 @@ DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261015-jagiellonia-bia-ystok-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261015T190000Z
 DTEND:20261015T204500Z
 SUMMARY:Jagiellonia Białystok 3-1 FC Ararat-Armenia
@@ -276,7 +804,7 @@ LOCATION:Białystok City Stadium\, Białystok
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-bkma-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:ARARAT | Liga Perdana Belarus | HP10 | ✈️ | BKMA Yerevan 🇦
@@ -285,7 +813,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261018-bkma-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
 SUMMARY:BKMA Yerevan 0-1 FC Ararat-Armenia
@@ -294,7 +822,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-ararat-armenia-az-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 SUMMARY:ARARAT | Liga Europa | HP3 | 🏟️ | AZ 🇳🇱
@@ -303,7 +831,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261022-fc-ararat-armenia-az@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261022T164500Z
 DTEND:20261022T183000Z
 SUMMARY:FC Ararat-Armenia 0-4 AZ
@@ -312,7 +840,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:ARARAT | Liga Perdana Belarus | HP11 | 🏟️ | Noah 🇦🇲
@@ -321,7 +849,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261026-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:FC Ararat-Armenia 2-1 Noah
@@ -330,7 +858,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-olympia-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:ARARAT | Piala Armenia | Pusingan 16 | ✈️ | Olympia Yerevan 
@@ -340,7 +868,7 @@ DESCRIPTION:Sepak mula: 12:30 (Europe/Madrid) · Piala Armenia\nStadium: Ka
 END:VEVENT
 BEGIN:VEVENT
 UID:armeniancup-20261029-olympia-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261029T113000Z
 DTEND:20261029T131500Z
 SUMMARY:Olympia Yerevan 1-4 FC Ararat-Armenia
@@ -349,7 +877,7 @@ LOCATION:Kasakhi Marzik Stadium\, Ashtarak
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-fc-ararat-armenia-gandzasar-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:ARARAT | Liga Perdana Belarus | HP12 | 🏟️ | Gandzasar 🇦🇲
@@ -358,7 +886,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261101-fc-ararat-armenia-gandzasar@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:FC Ararat-Armenia 3-0 Gandzasar
@@ -367,7 +895,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:ARARAT | Liga Europa | HP4 | ✈️ | Torreense 🇵🇹
@@ -376,7 +904,7 @@ DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261105-torreense-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261105T200000Z
 DTEND:20261105T214500Z
 SUMMARY:Torreense 3-2 FC Ararat-Armenia
@@ -385,7 +913,7 @@ LOCATION:Estádio Manuel Marques
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-van-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:ARARAT | Liga Perdana Belarus | HP14 | ✈️ | Van 🇦🇲
@@ -393,7 +921,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261120-van-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Van 1-2 FC Ararat-Armenia
@@ -402,7 +930,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-rb-salzburg-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:ARARAT | Liga Europa | HP5 | ✈️ | RB Salzburg 🇦🇹
@@ -411,7 +939,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261126-rb-salzburg-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261126T174500Z
 DTEND:20261126T193000Z
 SUMMARY:RB Salzburg 2-0 FC Ararat-Armenia
@@ -420,7 +948,7 @@ LOCATION:Red Bull Arena\, Wals-Siezenheim
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-sardarapat-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:ARARAT | Liga Perdana Belarus | HP15 | ✈️ | Sardarapat 🇦🇲
@@ -428,7 +956,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261130-sardarapat-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Sardarapat 0-4 FC Ararat-Armenia
@@ -437,7 +965,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261205-fc-ararat-armenia-pyunik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:ARARAT | Liga Perdana Belarus | HP16 | 🏟️ | Pyunik 🇦🇲
@@ -446,7 +974,7 @@ DESCRIPTION:Liga Perdana Armenia\nStadium: Football Academy Stadium (Yereva
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20261205-fc-ararat-armenia-pyunik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:FC Ararat-Armenia 0-0 Pyunik
@@ -455,7 +983,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-fc-ararat-armenia-n-e-c-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:ARARAT | Liga Europa | HP6 | 🏟️ | N.E.C. 🇳🇱
@@ -464,7 +992,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20261210-fc-ararat-armenia-n-e-c@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20261210T174500Z
 DTEND:20261210T193000Z
 SUMMARY:FC Ararat-Armenia 2-3 N.E.C.
@@ -473,7 +1001,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-fc-ararat-armenia-celje-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:ARARAT | Liga Europa | HP7 | 🏟️ | Celje 🇸🇮
@@ -482,7 +1010,7 @@ DESCRIPTION:Sepak mula: 18:45 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270121-fc-ararat-armenia-celje@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20270121T174500Z
 DTEND:20270121T193000Z
 SUMMARY:FC Ararat-Armenia - Celje
@@ -491,7 +1019,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ac-milan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:ARARAT | Liga Europa | HP8 | ✈️ | AC Milan 🇮🇹
@@ -500,7 +1028,7 @@ DESCRIPTION:Sepak mula: 21:00 (Europe/Madrid) · Liga Europa UEFA\nStadium:
 END:VEVENT
 BEGIN:VEVENT
 UID:europa-20270128-ac-milan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART:20270128T200000Z
 DTEND:20270128T214500Z
 SUMMARY:AC Milan - FC Ararat-Armenia
@@ -509,7 +1037,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-syunik-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:ARARAT | Liga Perdana Belarus | HP18 | ✈️ | Syunik 🇦🇲
@@ -517,7 +1045,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270220-syunik-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Syunik - FC Ararat-Armenia · TBD
@@ -527,7 +1055,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-fc-ararat-armenia-shirak-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:ARARAT | Liga Perdana Belarus | HP19 | 🏟️ | Shirak 🇦🇲
@@ -535,7 +1063,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270227-fc-ararat-armenia-shirak@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:FC Ararat-Armenia - Shirak · TBD
@@ -545,7 +1073,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-alashkert-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:ARARAT | Liga Perdana Belarus | HP20 | ✈️ | Alashkert 🇦🇲
@@ -553,7 +1081,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270305-alashkert-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Alashkert - FC Ararat-Armenia · TBD
@@ -563,7 +1091,7 @@ LOCATION:Academy Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-fc-ararat-armenia-bkma-yerevan-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:ARARAT | Liga Perdana Belarus | HP21 | 🏟️ | BKMA Yerevan 🇦
@@ -572,7 +1100,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270311-fc-ararat-armenia-bkma-yerevan@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:FC Ararat-Armenia - BKMA Yerevan · TBD
@@ -582,7 +1110,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:ARARAT | Liga Perdana Belarus | HP22 | ✈️ | Noah 🇦🇲
@@ -590,7 +1118,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270319-noah-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Noah - FC Ararat-Armenia · TBD
@@ -600,7 +1128,7 @@ LOCATION:Vahagn Tumasyan Stadium\, Abovyan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-gandzasar-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:ARARAT | Liga Perdana Belarus | HP23 | ✈️ | Gandzasar 🇦🇲
@@ -608,7 +1136,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270402-gandzasar-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Gandzasar - FC Ararat-Armenia · TBD
@@ -618,7 +1146,7 @@ LOCATION:Gandzasar Stadium\, Kapan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-fc-ararat-armenia-urartu-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:ARARAT | Liga Perdana Belarus | HP24 | 🏟️ | Urartu 🇦🇲
@@ -626,7 +1154,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270408-fc-ararat-armenia-urartu@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:FC Ararat-Armenia - Urartu · TBD
@@ -636,7 +1164,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-van-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:ARARAT | Liga Perdana Belarus | HP25 | ✈️ | Van 🇦🇲
@@ -644,7 +1172,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270416-van-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Van - FC Ararat-Armenia · TBD
@@ -654,7 +1182,7 @@ LOCATION:City Stadium\, Charentsavan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-fc-ararat-armenia-sardarapat-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:ARARAT | Liga Perdana Belarus | HP26 | 🏟️ | Sardarapat 🇦
@@ -663,7 +1191,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270421-fc-ararat-armenia-sardarapat@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:FC Ararat-Armenia - Sardarapat · TBD
@@ -673,7 +1201,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-pyunik-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:ARARAT | Liga Perdana Belarus | HP27 | ✈️ | Pyunik 🇦🇲
@@ -681,7 +1209,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270426-pyunik-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Pyunik - FC Ararat-Armenia · TBD
@@ -691,7 +1219,7 @@ LOCATION:Freedom Arena\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-ararat-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:ARARAT | Liga Perdana Belarus | HP28 | ✈️ | Ararat Yerevan 🇦
@@ -700,7 +1228,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270501-ararat-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Ararat Yerevan - FC Ararat-Armenia · TBD
@@ -710,7 +1238,7 @@ LOCATION:Republican Stadium\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-fc-ararat-armenia-syunik-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:ARARAT | Liga Perdana Belarus | HP29 | 🏟️ | Syunik 🇦🇲
@@ -718,7 +1246,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270506-fc-ararat-armenia-syunik@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 SUMMARY:FC Ararat-Armenia - Syunik · TBD
@@ -728,7 +1256,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-shirak-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:ARARAT | Liga Perdana Belarus | HP30 | ✈️ | Shirak 🇦🇲
@@ -736,7 +1264,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270513-shirak-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Shirak - FC Ararat-Armenia · TBD
@@ -746,7 +1274,7 @@ LOCATION:Gyumri City Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-fc-ararat-armenia-alashkert-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:ARARAT | Liga Perdana Belarus | HP31 | 🏟️ | Alashkert 🇦🇲
@@ -754,7 +1282,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270518-fc-ararat-armenia-alashkert@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:FC Ararat-Armenia - Alashkert · TBD
@@ -764,7 +1292,7 @@ LOCATION:Football Academy Stadium (Yerevan)\, Yerevan
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-bkma-yerevan-fc-ararat-armenia-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:ARARAT | Liga Perdana Belarus | HP32 | ✈️ | BKMA Yerevan 🇦
@@ -773,7 +1301,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270523-bkma-yerevan-fc-ararat-armenia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:BKMA Yerevan - FC Ararat-Armenia · TBD
@@ -783,7 +1311,7 @@ LOCATION:Yerevan Football Academy Stadium
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah-dia@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:ARARAT | Liga Perdana Belarus | HP33 | 🏟️ | Noah 🇦🇲
@@ -791,7 +1319,7 @@ DESCRIPTION:Masa belum disahkan · Liga Perdana Armenia
 END:VEVENT
 BEGIN:VEVENT
 UID:premierleagueam-20270528-fc-ararat-armenia-noah@sportcal
-DTSTAMP:20261216T004403Z
+DTSTAMP:20261218T081318Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:FC Ararat-Armenia - Noah · TBD
